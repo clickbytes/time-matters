@@ -1,0 +1,53 @@
+# Claims of direction D1 - Duration from change.
+# Ids D1-nnn are permanent. Field meanings: WORKFLOW.md, section "Registry of claims".
+
+[[claim]]
+id = "D1-001"
+title = "Rate of a subsystem clock"
+statement = '''A subsystem that reads a duration from its own path by Jacobi's formula, with its own potential and a fixed nominal energy E0, runs at the rate (1 + (E0 - E)/T)^(-1/2) relative to the Jacobi time of the whole, where T is its kinetic energy and E its true energy. The rate is 1 + (E - E0)/(2T) up to less than 0.66 ((E - E0)/T)^2 when |E - E0| <= T/2. The reading does not exist where the subsystem's potential reaches E0.'''
+kind = "theorem"
+status = "derived"
+novelty = "reformulation"
+direction = "d1"
+since = "0.8.3"
+source = "Review session of 2026-12-01"
+note = "An identity that follows directly from the definitions. It replaces the original conjecture of D1, which was its first-order form."
+proof = "proofs/D1-001.md"
+assumes = ["ARC-003"]
+evidence = [
+    "tests/test_subclocks.py::test_rate_identity_on_the_coupled_pair",
+    "tests/test_subclocks.py::test_subsystem_reading_fails_near_turning_points_of_the_pair",
+]
+
+[[claim]]
+id = "D1-002"
+title = "An oscillator is a square-root clock"
+statement = '''A harmonic oscillator that reads its own Jacobi time with a nominal energy (1 + eps) times its true energy, eps >= 0, undercounts each period by the fraction (2/pi) arctan(sqrt(eps)), which is (2/pi) sqrt(eps) to leading order. A body in free motion undercounts by 1 - (1 + eps)^(-1/2), which is eps/2 to leading order. For eps < 0 the oscillator's reading does not exist near its turning points.'''
+kind = "theorem"
+status = "derived"
+novelty = "unknown"
+direction = "d1"
+since = "0.8.3"
+source = "Review session of 2026-12-01"
+note = "Concerns the reading of duration from the length of the path, not the counting of periods; the period of a harmonic oscillator does not depend on its energy. No literature search was made for this formula."
+proof = "proofs/D1-002.md"
+assumes = ["ARC-003", "D1-001"]
+evidence = [
+    "tests/test_subclocks.py::test_oscillator_clock_loses_the_square_root_of_the_mismatch",
+    "tests/test_subclocks.py::test_clock_in_free_motion_loses_half_the_mismatch",
+    "tests/test_subclocks.py::test_square_root_clock_is_far_worse_for_small_mismatch",
+    "tests/test_subclocks.py::test_reading_is_undefined_when_the_energy_is_underestimated",
+]
+
+[[claim]]
+id = "D1-003"
+title = "Which subsystems are good clocks"
+statement = '''Find a condition on a subsystem and on its way of reading time (length of its path, or count of its periods) under which its duration agrees with the Jacobi time of the whole to first order in the energy it exchanges with the rest, with an explicit bound.'''
+kind = "question"
+status = "open"
+novelty = "unknown"
+direction = "d1"
+since = "0.8.3"
+source = "Review session of 2026-12-01"
+note = "D1-001 and D1-002 suggest the condition for the path-length reading: kinetic energy bounded away from zero. In the coupled pair of ARC-024 the state subsystem has no reading on about 1.3 % of the trajectory."
+assumes = ["D1-001"]
