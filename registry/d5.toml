@@ -199,3 +199,17 @@ assumes = ["D5-010"]
 evidence = [
     "tests/test_readings_folded_cube.py::test_off_resonant_tunnelling_keeps_the_wrong_reading_good_for_much_longer",
 ]
+[[claim]]
+id = "D5-012"
+title = "Dilation is universal exactly for energy-energy coupling"
+statement = '''In a network with gaps a_i and couplings J_ij, co-located clocks of different gaps are shifted by the same fraction for every configuration of the sources if and only if J_ij = a_i g_j, with g_j independent of the clock. Applied to every clock as a source as well, this gives J_ij = kappa_ij a_i a_j: a coupling between the energies of the clocks.'''
+kind = "theorem"
+status = "derived"
+novelty = "known"
+direction = "d5"
+since = "0.9.7"
+source = "D5 task 5; archive 0.2 postulate 8"
+note = "The quantum formulation of the equivalence principle (Zych, Brukner 2018). Answers ARC-048 for the model; why nature satisfies the condition is ARC-041. The form of the couplings is not preserved by relative readings, so universality is a statement about one reading."
+proof = "proofs/D5-012.md"
+assumes = ["ARC-001"]
+evidence = ["tests/test_clocks.py::test_dilation_is_universal_exactly_for_energy_energy_coupling"]

@@ -115,6 +115,26 @@ def test_ghz_sources_do_not_average_out(n):
         assert v == pytest.approx(abs(np.cos(0.06 * t)), abs=1e-12)
 
 
+def test_dilation_is_universal_exactly_for_energy_energy_coupling():
+    """D5-012: two different clocks at one place shift by the same fraction iff J_ij = kappa_j gap_i h_j."""
+    source_gaps = np.array([0.7, 1.1, 1.9])
+    kappa = np.array([0.02, 0.05, 0.03])
+    sources = clocks.occupations(3)  # every configuration of the three sources
+
+    def fractional_shifts(gap, couplings_to_sources):
+        return sources @ couplings_to_sources / gap
+
+    clock_gaps = (1.0, 2.5)
+    # energy-energy coupling: J_ij proportional to the gap of the clock and to the gap of the source
+    universal = [fractional_shifts(g, kappa * g * source_gaps) for g in clock_gaps]
+    assert universal[0] == pytest.approx(universal[1])
+    assert universal[0] == pytest.approx(sources @ (kappa * source_gaps))
+    # a coupling that ignores the gap of the clock dilates the two clocks differently
+    other = [fractional_shifts(g, kappa * source_gaps) for g in clock_gaps]
+    assert not np.allclose(other[0], other[1])
+    assert other[0] == pytest.approx(2.5 * other[1])
+
+
 def test_dephasing_does_not_prove_entanglement():
     """Clock A sees the same contrast whether B is in |+> (entangling) or in I/2 (separable)."""
     j = 0.12
