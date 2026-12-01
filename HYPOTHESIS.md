@@ -1,6 +1,6 @@
 # HRCM — current formulation
 
-**Version:** 0.10.15 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
+**Version:** 0.10.16 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
 
 This file is the versioned text of the hypothesis. It changes only on `main`,
 and every change bumps the version (see [WORKFLOW.md](WORKFLOW.md)). The
@@ -155,7 +155,11 @@ the broader D1-026 certificate. Independent moving observations are needed
 to assess the coupling. D1-037 compares the couplings across 56 new
 synthetic calibrations. Their count bands at 26,249 trials stay disjoint
 through a clock window of 265 ±12 on each record. At ±24 every pair of
-count bands overlaps. The model still assumes discrete evolution steps.
+count bands overlaps. D1-038 propagates independently calibrated trigger
+errors through both rest and moving observations. For this simulated clock,
+39 of 56 fresh calibrations separate the model count bands at 26,249 moving
+trials. The result assumes discrete evolution steps and the same stationary
+trigger response in both experiments.
 The first seven outstanding archive questions are:
 
 | Claim | Question |

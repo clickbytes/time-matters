@@ -1,13 +1,13 @@
 # Research queue
 
 The active question is how tightly rest and spectral measurements constrain
-moving survival. These tests follow the [finite clock comparison](directions/d1-duration/clock-window/README.md#decision-and-next-branches).
+moving survival. These tests follow the [calibrated oscillator comparison](directions/d1-duration/oscillator-clock/README.md#decision-and-next-branches).
 
 | Priority | First calculation | Decision it informs |
 |---|---|---|
-| 1. Calibrate a clock | Specify an oscillator with phase and cycle readout. Calibrate timing tails independently and propagate uncertainty through rest and moving observations. | Can a clock with measured errors still distinguish the couplings? |
-| 2. Physical implementation | Specify preparation, momentum, detector and timing reference in an implementable walk. | Can its measured biases meet the design tolerances? |
-| 3. Tighten timing bounds | Use a calibrated clock response and a common spectrum across steps. | Can the two predictions separate for a wider reading window? |
+| 1. Use the measured delay distribution | Weight the rest and moving kernels with bounded delay-bin probabilities and a common spectrum. Recheck the 17 overlaps and validate the rule on fresh seeds. | How many count bands separate at the same shot budget and coverage? |
+| 2. Test clock transfer | Introduce a change in phase or slip rate in motion, then bound it from an independent timing log. | How similar must the rest and moving trigger responses be? |
+| 3. Physical implementation | Specify preparation, momentum, detector and an independent timing reference in an implementable walk. | Can its timing tails and detector biases be measured at the design tolerances? |
 
 The [open questions](OPEN_QUESTIONS.md) cover the full programme. Each
 completed iteration records the decision, evidence and next branches in its

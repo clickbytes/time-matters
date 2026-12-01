@@ -9,6 +9,13 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.16 — 2026-12-01
+
+D1-038 calibrates a simulated oscillator on independent trigger records and
+propagates its uncertainty through rest and moving observations. The competing
+count bands separate on 39 of 56 fresh calibrations at the larger trial budget.
+[Study and reproducible comparison](directions/d1-duration/oscillator-clock/README.md).
+
 ## 0.10.15 — 2026-12-01
 
 D1-037 tests both moving couplings on fresh records with a finite-resolution

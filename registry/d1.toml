@@ -505,3 +505,16 @@ since = "0.10.15"
 assumes = ["D1-009", "D1-024", "D1-026", "D1-036"]
 source = "directions/d1-duration/clock-window/README.md"
 evidence = ["tests/test_clock_window.py::test_decision_with_overlap_and_inconclusive_counts", "tests/test_clock_window.py::test_saved_window_design"]
+
+[[claim]]
+id = "D1-038"
+title = "Moving coupling discrimination with an independently calibrated trigger"
+statement = "For a simulated stationary oscillator trigger shared by rest and motion, the bias-expanded count bands at label 265 separate on 39 of 56 fresh calibrations at 26249 moving trials and on none at 1000. Both negative-warp benchmark sources at warp -0.29 have overlapping count bands on all eight calibrations each."
+kind = "computation"
+status = "computed"
+novelty = "unknown"
+direction = "d1"
+since = "0.10.16"
+assumes = ["D1-009", "D1-024", "D1-026", "D1-037"]
+source = "directions/d1-duration/oscillator-clock/README.md"
+evidence = ["tests/test_oscillator_clock.py::test_trigger_validation_and_clamped_readout", "tests/test_oscillator_clock.py::test_saved_oscillator_comparison"]

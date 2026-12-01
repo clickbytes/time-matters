@@ -9,5 +9,6 @@
 | Parent spectral measure | The shifts and nonnegative weights of the generator as seen by the prepared parent. They determine the rest return probabilities. | [D1-015](../claims/README.md#d1-015) |
 | Half-survival step | First integer step at which the moving parent return probability reaches or falls below one half. | [D1-017](../claims/README.md#d1-017) |
 | Finite-resolution clock reading | An observed label restricting the possible true steps. The return probability conditional on the label averages the step-specific probabilities with the clock's conditional weights. | [D1-037](../claims/README.md#d1-037) |
+| Oscillator trigger delay | Difference in walk steps between the requested trigger and the phase-and-cycle readout before clamping at preparation. Independent trigger logs constrain its distribution. | [D1-038](../claims/README.md#d1-038) |
 | Calibrated spectral tail | An upper bound on the parent weight beyond a specified distance from the central gap. Several radii constrain how much unresolved modes can change survival. | [D1-023](../claims/README.md#d1-023) |
 | Light cone | The local causal structure that a change of units preserves. It limits how far gravity can be reassigned to the scale of matter. | [D3-003](../claims/README.md#d3-003) |

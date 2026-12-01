@@ -5,11 +5,11 @@ Generated from the [claim registry](../registry). Use the permanent ID to link t
 | direction | assumed | derived | reproduced | computed | reported | open | answered | refuted | withdrawn | total |
 |---|---|---|---|---|---|---|---|---|---|---|
 | core |  | 1 | 1 |  |  | 6 |  |  |  | 8 |
-| d1 | 2 | 16 | 1 | 17 |  | 1 | 3 |  |  | 40 |
+| d1 | 2 | 16 | 1 | 18 |  | 1 | 3 |  |  | 41 |
 | d3 | 1 | 9 | 1 |  | 1 |  | 1 | 1 | 1 | 15 |
 | d4 | 2 | 5 | 3 |  | 2 | 1 |  |  |  | 13 |
 | d5 | 2 | 12 | 2 | 2 |  | 1 | 3 |  |  | 22 |
-| all | 7 | 43 | 8 | 19 | 3 | 9 | 7 | 1 | 1 | 98 |
+| all | 7 | 43 | 8 | 20 | 3 | 9 | 7 | 1 | 1 | 99 |
 
 ## CORE
 
@@ -532,6 +532,16 @@ For seven benchmark sources and eight fresh calibrations each, the two bias-expa
 Assumes [D1-009](#d1-009), [D1-024](#d1-024), [D1-026](#d1-026), [D1-036](#d1-036)
 
 [Record](../registry/d1.toml) · [test_decision_with_overlap_and_inconclusive_counts](../tests/test_clock_window.py) · [test_saved_window_design](../tests/test_clock_window.py) · [Study](../directions/d1-duration/clock-window/README.md)
+
+### D1-038
+
+**Moving coupling discrimination with an independently calibrated trigger** · computation · computed · novelty unknown · since 0.10.16
+
+For a simulated stationary oscillator trigger shared by rest and motion, the bias-expanded count bands at label 265 separate on 39 of 56 fresh calibrations at 26249 moving trials and on none at 1000. Both negative-warp benchmark sources at warp -0.29 have overlapping count bands on all eight calibrations each.
+
+Assumes [D1-009](#d1-009), [D1-024](#d1-024), [D1-026](#d1-026), [D1-037](#d1-037)
+
+[Record](../registry/d1.toml) · [test_trigger_validation_and_clamped_readout](../tests/test_oscillator_clock.py) · [test_saved_oscillator_comparison](../tests/test_oscillator_clock.py) · [Study](../directions/d1-duration/oscillator-clock/README.md)
 
 ## D3
 

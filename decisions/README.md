@@ -2,6 +2,7 @@
 
 | Evidence | Decision | Consequence |
 |---|---|---|
+| [Calibrated oscillator, D1-038](../directions/d1-duration/oscillator-clock/README.md) | Use the measured delay distribution in the spectral bounds and retest the overlap cases. | At 26,249 moving trials, count bands separated on 39 of 56 synthetic records. Six retained overlapping probability intervals even before moving-count uncertainty. |
 | [Coarse clock readings, D1-037](../directions/d1-duration/clock-window/README.md) | Calibrate a reference clock and carry its errors through both stages. | With 26,249 moving trials the bias-expanded count bands separated on every fresh record for radius 12 and on none for radius 24. |
 | [Top-down review, D1-036](../reviews/0.10.14.md) | Prioritise a held-out comparison of the two coupling predictions. | The conditional interval is reproduced; the same source has different moving half-crossings under two rest-compatible dynamics. |
 | [Continuous cells, D1-034 and D1-035](../directions/d1-duration/continuous-cells/README.md) | Validate the cell method on fresh matched calibrations. | For seed 11026 a width of 12 covers the true crossing at 318, with both extremes 316 and 328 attained in the specified family. |

@@ -121,6 +121,10 @@ and claims with stable ids. Link mathematical results to written proofs and
 computations to executable Python, tests, parameters and a reproduction command.
 Report counterexamples and the limits of the evidence.
 
+At the end of each completed iteration, push the research commits, release
+tag and any finished accompanying papers. Verify the remote branch and tag
+before reporting publication.
+
 ### Closing an iteration
 
 End both the research note and the summary to the author with the decision
