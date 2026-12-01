@@ -9,6 +9,23 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.0 — 2026-12-01
+
+**The formulation changes:** principle 4 is narrowed.
+
+- **Principle 4, before:** "No imposed division. Matter, objects and subsystems
+  themselves may be emergent."
+- **Principle 4, after:** the division is not put in by the describer; where the
+  dynamics fixes a division, that division is a fact about the world; where the
+  dynamics is degenerate and fixes none, no division is preferred.
+- **Reason:** D5-004 and D5-009. A network of clocks with a diagonal
+  Hamiltonian has n + 1 equally valid divisions into clocks, and a tunnelling
+  term on every clock leaves exactly one. "May be emergent" did not say which
+  of the two situations the principle is about.
+- **Scope of the evidence:** networks of two-level clocks and the n + 1
+  divisions that are relabellings of configurations. Whether a Hamiltonian
+  fixes the division into subsystems in general is disputed in the literature.
+
 ## 0.9.7 — 2026-12-01
 
 A reviewing iteration and a writing iteration. The principles are unchanged.
