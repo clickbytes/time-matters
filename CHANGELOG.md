@@ -9,6 +9,17 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.18 — 2026-12-01
+
+D1-041 asks whether a requirement fixes the coupling of D1-007 before any
+moving measurement. D1-044 answers it inside the family spanned by the two
+couplings: under the relativity requirement D1-042 only gap coupling
+remains. D1-043 shows that its rate is Lorentz's formula with the
+excitation's own limiting speed, the cosine of the gap. D1-042 is an
+assumption, and the result is known physics stated for a walk. D1-047 asks
+whether a walk can give all gaps one limiting speed. The moving-readout
+design is parked. [Study, proofs and tables](directions/d1-duration/coupling-selection/README.md).
+
 ## 0.10.17 — 2026-12-01
 
 D1-039 resolves 17 earlier overlaps at 26,249 moving trials and checks

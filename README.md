@@ -1,6 +1,6 @@
 # HRCM — the relational time of matter
 
-**Current version:** 0.10.17 · **Status:** research programme, not a confirmed theory
+**Current version:** 0.10.18 · **Status:** research programme, not a confirmed theory
 
 HRCM began with the question of whether time is a property of matter rather
 than of spacetime. It has grown into a programme that tries to recover time,
@@ -71,6 +71,13 @@ two predicted count bands on all 56 previous records and all 56 new records
 at 26,249 moving trials. The new records have independent clock calibrations.
 At 1,000 moving trials every pair overlaps. [Study D1-039 and timing bound D1-040](directions/d1-duration/weighted-trigger/README.md).
 
+Does a requirement fix the coupling before any moving measurement? Inside
+the family spanned by the two couplings, a relativity requirement on one
+excitation leaves gap coupling. Its rate is Lorentz's formula with the
+excitation's own limiting speed, the cosine of the gap, and the simulated
+half-survival ratios follow it within 0.51%. The requirement is assumed,
+and the result is known physics stated for a walk. [Study D1-041 to D1-047](directions/d1-duration/coupling-selection/README.md).
+
 ## Reproduce and inspect
 
 ~~~sh
@@ -85,7 +92,7 @@ uv run pytest
 | Id | Direction | State | Branch |
 |---|---|---|---|
 | D5 | [Reference clocks and subsystems](directions/d5-subsystems/README.md) | active; ARC-047 remains open beyond the clock-network model | `d5-subsystems` |
-| D1 | [Duration from change](directions/d1-duration/README.md) | active; survival inference with unresolved modes is open (D1-017) | `d1-duration` |
+| D1 | [Duration from change](directions/d1-duration/README.md) | active; survival inference with unresolved modes (D1-017) and a limiting speed for all gaps (D1-047) are open | `d1-duration` |
 | D3 | [What part of time can belong to matter](directions/d3-time-and-matter/README.md) | completed | `d3-time-and-matter` |
 | D4 | [When relations look like space](directions/d4-emergent-space/README.md) | parked | `d4-emergent-space` |
 | D2 | [Interacting quantum clocks](directions/d2-quantum-clocks/README.md) | closed | tag `closed/d2-quantum-clocks` |

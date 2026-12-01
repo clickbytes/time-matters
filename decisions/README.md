@@ -2,6 +2,7 @@
 
 | Evidence | Decision | Consequence |
 |---|---|---|
+| [Coupling selection, D1-041 to D1-047](../directions/d1-duration/coupling-selection/README.md) | Take gap coupling as the member selected by the relativity requirement D1-042. Park the moving-readout design and consolidate the literature of D1 next. | In the family spanned by the two couplings, only gap coupling gives a carried process the rate of a moving clock. The rate is Lorentz's formula with the excitation's own limiting speed. The requirement is assumed. |
 | [Delay-weighted clock, D1-039 and D1-040](../directions/d1-duration/weighted-trigger/README.md) | Adopt the weighted rule as the stationary-clock benchmark and test transfer of the clock calibration to motion. | All 17 previous overlaps close at 26,249 moving trials. The bands separate on every fresh calibration with its own clock log. |
 | [Calibrated oscillator, D1-038](../directions/d1-duration/oscillator-clock/README.md) | Use the measured delay distribution in the spectral bounds and retest the overlap cases. | At 26,249 moving trials, count bands separated on 39 of 56 synthetic records. Six retained overlapping probability intervals even before moving-count uncertainty. |
 | [Coarse clock readings, D1-037](../directions/d1-duration/clock-window/README.md) | Calibrate a reference clock and carry its errors through both stages. | With 26,249 moving trials the bias-expanded count bands separated on every fresh record for radius 12 and on none for radius 24. |

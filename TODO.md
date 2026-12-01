@@ -1,13 +1,21 @@
 # Research queue
 
-The active question is how tightly rest and spectral measurements constrain
-moving survival. These tests follow the [delay-weighted comparison](directions/d1-duration/weighted-trigger/README.md#decision-and-next-branches).
+The active question is what fixes the coupling of an excitation's internal
+process to its motion, and what a walk can say about it. These tests follow
+the [coupling-selection study](directions/d1-duration/coupling-selection/README.md#decision-and-next-branches).
 
 | Priority | First calculation | Decision it informs |
 |---|---|---|
-| 1. Test clock transfer | Change phase or slip rate in motion, collect separate timing logs, and propagate their uncertainty into both model predictions. | How much measured drift can the discrimination tolerate, and what timing calibration does that require? |
-| 2. Reduce the moving budget | Scan count bands between 1,000 and 26,249 trials, freeze a candidate budget, and test it on fresh calibrations. | How many moving trials suffice on the seven stationary-clock benchmarks? |
-| 3. Physical implementation | Specify preparation, momentum, detector and an independent timing reference in an implementable walk. | Can its timing tails and detector biases be measured at the design tolerances? |
+| 1. Consolidate the literature for D1-008 to D1-040 | Search decay laws of moving unstable states, Dirac automata, quantum clocks in motion and moment-problem bounds. Set every novelty field. | Which D1 results are known, reformulations or new, and what a paper on them can claim. |
+| 2. Remove the external step counter | Build the history state of `hrcm.clocks` for a short walk whose clock is part of the model. Express D1-043 as a relation between readings of subsystems. | Do the rate statements of D1 survive without a step label, as the central question requires? |
+| 3. A limiting speed for all gaps (D1-047) | Compute the limiting speed of split-step walks and of a walk with a four-component direction register against the rest phase. | Can D1-042 hold for all excitations of one walk? This is the walk form of ARC-046. |
+
+**Parked.** The moving-readout design: clock transfer to motion, a lower
+moving budget and a physical implementation, as set out after the
+[delay-weighted comparison](directions/d1-duration/weighted-trigger/README.md#decision-and-next-branches).
+It tests which member of the family a device implements. For matter that is
+measured, and on a programmable walk it is chosen. The design resumes when a
+platform is named on which the coupling is not known in advance.
 
 The [open questions](OPEN_QUESTIONS.md) cover the full programme. Each
 completed iteration records the decision, evidence and next branches in its

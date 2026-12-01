@@ -16,9 +16,10 @@ readings  : which degrees of freedom of a clock network are "the clocks" (D5)
 subclocks : the duration a subsystem reads from its own path (D1)
 survival  : gap-coupled quantum walks and parent-sector survival (D1)
 spectroscopy : resolved-mode spacings and parent weights (D1)
+dilation  : limiting speed of the walk and the family spanned by its two couplings (D1)
 conformal : change of units and what it cannot remove (D3)
 
 The package version equals the hypothesis version (see WORKFLOW.md).
 """
 
-__version__ = "0.10.17"
+__version__ = "0.10.18"

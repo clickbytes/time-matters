@@ -1,6 +1,6 @@
 # HRCM — current formulation
 
-**Version:** 0.10.17 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
+**Version:** 0.10.18 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
 
 This file is the versioned text of the hypothesis. It changes only on `main`,
 and every change bumps the version (see [WORKFLOW.md](WORKFLOW.md)). The
@@ -116,6 +116,13 @@ models, and the directions exist to produce them.
   resolved (D1-014). Predicting parent survival also requires the parent
   weights. D1-015 gives sufficient rest data and a three-mode example in
   which identical line positions and rest survival allow different predictions.
+- **Coupling and relativity (D1).** In the family spanned by the two
+  couplings, the rest data leave exactly these two and their mirror images.
+  Only gap coupling gives a carried process the rate of a moving clock under
+  the relativity requirement D1-042, and that rate is Lorentz's formula with
+  the limiting speed of the excitation, the cosine of its gap (D1-043,
+  D1-044). The requirement is an assumption. An excitation of a different
+  gap has a different limiting speed.
 
 ### What remains
 
@@ -164,6 +171,10 @@ histogram and the D1-040 timing bound to separate both count predictions
 on all 56 of those records and all 56 held-out calibrations at the larger
 budget. The held-out observations simulate the same seven sources and
 a stationary clock. Transfer of the clock response to motion remains open.
+D1-044 answers D1-041: inside the family spanned by the two couplings, a
+relativity requirement on one excitation (D1-042) leaves gap coupling.
+D1-042 is assumed and no principle above implies it. D1-047 asks whether
+any walk gives excitations of different gaps one limiting speed.
 The first seven outstanding archive questions are:
 
 | Claim | Question |
@@ -228,7 +239,9 @@ In short:
 **Novelty.** Almost all of these results are known physics or reformulations
 of it, and the registry marks them so. Three elementary results were not found
 in a literature search: D5-009, D1-002 and D1-004. No result predicts anything
-that standard physics does not.
+that standard physics does not. The dependence of the limiting speed on the
+gap (D1-043) is a known property of the assumed walk, not a prediction of
+the hypothesis.
 
 ## Directions
 

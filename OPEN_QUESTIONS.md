@@ -48,6 +48,12 @@ For finite spectral resolution and a finite rest observation window, how large i
 
 [D1-017 and dependencies](claims/README.md#d1-017)
 
+### A limiting speed that does not depend on the gap
+
+In the D1-007 walk, and in every walk made of one conditional shift and one special unitary coin, the limiting speed of an excitation is the cosine of its rest phase (D1-043). Is there a unitary walk with a finite direction register in which excitations of different rest phases share one limiting speed, so that D1-042 can hold for all of them with one constant?
+
+[D1-047 and dependencies](claims/README.md#d1-047)
+
 ## D4
 
 ### What selects three dimensions

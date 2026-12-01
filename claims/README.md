@@ -5,11 +5,11 @@ Generated from the [claim registry](../registry). Use the permanent ID to link t
 | direction | assumed | derived | reproduced | computed | reported | open | answered | refuted | withdrawn | total |
 |---|---|---|---|---|---|---|---|---|---|---|
 | core |  | 1 | 1 |  |  | 6 |  |  |  | 8 |
-| d1 | 2 | 17 | 1 | 19 |  | 1 | 3 |  |  | 43 |
+| d1 | 3 | 19 | 1 | 21 |  | 2 | 4 |  |  | 50 |
 | d3 | 1 | 9 | 1 |  | 1 |  | 1 | 1 | 1 | 15 |
 | d4 | 2 | 5 | 3 |  | 2 | 1 |  |  |  | 13 |
 | d5 | 2 | 12 | 2 | 2 |  | 1 | 3 |  |  | 22 |
-| all | 7 | 44 | 8 | 21 | 3 | 9 | 7 | 1 | 1 | 101 |
+| all | 8 | 46 | 8 | 23 | 3 | 10 | 8 | 1 | 1 | 108 |
 
 ## CORE
 
@@ -90,6 +90,8 @@ Source · 0.2 postulate 10; Synthesis, open direction 12
 **A universal limiting speed** · question · open · novelty unknown · since 0.5
 
 Explain why different kinds of excitation share the same limiting speed and full Lorentz symmetry.
+
+Still open. ARC-030 shows that two wave sectors on one lattice have different speeds. D1-043 gives the walk form: the limiting speed of an excitation of the D1-007 walk is the cosine of its gap, so different gaps have different limiting speeds. D1-047 asks whether any walk avoids this. D1-044 uses a relativity requirement for one excitation as an assumption (D1-042) and does not explain it.
 
 Source · 0.5 section 4; 0.7 Iteration 6
 
@@ -562,6 +564,90 @@ In the D1-007 walks a one-step change in the return probability is bounded by tw
 Assumes [D1-007](#d1-007), [D1-023](#d1-023), [D1-026](#d1-026)
 
 [Record](../registry/d1.toml) · [Proof](../proofs/D1-040.md) · [test_timing_allowance_for_asymmetric_delays_and_unbounded_overflow](../tests/test_weighted_trigger.py) · [test_common_trigger_convolves_both_kernels_and_clamps_at_preparation](../tests/test_survival_kernel.py) · [Study](../directions/d1-duration/weighted-trigger/README.md)
+
+### D1-041
+
+**Does a requirement fix how the internal generator enters the step?** · question · answered · novelty unknown · since 0.10.18
+
+D1-007 assumes two couplings of the internal generator to motion, and D1-009 shows that rest data cannot tell them apart. Is there a requirement, stated before any moving measurement, that fixes the coupling?
+
+Answered in 0.10.18 within the two-parameter family spanned by the two couplings. D1-044 shows that the relativity requirement D1-042 holds only for gap coupling, and that the independent coupling gives the carried process absolute time while its carrier has a finite limiting speed. D1-042 is an assumption: no principle of HYPOTHESIS.md implies it (ARC-046, ARC-041). Couplings outside the family are not covered.
+
+Assumes [D1-007](#d1-007), [D1-009](#d1-009)
+
+[Record](../registry/d1.toml) · [Study](../directions/d1-duration/coupling-selection/README.md)
+
+### D1-042
+
+**Relativity of one excitation and the processes it carries** · assumption · assumed · novelty known · since 0.10.18
+
+The descriptions in which an excitation of the D1-007 walk has different velocities are related by the boosts of ARC-026 with a single constant K. The limiting speed of the excitation is the same in each of them. An internal process of the excitation is a clock at rest in the description that moves with its group velocity.
+
+The relativity principle in Ignatowski's form, applied to one kind of excitation. The first two sentences make K the inverse square of the limiting speed, and by ARC-026 a clock moving at speed v then runs at sqrt(1 - K v^2). The principles of HYPOTHESIS.md do not imply this assumption. It is stated for one gap: by D1-043 different gaps have different limiting speeds, so it cannot hold for two of them with one constant (D1-047).
+
+Assumes [ARC-026](#arc-026), [D1-007](#d1-007)
+
+[Record](../registry/d1.toml) · [Study](../directions/d1-duration/coupling-selection/README.md)
+
+### D1-043
+
+**The gap-coupled rate is the Lorentz rate of the excitation's own limiting speed** · theorem · derived · novelty reformulation · since 0.10.18
+
+For a gap theta in (0, pi/2) and abs(k) < pi/2 the free D1-007 step has the group velocity v = sin(k) cos(theta) / sin(omega), with supremum cos(theta), and its phase rate D = d omega / d theta of D1-010 equals sqrt(1 - v^2 / cos(theta)^2) = cos(k) sqrt(1 - v^2). In the variables E = sin(omega) / cos(k), P = tan(k), m = sin(theta) the dispersion relation is E^2 - P^2 = m^2, with D = m / E and v / cos(theta) = P / E. The same holds for every step made of one conditional shift and one special unitary coin C, with cos(theta) = abs(C11). By D1-011 the limiting moving-to-rest half-survival ratio of the gap-coupled star is the Lorentz factor for the limiting speed cos(theta), which exceeds the Lorentz factor for one site per step by 1 / cos(k).
+
+The variables E and P, and the boosts that are linear in them, are those of Bibeau-Delisle, Bisio, D'Ariano, Perinotti and Tosini (arXiv:1310.6760), who set internal degrees of freedom aside. A maximal speed that depends on the mass is known for Dirac automata (D'Ariano, arXiv:1012.0756, arXiv:1211.2479). In the continuum the rate of proper time is the derivative of the energy with respect to the mass. Literature search of 2026-12-01: the reading of d omega / d theta as the rate of a carried process and its closed form in the group velocity were not found for a walk. Both follow from the published dispersion relation in two lines.
+
+Assumes [D1-007](#d1-007), [D1-010](#d1-010), [D1-011](#d1-011)
+
+[Record](../registry/d1.toml) · [Proof](../proofs/D1-043.md) · [test_phase_rate_is_the_relativity_rate_for_the_limiting_speed](../tests/test_dilation.py) · [test_every_gap_lies_on_a_mass_shell_that_deformed_boosts_preserve](../tests/test_dilation.py) · [test_any_special_unitary_coin_has_the_same_dispersion](../tests/test_dilation.py) · [Study](../directions/d1-duration/coupling-selection/README.md)
+
+### D1-044
+
+**In the family spanned by the two couplings, relativity selects gap coupling** · theorem · derived · novelty reformulation · since 0.10.18
+
+Let an internal eigenvalue x enter the step as exp(-i b x) W(k, theta + a x) with real a and b; (a, b) = (1, 0) is gap coupling and (0, 1) the independent coupling. The rest return equals P0(n) for every parent, direction spinor and step exactly for (a, b) in {(1, 0), (-1, 0), (0, 1), (0, -1)}. The first-order phase rates of the two branches are b + a D and b - a D. Their moduli equal sqrt(1 - K v^2) for all k and one constant K >= 0 exactly in two cases: b = 0, abs(a) = 1 with K = 1 / cos(theta)^2, and a = 0, abs(b) = 1 with K = 0. Under D1-042 only the first remains. The quasi-energies of an eigenvalue x lie on a hyperbola E^2 - P^2 = const exactly when sin(b x) = 0.
+
+Known content stated for a walk: dilation is universal when internal energy enters the mass (Zych and Brukner, arXiv:1502.00971; D5-012), and a covariant interaction enters the mass operator (Bakamjian and Thomas, Phys. Rev. 92, 1300, 1953). The statement concerns this family only. Couplings through the momentum origin or the coin axis, couplings that do not commute with G, and nonlinear dependence on G are not covered. The rates are first-order; D1-010 and D1-011 turn the gap-coupled rate into statements about survival. The parameters a and b label the family and are fixed by the requirement, not fitted.
+
+Assumes [ARC-026](#arc-026), [D1-007](#d1-007), [D1-009](#d1-009), [D1-042](#d1-042), [D1-043](#d1-043)
+
+[Record](../registry/d1.toml) · [Proof](../proofs/D1-044.md) · [test_family_step_against_full_matrices](../tests/test_dilation.py) · [test_rest_return_fixes_the_two_couplings_and_their_mirrors](../tests/test_dilation.py) · [test_only_gap_coupling_gives_the_carried_clock_the_relativity_rate](../tests/test_dilation.py) · [test_only_a_vanishing_step_phase_keeps_the_mass_shell](../tests/test_dilation.py) · [test_worldline_rate_does_not_depend_on_the_momentum_assignment](../tests/test_dilation.py) · [Study](../directions/d1-duration/coupling-selection/README.md)
+
+### D1-045
+
+**Finite-star half-survival times follow the excitation's own Lorentz factor** · computation · computed · novelty new · since 0.10.18
+
+For the 1024-level star with coupling 0.014, gap 0.3 and momenta 0.12, 0.28, 0.45, 0.80 and 1.20 the interpolated moving-to-rest half-survival ratio of gap coupling exceeds (1 - v^2 / cos(theta)^2)^(-1/2) by 0.08 to 0.51 percent, and exceeds (1 - v^2)^(-1/2) by 0.8, 4.4, 11.6, 44.3 and 177.4 percent. The independent coupling has ratio one. For eight members of the family at momentum 0.45 the ratios of both branches agree with the inverse moduli of the rates of D1-044 within 0.46 percent.
+
+Numbers for one synthetic source of this repository, of no interest outside it. They illustrate D1-043 and D1-044 at finite coupling and do not test them beyond that source.
+
+Assumes [D1-011](#d1-011), [D1-043](#d1-043), [D1-044](#d1-044)
+
+[Record](../registry/d1.toml) · [test_saved_tables_and_headline_numbers](../tests/test_dilation.py) · [Study](../directions/d1-duration/coupling-selection/README.md)
+
+### D1-046
+
+**What storage-ring muon lifetimes would allow for the gap of such a walk** · computation · computed · novelty reformulation · since 0.10.18
+
+If the rest energy of a muon set the gap of a gap-coupled D1-007 walk, and its speed were measured against the one-site-per-step speed of gapless excitations, agreement of its lifetime with the Lorentz factor 29.33 to 2e-3 would require a gap below 2.154e-3, that is a step below 1.34e-26 s and a spacing below 4.0e-18 m. The independent coupling predicts no lengthening and misses the same measurement by a factor of 29.
+
+A conditional illustration. A walk on a line is not a model of a muon, and the Lorentz factor is taken from the group velocity; taking it from the momentum changes the bound by a factor of order one. The measured values are quoted from the abstract of Bailey et al., Nature 268, 301 (1977), and not recomputed. Bounds on the spacing of quantum cellular automata from data on Lorentz violation are published and far stronger (Mlodinow and Brun, arXiv:2506.20136; framework of Coleman and Glashow, arXiv:hep-ph/9812418); they were not applied here.
+
+Assumes [D1-043](#d1-043), [D1-044](#d1-044)
+
+[Record](../registry/d1.toml) · [test_storage_ring_bound](../tests/test_dilation.py) · [Study](../directions/d1-duration/coupling-selection/README.md)
+
+### D1-047
+
+**A limiting speed that does not depend on the gap** · question · open · novelty unknown · since 0.10.18
+
+In the D1-007 walk, and in every walk made of one conditional shift and one special unitary coin, the limiting speed of an excitation is the cosine of its rest phase (D1-043). Is there a unitary walk with a finite direction register in which excitations of different rest phases share one limiting speed, so that D1-042 can hold for all of them with one constant?
+
+The walk form of ARC-046; ARC-030 is the corresponding statement for lattice waves. First steps: the dispersion relations of split-step walks and of walks with a larger direction register. The uniqueness results for Dirac automata (Bisio, D'Ariano and Tosini, arXiv:1212.2839) may already answer it and have not been checked.
+
+Assumes [D1-042](#d1-042), [D1-043](#d1-043)
+
+[Record](../registry/d1.toml) · [Study](../directions/d1-duration/coupling-selection/README.md)
 
 ## D3
 

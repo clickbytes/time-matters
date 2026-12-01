@@ -22,6 +22,7 @@ Run the commands from the repository root with the locked environment.
 
 | Question | Command | Evidence |
 |---|---|---|
+| Does a requirement select the coupling, and which Lorentz factor does the simulated lifetime follow? | `uv run --locked python directions/d1-duration/coupling-selection/reproduce.py` | [Proofs, two tables and a measured lifetime](../directions/d1-duration/coupling-selection/README.md) |
 | Does using the delay histogram resolve the 17 previous overlap cases? | `uv run --locked python directions/d1-duration/weighted-trigger/reproduce.py` | [Paired records, independent validation and proof](../directions/d1-duration/weighted-trigger/README.md) |
 | Can the moving couplings be distinguished when the same calibrated trigger times both experiments? | `uv run --locked python directions/d1-duration/oscillator-clock/reproduce.py` | [Protocol, prediction bounds and all 56 records](../directions/d1-duration/oscillator-clock/README.md) |
 | Can the moving couplings be distinguished with finite clock resolution? | `uv run --locked python directions/d1-duration/clock-window/reproduce.py` | [Protocol and decision probabilities](../directions/d1-duration/clock-window/README.md) |
@@ -51,6 +52,7 @@ Run the commands from the repository root with the locked environment.
 | `hrcm.subclocks` | the duration a subsystem reads from its own path, its rate relative to the whole | D1 |
 | `hrcm.survival` | spectral calculation of moving-parent survival, phase prediction and finite-time error bound | D1 / archive 0.30–0.35 |
 | `hrcm.spectroscopy` | resolved-mode spacings, coupling discrimination and rest-spectrum weight inversion | D1 |
+| `hrcm.dilation` | group velocity and limiting speed of the walk, the family of couplings spanned by its two models, deformed boosts, the gap allowed by a measured lifetime | D1 |
 | `hrcm.conformal` | change of units: Weyl tensor, optical metric, mass-gradient acceleration, Sagnac one-form, light deflection in a medium | D3 |
 | `hrcm.registry` | loading, validating and summarising the registry of claims | — |
 

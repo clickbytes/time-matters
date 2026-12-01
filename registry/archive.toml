@@ -554,6 +554,7 @@ novelty = "unknown"
 direction = "core"
 since = "0.5"
 source = "0.5 section 4; 0.7 Iteration 6"
+note = "Still open. ARC-030 shows that two wave sectors on one lattice have different speeds. D1-043 gives the walk form: the limiting speed of an excitation of the D1-007 walk is the cosine of its gap, so different gaps have different limiting speeds. D1-047 asks whether any walk avoids this. D1-044 uses a relativity requirement for one excitation as an assumption (D1-042) and does not explain it."
 
 [[claim]]
 id = "ARC-047"
