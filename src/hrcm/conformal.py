@@ -132,6 +132,16 @@ def cycle_rate_squared(metric, velocity, frequency):
     return sp.simplify(frequency**2 * -(u.T * metric * u)[0, 0])
 
 
+def species_clock_rate(frequency, lapse, beta=0):
+    """Cycles per unit coordinate time of a clock at rest whose kind of matter has exponent beta.
+
+    beta = 0 is general relativity: the rate is nu N. A kind of matter with
+    beta != 0 violates local position invariance: its frequency, compared on
+    the spot with ordinary clocks, varies with position as N^beta (D3-008).
+    """
+    return frequency * lapse ** (1 + beta)
+
+
 def sagnac_one_form(metric, time_index=0):
     """A_i = g_0i / g_00. Light sent both ways round a closed loop returns with the
     time difference 2 |loop integral of A_i dx^i|. Unchanged by g -> Omega^2 g (D3-005)."""

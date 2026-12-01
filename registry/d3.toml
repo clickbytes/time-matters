@@ -108,10 +108,38 @@ id = "D3-007"
 title = "Is there an observable version of the founding idea"
 statement = '''By D3-001 the assignment of time dilation to matter or to geometry is a convention as long as all matter shares one scale. The idea has observable content only if different kinds of matter define different scales, that is, if a dimensionless ratio of masses or of clock frequencies depends on position or time. Does the programme predict any such dependence, and how does it compare with the bounds from comparisons of different clocks?'''
 kind = "question"
-status = "open"
+status = "answered"
 novelty = "unknown"
 direction = "d3"
 since = "0.9.0"
 source = "Consequence of D3-001"
-note = "Position dependence of such ratios is what tests of local position invariance constrain (the archive cites the comparison of hydrogen and caesium clocks of 2018). Connected to ARC-044, the demand for a prediction not put in by hand."
+note = "Answered in 0.9.6 by D3-008, with the bounds of D3-009: no. Nothing in the programme distinguishes kinds of matter, so it predicts no difference of scale between them, which is also the prediction of general relativity and agrees with the bounds. An observable version would need a mechanism that makes the scale depend on the composition of matter; none is proposed. ARC-044, the demand for a prediction not put in by hand, stays open."
 assumes = ["D3-001"]
+
+[[claim]]
+id = "D3-008"
+title = "Only differences between kinds of matter are observable"
+statement = '''If clocks made of a kind of matter A tick nu_A N^(1 + beta_A) cycles per unit of coordinate time in a static field with lapse N, two kinds compared at the same place differ by the factor N^(beta_A - beta_B), which no change of units alters. A common exponent beta is undetectable on the spot and acts between two places exactly as the lapse N^(1 + beta). The assignment of time dilation to matter therefore has observable content only if two kinds of matter have different exponents.'''
+kind = "theorem"
+status = "derived"
+novelty = "known"
+direction = "d3"
+since = "0.9.6"
+source = "D3 task 1"
+note = "The exponents are the standard parametrisation of violations of local position invariance. The programme predicts all differences to vanish."
+proof = "proofs/D3-008.md"
+assumes = ["ARC-006", "D3-001"]
+evidence = ["tests/test_conformal.py::test_only_differences_between_kinds_of_matter_are_observable"]
+
+[[claim]]
+id = "D3-009"
+title = "Measured bounds on a difference of scale between kinds of matter"
+statement = '''Comparisons of clocks of different kinds over the annual variation of the Sun's potential at the Earth, 3.3e-10 in U/c^2, find no difference of exponents: for hydrogen masers against caesium fountains the difference is (2.2 +- 2.5 to 2.8)e-7, depending on the version of the analysis; for the coupling of the fine-structure constant to the potential, comparisons of ytterbium-ion clocks give (c^2/alpha) d(alpha)/d(Phi) = (14 +- 11)e-9.'''
+kind = "computation"
+status = "reported"
+novelty = "known"
+direction = "d3"
+since = "0.9.6"
+source = "Ashby, Parker, Patla, Nature Physics 2018 (arXiv:1706.10244); Lange et al., Phys. Rev. Lett. 126, 011102 (2021) (arXiv:2010.06620)"
+note = "Quoted from abstracts and summaries, not from the full texts, and not recomputed. Only the size of the annual modulation is computed here (tests/test_conformal.py::test_size_of_the_effect_that_clock_comparisons_look_for)."
+assumes = ["D3-008"]
