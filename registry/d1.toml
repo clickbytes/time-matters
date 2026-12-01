@@ -244,7 +244,7 @@ novelty = "unknown"
 direction = "d1"
 since = "0.10.2"
 assumes = ["D1-010", "D1-011", "D1-014", "D1-015"]
-note = "D1-018 and D1-020 treat narrow support and tails. D1-022 to D1-024 bound benchmark ambiguity, certify an upper crossing and cost a finite-count calibration. D1-025 to D1-027 constrain the same seven-band diameter to 1 through 127 steps. D1-028 explains alternating saturation. D1-029 exhibits a 12-step separation for the distinct finite-count record. Sharp values and physical readout systematics remain open."
+note = "D1-018 and D1-020 treat narrow support and tails. D1-022 to D1-024 bound benchmark ambiguity, certify an upper crossing and cost a finite-count calibration. D1-025 to D1-027 constrain the same seven-band diameter to 1 through 127 steps. D1-028 explains alternating saturation. D1-029 exhibits a 12-step separation for the distinct finite-count record. D1-030 evaluates one moving readout across all 63 count-compatible candidates. Sharp values and physical readout systematics remain open."
 
 [[claim]]
 id = "D1-018"
@@ -401,3 +401,16 @@ since = "0.10.7"
 assumes = ["D1-007", "D1-024", "D1-027"]
 source = "directions/d1-duration/spectral-witnesses/README.md"
 evidence = ["tests/test_spectral_witnesses.py::test_spectral_witness_search"]
+
+[[claim]]
+id = "D1-030"
+title = "Moving-readout resolution across the finite candidate family"
+statement = "For all 63 D1-029 candidates and 26249 independent moving trials, an equal-tail 95 percent acceptance rule yields a nonempty crossing interval of width at most six at step 265 with worst-case probability 0.0956 and median 0.3433. Among steps 0 through 623, step 538 maximises the worst case at 0.2878."
+kind = "computation"
+status = "computed"
+novelty = "unknown"
+direction = "d1"
+since = "0.10.9"
+assumes = ["D1-007", "D1-027", "D1-029"]
+source = "directions/d1-duration/moving-readout/README.md"
+evidence = ["tests/test_moving_readout.py::test_count_partition_against_individual_outcomes", "tests/test_moving_readout.py::test_full_family_and_saved_results"]

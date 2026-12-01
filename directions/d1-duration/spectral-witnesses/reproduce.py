@@ -63,9 +63,8 @@ def direct_curve(s):
     return np.array(curve)
 
 
-def experiment():
-    s = star_spectrum(1024, .12, .014)
-    fixed, caps, frequency, tails, er, es = data = observations(s)
+def screen(s, data):
+    fixed, caps, frequency, tails, er, es = data
     tilts = np.arange(-12, 13)/20
     fixed_candidates, counted = [], []
     for warp in np.arange(-15, 16)/50:
@@ -86,6 +85,13 @@ def experiment():
         for tilt in tilts[ok]:
             candidate = float(warp), float(tilt)
             counted.append((verify(s, candidate, data)[0], candidate))
+    return fixed_candidates, counted
+
+
+def experiment():
+    s = star_spectrum(1024, .12, .014)
+    data = observations(s)
+    fixed_candidates, counted = screen(s, data)
     low, high = min(counted), max(counted)
     pair = [(p, verify(s, p, data)) for _, p in (low, high)]
     probabilities = []
