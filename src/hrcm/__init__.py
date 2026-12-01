@@ -17,4 +17,4 @@ registry  : the registry of claims in registry/*.toml
 The package version equals the hypothesis version (see WORKFLOW.md).
 """
 
-__version__ = "0.8.0"
+__version__ = "0.8.1"

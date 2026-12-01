@@ -9,6 +9,29 @@ and have no tags.
 
 Nothing yet.
 
+## 0.8.1 — 2026-12-01
+
+Corrections after a second review of the whole programme. The formulation is unchanged.
+
+- **Registry is honest about proofs.** The new status `checked` means "verified
+  by tests". `derived` now requires a written proof in `proofs/`. All twelve
+  archive claims that were marked derived are now checked.
+- **Direction set revised.**
+  - D2 (interacting quantum clocks) is closed: its three planned results are
+    known from the literature on decoherence and on the quantum equivalence
+    principle. Its claims and its remaining question move to D5.
+  - D5 becomes "Reference clocks and subsystems" and is the main bet.
+  - D4 (emergent space) is parked.
+  - D3 states the weak form (to prove) and the strong form (to refute) of the
+    founding idea; one ill-posed task was replaced.
+  - D1 asks which subsystems are good clocks; its original conjecture turned
+    out to be an identity that fails at turning points.
+- **`HYPOTHESIS.md` says what can be proved.** The statement is a programme;
+  the decidable claims are the ones the directions produce.
+- **Claims corrected.** ARC-026 now covers only what is tested. The
+  clock-network claims cite the literature they repeat.
+- **Licences added:** CC BY 4.0 for text, MIT for code.
+
 ## 0.8.0 — 2026-12-01
 
 Repository created. The formulation is unchanged from archive version 0.8.
