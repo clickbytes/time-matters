@@ -244,7 +244,7 @@ novelty = "unknown"
 direction = "d1"
 since = "0.10.2"
 assumes = ["D1-010", "D1-011", "D1-014", "D1-015"]
-note = "D1-018 and D1-020 treat narrow support and tails. D1-022 to D1-024 bound benchmark ambiguity, certify an upper crossing and cost a finite-count calibration. D1-025 to D1-027 constrain the same seven-band diameter to 1 through 127 steps. Its sharp value and physical readout systematics remain open."
+note = "D1-018 and D1-020 treat narrow support and tails. D1-022 to D1-024 bound benchmark ambiguity, certify an upper crossing and cost a finite-count calibration. D1-025 to D1-027 constrain the same seven-band diameter to 1 through 127 steps. D1-028 explains alternating saturation. D1-029 exhibits a 12-step separation for the distinct finite-count record. Sharp values and physical readout systematics remain open."
 
 [[claim]]
 id = "D1-018"
@@ -375,3 +375,29 @@ since = "0.10.6"
 assumes = ["D1-024", "D1-026"]
 source = "directions/d1-duration/pair-certificate/README.md"
 evidence = ["tests/test_survival_kernel.py::test_pair_benchmark"]
+
+[[claim]]
+id = "D1-028"
+title = "Rest probabilities under alternating saturated errors"
+statement = "For shifts in [-H,H] with H at most pi/2, an alternating saturated rest record bounds each compatible rest displacement at position j in a block of L+1 by 2(2 sin H)^L divided by binomial(L,j)."
+kind = "theorem"
+status = "derived"
+novelty = "unknown"
+direction = "d1"
+since = "0.10.7"
+assumes = ["D1-007"]
+proof = "proofs/D1-028.md"
+evidence = ["tests/test_spectral_witnesses.py::test_difference_multiplier"]
+
+[[claim]]
+id = "D1-029"
+title = "Two count-compatible spectra separated by twelve moving steps"
+statement = "In the seeded D1-027 count record two positive spectra pass all rest and tail intervals with first crossings at 259 and 271. A step-265 readout with 26249 independent preparations suffices to discriminate these two simple hypotheses at error at most 5 percent each."
+kind = "computation"
+status = "computed"
+novelty = "unknown"
+direction = "d1"
+since = "0.10.7"
+assumes = ["D1-007", "D1-024", "D1-027"]
+source = "directions/d1-duration/spectral-witnesses/README.md"
+evidence = ["tests/test_spectral_witnesses.py::test_spectral_witness_search"]
