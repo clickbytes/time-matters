@@ -91,4 +91,4 @@ Copyright © 2026 Paweł Potępa.
 | What | Licence | Text |
 |---|---|---|
 | Text: all `*.md` files, `docs/`, `directions/`, `proofs/`, `registry/` | Creative Commons Attribution 4.0 International (CC BY 4.0) | [LICENSES/CC-BY-4.0.txt](LICENSES/CC-BY-4.0.txt) |
-| Code and configuration: `src/`, `tests/`, `pyproject.toml`, `.github/` | MIT | [LICENSES/MIT.txt](LICENSES/MIT.txt) |
+| Code and configuration: `src/`, `tests/`, `tools/`, `pyproject.toml`, `.github/` | MIT | [LICENSES/MIT.txt](LICENSES/MIT.txt) |

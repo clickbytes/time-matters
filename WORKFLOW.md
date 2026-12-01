@@ -88,6 +88,35 @@ the merge commit on `main` updates that claim's `status` and `proof` fields.
      `pyproject.toml` and `src/hrcm/__init__.py`, move "Unreleased" to the new
      version and tag `hrcm-X.Y.Z`.
 
+## Iterations
+
+Work proceeds in iterations. One iteration takes one question from the
+registry to a decision and ends with one release.
+
+| Kind | What it does | When |
+|---|---|---|
+| Deciding | takes one open claim and ends it with a proof, a refutation, or a clear statement of why it is stuck | by default |
+| Consolidating | turns `checked` claims into `derived` ones; searches the literature for claims whose novelty is `unknown` | about every third iteration |
+| Reviewing | re-reads the whole programme for errors, drift and overclaims | before every change of the formulation, and about every five releases |
+| Writing | assembles finished proofs into the text of a paper in `paper/` | when a direction has met its exit criteria |
+
+Who decides what:
+
+- **Patch releases** (new results, the formulation unchanged) are made without
+  asking: commit, tag, push, report.
+- **Minor releases** (a principle or the main statement of `HYPOTHESIS.md`
+  changes) are prepared as a pull request and merged only after the author of
+  the hypothesis has approved it.
+- New intuitions and questions of the author are recorded in the registry as
+  questions with an id, whenever they come.
+
+The queue is the list "The next claims to decide" in `HYPOTHESIS.md`. Every
+report after an iteration says what was decided, what it changes in the
+hypothesis, and what it opens.
+
+`uv run python tools/release.py X.Y.Z` bumps the version in every file that
+states it and closes the "Unreleased" section of the changelog.
+
 ## Registry of claims
 
 One file per origin: `archive.toml` (ids `ARC-nnn`), `core.toml` (`CORE-nnn`),
@@ -99,7 +128,7 @@ and `d1.toml` … `d5.toml` (`D1-nnn` … `D5-nnn`). Fields:
 | `title`, `statement` | the claim, precise enough to be checked |
 | `kind` | `assumption`, `model`, `theorem`, `computation`, `conjecture`, `question` |
 | `status` | see the table below |
-| `novelty` | `known`, `reformulation`, `new`, `unknown`. Record honestly whether the claim is already known physics. |
+| `novelty` | `known` (in the literature), `reformulation` (known content, new reading), `new` (not found in a literature search that the note records; this is not a claim of priority), `unknown` (no search made yet) |
 | `direction` | `core` or `d1` … `d5` |
 | `since` | hypothesis version in which the claim appeared |
 | `assumes` | ids of the claims it depends on |
