@@ -5,11 +5,11 @@ Generated from the [claim registry](../registry). Use the permanent ID to link t
 | direction | assumed | derived | reproduced | computed | reported | open | answered | refuted | withdrawn | total |
 |---|---|---|---|---|---|---|---|---|---|---|
 | core |  | 1 | 1 |  |  | 6 |  |  |  | 8 |
-| d1 | 3 | 23 | 1 | 23 |  | 5 | 5 |  |  | 60 |
+| d1 | 4 | 25 | 1 | 24 |  | 6 | 6 |  |  | 66 |
 | d3 | 1 | 9 | 1 |  | 1 |  | 1 | 1 | 1 | 15 |
 | d4 | 2 | 5 | 3 |  | 2 | 1 |  |  |  | 13 |
 | d5 | 2 | 12 | 2 | 2 |  | 1 | 3 |  |  | 22 |
-| all | 8 | 50 | 8 | 25 | 3 | 13 | 9 | 1 | 1 | 118 |
+| all | 9 | 52 | 8 | 26 | 3 | 14 | 10 | 1 | 1 | 124 |
 
 ## CORE
 
@@ -50,6 +50,8 @@ Source · 0.3 sections 7-9; Synthesis, open direction 11
 **Equivalence principle, mass, charge and spin** · question · open · novelty unknown · since 0.5
 
 Explain why inertial and gravitational mass coincide and where mass, charge and spin of persistent excitations come from.
+
+In the D1-007 walk the mass of an excitation is the strength of the coin that binds its two directions of motion, and the rate of the processes it carries is the expectation of that coin's generator (D1-060). The strength is an input there: the question where it comes from stays open.
 
 Source · 0.5 sections 2 and 8; 0.7 Iteration 7
 
@@ -585,7 +587,7 @@ Assumes [D1-007](#d1-007), [D1-009](#d1-009)
 
 The descriptions in which an excitation of the D1-007 walk has different velocities are related by the boosts of ARC-026 with a single constant K. The limiting speed of the excitation is the same in each of them. An internal process of the excitation is a clock at rest in the description that moves with its group velocity.
 
-The relativity principle in Ignatowski's form, applied to one kind of excitation. The first two sentences make K the inverse square of the limiting speed, and by ARC-026 a clock moving at speed v then runs at sqrt(1 - K v^2). The principles of HYPOTHESIS.md do not imply this assumption. It is stated for one gap: by D1-043 different gaps have different limiting speeds, so it cannot hold for two of them with one constant (D1-047).
+The relativity principle in Ignatowski's form, applied to one kind of excitation. The first two sentences make K the inverse square of the limiting speed, and by ARC-026 a clock moving at speed v then runs at sqrt(1 - K v^2). The principles of HYPOTHESIS.md do not imply this assumption. It is stated for one gap: by D1-043 different gaps have different limiting speeds, so it cannot hold for two of them with one constant (D1-047). D1-059 is a second assumption that selects the same coupling (D1-061).
 
 Assumes [ARC-026](#arc-026), [D1-007](#d1-007)
 
@@ -609,7 +611,7 @@ Assumes [D1-007](#d1-007), [D1-010](#d1-010), [D1-011](#d1-011)
 
 Let an internal eigenvalue x enter the step as exp(-i b x) W(k, theta + a x) with real a and b; (a, b) = (1, 0) is gap coupling and (0, 1) the independent coupling. The rest return equals P0(n) for every parent, direction spinor and step exactly for (a, b) in {(1, 0), (-1, 0), (0, 1), (0, -1)}. The first-order phase rates of the two branches are b + a D and b - a D. Their moduli equal sqrt(1 - K v^2) for all k and one constant K >= 0 exactly in two cases: b = 0, abs(a) = 1 with K = 1 / cos(theta)^2, and a = 0, abs(b) = 1 with K = 0. Under D1-042 only the first remains. The quasi-energies of an eigenvalue x lie on a hyperbola E^2 - P^2 = const exactly when sin(b x) = 0.
 
-Known content stated for a walk: dilation is universal when internal energy enters the mass (Zych and Brukner, arXiv:1502.00971; D5-012), and a covariant interaction enters the mass operator (Bakamjian and Thomas, Phys. Rev. 92, 1300, 1953). The statement concerns this family only. Couplings through the momentum origin or the coin axis, couplings that do not commute with G, and nonlinear dependence on G are not covered. The rates are first-order; D1-010 and D1-011 turn the gap-coupled rate into statements about survival. The parameters a and b label the family and are fixed by the requirement, not fitted.
+Known content stated for a walk: dilation is universal when internal energy enters the mass (Zych and Brukner, arXiv:1502.00971; D5-012), and a covariant interaction enters the mass operator (Bakamjian and Thomas, Phys. Rev. 92, 1300, 1953). The statement concerns this family only. Couplings through the momentum origin or the coin axis, couplings that do not commute with G, and nonlinear dependence on G are not covered. The rates are first-order; D1-010 and D1-011 turn the gap-coupled rate into statements about survival. The parameters a and b label the family and are fixed by the requirement, not fitted. D1-061 extends the rest statement to couplings through any operator on the direction register placed after the coin, and D1-060 reads the rates as expectations of the coupling operator.
 
 Assumes [ARC-026](#arc-026), [D1-007](#d1-007), [D1-009](#d1-009), [D1-042](#d1-042), [D1-043](#d1-043)
 
@@ -772,6 +774,80 @@ In the mechanism of Page and Wootters the second system is a reference clock (AR
 Assumes [D1-050](#d1-050), [D1-054](#d1-054)
 
 [Record](../registry/d1.toml) · [Study](../directions/d1-duration/stationary-state/README.md)
+
+### D1-058
+
+**Does time result from the binding with space?** · question · answered · novelty unknown · since 0.10.21
+
+Time may result from the binding with space. In the D1-007 walk, is the rate at which a carried process advances fixed by the binding of the two directions in which the excitation can move, and does that reading select the coupling of the internal generator?
+
+Answered in 0.10.21 for the walk, in the reading recorded as D1-059. D1-060: the rate of a gap-coupled process is the expectation of the generator of the coin, which exchanges the two directions of motion, and Lorentz's factor is the unit length of the direction vector. D1-061: with the rest data this reading selects gap coupling, as the relativity requirement D1-042 does. Not answered: the binding gives the rate of carried processes and not the succession of steps; the coin and its strength are inputs (ARC-041); and whether the coin is the binding of the hypothesis is a reading, since binding has no fixed mathematical form (ARC-005). The author noted that the hypothesis does not make sense at first sight. D1-048 stays open.
+
+Assumes [D1-007](#d1-007), [D1-041](#d1-041)
+
+Source · The author, session of 2026-12-01
+
+[Record](../registry/d1.toml)
+
+### D1-059
+
+**A carried process advances only through the binding of the two directions** · assumption · assumed · novelty known · since 0.10.21
+
+The generator of a process carried by an excitation of the D1-007 walk enters the step as a real multiple of the generator X of the coin, the operator that exchanges the two directions of motion along the line. No part of it acts on the step alone.
+
+The walk form of the author's hypothesis that time results from the binding with space (D1-058). In the family of D1-044 it is b = 0. In the continuum the corresponding statements are that internal energy enters the mass (Zych and Brukner, arXiv:1502.00971; D5-012) and that the mass term couples the two chiral components of a particle (Penrose's zig-zag picture; Colin and Wiseman, arXiv:1107.4909). The principles of HYPOTHESIS.md do not imply this assumption, and making it one of them would change the formulation. By D1-061 it selects the same coupling as D1-042.
+
+Assumes [D1-007](#d1-007)
+
+[Record](../registry/d1.toml) · [Study](../directions/d1-duration/binding-rate/README.md)
+
+### D1-060
+
+**The rate of a carried process is the binding of the two directions** · theorem · derived · novelty reformulation · since 0.10.21
+
+Let chi be the unit eigenvector of W(k, theta) = exp(-i k Z) exp(-i theta X) for exp(-i omega), with 0 < theta < pi/2 and abs(k) < pi/2. Then <chi|Z|chi> = v, <chi|X|chi> = D and <chi|Y|chi> = v tan(theta), with v and D of D1-043; on the other branch all three change sign. They form a unit vector, so D^2 + v^2 / cos(theta)^2 = 1; for the step with half of the coin on either side of the shift the vector is (D, 0, v / cos(theta)). If an internal eigenvalue x enters through exp(-i x (b + a . sigma)) after the coin, the eigenphase of its fibre has the derivative <chi|b + a . sigma|chi> = b + a_x D + a_y v tan(theta) + a_z v at x = 0, and for a = (a, 0, 0) the derivative is b + a <X> in the eigenvector of the fibre at every x. A path with R turns of direction receives from the gap the factor cos(theta)^(n - R) (-i sin(theta))^R and nothing else, and in chi the amplitude-weighted mean of R over n steps is exactly n (sin(theta)^2 - i D sin(theta) cos(theta)). At rest the vector is (1, 0, 0), and for theta tending to zero at fixed nonzero k the rate D tends to zero.
+
+Known content stated for the D1-007 walk. The mechanism is the Hellmann-Feynman theorem. In the continuum the mass term of the Dirac equation couples the two chiral components and its expectation in a plane wave is the inverse Lorentz factor; an electron as two massless parts that turn into each other with the mass as the coupling is Penrose's zig-zag picture (Colin and Wiseman, arXiv:1107.4909); a propagator summed over paths whose reversals bring factors of the mass is Feynman's checkerboard (Jacobson and Schulman, J. Phys. A 17, 375, 1984); the Dirac automaton is the local coupling of two Weyl automata (D'Ariano and Perinotti, arXiv:1306.1934); the rest phase of a particle has been used as a clock (Lan et al., Science 339, 554, 2013). Literature search of 2026-12-01, limited to these topics: the statements with the limiting speed cos(theta) and the count of turns were not found for a walk. Calling the coin the binding is a reading (D1-059). The mean number of turns is a mean over amplitudes, complex, and not a probability.
+
+Assumes [D1-007](#d1-007), [D1-043](#d1-043), [D1-044](#d1-044)
+
+[Record](../registry/d1.toml) · [Proof](../proofs/D1-060.md) · [test_velocity_and_rate_are_expectations_of_direction_and_binding](../tests/test_binding.py) · [test_rate_of_a_coupled_process_is_the_expectation_of_its_coupling_operator](../tests/test_binding.py) · [test_the_gap_enters_a_path_through_its_turns](../tests/test_binding.py) · [Study](../directions/d1-duration/binding-rate/README.md)
+
+### D1-061
+
+**Rest data, the binding assumption and relativity leave the same coupling** · theorem · derived · novelty reformulation · since 0.10.21
+
+Let an internal eigenvalue x enter the D1-007 step through exp(-i x (b + a . sigma)) after the coin, with real b and a real vector a, and 0 < theta < pi/2. The rest return equals P0(n) for every parent, direction spinor and step exactly for (a, b) in {((1, 0, 0), 0), ((-1, 0, 0), 0), ((0, 0, 0), 1), ((0, 0, 0), -1)}; parents with two levels and the steps one and two exclude every other member. Of these four, D1-059 leaves b = 0, gap coupling and its mirror image with the rate sqrt(1 - v^2 / cos(theta)^2) up to sign, and D1-042 leaves the same two. For a preparation on the positive branch at rest the rest return is P0(n) for every parent exactly when abs(a + b) = 1 in the family of D1-044; on the line a + b = 1 the first-order rate is b + (1 - b) D, which tends to b at the limiting speed, and a lengthening measured as (1 +- tau) / D confines b to the interval from -tau / ((1 + tau)(1 / D - 1)) to tau / ((1 - tau)(1 / D - 1)).
+
+Extends D1-044 from two parameters to four: a coupling through the direction of motion or the second axis of the direction register is excluded by rest data alone. D1-042 and D1-059 are both assumptions, and the statement compares what they select. Universality of dilation when internal energy enters the mass is known (Zych and Brukner, arXiv:1502.00971; D5-012), and deviations of the rate of moving clocks from the Lorentz factor are bounded within test theories of special relativity (Botermann et al., arXiv:1409.7951). The share b is one such deviation, written for this walk. Not covered: couplings placed before the shift, couplings that do not commute with the internal generator, and nonlinear dependence on it.
+
+Assumes [D1-007](#d1-007), [D1-009](#d1-009), [D1-042](#d1-042), [D1-044](#d1-044), [D1-059](#d1-059), [D1-060](#d1-060)
+
+[Record](../registry/d1.toml) · [Proof](../proofs/D1-061.md) · [test_coupled_return_agrees_with_the_family_of_two_couplings](../tests/test_binding.py) · [test_rest_data_leave_the_binding_operator_and_the_identity](../tests/test_binding.py) · [test_on_the_positive_branch_rest_data_leave_a_line_of_couplings](../tests/test_binding.py) · [test_share_interval_from_a_measured_lengthening](../tests/test_binding.py) · [Study](../directions/d1-duration/binding-rate/README.md)
+
+### D1-062
+
+**The direction vector, the count of turns and the share on the step for the benchmark** · computation · computed · novelty new · since 0.10.21
+
+At gap 0.3 and the momenta 0.12, 0.28, 0.45, 0.80 and 1.20 the expectations of X in the positive-branch eigenvector are 0.9259, 0.7167, 0.5219, 0.2759 and 0.1141, and the amplitude of 40 steps split by the number of turns gives the mean sin(theta)^2 - i D sin(theta) cos(theta) per step within 1e-11. For the 1024-level star the rest return over 300 steps stays within 1e-12 of P0 for the coupling operators X, -X and the identity, and departs from it by 0.723 for Y and for Z, by 0.032 for an axis tilted by 0.4 from X, and on the negative branch by 0.785 and 0.085 for 0.5 X + 0.5 and 0.9 X + 0.1, which agree with P0 on the positive branch. On the line a + b = 1 at momentum 0.45 the moving return at step 265 is 0.5013 at b = 0 with slope -0.322 in b, so an ideal count of 26,249 trials resolves b to 0.0096 and one of 1,000 trials to 0.049 at one standard deviation; at step 538 the figures are 0.0080 and 0.041. A lengthening equal to the Lorentz factor 29.33 within 2e-3 gives -7.05e-5 <= b <= 7.07e-5, and agreement of a clock rate with the Lorentz factor of speed 0.338 within 2.3e-9 gives abs(b) <= 3.7e-8.
+
+Numbers for one synthetic source of this repository, of no interest outside it, and two conditional illustrations. The measured values are quoted from the abstracts of Bailey et al., Nature 268, 301 (1977), and Botermann et al., Phys. Rev. Lett. 113, 120405 (2014), and not recomputed; the agreement of the second is taken as the relative agreement of the clock rate. A walk on a line is not a model of a muon or of an ion, and the Lorentz factor is taken as the excitation's own factor of D1-043. The ideal counts take the spectrum and the step as known and ignore the calibration and clock errors of D1-037 to D1-040 (D1-063).
+
+Assumes [D1-046](#d1-046), [D1-060](#d1-060), [D1-061](#d1-061)
+
+[Record](../registry/d1.toml) · [test_saved_study_and_headline_numbers](../tests/test_binding.py) · [Study](../directions/d1-duration/binding-rate/README.md)
+
+### D1-063
+
+**How tightly do calibrated count records bound the share on the step?** · question · open · novelty unknown · since 0.10.21
+
+On the line a + b = 1 of D1-061 the share b of a carried process that advances with the steps is one number, and D1-059 says it is zero. With the calibration, the finite counts and the clock errors of D1-039, how tightly do the 56 held-out records bound b at 26,249 and at 1,000 moving trials?
+
+D1-062 gives the ideal figure 0.0096 at 26,249 trials, with the spectrum and the step known. First calculation: carry members of the line through the delay-weighted rule of D1-039 and find the interval of b whose count bands contain the observed moving count. If every record bounds abs(b) below 0.05 at the larger budget, the comparison of two couplings becomes an estimate of one number; if not, the separation of D1-039 is specific to the two end points.
+
+Assumes [D1-039](#d1-039), [D1-061](#d1-061)
+
+[Record](../registry/d1.toml) · [Study](../directions/d1-duration/binding-rate/README.md)
 
 ## D3
 
@@ -992,6 +1068,8 @@ Source · 0.3 section 6; 0.5 section 3
 **A graph as one realisation of binding** · assumption · assumed · novelty known · since 0.6
 
 In graph models, binding is realised as an undirected graph whose vertices are the elements and whose edges are the direct relations. This is one candidate only; binding itself is an open name.
+
+A second reading of binding, inside the D1-007 walk: the coin that exchanges the two directions of motion of an excitation (D1-059, D1-060). It is likewise one candidate and not a definition.
 
 Source · 0.6 sections 1 and 6
 

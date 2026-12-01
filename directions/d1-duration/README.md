@@ -17,6 +17,15 @@ with the duration of the whole?
 
 ## Results so far
 
+The [binding-rate study](binding-rate/README.md) goes back over the earlier
+results with the author's hypothesis that time results from the binding
+with space (D1-058). The coin of the walk binds the two directions of
+motion, and the rate of a gap-coupled process is the expectation of its
+generator (D1-060). Rest data leave the internal generator acting through
+that operator or on the step alone, and the hypothesis, like the relativity
+requirement, selects the first (D1-061). The two couplings become one
+number, the share on the step (D1-063).
+
 The [stationary-state study](stationary-state/README.md) takes up the
 author's question what follows if time does not exist (D1-053). One
 stationary state, with no succession of states, contains the decay of a

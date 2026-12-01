@@ -62,6 +62,7 @@ novelty = "known"
 direction = "d4"
 since = "0.6"
 source = "0.6 sections 1 and 6"
+note = "A second reading of binding, inside the D1-007 walk: the coin that exchanges the two directions of motion of an excitation (D1-059, D1-060). It is likewise one candidate and not a definition."
 
 [[claim]]
 id = "ARC-006"
@@ -500,6 +501,7 @@ novelty = "unknown"
 direction = "core"
 since = "0.5"
 source = "0.5 sections 2 and 8; 0.7 Iteration 7"
+note = "In the D1-007 walk the mass of an excitation is the strength of the coin that binds its two directions of motion, and the rate of the processes it carries is the expectation of that coin's generator (D1-060). The strength is an input there: the question where it comes from stays open."
 
 [[claim]]
 id = "ARC-042"

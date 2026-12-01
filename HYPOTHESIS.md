@@ -1,6 +1,6 @@
 # HRCM — current formulation
 
-**Version:** 0.10.20 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
+**Version:** 0.10.21 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
 
 This file is the versioned text of the hypothesis. It changes only on `main`,
 and every change bumps the version (see [WORKFLOW.md](WORKFLOW.md)). The
@@ -138,6 +138,15 @@ models, and the directions exist to produce them.
   place of the order of steps, and in the rule the two differ only through
   the gap, in one space dimension (D1-055). The predictions are unchanged,
   so this does not decide whether time exists.
+- **Rate and binding (D1).** The coin of the walk binds the two directions
+  in which an excitation can move. The rate of a gap-coupled process is the
+  expectation of the coin's generator, and Lorentz's factor is the unit
+  length of one vector on the direction register (D1-060). Rest data leave
+  the internal generator acting through that operator or on the step alone.
+  The author's hypothesis that time results from the binding with space,
+  read as the assumption D1-059, selects the first, as the relativity
+  requirement D1-042 does (D1-061). Both are assumptions, the coin and its
+  strength are inputs, and the succession of steps is not produced.
 
 ### What remains
 
@@ -196,6 +205,11 @@ answer D1-053: the succession of states can be left out for a moving
 excitation, with the order of sites in its place, and it is not derived.
 Open are the pairing of separated processes (D1-052), the direction
 (ARC-043) and what a resting excitation is compared with (D1-057).
+D1-060 and D1-061 answer D1-058 for the walk: the rate of a carried
+process is the binding of the two directions of motion, under the
+assumption D1-059. For a preparation on one branch the two couplings of
+D1-041 become one number, the share of a process that runs on the step,
+and D1-063 asks how tightly the calibrated records bound it.
 The first seven outstanding archive questions are:
 
 | Claim | Question |

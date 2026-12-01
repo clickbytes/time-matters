@@ -1,0 +1,129 @@
+{
+  "rest_distance": [
+    {
+      "coupling": "binding operator",
+      "vector": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "b": 0.0,
+      "positive_branch": 1.73749903353837e-14,
+      "negative_branch": 3.2585045772748344e-14,
+      "generic_spinor": 2.525757381022231e-14
+    },
+    {
+      "coupling": "binding operator, mirrored",
+      "vector": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "b": 0.0,
+      "positive_branch": 1.815214645262131e-14,
+      "negative_branch": 3.47499806707674e-14,
+      "generic_spinor": 2.6922908347160046e-14
+    },
+    {
+      "coupling": "identity",
+      "vector": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "b": 1.0,
+      "positive_branch": 1.454392162258955e-14,
+      "negative_branch": 1.6764367671839864e-14,
+      "generic_spinor": 1.509903313490213e-14
+    },
+    {
+      "coupling": "second axis",
+      "vector": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "b": 0.0,
+      "positive_branch": 0.7229460251102912,
+      "negative_branch": 0.7229460251102995,
+      "generic_spinor": 0.7229460251102943
+    },
+    {
+      "coupling": "direction of motion",
+      "vector": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "b": 0.0,
+      "positive_branch": 0.7229460251102879,
+      "negative_branch": 0.7229460251102883,
+      "generic_spinor": 0.7229460251102897
+    },
+    {
+      "coupling": "tilted by 0.4 from the binding",
+      "vector": [
+        0.9210609940028851,
+        0.3894183423086505,
+        0.0
+      ],
+      "b": 0.0,
+      "positive_branch": 0.03230157042677673,
+      "negative_branch": 0.03230157042677362,
+      "generic_spinor": 0.03230157042677473
+    },
+    {
+      "coupling": "half binding, half identity",
+      "vector": [
+        0.5,
+        0.0,
+        0.0
+      ],
+      "b": 0.5,
+      "positive_branch": 1.709743457922741e-14,
+      "negative_branch": 0.784530678265873,
+      "generic_spinor": 0.39226533913293204
+    },
+    {
+      "coupling": "nine tenths binding, one tenth identity",
+      "vector": [
+        0.9,
+        0.0,
+        0.0
+      ],
+      "b": 0.1,
+      "positive_branch": 6.217248937900877e-15,
+      "negative_branch": 0.085158744335669,
+      "generic_spinor": 0.04257937216783442
+    }
+  ],
+  "share": [
+    {
+      "step": 265,
+      "moving_return": 0.5013139374871082,
+      "slope": -0.3222462100438417,
+      "standard_deviation": {
+        "1000": 0.04906600361267835,
+        "26249": 0.009576885719589345
+      }
+    },
+    {
+      "step": 538,
+      "moving_return": 0.23857675583694524,
+      "slope": -0.3286400190455341,
+      "standard_deviation": {
+        "1000": 0.04101159713318556,
+        "26249": 0.008004796600570675
+      }
+    }
+  ],
+  "storage_ring_share": [
+    -7.045562951048133e-05,
+    7.073801680310852e-05
+  ],
+  "ion_lorentz_factor": 1.0625342755842733,
+  "ion_share": [
+    -3.6779829513023515e-08,
+    3.6779829682210736e-08
+  ]
+}

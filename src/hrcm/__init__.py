@@ -19,9 +19,10 @@ spectroscopy : resolved-mode spacings and parent weights (D1)
 dilation  : limiting speed of the walk and the family spanned by its two couplings (D1)
 histories : what the set of states of a history fixes without a time variable (D1)
 stationary : stationary states of the walk on a line and decay along position (D1)
+binding   : the rate of a carried process as an expectation on the direction register (D1)
 conformal : change of units and what it cannot remove (D3)
 
 The package version equals the hypothesis version (see WORKFLOW.md).
 """
 
-__version__ = "0.10.20"
+__version__ = "0.10.21"

@@ -72,6 +72,12 @@ In a stationary state the decay of a moving excitation is a relation between its
 
 [D1-057 and dependencies](claims/README.md#d1-057)
 
+### How tightly do calibrated count records bound the share on the step?
+
+On the line a + b = 1 of D1-061 the share b of a carried process that advances with the steps is one number, and D1-059 says it is zero. With the calibration, the finite counts and the clock errors of D1-039, how tightly do the 56 held-out records bound b at 26,249 and at 1,000 moving trials?
+
+[D1-063 and dependencies](claims/README.md#d1-063)
+
 ## D4
 
 ### What selects three dimensions

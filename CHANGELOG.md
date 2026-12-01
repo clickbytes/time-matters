@@ -9,6 +9,22 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.21 — 2026-12-01
+
+D1-058 records the author's hypothesis that time results from the binding
+with space, and D1-059 its form in the walk: a carried process advances
+only through the operator that binds the two directions of motion. D1-060
+shows that the rate of a gap-coupled process is the expectation of the
+generator of the coin, that Lorentz's factor is the unit length of the
+direction vector, and that the gap enters a path through its turns. D1-061
+extends D1-044: rest data leave the internal generator acting through that
+operator or on the step alone, and the binding assumption selects the same
+coupling as the relativity requirement. D1-062 gives the numbers for the
+benchmark and bounds from two published measurements. D1-063 asks how
+tightly calibrated records bound the share on the step. D1-059 is an
+assumption of the study and not a principle, and the result is known
+physics stated for the walk. [Study, proofs and tables](directions/d1-duration/binding-rate/README.md).
+
 ## 0.10.20 — 2026-12-01
 
 D1-053 records the author's question what follows if time does not exist.
