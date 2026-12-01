@@ -103,3 +103,24 @@ def test_like_sources_attract_through_the_eliminated_field():
         return graphs.effective_potential(graph, q)
 
     assert energy(1) < energy(2) < energy(3)
+
+
+def test_interaction_energy_is_the_resistance_distance():
+    """ARC-031: on a vertex-transitive graph two sources interact with energy (q_a q_b / 2 kappa) R_ab."""
+    graph = graphs.cubic_torus(6)
+    n = graph.shape[0]
+    kappa = 1.7
+
+    def energy(b, qa, qb):
+        q = np.full(n, -(qa + qb) / n)
+        q[0] += qa
+        q[b] += qb
+        return graphs.effective_potential(graph, q, kappa)
+
+    for qa, qb in ((1.0, 0.6), (1.0, -0.6)):
+        for b1, b2 in ((1, 2), (2, 3), (1, 43)):
+            resistance = graphs.effective_resistance(graph, 0, b1) - graphs.effective_resistance(graph, 0, b2)
+            assert energy(b1, qa, qb) - energy(b2, qa, qb) == pytest.approx(qa * qb / (2 * kappa) * resistance, abs=1e-12)
+    # equal signs attract, opposite signs repel
+    assert energy(1, 1.0, 0.6) < energy(3, 1.0, 0.6)
+    assert energy(1, 1.0, -0.6) > energy(3, 1.0, -0.6)

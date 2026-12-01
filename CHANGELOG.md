@@ -9,6 +9,21 @@ and have no tags.
 
 Nothing yet.
 
+## 0.9.5 — 2026-12-01
+
+A consolidating iteration: written proofs for the archive claims that were only checked by tests.
+
+- **Ten archive claims upgraded to `derived`:** ARC-018, 019, 020 (clock
+  networks), ARC-021, 028, 029, 030, 031 (graphs and lattices), ARC-023
+  (duration from a path), ARC-026 (boosts). No claim is left with status `checked`.
+- **ARC-031 sharpened.** On a vertex-transitive graph two sources interact with
+  the energy (q_a q_b / 2κ)·R_ab, with R the effective resistance. "Like sources
+  attract" is exact in this sense; on other graphs position-dependent
+  self-energies come in.
+- **ARC-028 stated for maximum degree 6** in both parts, which is what the proof gives.
+- Still only `reported`: ARC-032 (optimisation runs that cannot be reproduced)
+  and ARC-033 (force law from volume and walk dimensions), both in the parked D4.
+
 ## 0.9.4 — 2026-12-01
 
 Second set of results of D1. The formulation is unchanged.
