@@ -1,13 +1,13 @@
 # Research queue
 
 The active question is how tightly rest and spectral measurements constrain
-moving survival. These tests follow the [top-down review](reviews/0.10.14.md#research-priority).
+moving survival. These tests follow the [finite clock comparison](directions/d1-duration/clock-window/README.md#decision-and-next-branches).
 
 | Priority | First calculation | Decision it informs |
 |---|---|---|
-| 1. Discriminate the coupling | Fix step 265 and test both models on fresh calibrations with readout uncertainty and an inconclusive outcome. | Does a measurable separation survive without restricting spectra to warp and tilt? |
-| 2. Independent matched calibrations | Handle initially witness-free cells and censoring, then compare continuous and point inference on fresh records. | How much coverage is recovered at useful width? |
-| 3. Certify numerical bounds | Use explicit numerical error bounds on seed 11026. | Are the endpoints 316 and 328 certified including arithmetic error? |
+| 1. Calibrate a clock | Specify an oscillator with phase and cycle readout. Calibrate timing tails independently and propagate uncertainty through rest and moving observations. | Can a clock with measured errors still distinguish the couplings? |
+| 2. Physical implementation | Specify preparation, momentum, detector and timing reference in an implementable walk. | Can its measured biases meet the design tolerances? |
+| 3. Tighten timing bounds | Use a calibrated clock response and a common spectrum across steps. | Can the two predictions separate for a wider reading window? |
 
 The [open questions](OPEN_QUESTIONS.md) cover the full programme. Each
 completed iteration records the decision, evidence and next branches in its

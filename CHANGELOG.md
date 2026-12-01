@@ -9,6 +9,11 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.15 — 2026-12-01
+
+D1-037 tests both moving couplings on fresh records with a finite-resolution
+clock label, sampling uncertainty and readout bias. [Study, code and outcomes](directions/d1-duration/clock-window/README.md).
+
 ## 0.10.14 — 2026-12-01
 
 A top-down review reproduces D1-035 and identifies a held-out comparison

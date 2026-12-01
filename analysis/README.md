@@ -22,6 +22,7 @@ Run the commands from the repository root with the locked environment.
 
 | Question | Command | Evidence |
 |---|---|---|
+| Can the moving couplings be distinguished with finite clock resolution? | `uv run --locked python directions/d1-duration/clock-window/reproduce.py` | [Protocol and decision probabilities](../directions/d1-duration/clock-window/README.md) |
 | Does independent reconstruction reproduce the enclosure, and do the couplings predict different return probabilities? | `uv run --locked python directions/d1-duration/coupling-review/reproduce.py --broad` | [Independent implementation](../directions/d1-duration/coupling-review/README.md) |
 | What range follows from every compatible warp and tilt on the failure record? | `uv run --locked python directions/d1-duration/continuous-cells/reproduce.py` | [Cell bounds and witnesses](../directions/d1-duration/continuous-cells/README.md) |
 | Does the interval cover true lifetimes between grid points? | `uv run --locked python directions/d1-duration/off-grid/reproduce.py` | [Matched comparison and counterexample](../directions/d1-duration/off-grid/README.md) |

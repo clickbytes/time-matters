@@ -5,11 +5,11 @@ Generated from the [claim registry](../registry). Use the permanent ID to link t
 | direction | assumed | derived | reproduced | computed | reported | open | answered | refuted | withdrawn | total |
 |---|---|---|---|---|---|---|---|---|---|---|
 | core |  | 1 | 1 |  |  | 6 |  |  |  | 8 |
-| d1 | 2 | 16 | 1 | 16 |  | 1 | 3 |  |  | 39 |
+| d1 | 2 | 16 | 1 | 17 |  | 1 | 3 |  |  | 40 |
 | d3 | 1 | 9 | 1 |  | 1 |  | 1 | 1 | 1 | 15 |
 | d4 | 2 | 5 | 3 |  | 2 | 1 |  |  |  | 13 |
 | d5 | 2 | 12 | 2 | 2 |  | 1 | 3 |  |  | 22 |
-| all | 7 | 43 | 8 | 18 | 3 | 9 | 7 | 1 | 1 | 97 |
+| all | 7 | 43 | 8 | 19 | 3 | 9 | 7 | 1 | 1 | 98 |
 
 ## CORE
 
@@ -522,6 +522,16 @@ For simulated calibration 11026, model A at step 265 gives probability within 0.
 Assumes [D1-007](#d1-007), [D1-009](#d1-009), [D1-026](#d1-026), [D1-035](#d1-035)
 
 [Record](../registry/d1.toml) · [test_independent_reconstruction_and_model_separation](../tests/test_coupling_review.py) · [Study](../directions/d1-duration/coupling-review/README.md)
+
+### D1-037
+
+**Moving coupling discrimination with finite clock resolution** · computation · computed · novelty unknown · since 0.10.15
+
+For seven benchmark sources and eight fresh calibrations each, the two bias-expanded count prediction bands at 26249 moving trials are disjoint on all 56 records for a clock window of 265 plus or minus 12. They overlap on all 56 for a window of plus or minus 24.
+
+Assumes [D1-009](#d1-009), [D1-024](#d1-024), [D1-026](#d1-026), [D1-036](#d1-036)
+
+[Record](../registry/d1.toml) · [test_decision_with_overlap_and_inconclusive_counts](../tests/test_clock_window.py) · [test_saved_window_design](../tests/test_clock_window.py) · [Study](../directions/d1-duration/clock-window/README.md)
 
 ## D3
 

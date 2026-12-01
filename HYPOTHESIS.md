@@ -1,6 +1,6 @@
 # HRCM — current formulation
 
-**Version:** 0.10.14 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
+**Version:** 0.10.15 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
 
 This file is the versioned text of the hypothesis. It changes only on `main`,
 and every change bumps the version (see [WORKFLOW.md](WORKFLOW.md)). The
@@ -152,7 +152,10 @@ D1-036 independently reproduces the conditional benchmark. On the same
 source the independent-channel model crosses at 165. For this calibration
 the two couplings have disjoint predicted step-265 return bands even under
 the broader D1-026 certificate. Independent moving observations are needed
-to assess the coupling.
+to assess the coupling. D1-037 compares the couplings across 56 new
+synthetic calibrations. Their count bands at 26,249 trials stay disjoint
+through a clock window of 265 ±12 on each record. At ±24 every pair of
+count bands overlaps. The model still assumes discrete evolution steps.
 The first seven outstanding archive questions are:
 
 | Claim | Question |

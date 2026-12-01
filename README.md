@@ -1,6 +1,6 @@
 # HRCM — the relational time of matter
 
-**Current version:** 0.10.14 · **Status:** research programme, not a confirmed theory
+**Current version:** 0.10.15 · **Status:** research programme, not a confirmed theory
 
 HRCM began with the question of whether time is a property of matter rather
 than of spacetime. It has grown into a programme that tries to recover time,
@@ -55,6 +55,10 @@ crossing at 318. Compatible spectra attain both endpoints of the resulting
 An independent implementation reproduces those endpoints. A second coupling
 consistent with the rest data gives a different prediction at step 265.
 [Review and evidentiary limits](reviews/0.10.14.md).
+
+On 56 new synthetic calibrations the competing count bands remain disjoint
+when the clock identifies only steps 253–277, at the stated readout budget
+and bias limits. [Study D1-037](directions/d1-duration/clock-window/README.md).
 
 ## Reproduce and inspect
 
