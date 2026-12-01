@@ -1,0 +1,26 @@
+[project]
+name = "hrcm"
+version = "0.8.0"
+description = "HRCM research programme: computational backend, registry of claims and regression tests."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.0",
+    "scipy>=1.14",
+    "sympy>=1.13",
+]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+plot = ["matplotlib>=3.9"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/hrcm"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
