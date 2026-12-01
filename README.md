@@ -1,6 +1,6 @@
 # HRCM — the relational time of matter
 
-**Current version:** 0.10.11 · **Status:** research programme, not a confirmed theory
+**Current version:** 0.10.12 · **Status:** research programme, not a confirmed theory
 
 HRCM began with the question of whether time is a property of matter rather
 than of spacetime. It has grown into a programme that tries to recover time,
@@ -42,6 +42,11 @@ gain was 2.56 percentage points. [Study D1-031](directions/d1-duration/calibrati
 On another 100 calibrations a near-equal split between the two times beat
 the better calibration-selected single step on 53 records. The 95% interval
 for win frequency spans 42.76% to 63.06%. [Study D1-032](directions/d1-duration/split-readout/README.md).
+
+For six intermediate source spectra the estimated crossing coverage drops
+to 90.50%, against 96.33% at matched grid controls. One calibration accepts
+only grid crossings from 320 to 328 although the source crosses at 318.
+[Study D1-033](directions/d1-duration/off-grid/README.md).
 
 ## Reproduce and inspect
 

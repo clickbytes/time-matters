@@ -22,6 +22,7 @@ Run the commands from the repository root with the locked environment.
 
 | Question | Command | Evidence |
 |---|---|---|
+| Does the interval cover true lifetimes between grid points? | `uv run --locked python directions/d1-duration/off-grid/reproduce.py` | [Matched comparison and counterexample](../directions/d1-duration/off-grid/README.md) |
 | Does splitting the moving budget between two times improve resolution? | `uv run --locked python directions/d1-duration/split-readout/reproduce.py` | [Joint count analysis](../directions/d1-duration/split-readout/README.md) |
 | Does step 538 retain its advantage on fresh count records? | `uv run --locked python directions/d1-duration/calibration-transfer/reproduce.py` | [Protocol and paired results](../directions/d1-duration/calibration-transfer/README.md) |
 | How often does one moving readout halve the crossing interval? | `uv run --locked python directions/d1-duration/moving-readout/reproduce.py` | [Count inversion](../directions/d1-duration/moving-readout/README.md) |

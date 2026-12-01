@@ -2,6 +2,7 @@
 
 | Evidence | Decision | Consequence |
 |---|---|---|
+| [Off-grid coverage, D1-033](../directions/d1-duration/off-grid/README.md) | Bound the observables between trial spectra, starting with calibration seed 11026. | The true spectrum passes calibration and crosses at 318, while every accepted grid candidate crosses at 320 or later. |
 | [Split readout, D1-032](../directions/d1-duration/split-readout/README.md) | Retain the calibration-selected single step as the reference and test coverage between grid points. | The fixed split won on 53 of 100 records. The 95% win-frequency interval includes 50%. |
 | [Independent calibrations, D1-031](../directions/d1-duration/calibration-transfer/README.md) | Test a split between two moving steps at the same total cost. | Step 538 won on 67 of 100 records. Its median worst-case success probability was 12.06%. |
 | [Moving readout, D1-030](../directions/d1-duration/moving-readout/README.md) | Freeze steps 265 and 538 for an independent calibration comparison. | Across 63 candidates the worst-case chance of halving the crossing width rises from 9.56% to 28.78% at the same shot budget. |

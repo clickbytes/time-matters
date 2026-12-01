@@ -9,6 +9,12 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.12 — 2026-12-01
+
+D1-033 tests crossing coverage for intermediate spectra and matched grid
+controls. Four off-grid calibration intervals already exclude the true
+crossing before the moving readout. [Study and protocol](directions/d1-duration/off-grid/README.md).
+
 ## 0.10.11 — 2026-12-01
 
 D1-032 evaluates a fixed split of 26,249 moving trials with independent

@@ -12,34 +12,45 @@ readout = runpy.run_path(str(Path(__file__).resolve().parents[1] / "moving-reado
 prior = readout["prior"]
 
 
-def calibrated_families(seeds):
-    spectrum = prior["star_spectrum"](1024, .12, .014)
-    grid = list(prior["calibration_grid"](spectrum))
-    params = [(w, t) for w, tilts, _, _ in grid for t in tilts]
-    rest = np.concatenate([r for _, _, r, _ in grid], axis=1)
-    radial = np.concatenate([b for _, _, _, b in grid], axis=1)
-    predictions = {}
-    for seed in seeds:
-        _, _, frequencies, tails, er, es = prior["observations"](spectrum, seed)
-        mask = (np.max(abs(rest-frequencies[:, None]), axis=0) <= er)
-        mask &= np.max(abs(radial-tails[:, None]), axis=0) <= es
+class InferenceGrid:
+    def __init__(self, spectrum):
+        self.spectrum = spectrum
+        grid = list(prior["calibration_grid"](spectrum))
+        self.params = [(w, t) for w, tilts, _, _ in grid for t in tilts]
+        self.rest = np.concatenate([r for _, _, r, _ in grid], axis=1)
+        self.radial = np.concatenate([b for _, _, _, b in grid], axis=1)
+        self.predictions = {}
+
+    def calibrate(self, source, seed):
+        return self.calibrate_counts(prior["observations"](source, seed), seed)
+
+    def calibrate_counts(self, observations, seed):
+        _, _, frequencies, tails, er, es = observations
+        mask = (np.max(abs(self.rest-frequencies[:, None]), axis=0) <= er)
+        mask &= np.max(abs(self.radial-tails[:, None]), axis=0) <= es
         family = np.flatnonzero(mask)
         record = dict(seed=seed, size=len(family), eligible=False)
         if not len(family):
-            yield record, None
-            continue
+            return record, None
         for i in family:
-            if i not in predictions:
-                curve = prior["direct_curve"](prior["deform"](spectrum, *params[i]))
+            if i not in self.predictions:
+                curve = prior["direct_curve"](prior["deform"](self.spectrum, *self.params[i]))
                 hits = np.flatnonzero(curve <= .5)
                 if not hits.size:
-                    raise ValueError(f"No crossing in horizon for candidate {params[i]}")
-                predictions[i] = int(hits[0]), curve[265], curve[538]
-        crossing, p265, p538 = np.array([predictions[i] for i in family]).T
+                    raise ValueError(f"No crossing in horizon for candidate {self.params[i]}")
+                self.predictions[i] = int(hits[0]), curve[265], curve[538]
+        crossing, p265, p538 = np.array([self.predictions[i] for i in family]).T
         crossing = crossing.astype(int)
         record.update(first=int(min(crossing)), last=int(max(crossing)))
         record["eligible"] = record["last"]-record["first"] > 6
-        yield record, (crossing, p265, p538)
+        return record, (crossing, p265, p538)
+
+
+def calibrated_families(seeds):
+    spectrum = prior["star_spectrum"](1024, .12, .014)
+    grid = InferenceGrid(spectrum)
+    for seed in seeds:
+        yield grid.calibrate(spectrum, seed)
 
 
 def experiment(seeds=range(1, 101)):
