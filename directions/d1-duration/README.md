@@ -17,6 +17,9 @@ with the duration of the whole?
 
 ## Results so far
 
+The [clock-window study](clock-window/README.md) compares both moving
+couplings on fresh calibrations when the readout identifies a range of steps.
+
 The [continuous-cell study](continuous-cells/README.md) encloses all warps
 and tilts for the D1-033 failure record and checks both interval endpoints.
 
