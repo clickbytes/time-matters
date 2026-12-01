@@ -15,9 +15,10 @@ registry  : the registry of claims in registry/*.toml
 readings  : which degrees of freedom of a clock network are "the clocks" (D5)
 subclocks : the duration a subsystem reads from its own path (D1)
 survival  : gap-coupled quantum walks and parent-sector survival (D1)
+spectroscopy : resolved-mode spacings and parent weights (D1)
 conformal : change of units and what it cannot remove (D3)
 
 The package version equals the hypothesis version (see WORKFLOW.md).
 """
 
-__version__ = "0.10.1"
+__version__ = "0.10.2"

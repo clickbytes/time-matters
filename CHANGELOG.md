@@ -9,6 +9,16 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.2 — 2026-12-01
+
+- **Independent spectroscopy (D1-013 to D1-017).** A relative beat of two
+  resolved modes distinguishes the two unitary couplings before observing
+  moving survival. A second proof recovers parent weights on a known support
+  with distinct difference frequencies and exhibits a repeated-gap ambiguity
+  of exactly 1/18 in moving probability. The [study](directions/d1-duration/mode-spectroscopy/README.md)
+  holds out moving-parent observations in eight synthetic comparisons.
+  D1-017 asks what remains inferable when the spectrum is too dense to resolve.
+
 ## 0.10.1 — 2026-12-01
 
 - **Phase and survival (D1-007 to D1-013).** Two closed walks share all rest

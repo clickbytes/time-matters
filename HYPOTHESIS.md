@@ -1,6 +1,6 @@
 # HRCM — current formulation
 
-**Version:** 0.10.1 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
+**Version:** 0.10.2 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
 
 This file is the versioned text of the hypothesis. It changes only on `main`,
 and every change bumps the version (see [WORKFLOW.md](WORKFLOW.md)). The
@@ -111,11 +111,16 @@ models, and the directions exist to produce them.
   error bound (D1-010). In a dense, weakly coupled flat product band the free
   phase derivative fixes the limiting moving-to-rest half-survival ratio
   (D1-011). The coupling itself is an input.
+- **Selecting the coupling (D1).** A relative spectral beat identifies which
+  of the two proposed couplings operates when two internal modes can be
+  resolved (D1-014). Predicting parent survival also requires the parent
+  weights. D1-015 gives sufficient rest data and a three-mode example in
+  which identical line positions and rest survival allow different predictions.
 
 ### What remains
 
-D1-013 asks which independent measurement of the product sector could select
-its coupling to motion. The first seven outstanding archive questions are:
+D1-017 asks how precisely moving survival can be inferred when internal modes
+are unresolved. The first seven outstanding archive questions are:
 
 | Claim | Question |
 |---|---|
@@ -127,10 +132,10 @@ its coupling to motion. The first seven outstanding archive questions are:
 | ARC-045 | what selects three dimensions |
 | ARC-046 | a universal limiting speed |
 
-ARC-047 (subsystems) is answered only for clock networks. The next D1
-comparison uses the dispersion of resolved internal modes as independent
-data, with moving survival held back for testing. A model-specific survival
-law leaves ARC-044 open.
+ARC-047 (subsystems) is answered only for clock networks. In D1 a finite
+measurement window can merge distinct difference frequencies. The next
+comparison asks how much this matters through the first half-survival time.
+The model-specific results leave ARC-044 open.
 
 Smaller questions inside the existing models, for when they are wanted:
 

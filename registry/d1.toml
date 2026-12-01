@@ -188,9 +188,59 @@ id = "D1-013"
 title = "An independent criterion for coupling the product channel to motion"
 statement = "Can an independently measurable property of the product sector distinguish gap coupling from step-independent internal evolution before observing moving-parent survival?"
 kind = "question"
-status = "open"
+status = "answered"
 novelty = "unknown"
 direction = "d1"
 since = "0.10.1"
 assumes = ["D1-007", "D1-009"]
-note = "Next comparison: use the dispersions of resolved internal modes as independent data, test distinguishability under a common phase convention, and identify any residual ambiguity in the parent spectral weights."
+note = "D1-014 distinguishes the two D1-007 couplings by a resolved beat. D1-015 identifies sufficient rest data for parent prediction and an exact ambiguity when mode differences coincide. Dense spectra at finite resolution remain open in D1-017."
+
+[[claim]]
+id = "D1-014"
+title = "Contraction of a resolved spectral spacing selects the coupling"
+statement = "For two labelled internal modes with rest angles in (0,pi/2) on the same branch at 0<abs(k)<pi/2, the positive gap-coupled spacing is smaller than cos(k) times the rest spacing. Independent coupling preserves the rest spacing. Common phase offsets cancel."
+kind = "theorem"
+status = "derived"
+novelty = "unknown"
+direction = "d1"
+since = "0.10.2"
+assumes = ["D1-007"]
+proof = "proofs/D1-014.md"
+evidence = ["tests/test_spectroscopy.py::test_beat_from_eigenvalue_ratios_with_common_phase", "tests/test_spectroscopy.py::test_finite_resolution_accepts_both_or_neither_when_appropriate"]
+
+[[claim]]
+id = "D1-015"
+title = "Parent weights from rest survival and their ambiguity at repeated gaps"
+statement = "For m>=3 known modes with positive weights and distinct pair-difference cosines different from one, 1+m(m-1)/2 exact consecutive rest samples starting at zero fix all parent weights. At three equally spaced shifts two parents can have the same lines and full rest curve, with gap-coupled moving survival differing by 1/18 at step three."
+kind = "theorem"
+status = "derived"
+novelty = "unknown"
+direction = "d1"
+since = "0.10.2"
+assumes = ["D1-007"]
+proof = "proofs/D1-015.md"
+evidence = ["tests/test_spectroscopy.py::test_known_support_recovers_parent_then_predicts_unseen_steps", "tests/test_spectroscopy.py::test_reflected_parent_exact_counterexample"]
+
+[[claim]]
+id = "D1-016"
+title = "Synthetic selection and held-out moving survival"
+statement = "Eight ideal four-mode runs select the generating coupling using resolved spacings. Rest-inferred weights predict 48 held-out steps per run to absolute probability error below 1e-12. Using the alternative coupling gives a maximum error above 0.08 in every run."
+kind = "computation"
+status = "computed"
+novelty = "unknown"
+direction = "d1"
+since = "0.10.2"
+assumes = ["D1-007", "D1-014", "D1-015"]
+source = "directions/d1-duration/mode-spectroscopy/results.csv"
+evidence = ["tests/test_spectroscopy.py::test_reproduce_mode_selection_and_held_out_probabilities"]
+
+[[claim]]
+id = "D1-017"
+title = "Survival inference with unresolved modes"
+statement = "For finite spectral resolution and a finite rest observation window, how large is the range of moving survival curves consistent with calibration in a dense product spectrum, through the first half-survival time?"
+kind = "question"
+status = "open"
+novelty = "unknown"
+direction = "d1"
+since = "0.10.2"
+assumes = ["D1-010", "D1-011", "D1-014", "D1-015"]
