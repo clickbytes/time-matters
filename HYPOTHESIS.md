@@ -1,6 +1,6 @@
 # HRCM — current formulation
 
-**Version:** 0.9.7 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
+**Version:** 0.10.0 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
 
 This file is the versioned text of the hypothesis. It changes only on `main`,
 and every change bumps the version (see [WORKFLOW.md](WORKFLOW.md)). The
@@ -61,7 +61,7 @@ The founding idea is therefore replaced by this narrower statement:
 1. **No privileged observer.** A human, a detector and a particle are subject to the same fundamental laws.
 2. **No distinguished measurement in the postulates.** Measurement is to be reconstructed as a physical interaction.
 3. **No privileged representation.** Coordinates, labels, units and the choice of mathematical language do not by themselves define reality. *New in 0.9:* a quantity that changes under an admissible change of description is not a property of the world; claims about the world are to be stated through what stays the same.
-4. **No imposed division.** Matter, objects and subsystems themselves may be emergent.
+4. **No imposed division.** The division of the world into matter, objects and subsystems is not put in by the describer. *New in 0.10:* where the dynamics fixes a division, that division is a fact about the world; where the dynamics is degenerate and fixes none, no division is preferred.
 5. **Reconstruction of knowability.** The theory should explain how a physical part of reality can obtain information about other parts of it.
 
 ## Organising principle (new in 0.9)
@@ -79,9 +79,8 @@ leaves unchanged. The results so far:
 The change of reference clock is a freedom of diagonal dynamics only. If every
 clock can change its own level, exactly one of the n + 1 readings keeps the
 Hamiltonian a sum of single-clock and pairwise terms (D5-009): the dynamics
-then fixes which degrees of freedom are the clocks. Principle 4 is to be read
-accordingly: the division into subsystems is not chosen by the describer; it
-is fixed by the dynamics, and left open only where the dynamics is degenerate.
+then fixes which degrees of freedom are the clocks. This is the result behind
+the wording of principle 4.
 
 ## What can be proved
 
