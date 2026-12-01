@@ -9,6 +9,11 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.14 — 2026-12-01
+
+A top-down review reproduces D1-035 and identifies a held-out comparison
+of two rest-compatible moving dynamics (D1-036). [Review](reviews/0.10.14.md).
+
 ## 0.10.13 — 2026-12-01
 
 D1-034 derives within-cell bounds for rest, tails and moving survival.

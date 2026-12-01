@@ -479,3 +479,16 @@ since = "0.10.13"
 assumes = ["D1-033", "D1-034"]
 source = "directions/d1-duration/continuous-cells/README.md"
 evidence = ["tests/test_continuous_cells.py::test_continuous_extrema_and_moving_readout"]
+
+[[claim]]
+id = "D1-036"
+title = "Two coupling predictions on the same unresolved calibration"
+statement = "For simulated calibration 11026, model A at step 265 gives probability within 0.472 to 0.675 using D1-026 over compatible spectral measures, while model B gives 0.335 to 0.374 from the rest reading. The seed source crosses at 318 in model A and 165 in B."
+kind = "computation"
+status = "computed"
+novelty = "unknown"
+direction = "d1"
+since = "0.10.14"
+assumes = ["D1-007", "D1-009", "D1-026", "D1-035"]
+source = "directions/d1-duration/coupling-review/README.md"
+evidence = ["tests/test_coupling_review.py::test_independent_reconstruction_and_model_separation"]

@@ -1,6 +1,6 @@
 # HRCM — current formulation
 
-**Version:** 0.10.13 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
+**Version:** 0.10.14 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
 
 This file is the versioned text of the hypothesis. It changes only on `main`,
 and every change bumps the version (see [WORKFLOW.md](WORKFLOW.md)). The
@@ -148,6 +148,11 @@ only grid crossings from 320 to 328. D1-034 bounds survival throughout
 parameter cells. For the same record D1-035 finds the enclosing interval
 316–328 in the continuous warp–tilt family, with witnesses at both ends.
 Performance on fresh records and transfer beyond this family remain open.
+D1-036 independently reproduces the conditional benchmark. On the same
+source the independent-channel model crosses at 165. For this calibration
+the two couplings have disjoint predicted step-265 return bands even under
+the broader D1-026 certificate. Independent moving observations are needed
+to assess the coupling.
 The first seven outstanding archive questions are:
 
 | Claim | Question |

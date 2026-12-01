@@ -1,6 +1,6 @@
 # HRCM — the relational time of matter
 
-**Current version:** 0.10.13 · **Status:** research programme, not a confirmed theory
+**Current version:** 0.10.14 · **Status:** research programme, not a confirmed theory
 
 HRCM began with the question of whether time is a property of matter rather
 than of spacetime. It has grown into a programme that tries to recover time,
@@ -51,6 +51,10 @@ only grid crossings from 320 to 328 although the source crosses at 318.
 Enclosing the continuous deformation cells on that record recovers the
 crossing at 318. Compatible spectra attain both endpoints of the resulting
 316–328 interval. [Study D1-035](directions/d1-duration/continuous-cells/README.md).
+
+An independent implementation reproduces those endpoints. A second coupling
+consistent with the rest data gives a different prediction at step 265.
+[Review and evidentiary limits](reviews/0.10.14.md).
 
 ## Reproduce and inspect
 

@@ -5,11 +5,11 @@ Generated from the [claim registry](../registry). Use the permanent ID to link t
 | direction | assumed | derived | reproduced | computed | reported | open | answered | refuted | withdrawn | total |
 |---|---|---|---|---|---|---|---|---|---|---|
 | core |  | 1 | 1 |  |  | 6 |  |  |  | 8 |
-| d1 | 2 | 16 | 1 | 15 |  | 1 | 3 |  |  | 38 |
+| d1 | 2 | 16 | 1 | 16 |  | 1 | 3 |  |  | 39 |
 | d3 | 1 | 9 | 1 |  | 1 |  | 1 | 1 | 1 | 15 |
 | d4 | 2 | 5 | 3 |  | 2 | 1 |  |  |  | 13 |
 | d5 | 2 | 12 | 2 | 2 |  | 1 | 3 |  |  | 22 |
-| all | 7 | 43 | 8 | 17 | 3 | 9 | 7 | 1 | 1 | 96 |
+| all | 7 | 43 | 8 | 18 | 3 | 9 | 7 | 1 | 1 | 97 |
 
 ## CORE
 
@@ -512,6 +512,16 @@ Continuous cell enclosure yields crossings bounded by 316 and 328 with both endp
 Assumes [D1-033](#d1-033), [D1-034](#d1-034)
 
 [Record](../registry/d1.toml) · [test_continuous_extrema_and_moving_readout](../tests/test_continuous_cells.py) · [Study](../directions/d1-duration/continuous-cells/README.md)
+
+### D1-036
+
+**Two coupling predictions on the same unresolved calibration** · computation · computed · novelty unknown · since 0.10.14
+
+For simulated calibration 11026, model A at step 265 gives probability within 0.472 to 0.675 using D1-026 over compatible spectral measures, while model B gives 0.335 to 0.374 from the rest reading. The seed source crosses at 318 in model A and 165 in B.
+
+Assumes [D1-007](#d1-007), [D1-009](#d1-009), [D1-026](#d1-026), [D1-035](#d1-035)
+
+[Record](../registry/d1.toml) · [test_independent_reconstruction_and_model_separation](../tests/test_coupling_review.py) · [Study](../directions/d1-duration/coupling-review/README.md)
 
 ## D3
 

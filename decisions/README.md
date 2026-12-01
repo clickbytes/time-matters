@@ -2,6 +2,7 @@
 
 | Evidence | Decision | Consequence |
 |---|---|---|
+| [Top-down review, D1-036](../reviews/0.10.14.md) | Prioritise a held-out comparison of the two coupling predictions. | The conditional interval is reproduced; the same source has different moving half-crossings under two rest-compatible dynamics. |
 | [Continuous cells, D1-034 and D1-035](../directions/d1-duration/continuous-cells/README.md) | Validate the cell method on fresh matched calibrations. | For seed 11026 a width of 12 covers the true crossing at 318, with both extremes 316 and 328 attained in the specified family. |
 | [Off-grid coverage, D1-033](../directions/d1-duration/off-grid/README.md) | Bound the observables between trial spectra, starting with calibration seed 11026. | The true spectrum passes calibration and crosses at 318, while every accepted grid candidate crosses at 320 or later. |
 | [Split readout, D1-032](../directions/d1-duration/split-readout/README.md) | Retain the calibration-selected single step as the reference and test coverage between grid points. | The fixed split won on 53 of 100 records. The 95% win-frequency interval includes 50%. |
