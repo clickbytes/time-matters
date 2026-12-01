@@ -17,6 +17,9 @@ with the duration of the whole?
 
 ## Results so far
 
+The [off-grid coverage study](off-grid/README.md) tests the selected single
+step at intermediate spectra and exhibits a calibration that excludes the true crossing.
+
 The [split-readout study](split-readout/README.md) compares joint moving
 counts with the best calibration-selected single step at the same budget.
 
