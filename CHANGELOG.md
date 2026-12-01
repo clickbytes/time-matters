@@ -9,6 +9,14 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.5 — 2026-12-01
+
+- D1-022 exhibits indistinguishable rest preparations with different moving
+  crossings. D1-023 sharpens the original bound by centring a phase remainder
+  and combining spectral bands. D1-024 applies it to the 266-step benchmark
+  and estimates the budget for synthetic count data at 95 percent coverage.
+  [Study, code and counts](directions/d1-duration/finite-counts/README.md).
+
 ## 0.10.4 — 2026-12-01
 
 - D1-020 bounds the effect of spectral tails on unresolved survival and

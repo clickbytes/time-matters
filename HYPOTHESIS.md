@@ -1,6 +1,6 @@
 # HRCM — current formulation
 
-**Version:** 0.10.4 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
+**Version:** 0.10.5 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
 
 This file is the versioned text of the hypothesis. It changes only on `main`,
 and every change bumps the version (see [WORKFLOW.md](WORKFLOW.md)). The
@@ -123,9 +123,11 @@ D1-018 partially answers D1-017. For gap coupling and known narrow spectral
 support, noisy rest samples enclose moving survival even when individual lines
 are unresolved. D1-020 extends that interval to a calibrated spectral tail
 through the lifetime scale in the weak flat-star limit. D1-021 shows that
-the finite-data bound can still be inconclusive. The next comparison seeks
-distinct lifetimes compatible with the same rest calibration to bound the
-intrinsic ambiguity. The first seven outstanding archive questions are:
+the finite-data bound can still be inconclusive. For the 266-step benchmark,
+D1-022 exhibits at least three steps of intrinsic ambiguity. D1-023 and
+D1-024 give a finite upper crossing from the original calibration, tighter
+multiband bounds and a finite-count design. The sharp range compatible with
+the data remains open. The first seven outstanding archive questions are:
 
 | Claim | Question |
 |---|---|
