@@ -24,6 +24,17 @@ are open now are listed in the [research queue](../../TODO.md) and in the
 
 ## Results so far
 
+The [all-gaps study](all-gaps/README.md) asks whether another walk gives
+all rest phases one time (D1-047). A common time for all rest phases is the
+condition that the dispersion, over momentum and rest phase, is a
+developable surface; it implies one limiting speed and an inertial mass
+proportional to the rest phase up to an offset (D1-074). The split-step
+walk with one fixed coin has one limiting speed for all rest phases and
+still no common time, because the rate follows the coin that carries the
+energy (D1-075). No two-band family of the form
+$\cos\omega=A(m)\cos k-B(m)$ has one (D1-076). Strictly local walks with
+larger registers are open (D1-077).
+
 The [common-time study](common-time/README.md) carries out the author's
 test of a common time (ARC-058): the rates of several processes under
 several conditions must factorise. Inside one carrier they do exactly when

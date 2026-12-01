@@ -22,10 +22,11 @@ stationary : stationary states of the walk on a line and decay along position (D
 binding   : the rate of a carried process as an expectation on the direction register (D1)
 inertia   : the rate of a carried process against the inertia of its internal energy (D1)
 common_time : a common time as rank one of the matrix of rates of the walk (D1)
+dispersion : a common time for all rest phases as a condition on the dispersion; the split-step walk (D1)
 conformal : change of units and what it cannot remove (D3)
 archive_checks : exact results reported in archive 0.36-0.67, recomputed from their definitions
 
 The package version equals the hypothesis version (see WORKFLOW.md).
 """
 
-__version__ = "0.10.25"
+__version__ = "0.10.26"

@@ -1,0 +1,57 @@
+{
+  "phi": 0.6,
+  "common_limiting_speed": 0.8253356149096783,
+  "lorentz_rates_with_common_speed": [
+    0.9701949665396546,
+    0.8747074324570054,
+    0.6866618220710509,
+    0.2458706358679442
+  ],
+  "special_relativistic_rates": [
+    0.9797958971132712,
+    0.916515138991168,
+    0.8,
+    0.5999999999999999
+  ],
+  "split_step": [
+    {
+      "rest_phase": 0.001,
+      "limiting_speed": 0.8253356149096783,
+      "rate_at_0.6": 0.6871872491694829
+    },
+    {
+      "rest_phase": 0.2,
+      "limiting_speed": 0.8253356149096783,
+      "rate_at_0.6": 0.7587150465807619
+    },
+    {
+      "rest_phase": 0.5,
+      "limiting_speed": 0.8253356149096783,
+      "rate_at_0.6": 0.7977316988110116
+    },
+    {
+      "rest_phase": 0.6,
+      "limiting_speed": 0.8253356149096783,
+      "rate_at_0.6": 0.7999999999999937
+    },
+    {
+      "rest_phase": 0.9,
+      "limiting_speed": 0.8253356149096783,
+      "rate_at_0.6": 0.778172211328497
+    },
+    {
+      "rest_phase": 1.1,
+      "limiting_speed": 0.8253356149096783,
+      "rate_at_0.6": 0.7297666012175196
+    }
+  ],
+  "squared_singular_values": [
+    1.0,
+    0.07642017310170643,
+    2.595587998751417e-11,
+    7.864601316070141e-14
+  ],
+  "determinant_dirac": 0.0,
+  "determinant_walk": -0.3083180108110407,
+  "determinant_split_step": 0.03345070192140159
+}

@@ -216,12 +216,6 @@ For finite spectral resolution and a finite rest observation window, how large i
 
 [D1-017 and dependencies](claims/README.md#d1-017)
 
-### A limiting speed that does not depend on the gap
-
-In the D1-007 walk, and in every walk made of one conditional shift and one special unitary coin, the limiting speed of an excitation is the cosine of its rest phase (D1-043). Is there a unitary walk with a finite direction register in which excitations of different rest phases share one limiting speed, so that D1-042 can hold for all of them with one constant?
-
-[D1-047 and dependencies](claims/README.md#d1-047)
-
 ### Which comparisons between separated processes survive a change of description?
 
 The relation of D1-050 pairs two separated excitations at equal step of the lattice description. Under the boosts admitted by D1-042, which pairings, and which relations between the returns of two carried processes, are the same in every description? In particular, is the comparison of two excitations that part and meet again a function of the unlabelled history alone?
@@ -251,6 +245,12 @@ In a D1-007 walk whose gap rises slowly along the line, is the change of the rat
 Gap coupling adds every internal energy to the gap, so the limiting speed cos(theta) of a carrier falls as its rest energy grows, and no excitation has a rest phase above pi/2 per step. Is a composite body one excitation with the gap of its total rest energy, as D1-071 takes it, or do its constituents keep gaps of their own, and which of the two do the deviations of D1-069 follow?
 
 [D1-073 and dependencies](claims/README.md#d1-073)
+
+### Can a strictly local walk have a developable dispersion?
+
+Is there a family of steps of finite range with a finite register, of more than two components or of range beyond one site, whose eigenphase omega(k, m) satisfies omega_kk omega_mm = omega_km^2 on an interval of rest phases, so that carriers of all those rest phases are slowed alike at equal speed?
+
+[D1-077 and dependencies](claims/README.md#d1-077)
 
 ## D4
 

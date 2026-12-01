@@ -1,6 +1,6 @@
 # HRCM — the relational time of matter
 
-**Current version:** 0.10.25 · **Status:** research programme, not a confirmed theory
+**Current version:** 0.10.26 · **Status:** research programme, not a confirmed theory
 
 HRCM began with the question of whether time is a property of matter rather
 than of spacetime. It has grown into a programme that tries to recover time,
@@ -135,6 +135,16 @@ for all matter the deviation grows with the square of the mass, so a clock
 on ions bounds what a muon lifetime may show. The walk, the coupling and
 the common step are assumed. [Study D1-068 to D1-073](directions/d1-duration/common-time/README.md).
 
+Is there a walk in which all kinds of matter share one time? A second coin
+gives every rest phase the same limiting speed, 0.825 for a coin of angle
+0.6. The carriers are still slowed differently: at speed 0.6 the rates run
+from 0.687 to 0.800 as the rest phase goes from 0 to 0.6, because the rate
+follows the coin that carries the energy. A common time is a condition on
+the whole dispersion, that it is a developable surface over momentum and
+rest phase, and no two-band walk of the tested form meets it. Whether a
+strictly local walk with a larger register can is open.
+[Study D1-074 to D1-077](directions/d1-duration/all-gaps/README.md).
+
 ## Reproduce and inspect
 
 ~~~sh
@@ -149,7 +159,7 @@ uv run pytest
 | Id | Direction | State | Branch |
 |---|---|---|---|
 | D5 | [Reference clocks and subsystems](directions/d5-subsystems/README.md) | active; ARC-047 remains open beyond the clock-network model | `d5-subsystems` |
-| D1 | [Duration from change](directions/d1-duration/README.md) | active; open are survival inference with unresolved modes (D1-017), a limiting speed for all gaps (D1-047), comparisons between separated processes (D1-052), a resting excitation without succession (D1-057), the share of a process that runs on the step (D1-063), the tie between rate and matter in a field (D1-067) and the gap of a composite carrier (D1-073) | `d1-duration` |
+| D1 | [Duration from change](directions/d1-duration/README.md) | active; open are survival inference with unresolved modes (D1-017), a strictly local walk with a common time for all rest phases (D1-077), comparisons between separated processes (D1-052), a resting excitation without succession (D1-057), the share of a process that runs on the step (D1-063), the tie between rate and matter in a field (D1-067) and the gap of a composite carrier (D1-073) | `d1-duration` |
 | D3 | [What part of time can belong to matter](directions/d3-time-and-matter/README.md) | completed | `d3-time-and-matter` |
 | D4 | [When relations look like space](directions/d4-emergent-space/README.md) | parked | `d4-emergent-space` |
 | D2 | [Interacting quantum clocks](directions/d2-quantum-clocks/README.md) | closed | tag `closed/d2-quantum-clocks` |

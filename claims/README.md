@@ -5,11 +5,11 @@ Generated from the [claim registry](../registry). Use the permanent ID to link t
 | direction | assumed | derived | checked | reproduced | computed | reported | open | answered | refuted | withdrawn | total |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | core |  | 1 |  | 13 |  | 3 | 34 | 1 |  |  | 52 |
-| d1 | 5 | 28 |  | 2 | 27 | 2 | 7 | 9 |  |  | 80 |
+| d1 | 5 | 30 | 1 | 2 | 27 | 2 | 7 | 10 |  |  | 84 |
 | d3 | 1 | 9 | 1 | 2 |  | 2 |  | 1 | 1 | 1 | 18 |
 | d4 | 2 | 5 |  | 5 |  | 3 | 1 |  |  |  | 16 |
 | d5 | 2 | 12 |  | 2 | 2 |  | 1 | 3 |  |  | 22 |
-| all | 10 | 55 | 1 | 24 | 29 | 10 | 43 | 14 | 1 | 1 | 188 |
+| all | 10 | 57 | 2 | 24 | 29 | 10 | 43 | 15 | 1 | 1 | 192 |
 
 ## CORE
 
@@ -101,7 +101,7 @@ Source · 0.2 postulate 10; Synthesis, open direction 12
 
 Explain why different kinds of excitation share the same limiting speed and full Lorentz symmetry.
 
-Still open. ARC-030 shows that two wave sectors on one lattice have different speeds. D1-043 gives the walk form: the limiting speed of an excitation of the D1-007 walk is the cosine of its gap, so different gaps have different limiting speeds. D1-047 asks whether any walk avoids this. D1-044 uses a relativity requirement for one excitation as an assumption (D1-042) and does not explain it. Question 14 of the matrix (ARC-074) puts the problem as a reversal, and ARC-058 states it as a test: the matrix of rates of several processes under several conditions has rank one.
+Still open. ARC-030 shows that two wave sectors on one lattice have different speeds. D1-043 gives the walk form: the limiting speed of an excitation of the D1-007 walk is the cosine of its gap, so different gaps have different limiting speeds. D1-075 gives a walk that avoids this, with one limiting speed for all rest phases, and shows that the rate of a carried process still depends on the rest phase; D1-074 states what a walk would need. D1-044 uses a relativity requirement for one excitation as an assumption (D1-042) and does not explain it. Question 14 of the matrix (ARC-074) puts the problem as a reversal, and ARC-058 states it as a test: the matrix of rates of several processes under several conditions has rank one.
 
 Source · 0.5 section 4; 0.7 Iteration 6
 
@@ -685,7 +685,7 @@ Source · 0.7 Iteration 3
 
 Let R_ij be the rate of process i under condition j. The processes share a common time exactly when R_ij = a_i b_j, that is when the matrix has rank one and every cross ratio R_ij R_kl / (R_il R_kj) equals one. In which models of the programme does this hold, and what breaks it?
 
-Answered for the D1-007 walk and its Dirac control by D1-068 and D1-069, and for clocks coupled through gravity by D5-012. Processes carried by one excitation share a common time exactly when they have the same share of internal energy without inertia: the minors of the matrix of rates are (b_i - b_k)(D_l - D_j), as the first calculation suggested. Carriers of different gaps do not share one: their squared rates are (1 - v_j^2) - v_j^2 tan(theta_i)^2, a matrix of rank two. The Dirac control has rank one in both cases, because Lorentz invariance is built into it. In clock networks dilation is universal exactly for a coupling between energies (D5-012). The source states the limits of the test: rank one does not say whether the common factor is geometric, material or relational; a higher rank does not by itself violate relativity; one process alone always passes. As a criterion it is the null test of metrology. No model of the programme explains a common time: it is assumed (D1-059) or built in. Open: a walk with a common time for all gaps (D1-047), the gap of a composite (D1-073), and what finite counts establish (D1-063).
+Answered for the D1-007 walk and its Dirac control by D1-068 and D1-069, and for clocks coupled through gravity by D5-012. Processes carried by one excitation share a common time exactly when they have the same share of internal energy without inertia: the minors of the matrix of rates are (b_i - b_k)(D_l - D_j), as the first calculation suggested. Carriers of different gaps do not share one: their squared rates are (1 - v_j^2) - v_j^2 tan(theta_i)^2, a matrix of rank two. The Dirac control has rank one in both cases, because Lorentz invariance is built into it. In clock networks dilation is universal exactly for a coupling between energies (D5-012). The source states the limits of the test: rank one does not say whether the common factor is geometric, material or relational; a higher rank does not by itself violate relativity; one process alone always passes. As a criterion it is the null test of metrology. No model of the programme explains a common time: it is assumed (D1-059) or built in. A second coin gives all rest phases one limiting speed and still no common time (D1-075); a common time for all rest phases is a developable dispersion (D1-074). Open: a strictly local walk with such a dispersion (D1-077), the gap of a composite (D1-073), and what finite counts establish (D1-063).
 
 Source · Hand-over, section I.7
 
@@ -1231,11 +1231,11 @@ Assumes [D1-043](#d1-043), [D1-044](#d1-044)
 
 ### D1-047
 
-**A limiting speed that does not depend on the gap** · question · open · novelty unknown · since 0.10.18
+**A limiting speed that does not depend on the gap** · question · answered · novelty unknown · since 0.10.18
 
 In the D1-007 walk, and in every walk made of one conditional shift and one special unitary coin, the limiting speed of an excitation is the cosine of its rest phase (D1-043). Is there a unitary walk with a finite direction register in which excitations of different rest phases share one limiting speed, so that D1-042 can hold for all of them with one constant?
 
-The walk form of ARC-046; ARC-030 is the corresponding statement for lattice waves. First steps: the dispersion relations of split-step walks and of walks with a larger direction register. The uniqueness results for Dirac automata (Bisio, D'Ariano and Tosini, arXiv:1212.2839) may already answer it and have not been checked. ARC-058 states the consequence as a test: between carriers of different gaps the matrix of rates does not have rank one. Archive 0.17 reports the same for a kink of two fields with different speeds. D1-069 gives the exact form of the failure. A lead for the first calculation, sketched and not yet a claim: for a family of steps with eigenphase omega(k, m) and rest phase m, the rates of all gaps coincide at equal speed exactly when d omega / d m = F(d omega / d k) with one function F for every gap. The solutions without a scale of their own are homogeneous of degree one in (k, m), and a dispersion that is periodic in k cannot be homogeneous unless it is linear. In the D1-007 walk the rates do coincide for all gaps as functions of beta = v / cos(theta), but carriers of different gaps with equal beta do not move together.
+Answered by D1-075, D1-074 and D1-076. Yes for the limiting speed: in the split-step walk with one coin fixed at phi, every rest phase between 0 and 2 phi has the limiting speed cos(phi). No for what the question was after: D1-042 still cannot hold for all of them with one constant, because the rate of a carried process follows the coin that carries the energy, R^2 = 1 - v^2 / cos(m - phi)^2. A common time for all rest phases is the condition that the dispersion is developable (D1-074), and no family cos(omega) = A(m) cos(k) - B(m) meets it (D1-076). Whether a strictly local walk with a larger register can is D1-077. The walk form of ARC-046; ARC-030 is the corresponding statement for lattice waves. In the D1-007 walk the rates coincide for all gaps as functions of beta = v / cos(theta), but carriers of different gaps with equal beta do not move together. The uniqueness results for Dirac automata (Bisio, D'Ariano and Tosini, arXiv:1212.2839) and the walk of Apadula and others with the mass as a degree of freedom have not been read.
 
 Assumes [D1-042](#d1-042), [D1-043](#d1-043)
 
@@ -1556,6 +1556,54 @@ The square law of D1-069 makes the answer observable in principle: with the tota
 Assumes [D1-069](#d1-069), [D1-071](#d1-071)
 
 [Record](../registry/d1.toml) · [Study](../directions/d1-duration/common-time/README.md)
+
+### D1-074
+
+**A common time for all gaps is a developable dispersion** · theorem · derived · novelty reformulation · since 0.10.26
+
+Let omega(k, m) be the eigenphase of a family of steps with rest phase m, v = d omega / d k the group velocity and R = d omega / d m the rate of a process whose energy shifts the rest phase. If R = F(v) with one function F for every rest phase, then H = omega_kk omega_mm - omega_km^2 vanishes; where H = 0 and omega_kk is not zero, R is locally a function of v alone. Under R = F(v): v and R are constant along the straight lines dk/dm = -F'(v); the extremal speed in k does not depend on m; the inertial mass 1 / omega_kk at rest is an affine function of the rest phase with slope -F''(0), which is 1 / c^2 for the Lorentz law; and a band with zero speed at k = 0 and k = pi can keep the law only on a window of rest phases of width at most pi / abs(F'(w)) for every attained speed w.
+
+The condition is the homogeneous Monge-Ampere equation, and the facts used about it are classical: its solutions are developable surfaces ruled by straight lines of constant gradient. The Dirac cone satisfies it. The D1-007 walk does not: H = -0.2444 at k = 0.45 and m = 0.3, its limiting speed is cos(m) and its inertial mass at rest is tan(m). The window is a trade-off and not an impossibility. Steps that are not strictly local can satisfy the condition on a lattice for rest phases near a given one, by the theorem of Cauchy and Kovalevskaya; strictly local steps are D1-077. No search was made for this statement in the literature on quantum walks.
+
+Assumes [D1-059](#d1-059)
+
+[Record](../registry/d1.toml) · [Proof](../proofs/D1-074.md) · [test_the_dirac_cone_is_developable_and_the_walk_is_not](../tests/test_dispersion.py) · [test_a_rate_that_depends_on_speed_alone_makes_the_determinant_vanish](../tests/test_dispersion.py) · [test_the_walk_misses_the_consequences_of_a_common_time](../tests/test_dispersion.py) · [Study](../directions/d1-duration/all-gaps/README.md)
+
+### D1-075
+
+**The split-step walk: one limiting speed for all rest phases, and no common time** · theorem · derived · novelty reformulation · since 0.10.26
+
+The split-step walk W = T_down C(theta_2) T_up C(theta_1) has cos(omega) = cos(k) cos(theta_1) cos(theta_2) - sin(theta_1) sin(theta_2), the rest phase theta_1 + theta_2 and the largest group velocity min(abs(cos(theta_1)), abs(cos(theta_2))). With one coin fixed at phi and the rest phase m = theta_1 + phi, every rest phase between 0 and 2 phi has the limiting speed cos(phi). For a process whose energy enters the first coin, R^2 + v^2 / cos(theta_1)^2 = 1 for all momenta, so the squared rates of carriers at common speeds are 1 - v_j^2 sec(m_i - phi)^2, a matrix of rank two. At m = phi the rate is sqrt(1 - v^2) although no speed exceeds cos(phi). As m tends to 0 the rate tends to Lorentz's with the speed cos(phi), and for small m it exceeds it by the factor 1 + m tan(phi) beta^2 / (1 - beta^2), beta = v / cos(phi).
+
+Answers the literal form of D1-047: excitations of different rest phases can share one limiting speed. A common limiting speed is not a common time, because the rate law follows the coin that carries the energy. A carrier at its limiting speed still ages, except in the gapless limit. The deviation from Lorentz's law is of first order in the rest phase here and of second order in the single-step walk (D1-069), so the square law of D1-072 is a property of that walk and not of the class. The split-step walk and its Dirac limit with a tunable speed are known (Kitagawa and others, Phys. Rev. A 82, 033429, 2010; Mallick and Chandrashekar, 2016, recalled and not checked); the statements here are elementary consequences of its dispersion.
+
+Assumes [D1-007](#d1-007), [D1-059](#d1-059)
+
+[Record](../registry/d1.toml) · [Proof](../proofs/D1-075.md) · [test_split_step_dispersion_and_its_reduction_to_the_walk](../tests/test_dispersion.py) · [test_split_step_derivatives_are_those_of_the_eigenphase](../tests/test_dispersion.py) · [test_one_fixed_coin_gives_every_rest_phase_the_same_limiting_speed](../tests/test_dispersion.py) · [test_the_split_step_rate_follows_the_coin_that_carries_the_energy](../tests/test_dispersion.py) · [test_a_common_limiting_speed_is_not_a_common_time](../tests/test_dispersion.py) · [test_saved_tables_are_reproduced](../tests/test_dispersion.py) · [Study](../directions/d1-duration/all-gaps/README.md)
+
+### D1-076
+
+**No family cos(omega) = A(m) cos(k) - B(m) has a common time** · theorem · checked · novelty unknown · since 0.10.26
+
+For a family of dispersions cos(omega) = A(m) cos(k) - B(m) with twice differentiable A and B, the rate R = d omega / d m is a function of the group velocity alone on an open set of (k, m) only if A and B are constant there. The class contains the D1-007 walk and the split-step walk with any dependence of its two coins on m.
+
+Exact symbolic computation, with the case analysis in the study note; there is no separate written proof. The Jacobian of (v^2, R^2) in (cos k, m) has the numerator 4 A (A' c - B')(1 - (A c - B)^2) P(c) with a cubic P in c = cos(k). Its four coefficients must vanish. The leading one, A B (A A'' - A'^2), gives B = 0 or A an exponential. For B = 0 the constant coefficient is A'^2. For A an exponential the quadratic coefficient makes B an exponential as well, and the constant and linear coefficients then leave only constant A and B. A walk whose momentum of rest moves with m, cos(omega) = A cos(k - phi(m)) - B, is outside the class and was not examined.
+
+Assumes [D1-074](#d1-074)
+
+[Record](../registry/d1.toml) · [test_the_two_band_condition_factorises_as_stated](../tests/test_dispersion.py) · [test_the_two_band_condition_has_only_trivial_solutions](../tests/test_dispersion.py) · [Study](../directions/d1-duration/all-gaps/README.md)
+
+### D1-077
+
+**Can a strictly local walk have a developable dispersion?** · question · open · novelty unknown · since 0.10.26
+
+Is there a family of steps of finite range with a finite register, of more than two components or of range beyond one site, whose eigenphase omega(k, m) satisfies omega_kk omega_mm = omega_km^2 on an interval of rest phases, so that carriers of all those rest phases are slowed alike at equal speed?
+
+What is left of D1-047 after D1-074 to D1-076. Steps with exponentially decaying hopping can do it for rest phases near a given one; two-band walks of the form of D1-076 cannot. For a strictly local step exp(-i omega) is a root of a polynomial whose coefficients are Laurent polynomials in exp(i k), which is the constraint to use. First calculations: the two-band class with a momentum of rest that moves with m; then a four-component register, for which the determinant condition can be tested on the characteristic polynomial without solving for omega. The walk of Apadula, Bisio, D'Ariano and Perinotti with the mass as a degree of freedom (J. Math. Phys. 61, 082202, 2020) has to be read first. A proof that no strictly local family exists would make a deviation from a common time a property of every such model; an example would be the model to move to.
+
+Assumes [D1-074](#d1-074), [D1-076](#d1-076)
+
+[Record](../registry/d1.toml) · [Study](../directions/d1-duration/all-gaps/README.md)
 
 ## D3
 

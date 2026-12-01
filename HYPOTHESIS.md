@@ -1,6 +1,6 @@
 # HRCM — current formulation
 
-**Version:** 0.10.25 · **Date:** 2026-12-02 · **Status:** research programme, not a confirmed theory
+**Version:** 0.10.26 · **Date:** 2026-12-02 · **Status:** research programme, not a confirmed theory
 
 This file is the versioned text of the hypothesis. It changes only on `main`,
 and every change bumps the version (see [WORKFLOW.md](WORKFLOW.md)). The
@@ -167,6 +167,14 @@ models, and the directions exist to produce them.
   is assumed inside a carrier and built into the Dirac control. With one
   lattice step for all matter, an assumption (D1-071), the deviation grows
   with the square of the mass (D1-072).
+- **One time for all rest phases (D1).** Carriers of all rest phases are
+  slowed alike at equal speed exactly when the dispersion is a developable
+  surface over momentum and rest phase; the limiting speed is then common
+  and the inertial mass is proportional to the rest phase up to an offset
+  (D1-074). A split-step walk with one fixed coin has a common limiting
+  speed and still no common time (D1-075), and no two-band family of the
+  form $\cos\omega=A(m)\cos k-B(m)$ has one (D1-076). How the deviation
+  grows with mass differs from walk to walk.
 
 ### What remains
 
@@ -217,8 +225,9 @@ budget. The held-out observations simulate the same seven sources and
 a stationary clock. Transfer of the clock response to motion remains open.
 D1-044 answers D1-041: inside the family spanned by the two couplings, a
 relativity requirement on one excitation (D1-042) leaves gap coupling.
-D1-042 is assumed and no principle above implies it. D1-047 asks whether
-any walk gives excitations of different gaps one limiting speed.
+D1-042 is assumed and no principle above implies it. D1-047 asked whether
+any walk gives excitations of different gaps one limiting speed; D1-075
+answers that one does.
 D1-048 records the author's question whether time is only a convention.
 D1-049 and D1-050 answer it in part for one history. D1-054 and D1-055
 answer D1-053: the succession of states can be left out for a moving
@@ -241,9 +250,10 @@ transfer of possibility and responsibility. It reverses twenty usual
 dependences, one question each (ARC-061 to ARC-080), and states six working
 hypotheses (ARC-051 to ARC-056) and a test of a common time: the rates of
 several processes under several conditions must factorise (ARC-058).
-D1-068 and D1-069 carry the test out in the walk; open after it are a walk
-with a common time for all gaps (D1-047) and the gap of a composite
-(D1-073). Question 3 is the founding idea and is answered above; the other
+D1-068 and D1-069 carry the test out in the walk. D1-074 to D1-076 answer
+D1-047: a common limiting speed exists and is not a common time. Open are
+a strictly local walk with a developable dispersion (D1-077) and the gap
+of a composite (D1-073). Question 3 is the founding idea and is answered above; the other
 nineteen are open, and the [intake note](reviews/0.10.24.md) says what the registry
 holds for each. The statement and the central question at the top are
 unchanged. The author's newer sentences, ARC-055 and ARC-050, are recorded

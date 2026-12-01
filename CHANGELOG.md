@@ -9,6 +9,28 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.26 — 2026-12-02
+
+D1-047 is answered. D1-075 proves that the split-step walk with one fixed
+coin gives every rest phase up to twice the angle of that coin the same
+limiting speed, so a limiting speed that does not depend on the gap exists.
+It is not a common time: the rate of a carried process follows the coin
+that carries the energy, $R^2=1-v^2/\cos^2(m-\varphi)$, the squared rates
+still have rank two, and a carrier at its limiting speed still ages. D1-074
+proves the criterion: carriers of all rest phases are slowed alike at equal
+speed exactly when $\omega_{kk}\omega_{mm}=\omega_{km}^2$, that is when the
+dispersion is a developable surface over momentum and rest phase. Then the
+limiting speed is the same for all rest phases, the inertial mass at rest
+is an affine function of the rest phase, and a smooth even band on a
+lattice can keep the law only on a window of rest phases. D1-076 checks by
+exact symbolic computation that no family $\cos\omega=A(m)\cos k-B(m)$
+meets the criterion. The deviation from Lorentz's law is of first order in
+the rest phase for the split-step walk and of second order for the
+single-step walk, so the square law of D1-072 belongs to that walk and not
+to the class. D1-077 asks whether a strictly local walk with a larger
+register can have a developable dispersion.
+[Study, proofs and tables](directions/d1-duration/all-gaps/README.md).
+
 ## 0.10.25 — 2026-12-02
 
 The author's test of a common time (ARC-058) is carried out in the walk and
