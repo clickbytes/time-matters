@@ -1,0 +1,206 @@
+# Task for the next agent: can a strictly local lattice model give all kinds of matter one time?
+
+This is a self-contained brief. You can start from it alone. Every statement
+in it can be checked in the public repository
+https://github.com/clickbytes/time-matters at release `hrcm-0.10.26`:
+
+- the two studies that lead here: `directions/d1-duration/common-time/README.md`
+  and `directions/d1-duration/all-gaps/README.md`;
+- the proofs: `proofs/D1-068.md`, `D1-069.md`, `D1-074.md`, `D1-075.md`;
+- the code and tests: `src/hrcm/common_time.py`, `src/hrcm/dispersion.py`,
+  `tests/test_common_time.py`, `tests/test_dispersion.py`;
+- the registry of claims: `registry/d1.toml`; the open question is `D1-077`.
+
+## 1. What you are asked to decide
+
+There are two parts of equal weight.
+
+**Part A, a question (D1-077).** Is there a family of *strictly local*
+quantum walks on a line (finite range, finite internal register) whose
+dispersion gives carriers of every rest mass in an interval the same
+slowing at the same speed? Construct one, or prove that none exists and
+state exactly which assumptions the proof needs.
+
+- An example is the model the research should move to.
+- An impossibility proof makes a deviation from a common time a property of
+  every strictly local model of this kind, and then the form of that
+  deviation is what such models can be tested on.
+
+**Part B, a literature search.** The answer to Part A may already be
+published. In addition, thirty-three earlier results of the repository
+(D1-008 to D1-040) have no recorded literature search, and four later ones
+(D1-074, D1-076, ARC-098 and the hypotheses ARC-051 to ARC-056) are marked
+as unsearched. Almost everything checked so far turned out to be known
+physics restated. Find out what is known.
+
+Do Part B first: one paper named below may settle Part A.
+
+## 2. Definitions you must use
+
+**Family of steps.** A translation-invariant unitary step on a line with
+eigenphase omega(k, m) per step. k is the quasi-momentum; m is the *rest
+phase*, omega(0, m) = m, which plays the part of the mass. Units are one
+site and one step.
+
+**Speed and rate.**
+
+- group velocity `v = d omega / d k`;
+- rate of a carried process `R = d omega / d m`. This assumes that an
+  internal energy of the carrier shifts its rest phase (gap coupling,
+  assumption D1-059); R is then the rate at which the relative phase of two
+  internal levels advances, and R = 1 at rest.
+
+**Common time (ARC-058, the author's test).** For processes i under
+conditions j, the matrix of rates R_ij has rank one: R_ij = a_i * c_j, all
+2 x 2 minors zero, all cross ratios R_ij R_kl / (R_il R_kj) equal to one.
+Here the conditions are *common speeds*: carriers that stay side by side.
+A common time for all rest phases means R = F(v) with one function F.
+
+**The walks in use.**
+
+- Single step (D1-007): W(k, theta) = exp(-i k Z) exp(-i theta X),
+  cos(omega) = cos(k) cos(theta), rest phase theta.
+- Split step: W = T_down C(theta_2) T_up C(theta_1) with
+  C(theta) = exp(-i theta X), T_up = diag(exp(-i k), 1),
+  T_down = diag(1, exp(i k));
+  cos(omega) = cos(k) cos(theta_1) cos(theta_2) - sin(theta_1) sin(theta_2),
+  rest phase theta_1 + theta_2.
+- Dirac control: omega = sqrt(k^2 + m^2), R = sqrt(1 - v^2) for every m.
+
+## 3. What is established (verify independently; do not take it as given)
+
+1. **Inside one carrier (D1-068, proved).** Processes carried by one
+   excitation share a common time exactly when they have the same share of
+   internal energy that enters through the gap. Minors:
+   (b_i - b_k)(D_l - D_j).
+2. **Single-step walk between carriers (D1-069, proved).**
+   R_ij^2 = (1 - v_j^2) - v_j^2 tan(theta_i)^2: rank exactly two. Deviation
+   from special relativity for small gaps: (theta^2 / 2) v^2 / (1 - v^2),
+   second order in the rest phase.
+3. **Criterion (D1-074, proved).** R = F(v) for all rest phases exactly when
+
+       H = omega_kk * omega_mm - omega_km^2 = 0
+
+   (the homogeneous Monge-Ampere equation: the dispersion is a developable
+   surface over (k, m)). Consequences of R = F(v):
+   - v and R are constant along the straight lines dk/dm = -F'(v);
+   - the extremal speed in k does not depend on m;
+   - the inertial mass 1 / omega_kk(0, m) is affine in m with slope
+     -F''(0), which is 1 / c^2 for the Lorentz law;
+   - a band with v = 0 at k = 0 and at k = pi can keep the law only on a
+     window of rest phases of width at most pi / |F'(w)| for every attained
+     speed w. This is a trade-off, not an impossibility.
+4. **Split-step walk (D1-075, proved).** Its largest group velocity is
+   min(|cos theta_1|, |cos theta_2|). Fix one coin at phi and let the rest
+   phase be m = theta_1 + phi: every rest phase in (0, 2 phi) has the
+   limiting speed cos(phi). But R^2 = 1 - v^2 / cos(m - phi)^2 exactly, so
+   there is still no common time (rank two). At m = phi the law is exactly
+   sqrt(1 - v^2). For small m the rate exceeds Lorentz's law with the common
+   speed by the factor 1 + m tan(phi) beta^2 / (1 - beta^2),
+   beta = v / cos(phi): first order in the rest phase.
+5. **Two bands (D1-076, checked by exact symbolic computation, no separate
+   written proof).** No family cos(omega) = A(m) cos(k) - B(m) has H = 0
+   unless A and B are constant. The condition is a cubic in c = cos(k) with
+   coefficients
+   - c^3: A B (A A'' - A'^2)
+   - c^2: (A^2 + B^2 - 1)(A'^2 - A A'') + A^2 (B'^2 - B B'')
+   - c^1: A (A^2 B'' - 2 A A' B' + A A'' B + B^2 B'' - B B'^2 - B'')
+   - c^0: (1 - B^2) A'^2 + 2 A A' B B' - A^2 B B''
+6. **Quasi-local existence (a remark, not computed).** For analytic periodic
+   omega_0(k) and analytic F with F(0) = 1, F'(0) = 0, the equation
+   omega_m = F(omega_k) has an analytic solution near m_0
+   (Cauchy-Kovalevskaya), and exp(-i omega(p, m)) is a unitary with
+   exponentially decaying hopping. So the criterion can be met on a lattice
+   if the step need not be strictly local.
+
+## 4. What is open
+
+- **Strictly local steps.** For finite range and a finite register,
+  exp(-i omega) is a root of det(W(k) - lambda) = 0, a polynomial in lambda
+  whose coefficients are Laurent polynomials in exp(i k). Use this
+  algebraic constraint together with H = 0.
+- **Two bands with a moving momentum of rest**:
+  cos(omega) = A(m) cos(k - phi(m)) - B(m) is outside D1-076.
+- **Four components and longer range.** H = 0 can be tested on the
+  characteristic polynomial by implicit differentiation, without solving
+  for omega.
+- **Which F?** D1-074 allows any F. Is the Lorentz law the only one
+  compatible with further requirements (a gapless limit, a group law for
+  boosts)?
+- **A written proof of D1-076.**
+- **The window bound.** Is it sharp, and does combining it with strict
+  locality give an impossibility?
+
+## 5. What to do
+
+1. **Literature** (cite exactly; say for each item whether you read it in
+   full, only the abstract, or know it from a citation):
+   - Apadula, Bisio, D'Ariano, Perinotti, *Symmetries of the Dirac quantum
+     walk and emergence of the de Sitter group*, J. Math. Phys. 61, 082202
+     (2020), arXiv:1806.03940. It treats the mass as a further degree of
+     freedom and builds one walk for all masses. Does it give R = F(v) at
+     equal group velocity? Is its step strictly local in the sense above?
+   - Bisio, D'Ariano, Perinotti, *Special relativity in a discrete quantum
+     universe* (arXiv:1503.01017); Bibeau-Delisle and others, *Doubly
+     special relativity from quantum cellular automata* (arXiv:1310.6760);
+     Bisio, D'Ariano, Tosini on the Dirac automaton (arXiv:1212.2839) and
+     its uniqueness results.
+   - Split-step walks as Dirac automata with a tunable speed (Kitagawa and
+     others, Phys. Rev. A 82, 033429, 2010; Mallick and Chandrashekar 2016).
+     Is the limiting speed min(|cos theta_1|, |cos theta_2|) stated there?
+   - No-go results for exact Lorentz covariance of lattice dynamics.
+   - Mlodinow and Brun, *Bounds on QCA lattice spacing from data on Lorentz
+     violation*, Phys. Rev. D 112, 074513 (2025): which dependence of the
+     limiting speed on mass do they use, and what bound follows?
+   - Is the reduction of "one dilation law for all masses" to the
+     Monge-Ampere equation in the literature on walks or on deformed
+     relativity?
+   - For D1-008 to D1-040: decay laws of moving unstable states (Giacosa
+     2018; Khalfin; "decay law in flight"), quantum clocks in motion,
+     moment-problem bounds on survival probabilities.
+2. **Verify section 3 independently**, with your own derivations and code.
+   Report any error plainly.
+3. **Attack section 4**, in the order given.
+4. **If the answer to Part A is no**, classify the deviation: for a strictly
+   local family, what is the leading term of R / F_Lorentz - 1 in the rest
+   phase, and which orders can occur?
+5. **If time allows, composite carriers (D1-073).** Is a bound pair of two
+   excitations one carrier with the rest phase of its total rest energy?
+
+## 6. Rules of this programme (not optional)
+
+- Keep what is **assumed** apart from what is **derived**. Gap coupling
+  (D1-059), one lattice step for all matter (D1-071) and each walk are
+  assumptions.
+- **Record novelty honestly.** Say when a result is known. Never claim
+  priority.
+- **Do not introduce a parameter only to obtain the expected result.**
+- **Negative results count.**
+- Every theorem needs a written proof with its assumptions; every number
+  needs runnable code with fixed parameters and a test. Report
+  counterexamples and the limits of the evidence.
+- Nothing here is a prediction of the hypothesis unless it follows without
+  the assumptions above. So far nothing does.
+- If you work in the repository: read `WORKFLOW.md` and `CLAUDE.md` first;
+  repository text is English; new claims go into `registry/d1.toml` with ids
+  from D1-078 on; `uv run pytest` must pass before every commit.
+
+## 7. What to hand back
+
+1. The answer to Part A in one paragraph, with its assumptions.
+2. Proofs, or explicit counterexamples with numbers.
+3. A table of the items of sections 3 and 4: confirmed, corrected, refuted
+   or still open.
+4. The literature: full reference, what it states, whether it already
+   contains a result of section 3, and how you know.
+5. For D1-008 to D1-040: a proposed novelty value for each (known,
+   reformulation, new) with the reference.
+6. What remains open, each item with the first calculation that would
+   decide it.
+7. One recommended next step, and why it comes first.
+
+## 8. Status
+
+Written on 2026-12-02 at release 0.10.26. Sections 3 and 4 are the state of
+the repository at that release. Before you start, check the changelog for a
+later release that mentions D1-077.
