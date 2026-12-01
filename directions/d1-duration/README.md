@@ -17,6 +17,10 @@ with the duration of the whole?
 
 ## Results so far
 
+The [delay-weighted comparison](weighted-trigger/README.md) resolves all 17
+earlier count-band overlaps at 26,249 trials and checks the updated rule on
+56 new calibrations with independent clock logs.
+
 The [calibrated oscillator study](oscillator-clock/README.md) propagates the
 same trigger error through rest and moving observations. At 26,249 moving
 trials the model count bands separate on 39 of 56 fresh calibrations.
