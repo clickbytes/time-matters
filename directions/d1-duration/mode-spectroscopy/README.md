@@ -90,3 +90,25 @@ Frequency-difference ambiguities have precedents in sparse phase retrieval.
 The application here is a model-specific inference about a parent-sector
 observable. This experiment supplies no evidence about which coupling is
 realised in nature. [Ranieri et al.](https://arxiv.org/abs/1308.3058)
+
+## Iteration summary and research directions
+
+D1-014 answers the coupling question for two resolved lines. D1-015 shows
+why selecting a coupling can still leave the survival probability uncertain.
+The lifetime theorem D1-011 requires a dense spectrum, where resolving the
+individual lines used in this iteration becomes difficult. This leaves three
+questions with different tests.
+
+| Follow-up question | First test | Deciding outcome |
+|---|---|---|
+| How tightly do unresolved data constrain survival (D1-017)? | Fix coupling A, a momentum, a spectral bin width, a rest observation window and error bars. Minimise and maximise the moving survival probability over all parent spectra allowed by that calibration. Start with the D1-015 ambiguity as a control, then refine the product-level grid in the D1-011 regime. | A certified narrow interval through the first half-survival time makes a quantitative prediction possible. Two admissible spectra with separated curves give a lower bound on the ambiguity. |
+| Which extra measurement would resolve an ambiguous preparation? | For the reflected parents in D1-015, measure the total parent weight in one outer frequency bin. Add its uncertainty to the same calibration and recompute the survival interval. | Disjoint predicted bin readings distinguish those two parents. The reduction of the worst-case survival interval measures how much the extra readout buys in a dense spectrum. |
+| Could a third coupling pass the same frequency test? | Look for a translation-invariant, one-step-range walk that changes the direction eigenvectors while preserving the measured eigenphases, the uncoupled walk and the rest calibration. Keep the parent preparation and detector fixed. | A different moving survival curve would demonstrate ambiguity beyond the A/B pair. A uniqueness result would have to state the class of walks on which it holds. |
+
+**D1-017 has priority for the next iteration.** It tests the resolution assumption at
+the point where the lifetime theorem needs it most and uses two controls
+already in the repository. Fix the acceptable probability error before
+examining moving data. If the certified interval exceeds that target and
+two admissible spectra demonstrate the discrepancy, try the additional bin
+measurement. If the interval stays within the target, challenge the assumed
+class of couplings with the third walk. These are proposed tests.

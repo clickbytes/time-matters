@@ -119,7 +119,19 @@ Record each research iteration in the repository. State the question, define
 the physical entities, preparation and observables, and register the assumptions
 and claims with stable ids. Link mathematical results to written proofs and
 computations to executable Python, tests, parameters and a reproduction command.
-Report counterexamples, limits of the evidence and the next open question.
+Report counterexamples and the limits of the evidence.
+
+### Closing an iteration
+
+End both the research note and the summary to the author with the decision
+and its implications for the hypothesis. Say what the proof, computation or
+measurement establishes and which assumption still limits that conclusion.
+
+Set out distinct follow-up questions that arise from the result. For each,
+name the first calculation, proof or measurement and the outcome that would
+decide the question or change the research priority. Recommend one direction
+for the next iteration and explain why it has priority over the others.
+Link the relevant claim IDs so the reasoning behind that choice is traceable.
 
 `uv run python tools/release.py X.Y.Z` bumps the version in every file that
 states it and closes the "Unreleased" section of the changelog.
