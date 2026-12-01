@@ -1,6 +1,6 @@
 # HRCM — the relational time of matter
 
-**Current version:** 0.8.3 · **Status:** research programme, not a confirmed theory
+**Current version:** 0.9.0 · **Status:** research programme, not a confirmed theory
 
 HRCM began with the question of whether time is a property of matter rather
 than of spacetime. It has grown into a programme that tries to recover time,
@@ -8,6 +8,10 @@ space, matter and measurement from a more fundamental structure of relations,
 provisionally called *binding*, without a privileged observer. This repository
 holds the hypothesis, its history, the computations that check it and the
 directions in which it is being developed.
+
+The founding question now has an answer within general relativity: the rate of
+clocks can be assigned to matter, the causal structure cannot. See
+[HYPOTHESIS.md](HYPOTHESIS.md).
 
 ## Read first
 
@@ -23,9 +27,9 @@ directions in which it is being developed.
 
 | Id | Direction | State | Branch |
 |---|---|---|---|
-| D3 | [What part of time can belong to matter](directions/d3-time-and-matter/README.md) | active, first | `d3-time-and-matter` |
 | D5 | [Reference clocks and subsystems](directions/d5-subsystems/README.md) | active, main bet | `d5-subsystems` |
 | D1 | [Duration from change](directions/d1-duration/README.md) | active, secondary | `d1-duration` |
+| D3 | [What part of time can belong to matter](directions/d3-time-and-matter/README.md) | active, exit criteria met | `d3-time-and-matter` |
 | D4 | [When relations look like space](directions/d4-emergent-space/README.md) | parked | `d4-emergent-space` |
 | D2 | [Interacting quantum clocks](directions/d2-quantum-clocks/README.md) | closed | tag `closed/d2-quantum-clocks` |
 
@@ -58,6 +62,7 @@ uv sync --group plot    # adds matplotlib
 | `hrcm.symbolic` | symbolic derivations: static vacuum equations, photon sphere, Ignatowski transformations | 0.3–0.7 |
 | `hrcm.readings` | readings of a clock network: relative readings, their group, exhaustive checks for small networks | D5 |
 | `hrcm.subclocks` | the duration a subsystem reads from its own path, its rate relative to the whole | D1 |
+| `hrcm.conformal` | change of units: Weyl tensor, optical metric, mass-gradient acceleration, Sagnac one-form, light deflection in a medium | D3 |
 | `hrcm.registry` | loading, validating and summarising the registry of claims | — |
 
 Each module implements one concrete model and states in its header what it

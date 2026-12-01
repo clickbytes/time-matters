@@ -9,6 +9,34 @@ and have no tags.
 
 Nothing yet.
 
+## 0.9.0 — 2026-12-01
+
+Results of D3. **The formulation changes:** the founding idea is replaced by a
+narrower statement, principle 3 is extended, and an organising principle is added.
+
+- **The founding idea is settled within general relativity.**
+  - *Weak form, proved (D3-001, D3-002).* A change of units changes no count of
+    clock cycles. In a static field it makes time uniform and puts the whole
+    redshift and the fall of a body at rest into the scale of matter.
+  - *Strong form, refuted (D3-003).* The light cones cannot be moved into
+    matter: light bending, the Sagnac effect, gravitational waves and all
+    curvature of empty space stay in the geometry.
+  - *Classification (D3-004, D3-005).* Descriptions with a single scalar give
+    half the light deflection or none; the Sagnac effect comes from a one-form
+    that no rescaling changes.
+  - *Cosmology (D3-006).* For a homogeneous universe the strong form holds:
+    expansion can be described entirely as growth of the scale of matter.
+- **New statement:** "The rate of clocks can be assigned to matter. The causal
+  structure cannot." It is a convention unless different kinds of matter have
+  different scales (D3-007, open).
+- **Principle 3 extended:** claims about the world are to be stated through
+  what stays the same under a change of description.
+- **Organising principle added:** each direction studies one kind of change of
+  description (units, reference clock, labelling of time, labels of elements).
+- **Archive claims upgraded to `derived`:** ARC-011, ARC-012, ARC-013.
+- All D3 results are known physics. Their role is to delimit the hypothesis.
+- New module `hrcm.conformal`.
+
 ## 0.8.3 — 2026-12-01
 
 First results of D1 (duration from change). The formulation is unchanged.

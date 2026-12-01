@@ -99,12 +99,13 @@ id = "ARC-011"
 title = "Variable lapse on flat space gives half the light deflection"
 statement = '''The ansatz ds^2 = -N^2 c^2 dt^2 + flat space has PPN gamma = 0 and deflects light at the solar limb by 0.876 arcsec instead of 1.751 arcsec.'''
 kind = "computation"
-status = "reproduced"
+status = "derived"
 novelty = "known"
 direction = "d3"
 since = "0.2"
 source = "0.1-0.2 Iteration 3; 0.3 section 7"
-note = "The Cassini bound gamma - 1 = (2.1 +- 2.3)e-5 (reported, not recomputed) excludes gamma = 0."
+note = "The case gamma = 0 of D3-004. The Cassini bound gamma - 1 = (2.1 +- 2.3)e-5 (reported, not recomputed) excludes it."
+proof = "proofs/D3-004.md"
 assumes = ["ARC-006"]
 evidence = ["tests/test_reference.py::test_light_deflection_at_solar_limb"]
 
@@ -113,12 +114,13 @@ id = "ARC-012"
 title = "Newtonian lapse on flat space is not a vacuum solution"
 statement = '''For h_ab = delta_ab and N = 1 - GM/(r c^2), the static vacuum equation Laplace(N) = 0 holds but Ric_ab[h] = D_a D_b N / N fails, because the Hessian of N does not vanish.'''
 kind = "theorem"
-status = "checked"
+status = "derived"
 novelty = "known"
 direction = "d3"
 since = "0.3"
 source = "0.3 section 7"
-note = "Exact symbolic check; the written proof belongs to D3."
+note = "Also checked by exact symbolic computation."
+proof = "proofs/ARC-012.md"
 assumes = ["ARC-006"]
 evidence = [
     "tests/test_symbolic.py::test_newtonian_lapse_on_flat_space_is_not_a_vacuum_solution",
@@ -130,12 +132,13 @@ id = "ARC-013"
 title = "Conformal frame moves dilation into clock frequencies"
 statement = '''Rescaling g -> Omega^2 g together with nu -> nu/Omega leaves every cycle count nu d(tau) unchanged; for Schwarzschild with Omega^2 = 1/F the static time coefficient becomes constant and the clock frequency becomes nu_0 sqrt(F).'''
 kind = "computation"
-status = "reproduced"
+status = "derived"
 novelty = "known"
 direction = "d3"
 since = "0.4"
 source = "0.4 section 4"
-note = "Only the numerical value sqrt(F) at r = 1.25 r_s is tested; the invariance of cycle counts is still to be written as a proof in D3."
+note = "The invariance of cycle counts is D3-001; the Schwarzschild case is D3-002 with Omega = 1/N."
+proof = "proofs/D3-002.md"
 assumes = ["ARC-006"]
 evidence = ["tests/test_reference.py::test_conformal_frame_frequency"]
 

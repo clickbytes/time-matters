@@ -15,8 +15,9 @@ symbolic  : sympy derivations (static vacuum equations, photon sphere, boosts)
 registry  : the registry of claims in registry/*.toml
 readings  : which degrees of freedom of a clock network are "the clocks" (D5)
 subclocks : the duration a subsystem reads from its own path (D1)
+conformal : change of units and what it cannot remove (D3)
 
 The package version equals the hypothesis version (see WORKFLOW.md).
 """
 
-__version__ = "0.8.3"
+__version__ = "0.9.0"
