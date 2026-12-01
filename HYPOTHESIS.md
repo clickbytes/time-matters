@@ -1,6 +1,6 @@
 # HRCM — current formulation
 
-**Version:** 0.9.0 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
+**Version:** 0.9.1 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
 
 This file is the versioned text of the hypothesis. It changes only on `main`,
 and every change bumps the version (see [WORKFLOW.md](WORKFLOW.md)). The
@@ -69,9 +69,16 @@ leaves unchanged. The results so far:
 | Change of description | Direction | Stays the same | Depends on the description |
 |---|---|---|---|
 | Units: metric by Ω², masses and frequencies by 1/Ω | D3 | counts of clock cycles, light cones, the Weyl tensor, the Sagnac one-form | whether geometry or matter carries time dilation; whether a homogeneous universe expands |
-| Reference clock: every clock described relative to one of them | D5 | the energy levels; the form "single-clock plus pairwise terms" | the gaps and couplings; whether the clocks interact |
+| Reference clock: every clock described relative to one of them | D5 | the energy levels and their probabilities; the return amplitude; the frequencies of each of the n + 1 elementary flips; the form "single-clock plus pairwise terms" | which n flips are called clocks; the gaps and couplings; whether the clocks interact; the contrast of a clock and its entanglement with the others |
 | Labelling of time along a history | D1 | the path in configuration space and the duration computed from it | the parameter; the reading of a subsystem clock, which depends on the energy it is credited with |
 | Labels of the elements of a structure | D4, parked | not yet studied | not yet studied |
+
+The change of reference clock is a freedom of diagonal dynamics only. If every
+clock can change its own level, exactly one of the n + 1 readings keeps the
+Hamiltonian a sum of single-clock and pairwise terms (D5-009): the dynamics
+then fixes which degrees of freedom are the clocks. Principle 4 is to be read
+accordingly: the division into subsystems is not chosen by the describer; it
+is fixed by the dynamics, and left open only where the dynamics is degenerate.
 
 ## What can be proved
 
@@ -79,12 +86,18 @@ The statement at the top describes a programme. As it stands it cannot be
 proved or refuted. What can be decided are precise claims inside concrete
 models, and the directions exist to produce them.
 
-Decided so far: the weak form of the founding idea is true (D3-002), the strong
-form is false for an isolated mass (D3-003) and true for a homogeneous universe
-(D3-006). The next claims to decide are:
+Decided so far:
+
+- the weak form of the founding idea is true (D3-002), the strong form is false
+  for an isolated mass (D3-003) and true for a homogeneous universe (D3-006);
+- what every reading of a clock network agrees on, and that the contrast and
+  entanglement of a clock are not among it (D5-007, D5-008);
+- that tunnelling of every clock leaves a single reading (D5-009).
+
+The next claims to decide are:
 
 - whether a network of n clocks has exactly n + 1 readings for every n ≥ 4 (D5-004);
-- what is the same in every reading, and which terms select a single one (D5-005, D5-006);
+- how well a "wrong" reading describes a network with weak tunnelling, and for how long;
 - which subsystems are good clocks (D1-003);
 - whether the founding idea has any observable version (D3-007).
 
@@ -115,6 +128,9 @@ In short:
   - a network of n pairwise-coupled clocks has at least n + 1 equivalent
     readings, obtained by describing every clock relative to one of them
     (D5-001), and exactly five for four clocks (D5-002);
+  - a reading is a choice of n of the n + 1 elementary flips of the network;
+    the contrast and entanglement of a clock depend on that choice, and
+    tunnelling of every clock leaves only one choice (D5-007 to D5-009);
   - a subsystem that reads a duration from its own path runs at a rate fixed
     by the energy it exchanges with the rest (D1-001); an oscillator read this
     way loses a fraction of order sqrt(ε) for an energy mismatch ε, a body in

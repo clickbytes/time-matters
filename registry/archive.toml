@@ -193,12 +193,13 @@ id = "ARC-017"
 title = "Contrast of a clock in a diagonal network"
 statement = '''For an initial product of |+> states and couplings -J_ij n_i n_j, the interference contrast of clock i is V_i(t) = prod_j |cos(J_ij t / 2)| and its entropy is h_2((1 + V_i)/2); the rate of clock 0 has mean 0.94 and spread 0.06.'''
 kind = "theorem"
-status = "checked"
+status = "derived"
 novelty = "known"
 direction = "d5"
 since = "0.3"
 source = "0.3 section 3"
-note = "Known: this is the decoherence factor of a central spin with Ising couplings (Cucchietti, Paz, Zurek, Phys. Rev. A 72, 052113, 2005)."
+note = "Known: this is the decoherence factor of a central spin with Ising couplings (Cucchietti, Paz, Zurek, Phys. Rev. A 72, 052113, 2005). The proof covers the contrast formula and the entropy; the mean and spread of the rate of clock 0 are checked by test."
+proof = "proofs/ARC-017.md"
 assumes = ["ARC-001"]
 evidence = [
     "tests/test_clocks.py::test_contrast_table",

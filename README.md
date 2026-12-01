@@ -1,6 +1,6 @@
 # HRCM — the relational time of matter
 
-**Current version:** 0.9.0 · **Status:** research programme, not a confirmed theory
+**Current version:** 0.9.1 · **Status:** research programme, not a confirmed theory
 
 HRCM began with the question of whether time is a property of matter rather
 than of spacetime. It has grown into a programme that tries to recover time,
@@ -36,7 +36,7 @@ clocks can be assigned to matter, the causal structure cannot. See
 ## Registry of claims
 
 Every claim of the programme has a permanent id and a status: assumed,
-derived, checked, reproduced, computed, reported, open, refuted or withdrawn.
+derived, checked, reproduced, computed, reported, open, answered, refuted or withdrawn.
 "Derived" means a written proof is in `proofs/`; "checked" means tests only.
 
 ```
@@ -60,7 +60,7 @@ uv sync --group plot    # adds matplotlib
 | `hrcm.lattice` | Green's functions of periodic lattices, dispersion, uniform ball | 0.3, 0.5, 0.7 |
 | `hrcm.graphs` | degree-6 graph families, distances, short cycles, graph Poisson equation | 0.6, 0.7 |
 | `hrcm.symbolic` | symbolic derivations: static vacuum equations, photon sphere, Ignatowski transformations | 0.3–0.7 |
-| `hrcm.readings` | readings of a clock network: relative readings, their group, exhaustive checks for small networks | D5 |
+| `hrcm.readings` | readings of a clock network: relative readings, their group, elementary flips, states and operators in a reading, tunnelling | D5 |
 | `hrcm.subclocks` | the duration a subsystem reads from its own path, its rate relative to the whole | D1 |
 | `hrcm.conformal` | change of units: Weyl tensor, optical metric, mass-gradient acceleration, Sagnac one-form, light deflection in a medium | D3 |
 | `hrcm.registry` | loading, validating and summarising the registry of claims | — |

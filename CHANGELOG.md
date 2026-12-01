@@ -9,6 +9,27 @@ and have no tags.
 
 Nothing yet.
 
+## 0.9.1 — 2026-12-01
+
+Second set of results of D5. The principles are unchanged; a paragraph on how
+to read principle 4 is added.
+
+- **D5-007, proved.** A network of n clocks has n + 1 elementary flips: one per
+  clock and the flip of all clocks. A reading is a choice of n of them. The
+  frequencies of each flip are the same in every reading.
+- **D5-008, proved.** The contrast of a clock and its entanglement with the
+  others depend on the reading. Free clocks never entangle in the original
+  reading and are periodically maximally entangled in a relative one. The
+  moment at which a clock of archive 0.3 becomes unreadable belongs to one
+  reading only. Every reading agrees on the energy levels, their probabilities
+  and the return amplitude.
+- **D5-009, proved.** If every clock can change its own level, exactly one of
+  the n + 1 readings keeps the Hamiltonian a sum of single-clock and pairwise
+  terms. The freedom of reading belongs to diagonal dynamics only. Within the
+  readings compared, this meets the refutation criterion of D5.
+- **Questions D5-005 and D5-006 answered.** New registry status `answered`.
+- **ARC-017 upgraded to `derived`:** the contrast formula now has a written proof.
+
 ## 0.9.0 — 2026-12-01
 
 Results of D3. **The formulation changes:** the founding idea is replaced by a
