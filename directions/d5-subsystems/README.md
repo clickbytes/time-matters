@@ -39,7 +39,29 @@ Code: `hrcm.readings`. Tests: `tests/test_readings.py`.
   couplings, 48 for the archive chain, because the pairwise condition is a
   single equation there.
 - **D5-004 (open conjecture).** Exactly n + 1 readings for every n ≥ 4.
-- **D5-005, D5-006 (open questions).** Tasks 3 and 4 below.
+- **D5-007 (derived, [proof](../../proofs/D5-007.md)) — n + 1 candidate
+  clocks.** A network has n + 1 elementary flips: one per clock, and the flip of
+  all clocks at once. A reading uses n of them as its clocks and is fixed by the
+  one it leaves out. The frequencies of each flip are the same in every reading.
+- **D5-008 (derived, [proof](../../proofs/D5-008.md)) — contrast and
+  entanglement depend on the reading.** Free clocks that never entangle in the
+  original reading are periodically maximally entangled in a relative one. For
+  the network of archive 0.3, clock 0 has contrast 0.995 in the original reading
+  and 0.07 relative to clock 2 at the same moment. All readings agree on the
+  energy levels, their probabilities and the return amplitude.
+- **D5-009 (derived, [proof](../../proofs/D5-009.md)) — tunnelling selects the
+  reading.** If each clock can change its own level, only one of the n + 1
+  readings keeps the Hamiltonian a sum of single-clock and pairwise terms.
+- **D5-005, D5-006 (answered)** by the three results above.
+
+### Where the direction stands
+
+D5-009 meets the refutation criterion below, within the n + 1 readings
+compared: the freedom to divide a network into clocks in several ways exists
+only when the Hamiltonian is diagonal. With tunnelling the dynamics fixes the
+division. The principle "no imposed division" survives in this form: the
+division is not chosen by the describer; it is either fixed by the dynamics or,
+for degenerate dynamics, genuinely open.
 
 ### Literature check of 2026-12-01
 
@@ -62,14 +84,19 @@ Code: `hrcm.readings`. Tests: `tests/test_readings.py`.
 2. Decide the conjecture D5-004. The group is that of permutations and
    switchings of the cut polytope; find out whether the published theorem
    covers affine symmetries or only isometries, or prove it directly.
-3. Work out how rate, contrast and entanglement of a clock change between
-   readings. Which statements of ARC-017 to ARC-020 hold in every reading?
-4. Add non-commuting terms (for example tunnelling between the two levels) and
-   find which ones leave only one reading. Compare with the uniqueness theorem
-   of Cotler, Penington and Ranard and with the opposing result of Stoica.
+3. ~~Work out how rate, contrast and entanglement of a clock change between
+   readings.~~ Done in 0.9.1 (D5-007, D5-008).
+4. ~~Add non-commuting terms and find which ones leave only one reading.~~ Done
+   in 0.9.1 for the n + 1 readings (D5-009). Still open: the comparison over all
+   divisions into subsystems, where the theorem of Cotler, Penington and Ranard
+   and the result of Stoica disagree.
 5. Record the two known results inherited from D2 as cited lemmas: the contrast
    as the characteristic function of the rate distribution, and universality of
-   dilation as equivalent to energy–energy coupling.
+   dilation as equivalent to energy–energy coupling. The contrast formula now
+   has a proof (ARC-017).
+6. Weak tunnelling: when the amplitudes are small compared with the gaps, the
+   other n readings are local up to small terms. Quantify how well a "wrong"
+   reading describes the network, and for how long.
 
 ## Exit criteria
 

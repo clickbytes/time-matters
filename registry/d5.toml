@@ -76,11 +76,12 @@ id = "D5-005"
 title = "What is the same in every reading"
 statement = '''How do the rate, the contrast and the entanglement of a clock change between the readings of one network, and which statements about clock networks (ARC-017 to ARC-020) hold in every reading?'''
 kind = "question"
-status = "open"
+status = "answered"
 novelty = "unknown"
 direction = "d5"
 since = "0.8.2"
 source = "Review session of 2026-12-01"
+note = "Answered in 0.9.1 by D5-007 and D5-008. The same in every reading: the energy levels and their probabilities, the return amplitude, and the frequencies of each elementary flip. Dependent on the reading: which flips count as clocks, the gaps and couplings, the contrast of a clock and the entanglement between clocks. ARC-017 holds in every reading with that reading's couplings; ARC-018 (many sources sharpen the rate) does not carry over, because the couplings to the reference clock are not small."
 assumes = ["D5-001"]
 
 [[claim]]
@@ -88,10 +89,72 @@ id = "D5-006"
 title = "Which terms select a single reading"
 statement = '''Which non-commuting terms added to a pairwise-coupled network, for example tunnelling between the two levels of each clock, leave only one reading in which the Hamiltonian is a sum of single-clock and pairwise terms?'''
 kind = "question"
-status = "open"
+status = "answered"
 novelty = "unknown"
 direction = "d5"
 since = "0.8.2"
 source = "Review session of 2026-12-01"
-note = "Compare with the uniqueness theorem of Cotler, Penington and Ranard for generic local Hamiltonians and with the opposing result of Stoica (review: arXiv:2512.07468)."
+note = "Answered in 0.9.1 by D5-009 for the n + 1 readings of D5-001: tunnelling of every clock leaves exactly one. The general question, over all divisions into subsystems, is the subject of the theorem of Cotler, Penington and Ranard and of the opposing result of Stoica (review: arXiv:2512.07468) and is not settled here."
 assumes = ["D5-001"]
+
+[[claim]]
+id = "D5-007"
+title = "A reading is a choice of n of the n + 1 elementary flips"
+statement = '''A network of n clocks has n + 1 elementary flips: the flip of each clock and the flip of all clocks at once; their product is the identity. Every labelling of D5-001 uses n of them as its clocks and is determined by the one it leaves out: the original reading leaves out the flip of everything, the reading relative to clock k leaves out the flip of clock k. The transition frequencies of each flip do not depend on the reading.'''
+kind = "theorem"
+status = "derived"
+novelty = "unknown"
+direction = "d5"
+since = "0.9.1"
+source = "D5 task 3"
+note = "Follows from the description of the group in D5-001. No literature search was made for this formulation."
+proof = "proofs/D5-007.md"
+assumes = ["D5-001"]
+evidence = [
+    "tests/test_readings_invariants.py::test_every_reading_uses_n_of_the_elementary_flips",
+    "tests/test_readings_invariants.py::test_a_relabelling_outside_the_group_uses_other_flips",
+    "tests/test_readings_invariants.py::test_frequencies_of_a_flip_do_not_depend_on_the_reading",
+    "tests/test_readings_invariants.py::test_frequencies_of_the_flip_of_everything",
+]
+
+[[claim]]
+id = "D5-008"
+title = "Contrast and entanglement of a clock depend on the reading"
+statement = '''The state with every clock in |+> is the same in every reading, but its later contrast is not: in the reading relative to clock k the contrast of clock i is the product of |cos(J'_ij t / 2)| with the couplings of that reading. Free clocks never entangle in the original reading and are periodically maximally entangled in a relative one, with contrast |cos(gap_i t)|. Every reading agrees on the energy levels, their probabilities and the return amplitude.'''
+kind = "theorem"
+status = "derived"
+novelty = "reformulation"
+direction = "d5"
+since = "0.9.1"
+source = "D5 task 3"
+note = "That entanglement depends on the reference frame is known for quantum reference frames (Giacomini, Castro-Ruiz, Brukner 2019). Consequence for archive 0.3: the time at which a clock becomes unreadable belongs to one reading; for the archive network clock 0 has contrast 0.995 in the original reading and 0.07 relative to clock 2 at t = 1.6."
+proof = "proofs/D5-008.md"
+assumes = ["D5-001", "ARC-017"]
+evidence = [
+    "tests/test_readings_invariants.py::test_uniform_state_is_the_same_in_every_reading",
+    "tests/test_readings_invariants.py::test_contrast_in_a_relative_reading",
+    "tests/test_readings_invariants.py::test_archive_clock_loses_contrast_much_sooner_in_a_relative_reading",
+    "tests/test_readings_invariants.py::test_free_clocks_entangle_only_in_the_relative_reading",
+    "tests/test_readings_invariants.py::test_a_product_state_can_be_entangled_in_another_reading_at_once",
+    "tests/test_readings_invariants.py::test_what_every_reading_agrees_on",
+]
+
+[[claim]]
+id = "D5-009"
+title = "Tunnelling selects the reading"
+statement = '''Add to a pairwise-coupled network of n >= 3 clocks the terms g_a F_a over the n + 1 elementary flips. Among the n + 1 readings of D5-001, the one that leaves out the flip F_b has only single-clock and pairwise terms if and only if g_b = 0. The number of such readings equals the number of vanishing amplitudes: all n + 1 without tunnelling, exactly one when every clock of one reading tunnels.'''
+kind = "theorem"
+status = "derived"
+novelty = "unknown"
+direction = "d5"
+since = "0.9.1"
+source = "D5 task 4"
+note = "Meets the refutation criterion of D5 within the readings compared: the ambiguity of the division into clocks exists only for diagonal, hence degenerate, dynamics. In the spirit of the uniqueness theorem of Cotler, Penington and Ranard, but much weaker: it compares n + 1 readings, not all divisions into subsystems."
+proof = "proofs/D5-009.md"
+assumes = ["D5-001", "D5-007"]
+evidence = [
+    "tests/test_readings_invariants.py::test_pauli_weights_of_simple_operators",
+    "tests/test_readings_invariants.py::test_tunnelling_of_every_clock_selects_the_original_reading",
+    "tests/test_readings_invariants.py::test_number_of_local_readings_is_the_number_of_absent_flips",
+    "tests/test_readings_invariants.py::test_flip_of_everything_is_one_clock_in_a_relative_reading",
+]
