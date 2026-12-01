@@ -1,0 +1,97 @@
+# Claims of direction D5 - Reference clocks and subsystems.
+# Ids D5-nnn are permanent. Field meanings: WORKFLOW.md, section "Registry of claims".
+
+[[claim]]
+id = "D5-001"
+title = "Relative readings keep the pairwise form"
+statement = '''Relabel the configurations of n >= 2 two-level clocks by n_i -> n_i XOR n_k for every i != k, so that each clock is described as agreeing or disagreeing with clock k. Every energy with only constant, single-clock and pairwise terms is mapped to an energy of the same form, with gaps and couplings given in closed form. With the symmetries of the cube these maps generate a group of order 2^n (n+1)!, and a network with distinct energy levels has at least n + 1 inequivalent readings as n pairwise-coupled clocks. In particular, free clocks read relative to one of them are all coupled to it.'''
+kind = "theorem"
+status = "derived"
+novelty = "reformulation"
+direction = "d5"
+since = "0.8.2"
+source = "Review session of 2026-12-01"
+note = "The map is the Ising transformation that trades a field for a coupling to an extra spin, and the group is that of permutations and switchings of the cuts of a complete graph; on basis states it is the Z2 change of quantum reference frame (de la Hamette, Galley 2020, Example 2). The reading as an ambiguity of the division into clocks is the reformulation."
+proof = "proofs/D5-001.md"
+assumes = ["ARC-001"]
+evidence = [
+    "tests/test_readings.py::test_relative_reading_keeps_pairwise_form",
+    "tests/test_readings.py::test_closed_form_of_the_relative_parameters",
+    "tests/test_readings.py::test_order_of_the_reading_group",
+    "tests/test_readings.py::test_relative_readings_are_not_cube_symmetries",
+    "tests/test_readings.py::test_free_clocks_look_coupled_in_a_relative_reading",
+]
+
+[[claim]]
+id = "D5-002"
+title = "Four clocks have exactly five readings"
+statement = '''For n = 4 the relabellings that map every pairwise energy to a pairwise energy are exactly the 1920 elements of the group of D5-001. A network of four pairwise-coupled clocks with generic gaps and couplings therefore has exactly five readings: the original one and the four relative ones.'''
+kind = "theorem"
+status = "derived"
+novelty = "unknown"
+direction = "d5"
+since = "0.8.2"
+source = "Review session of 2026-12-01"
+note = "Computer-assisted: one step enumerates the 65536 sign functions on 16 configurations. The count agrees with the symmetries of the cut polytope on five nodes; the paper that treats them (Laurent, Deza, Grishukhin 1991) has not been read here, so it is not known whether the statement is already published in this form."
+proof = "proofs/D5-002.md"
+assumes = ["ARC-001", "D5-001"]
+evidence = [
+    "tests/test_readings.py::test_four_clocks_have_exactly_five_readings",
+    "tests/test_readings.py::test_order_of_the_reading_group",
+    "tests/test_readings.py::test_an_arbitrary_relabelling_breaks_pairwise_form",
+]
+
+[[claim]]
+id = "D5-003"
+title = "Three clocks are exceptional"
+statement = '''For n = 3 exactly 1152 relabellings keep every pairwise energy pairwise, against 192 in the group of D5-001. A network of three clocks with generic couplings has 24 readings, and the chain of archive 0.3, which has no 0-2 coupling, has 48. For three clocks the pairwise condition is a single linear equation, so it constrains much less than for larger networks.'''
+kind = "computation"
+status = "computed"
+novelty = "known"
+direction = "d5"
+since = "0.8.2"
+source = "Review session of 2026-12-01"
+note = "Exhaustive over all 40320 relabellings. The order 1152 matches the exceptional isometry group Sym(3) x Sym(4) of the cut cone on four nodes (Deza, Goldengorin, Pasechnik 2006): 1152 / 8 = 144."
+assumes = ["ARC-001", "D5-001"]
+evidence = [
+    "tests/test_readings.py::test_three_clocks_are_exceptional",
+    "tests/test_readings.py::test_archive_chain_has_48_readings",
+]
+
+[[claim]]
+id = "D5-004"
+title = "Exactly n + 1 readings for every n >= 4"
+statement = '''For every n >= 4 the group of D5-001 contains all relabellings that map every pairwise energy to a pairwise energy, so that a generic network of n pairwise-coupled clocks has exactly n + 1 readings.'''
+kind = "conjecture"
+status = "open"
+novelty = "unknown"
+direction = "d5"
+since = "0.8.2"
+source = "Review session of 2026-12-01"
+note = "True for n = 4 (D5-002). Equivalent to: every affine symmetry of the cut polytope of the complete graph on n + 1 nodes is a permutation followed by a switching. Published for isometries of the cut cone (Deza, Goldengorin, Pasechnik 2006); whether a published theorem covers affine symmetries of the polytope is to be checked."
+assumes = ["D5-001"]
+
+[[claim]]
+id = "D5-005"
+title = "What is the same in every reading"
+statement = '''How do the rate, the contrast and the entanglement of a clock change between the readings of one network, and which statements about clock networks (ARC-017 to ARC-020) hold in every reading?'''
+kind = "question"
+status = "open"
+novelty = "unknown"
+direction = "d5"
+since = "0.8.2"
+source = "Review session of 2026-12-01"
+assumes = ["D5-001"]
+
+[[claim]]
+id = "D5-006"
+title = "Which terms select a single reading"
+statement = '''Which non-commuting terms added to a pairwise-coupled network, for example tunnelling between the two levels of each clock, leave only one reading in which the Hamiltonian is a sum of single-clock and pairwise terms?'''
+kind = "question"
+status = "open"
+novelty = "unknown"
+direction = "d5"
+since = "0.8.2"
+source = "Review session of 2026-12-01"
+note = "Compare with the uniqueness theorem of Cotler, Penington and Ranard for generic local Hamiltonians and with the opposing result of Stoica (review: arXiv:2512.07468)."
+assumes = ["D5-001"]
