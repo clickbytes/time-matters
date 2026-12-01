@@ -284,6 +284,69 @@ def interaction_order(operator, tol=1e-9):
     return int(np.max(np.nonzero(norms > tol)[0], initial=0))
 
 
+# --- the folded cube: all relabellings that keep the pairwise form (D5-004) --------------------
+
+
+def pairwise_projector(n):
+    """Orthogonal projector onto the pairwise energies, as a matrix over configurations.
+
+    Its entry (z, w) depends only on d (n + 1 - d), d being the number of
+    clocks in which z and w differ (D5-004).
+    """
+    return np.eye(2**n) - _complement_projector(n)
+
+
+def folded_cube_adjacency(n):
+    """Adjacency matrix of the folded cube: two configurations are joined by an elementary flip.
+
+    That is, they differ in exactly one clock or in every clock. A relabelling
+    keeps every pairwise energy pairwise exactly when it is an automorphism of
+    this graph (D5-004).
+    """
+    z = np.arange(2**n)
+    distance = np.bitwise_count(z[:, None] ^ z[None, :]).astype(int)
+    return (distance == 1) | (distance == n)
+
+
+def is_automorphism(relabelling, adjacency):
+    p = list(relabelling)
+    return bool(np.array_equal(adjacency[np.ix_(p, p)], adjacency))
+
+
+def count_automorphisms(adjacency, fix=0):
+    """Number of automorphisms of a graph that fix the vertex `fix`, by backtracking."""
+    size = len(adjacency)
+    adjacency = [list(map(bool, row)) for row in adjacency]
+    order, seen = [fix], {fix}
+    for v in order:  # breadth-first order keeps the constraints tight
+        for w in range(size):
+            if adjacency[v][w] and w not in seen:
+                seen.add(w)
+                order.append(w)
+    if len(order) != size:
+        raise ValueError("the graph is not connected")
+    image, used = {fix: fix}, {fix}
+
+    def extend(position):
+        if position == size:
+            return 1
+        v = order[position]
+        earlier = order[:position]
+        total = 0
+        for w in range(size):
+            if w in used:
+                continue
+            if all(adjacency[v][u] == adjacency[w][image[u]] for u in earlier):
+                image[v] = w
+                used.add(w)
+                total += extend(position + 1)
+                used.discard(w)
+                del image[v]
+        return total
+
+    return extend(1)
+
+
 # --- exhaustive checks for small n ---------------------------------------------------------
 
 

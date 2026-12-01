@@ -28,11 +28,11 @@ title = "Four clocks have exactly five readings"
 statement = '''For n = 4 the relabellings that map every pairwise energy to a pairwise energy are exactly the 1920 elements of the group of D5-001. A network of four pairwise-coupled clocks with generic gaps and couplings therefore has exactly five readings: the original one and the four relative ones.'''
 kind = "theorem"
 status = "derived"
-novelty = "unknown"
+novelty = "reformulation"
 direction = "d5"
 since = "0.8.2"
 source = "Review session of 2026-12-01"
-note = "Computer-assisted: one step enumerates the 65536 sign functions on 16 configurations. The count agrees with the symmetries of the cut polytope on five nodes; the paper that treats them (Laurent, Deza, Grishukhin 1991) has not been read here, so it is not known whether the statement is already published in this form."
+note = "Computer-assisted: one step enumerates the 65536 sign functions on 16 configurations. Superseded by D5-004, which proves the statement for every n >= 4 without computation; the group is the automorphism group of the folded cube, which is known."
 proof = "proofs/D5-002.md"
 assumes = ["ARC-001", "D5-001"]
 evidence = [
@@ -51,7 +51,7 @@ novelty = "known"
 direction = "d5"
 since = "0.8.2"
 source = "Review session of 2026-12-01"
-note = "Exhaustive over all 40320 relabellings. The order 1152 matches the exceptional isometry group Sym(3) x Sym(4) of the cut cone on four nodes (Deza, Goldengorin, Pasechnik 2006): 1152 / 8 = 144."
+note = "Exhaustive over all 40320 relabellings. Explained by D5-004: for three clocks the folded cube is the complete bipartite graph K_{4,4}, which has 1152 automorphisms. The order also matches the exceptional isometry group Sym(3) x Sym(4) of the cut cone on four nodes (Deza, Goldengorin, Pasechnik 2006): 1152 / 8 = 144."
 assumes = ["ARC-001", "D5-001"]
 evidence = [
     "tests/test_readings.py::test_three_clocks_are_exceptional",
@@ -62,14 +62,22 @@ evidence = [
 id = "D5-004"
 title = "Exactly n + 1 readings for every n >= 4"
 statement = '''For every n >= 4 the group of D5-001 contains all relabellings that map every pairwise energy to a pairwise energy, so that a generic network of n pairwise-coupled clocks has exactly n + 1 readings.'''
-kind = "conjecture"
-status = "open"
-novelty = "unknown"
+kind = "theorem"
+status = "derived"
+novelty = "reformulation"
 direction = "d5"
 since = "0.8.2"
 source = "Review session of 2026-12-01"
-note = "True for n = 4 (D5-002). Equivalent to: every affine symmetry of the cut polytope of the complete graph on n + 1 nodes is a permutation followed by a switching. Published for isometries of the cut cone (Deza, Goldengorin, Pasechnik 2006); whether a published theorem covers affine symmetries of the polytope is to be checked."
+note = "Stated as a conjecture in 0.8.2, proved in 0.9.2. The relabellings that keep the pairwise form are the automorphisms of the folded cube, the graph that joins configurations related by an elementary flip, because the projector onto pairwise energies depends only on d (n + 1 - d). The automorphism group of the folded cube is known (Mirafzal, arXiv:1103.4351); the reduction of the question about clock networks to that graph is the contribution here."
+proof = "proofs/D5-004.md"
 assumes = ["D5-001"]
+evidence = [
+    "tests/test_readings_folded_cube.py::test_projector_depends_only_on_the_folded_distance",
+    "tests/test_readings_folded_cube.py::test_reading_group_consists_of_automorphisms_of_the_folded_cube",
+    "tests/test_readings_folded_cube.py::test_folded_cube_has_exactly_the_automorphisms_of_the_reading_group",
+    "tests/test_readings_folded_cube.py::test_two_steps_apart_means_two_common_neighbours",
+    "tests/test_readings_folded_cube.py::test_three_clocks_all_pairwise_relabellings_are_automorphisms_of_k44",
+]
 
 [[claim]]
 id = "D5-005"
@@ -157,4 +165,37 @@ evidence = [
     "tests/test_readings_invariants.py::test_tunnelling_of_every_clock_selects_the_original_reading",
     "tests/test_readings_invariants.py::test_number_of_local_readings_is_the_number_of_absent_flips",
     "tests/test_readings_invariants.py::test_flip_of_everything_is_one_clock_in_a_relative_reading",
+]
+
+[[claim]]
+id = "D5-010"
+title = "A wrong reading is good for as long as its reference clock does not tunnel"
+statement = '''For a pairwise-coupled network with tunnelling amplitudes g_a on the n + 1 elementary flips, the reading that leaves out the flip F_b describes the network by a Hamiltonian with only single-clock and pairwise terms, up to an error of at most |g_b| t in every amplitude. The reading relative to clock k is therefore a valid local description for times short compared with 1/|g_k|.'''
+kind = "theorem"
+status = "derived"
+novelty = "unknown"
+direction = "d5"
+since = "0.9.2"
+source = "D5 task 6"
+note = "The bound itself is the standard estimate for a perturbed unitary evolution; its reading as the lifetime of a description relative to a clock is what is recorded here."
+proof = "proofs/D5-010.md"
+assumes = ["D5-009"]
+evidence = [
+    "tests/test_readings_folded_cube.py::test_a_wrong_reading_is_good_for_as_long_as_its_reference_does_not_tunnel",
+]
+
+[[claim]]
+id = "D5-011"
+title = "Off-resonant tunnelling keeps a wrong reading good for much longer"
+statement = '''When the tunnelling amplitude g of the reference clock is small compared with the smallest transition frequency omega of its flip, the error of the reading relative to it stays near 2 g / omega for times up to the order of omega / g^2, far beyond the time 1/g of D5-010. In the computed example g = 0.01 and omega > 0.5: the error at t = 100 is below 3 g / omega while g t = 1.'''
+kind = "computation"
+status = "computed"
+novelty = "known"
+direction = "d5"
+since = "0.9.2"
+source = "D5 task 6"
+note = "The behaviour is that of first-order perturbation theory with a second-order level shift g^2 / omega. One example, four clocks; no bound is proved."
+assumes = ["D5-010"]
+evidence = [
+    "tests/test_readings_folded_cube.py::test_off_resonant_tunnelling_keeps_the_wrong_reading_good_for_much_longer",
 ]
