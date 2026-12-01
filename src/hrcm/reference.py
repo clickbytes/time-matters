@@ -65,6 +65,18 @@ def clock_coupling_phase_rate(d_e, r):
     return G * d_e**2 / (HBAR * r * C**4)
 
 
+def solar_potential_annual_variation(eccentricity=0.0167, semi_major_axis=1.495978707e11):
+    """Change of the Sun's potential U/c^2 at the Earth between perihelion and aphelion.
+
+    This is the modulation that clock comparisons use to test local position
+    invariance: two kinds of clocks whose exponents differ by d_beta change
+    their frequency ratio by d_beta times this number over half a year (D3-008).
+    """
+    from .constants import GM_SUN
+
+    return GM_SUN / (C**2 * semi_major_axis) * 2 * eccentricity / (1 - eccentricity**2)
+
+
 def photon_sphere(eps=0.0):
     """Photon sphere radius and critical impact parameter, in units of GM/c^2.
 

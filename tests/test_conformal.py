@@ -98,6 +98,34 @@ def test_sagnac_one_form():
     assert conformal.sagnac_one_form(SCHWARZSCHILD) == [0, 0, 0]
 
 
+def test_only_differences_between_kinds_of_matter_are_observable():
+    """D3-008: clocks of two kinds, compared on the spot, differ by N^(beta_A - beta_B) in every description."""
+    lapse, nu_a, nu_b = sp.symbols("N nu_A nu_B", positive=True)
+    beta_a, beta_b, beta = sp.symbols("beta_A beta_B beta", real=True)
+    omega = sp.symbols("Omega", positive=True)
+    rate_a = conformal.species_clock_rate(nu_a, lapse, beta_a)
+    rate_b = conformal.species_clock_rate(nu_b, lapse, beta_b)
+    ratio = sp.simplify(rate_a / rate_b)
+    assert sp.simplify(ratio - (nu_a / nu_b) * lapse ** (beta_a - beta_b)) == 0
+    # a change of units multiplies every frequency by the same factor and leaves the ratio alone
+    assert sp.simplify((rate_a / omega) / (rate_b / omega) - ratio) == 0
+    # a common exponent drops out of the comparison on the spot ...
+    common = conformal.species_clock_rate(nu_a, lapse, beta) / conformal.species_clock_rate(nu_b, lapse, beta)
+    assert sp.simplify(common - nu_a / nu_b) == 0
+    # ... and acts between two places exactly like the lapse N^(1 + beta)
+    n1, n2 = sp.symbols("N_1 N_2", positive=True)
+    redshift = conformal.species_clock_rate(nu_a, n1, beta) / conformal.species_clock_rate(nu_a, n2, beta)
+    assert sp.simplify(redshift - (n1 ** (1 + beta)) / (n2 ** (1 + beta))) == 0
+
+
+def test_size_of_the_effect_that_clock_comparisons_look_for():
+    """D3-009: the annual modulation of the Sun's potential and the bound it gives."""
+    modulation = reference.solar_potential_annual_variation()
+    assert modulation == pytest.approx(3.3e-10, rel=2e-2)
+    # the reported bound on a difference of exponents, about 3e-7, is a ratio stable to about 1e-16
+    assert 3e-7 * modulation == pytest.approx(1e-16, rel=0.05)
+
+
 @pytest.mark.parametrize("k", [0, 1, -1])
 def test_homogeneous_universe_has_no_weyl_tensor(k):
     """D3-006: for a Friedmann universe the whole geometry can be moved into the scale of matter."""
