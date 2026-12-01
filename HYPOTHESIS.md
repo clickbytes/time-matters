@@ -1,6 +1,6 @@
 # HRCM — current formulation
 
-**Version:** 0.9.6 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
+**Version:** 0.9.7 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
 
 This file is the versioned text of the hypothesis. It changes only on `main`,
 and every change bumps the version (see [WORKFLOW.md](WORKFLOW.md)). The
@@ -71,9 +71,9 @@ leaves unchanged. The results so far:
 
 | Change of description | Direction | Stays the same | Depends on the description |
 |---|---|---|---|
-| Units: metric by Ω², masses and frequencies by 1/Ω | D3 | counts of clock cycles, light cones, the Weyl tensor, the Sagnac one-form | whether geometry or matter carries time dilation; whether a homogeneous universe expands |
-| Reference clock: every clock described relative to one of them | D5 | the energy levels and their probabilities; the return amplitude; the frequencies of each of the n + 1 elementary flips; the form "single-clock plus pairwise terms" | which n flips are called clocks; the gaps and couplings; whether the clocks interact; the contrast of a clock and its entanglement with the others |
-| Labelling of time along a history | D1 | the path in configuration space and the duration computed from it | the parameter; the reading of a subsystem clock, which depends on the energy it is credited with |
+| Units: metric by Ω², masses and frequencies by 1/Ω | D3 | counts of clock cycles, light cones, the Weyl tensor, the Sagnac one-form, differences of scale between kinds of matter | whether geometry or matter carries time dilation; whether a homogeneous universe expands |
+| Reference clock: every clock described relative to one of them | D5 | the energy levels and their probabilities; the return amplitude; the frequencies of each of the n + 1 elementary flips; the form "single-clock plus pairwise terms" | which n flips are called clocks; the gaps and couplings; whether the clocks interact; the contrast of a clock and its entanglement with the others; whether dilation is universal |
+| Labelling of time along a history | D1 | the path in configuration space and the duration computed from it | the parameter; the reading of a subsystem clock, which depends on the energy it is credited with and on whether it measures its path or counts its periods |
 | Labels of the elements of a structure | D4, parked | not yet studied | not yet studied |
 
 The change of reference clock is a freedom of diagonal dynamics only. If every
@@ -89,28 +89,51 @@ The statement at the top describes a programme. As it stands it cannot be
 proved or refuted. What can be decided are precise claims inside concrete
 models, and the directions exist to produce them.
 
-Decided so far:
+### Decided so far
 
-- the weak form of the founding idea is true (D3-002), the strong form is false
-  for an isolated mass (D3-003) and true for a homogeneous universe (D3-006);
-- what every reading of a clock network agrees on, and that the contrast and
-  entanglement of a clock are not among it (D5-007, D5-008);
-- that a network of n ≥ 4 clocks has exactly n + 1 readings (D5-004);
-- that tunnelling of every clock leaves a single reading (D5-009), and that
-  each other reading stays valid for as long as its reference clock does not
-  tunnel (D5-010).
+- **The founding idea (D3).** The weak form is true (D3-002). The strong form
+  is false for an isolated mass (D3-003) and true for a homogeneous universe
+  (D3-006). It has no observable version of its own: only a difference of scale
+  between kinds of matter would be observable, and the programme predicts none
+  (D3-008).
+- **Clocks in a network (D5).** A network of n ≥ 4 pairwise-coupled clocks has
+  exactly n + 1 readings (D5-004). They agree on the energy levels and on the
+  frequencies of each elementary flip, and disagree on which clocks interact,
+  lose contrast or are entangled (D5-007, D5-008). Tunnelling of every clock
+  leaves a single reading (D5-009); each other reading stays valid for as long
+  as its reference clock does not tunnel (D5-010). Dilation is the same for all
+  kinds of clocks exactly when the coupling is between their energies (D5-012).
+- **Good clocks (D1).** Read from the length of its path, a subsystem is a good
+  clock when its kinetic energy stays away from zero (D1-004). Read by counting
+  periods, when its period is insensitive to its energy (D1-005).
 
-- which subsystems are good clocks: read from the length of its path, one whose
-  kinetic energy stays away from zero; read by counting periods, one whose
-  period is insensitive to its energy (D1-004, D1-005).
+### What remains
 
-- that the founding idea has no observable version of its own: only a
-  difference of scale between kinds of matter would be observable, and the
-  programme predicts none (D3-008).
+Every question that the three active directions set themselves has been
+answered. The claims still open are the seven that the archive left open:
 
-The next claims to decide are:
+| Claim | Question |
+|---|---|
+| ARC-040 | the full geometry and dynamics of general relativity |
+| ARC-041 | the equivalence principle; mass, charge and spin |
+| ARC-042 | the quantum rules and single outcomes |
+| ARC-043 | the thermodynamic arrow of time |
+| ARC-044 | a prediction not put in by hand |
+| ARC-045 | what selects three dimensions |
+| ARC-046 | a universal limiting speed |
 
-- a prediction not put in by hand (ARC-044), which no result so far supplies.
+None of the current directions addresses them, and ARC-047 (subsystems) is
+answered only for clock networks. The results so far delimit the hypothesis
+and describe its models; they do not yet give it content that standard physics
+lacks. Where the programme goes from here is a decision about new directions,
+not about the next step inside an existing one.
+
+Smaller questions inside the existing models, for when they are wanted:
+
+- a proved bound for readings under off-resonant tunnelling (D5-011 is only computed);
+- local descriptions outside the n + 1 readings, such as the Kramers–Wannier dual of a chain;
+- many clocks at once: Barbour's criterion that good clocks agree with each other;
+- the change of units for fields that are not static.
 
 ## Method
 
@@ -123,8 +146,8 @@ The next claims to decide are:
 
 ## State of evidence
 
-The registry in `registry/` lists every claim with its status. A claim verified
-by tests is `checked`; it becomes `derived` only when a written proof is in
+The registry in `registry/` lists every claim with its status and says whether
+it is known physics. A claim is `derived` only when a written proof is in
 `proofs/`. To print the registry:
 
 ```
@@ -134,47 +157,32 @@ uv run python -m hrcm.registry --list   # every claim
 
 In short:
 
-- **Proved, with a written proof:**
-  - the results on the founding idea listed above (D3-001, D3-002, D3-004 to D3-006);
-  - a network of n pairwise-coupled clocks has at least n + 1 equivalent
-    readings, obtained by describing every clock relative to one of them
-    (D5-001), and exactly n + 1 for n ≥ 4 (D5-004);
-  - a reading is a choice of n of the n + 1 elementary flips of the network;
-    the contrast and entanglement of a clock depend on that choice, and
-    tunnelling of every clock leaves only one choice (D5-007 to D5-009);
-  - a subsystem that reads a duration from its own path runs at a rate fixed
-    by the energy it exchanges with the rest (D1-001); an oscillator read this
-    way loses a fraction of order sqrt(ε) for an energy mismatch ε, a body in
-    free motion only ε/2 (D1-002).
-- **Checked by tests, within the adopted models:**
-  - conditional evolution from a stationary state;
-  - duration recovered from a path;
-  - a joint dynamics of states and relations;
-  - the conditions under which a clock rate becomes sharp;
-  - several eliminative results about graphs and lattices.
-- **Shown false:**
-  - all of gravity as a property of matter, for an isolated mass (D3-003);
-  - a variable lapse on flat space as a description of gravity (ARC-011, ARC-012).
+- **Proved, with a written proof:** every result of the directions listed
+  under "Decided so far", and every result of the archive that is a theorem
+  (the clock network of 0.3, the eliminative results about graphs and lattices,
+  the duration recovered from a path).
+- **Recomputed from the archive:** the numerical tables and the three
+  simulations (the history state of three clocks, the coupled pair, the lattice
+  fields).
+- **Only reported:** the optimisation runs of 0.7, which cannot be reproduced,
+  the force law from volume and walk dimensions, and the measured bounds quoted
+  from the literature.
+- **Shown false:** all of gravity as a property of matter, for an isolated mass
+  (D3-003). A variable lapse on flat space as a description of gravity gives
+  half the light deflection and is not a vacuum solution (ARC-011, ARC-012).
 - **Withdrawn:** the cubic correction to Schwarzschild (ARC-014).
-- **Open:**
-  - full GR;
-  - the equivalence principle;
-  - quantum rules;
-  - the arrow of time;
-  - the selection of three dimensions;
-  - a common limiting speed;
-  - subsystems;
-  - a prediction not put in by hand.
 
-Most of these results are known physics, and the registry marks them so. No
-result so far predicts anything that standard physics does not.
+**Novelty.** Almost all of these results are known physics or reformulations
+of it, and the registry marks them so. Three elementary results were not found
+in a literature search: D5-009, D1-002 and D1-004. No result predicts anything
+that standard physics does not.
 
 ## Directions
 
 | Id | Direction | State | Question |
 |---|---|---|---|
-| D5 | [Reference clocks and subsystems](directions/d5-subsystems/README.md) | active, main bet | Does the dynamics fix which degrees of freedom are the clocks? |
-| D1 | [Duration from change](directions/d1-duration/README.md) | active, secondary | Which subsystems are good clocks? |
-| D3 | [What part of time can belong to matter](directions/d3-time-and-matter/README.md) | active, exit criteria met | Is there an observable version of the founding idea? |
+| D5 | [Reference clocks and subsystems](directions/d5-subsystems/README.md) | active; its questions are answered | Does the dynamics fix which degrees of freedom are the clocks? |
+| D1 | [Duration from change](directions/d1-duration/README.md) | active; its questions are answered | Which subsystems are good clocks? |
+| D3 | [What part of time can belong to matter](directions/d3-time-and-matter/README.md) | completed | Which part of dilation can be moved into matter? |
 | D4 | [When relations look like space](directions/d4-emergent-space/README.md) | parked | When do different probes agree on one geometry? |
 | D2 | [Interacting quantum clocks](directions/d2-quantum-clocks/README.md) | closed | Its results are known; continued in D5. |

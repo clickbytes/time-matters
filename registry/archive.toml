@@ -565,15 +565,16 @@ novelty = "unknown"
 direction = "d5"
 since = "0.8"
 source = "0.8 sections 2, 6 and 8"
+note = "Answered in part, for networks of two-level clocks with a diagonal pairwise Hamiltonian: such a network has exactly n + 1 divisions into n clocks (D5-004, D5-007), and a tunnelling term on every clock leaves one (D5-009). Whether a Hamiltonian fixes the division into subsystems in general is disputed in the literature (Cotler, Penington, Ranard; Stoica; Soulas, Franzmann, Di Biagio) and stays open."
 
 [[claim]]
 id = "ARC-048"
 title = "Universality of ideal clocks"
 statement = '''Different ideal clocks on the same trajectory must show the same proper time; find the condition on the couplings that guarantees it.'''
 kind = "question"
-status = "open"
+status = "answered"
 novelty = "unknown"
 direction = "d5"
 since = "0.2"
 source = "0.2 postulate 8; 0.3 postulate 7"
-note = "Answered in the literature: universal dilation of composite quantum systems requires the mass-energy operator M = m + H/c^2, i.e. an energy-energy coupling (Zych, Brukner, Nature Physics 2018, arXiv:1502.00971). Stays open here until the lemma is written for the clock network in D5."
+note = "Answered in 0.9.7 by D5-012: the coupling must be proportional to the energies of both clocks. Known from the literature: universal dilation of composite quantum systems requires the mass-energy operator M = m + H/c^2 (Zych, Brukner, Nature Physics 2018, arXiv:1502.00971). Why nature satisfies the condition is ARC-041."

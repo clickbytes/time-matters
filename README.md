@@ -1,6 +1,6 @@
 # HRCM — the relational time of matter
 
-**Current version:** 0.9.6 · **Status:** research programme, not a confirmed theory
+**Current version:** 0.9.7 · **Status:** research programme, not a confirmed theory
 
 HRCM began with the question of whether time is a property of matter rather
 than of spacetime. It has grown into a programme that tries to recover time,
@@ -21,15 +21,17 @@ clocks can be assigned to matter, the causal structure cannot. See
 | [CHANGELOG.md](CHANGELOG.md) | how the hypothesis changed from 0.1 to now |
 | [WORKFLOW.md](WORKFLOW.md) | branches, version numbers, registry rules |
 | [proofs/](proofs/README.md) | written proofs, one file per claim |
+| [paper/draft.md](paper/draft.md) | first draft of a paper from the results on units and on clock networks |
+| [reviews/](reviews/0.9.7.md) | records of the reviewing iterations |
 | [docs/HRCM_0_1-0_8_full_record.md](docs/HRCM_0_1-0_8_full_record.md) | full record of versions 0.1–0.8 |
 
 ## Directions
 
 | Id | Direction | State | Branch |
 |---|---|---|---|
-| D5 | [Reference clocks and subsystems](directions/d5-subsystems/README.md) | active, main bet | `d5-subsystems` |
-| D1 | [Duration from change](directions/d1-duration/README.md) | active, secondary | `d1-duration` |
-| D3 | [What part of time can belong to matter](directions/d3-time-and-matter/README.md) | active, exit criteria met | `d3-time-and-matter` |
+| D5 | [Reference clocks and subsystems](directions/d5-subsystems/README.md) | active; its questions are answered | `d5-subsystems` |
+| D1 | [Duration from change](directions/d1-duration/README.md) | active; its questions are answered | `d1-duration` |
+| D3 | [What part of time can belong to matter](directions/d3-time-and-matter/README.md) | completed | `d3-time-and-matter` |
 | D4 | [When relations look like space](directions/d4-emergent-space/README.md) | parked | `d4-emergent-space` |
 | D2 | [Interacting quantum clocks](directions/d2-quantum-clocks/README.md) | closed | tag `closed/d2-quantum-clocks` |
 
@@ -90,5 +92,5 @@ Copyright © 2026 Paweł Potępa.
 
 | What | Licence | Text |
 |---|---|---|
-| Text: all `*.md` files, `docs/`, `directions/`, `proofs/`, `registry/` | Creative Commons Attribution 4.0 International (CC BY 4.0) | [LICENSES/CC-BY-4.0.txt](LICENSES/CC-BY-4.0.txt) |
+| Text: all `*.md` files, `docs/`, `directions/`, `proofs/`, `paper/`, `reviews/`, `registry/` | Creative Commons Attribution 4.0 International (CC BY 4.0) | [LICENSES/CC-BY-4.0.txt](LICENSES/CC-BY-4.0.txt) |
 | Code and configuration: `src/`, `tests/`, `tools/`, `pyproject.toml`, `.github/` | MIT | [LICENSES/MIT.txt](LICENSES/MIT.txt) |

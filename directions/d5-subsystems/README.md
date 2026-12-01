@@ -98,10 +98,10 @@ for degenerate dynamics, genuinely open.
    in 0.9.1 for the n + 1 readings (D5-009). Still open: the comparison over all
    divisions into subsystems, where the theorem of Cotler, Penington and Ranard
    and the result of Stoica disagree.
-5. Record the two known results inherited from D2 as cited lemmas: the contrast
-   as the characteristic function of the rate distribution, and universality of
-   dilation as equivalent to energy–energy coupling. The contrast formula now
-   has a proof (ARC-017).
+5. ~~Record the two known results inherited from D2 as cited lemmas.~~ Done:
+   the contrast as the characteristic function of the rate distribution
+   (ARC-017, ARC-020), and universality of dilation as equivalent to
+   energy–energy coupling (D5-012, 0.9.7).
 6. ~~Weak tunnelling: quantify how well a "wrong" reading describes the
    network, and for how long.~~ Done in 0.9.2 (D5-010, D5-011). Still open: a
    proved bound for the off-resonant case.

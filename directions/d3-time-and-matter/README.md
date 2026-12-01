@@ -1,6 +1,6 @@
 # D3 — What part of time can belong to matter
 
-**Branch:** `d3-time-and-matter` · **State:** active, exit criteria met in 0.9.0 · **Registry:** `registry/d3.toml` (ids `D3-nnn`)
+**Branch:** `d3-time-and-matter` · **State:** completed in 0.9.6 (exit criteria met in 0.9.0, last question answered in 0.9.6) · **Registry:** `registry/d3.toml` (ids `D3-nnn`)
 
 ## Question
 

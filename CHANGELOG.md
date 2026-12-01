@@ -9,6 +9,26 @@ and have no tags.
 
 Nothing yet.
 
+## 0.9.7 — 2026-12-01
+
+A reviewing iteration and a writing iteration. The principles are unchanged.
+
+- **Review of the whole programme** after 0.9.0 to 0.9.6, recorded in
+  `reviews/0.9.7.md`. No error was found in a proof or a test. `HYPOTHESIS.md`
+  had drifted: it still listed proved results as "checked by tests", and its
+  queue hid the fact that the active directions have answered their own
+  questions. Both sections were rewritten from the registry.
+- **Where the programme stands, stated plainly.** The founding idea is settled
+  and turns out to be a choice of units. The models of the archive are proved
+  or recomputed in full. Nothing predicts anything that standard physics does
+  not, and the seven open claims of the archive are untouched by the active
+  directions.
+- **D5-012, proved.** Dilation is the same for all kinds of clocks exactly when
+  the coupling is between their energies. Known; it answers ARC-048 within the model.
+- **D3 is completed.** New direction state `completed`.
+- **First draft of a paper** in `paper/draft.md`: the results on changes of
+  units and on clock networks, with a short section on clocks made of subsystems.
+
 ## 0.9.6 — 2026-12-01
 
 The question whether the founding idea has an observable version is answered. The principles are unchanged.

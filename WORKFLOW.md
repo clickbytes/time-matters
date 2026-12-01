@@ -54,6 +54,7 @@ d5-subsystems ──●──●───●──●──●──●───
 |---|---|---|
 | active | work is under way | kept |
 | parked | worth doing later; no work planned now | kept |
+| completed | exit criteria met and its own questions answered; kept in case follow-up tasks are taken up | kept |
 | closed | refuted, abandoned, merged into another direction, or found to be known | removed; its last commit is tagged `closed/dN-name` |
 
 A closed direction is never deleted from the record: its
