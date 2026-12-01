@@ -21,26 +21,47 @@ the interaction between two clocks properties of the network, or of the reading?
 - ARC-047 (open): subsystems without a privileged split.
 - ARC-048 (open): universality of ideal clocks, answered in the literature.
 
-## Findings of the review session (not yet in the registry)
+## Results so far
 
-- **Relative reading.** Relabel the configurations of n two-level clocks by
-  n_i → n_i XOR n_k for every i ≠ k: each clock is described as agreeing or
-  disagreeing with clock k. This maps every energy with only single-clock and
-  pairwise terms to another such energy. Gaps and couplings to clock k trade
-  places: free clocks, read relative to one of them, look coupled to it.
-- **Count.** Together with permuting clocks and flipping levels, the relative
-  readings generate a group of order 2^n (n+1)!. Hence a network has at least
-  n + 1 inequivalent readings as n pairwise-coupled clocks.
-- **n = 4 is exact:** exactly 5 readings (computer-assisted).
-- **n = 3 is exceptional:** 24 readings for generic couplings, 48 for the
-  archive chain, because the pairwise condition is a single equation there.
+Code: `hrcm.readings`. Tests: `tests/test_readings.py`.
+
+- **D5-001 (derived, [proof](../../proofs/D5-001.md)) — relative reading.**
+  Relabel the configurations of n two-level clocks by n_i → n_i XOR n_k for
+  every i ≠ k: each clock is described as agreeing or disagreeing with clock k.
+  This maps every energy with only single-clock and pairwise terms to another
+  such energy, with gaps and couplings in closed form. Free clocks, read
+  relative to one of them, look coupled to it. With the cube symmetries these
+  maps generate a group of order 2^n (n+1)!, so a network has at least n + 1
+  inequivalent readings as n pairwise-coupled clocks.
+- **D5-002 (derived, computer-assisted, [proof](../../proofs/D5-002.md)).** For
+  n = 4 there are exactly five readings.
+- **D5-003 (computed).** n = 3 is exceptional: 24 readings for generic
+  couplings, 48 for the archive chain, because the pairwise condition is a
+  single equation there.
+- **D5-004 (open conjecture).** Exactly n + 1 readings for every n ≥ 4.
+- **D5-005, D5-006 (open questions).** Tasks 3 and 4 below.
+
+### Literature check of 2026-12-01
+
+- *Quantum reference frames.* De la Hamette and Galley treat the group Z2 in
+  their Example 2. On basis states their change of frame adds the label of the
+  new reference to the labels of all other systems. This is the relative
+  reading, with the auxiliary variable of the proof of D5-001 as the old
+  reference. Read from the ar5iv version; the operator form (their eq. 25) was
+  not compared term by term.
+- *Cut polytope.* Deza, Goldengorin and Pasechnik prove that the isometry group
+  of the cut cone on m nodes is Sym(m) for m > 4 and Sym(3) × Sym(4) for m = 4.
+  Both agree with the group orders found here (m = n + 1). The earlier paper of
+  Laurent, Deza and Grishukhin on the cut polytope itself could not be
+  retrieved, so it is still unknown whether a published theorem covers all
+  affine symmetries. D5-004 stays open until that is settled.
 
 ## Tasks
 
-1. Record the findings above as claims with tests and proofs.
-2. Decide the conjecture "exactly n + 1 readings for every n ≥ 4". The group is
-   the symmetry group of the cut polytope; check whether the published theorem
-   covers affine symmetries or only isometries.
+1. ~~Record the findings above as claims with tests and proofs.~~ Done in 0.8.2.
+2. Decide the conjecture D5-004. The group is that of permutations and
+   switchings of the cut polytope; find out whether the published theorem
+   covers affine symmetries or only isometries, or prove it directly.
 3. Work out how rate, contrast and entanglement of a clock change between
    readings. Which statements of ARC-017 to ARC-020 hold in every reading?
 4. Add non-commuting terms (for example tunnelling between the two levels) and
@@ -74,7 +95,7 @@ Subsystems from the dynamics:
 Relative descriptions and their symmetry group:
 
 - A.-C. de la Hamette, T. D. Galley, *Quantum reference frames for general symmetry groups*, Quantum 4, 367 (2020), [arXiv:2004.14292](https://arxiv.org/abs/2004.14292).
-- M. Deza, V. Grishukhin, M. Laurent, *The symmetries of the cut polytope and of some relatives* (1991).
+- M. Laurent, M. Deza, V. Grishukhin, *The symmetries of the cut polytope and of some relatives*, in *Applied Geometry and Discrete Mathematics: The Victor Klee Festschrift*, DIMACS Series 4, AMS (1991), pp. 205–220.
 - A. Deza, B. Goldengorin, D. Pasechnik, *The isometries of the cut, metric and hypermetric cones*, J. Algebraic Combin. 23 (2006), [arXiv:math/0306049](https://arxiv.org/abs/math/0306049).
 
 Clock networks (inherited from D2):
