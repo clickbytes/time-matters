@@ -9,6 +9,23 @@ and have no tags.
 
 Nothing yet.
 
+## 0.8.2 — 2026-12-01
+
+First results of D5 (reference clocks and subsystems). The formulation is unchanged.
+
+- **D5-001, proved.** Describing every clock of a network relative to one of
+  them keeps a pairwise-coupled network pairwise. A network of n clocks
+  therefore has at least n + 1 readings as n pairwise-coupled clocks. Free
+  clocks, read relative to one of them, look coupled to it: whether clocks
+  interact depends on the reading.
+- **D5-002, proved with computer assistance.** Four clocks have exactly five readings.
+- **D5-003, computed.** Three clocks are exceptional: 24 readings, or 48 for
+  the chain of archive 0.3.
+- **Open:** whether n + 1 is exact for every larger n (D5-004), what is the
+  same in every reading (D5-005), and which terms select a single reading (D5-006).
+- These are the first claims with status `derived` and the first files in `proofs/`.
+- New module `hrcm.readings`.
+
 ## 0.8.1 — 2026-12-01
 
 Corrections after a second review of the whole programme. The formulation is unchanged.

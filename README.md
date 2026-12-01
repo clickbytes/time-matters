@@ -1,6 +1,6 @@
 # HRCM — the relational time of matter
 
-**Current version:** 0.8.1 · **Status:** research programme, not a confirmed theory
+**Current version:** 0.8.2 · **Status:** research programme, not a confirmed theory
 
 HRCM began with the question of whether time is a property of matter rather
 than of spacetime. It has grown into a programme that tries to recover time,
@@ -56,6 +56,7 @@ uv sync --group plot    # adds matplotlib
 | `hrcm.lattice` | Green's functions of periodic lattices, dispersion, uniform ball | 0.3, 0.5, 0.7 |
 | `hrcm.graphs` | degree-6 graph families, distances, short cycles, graph Poisson equation | 0.6, 0.7 |
 | `hrcm.symbolic` | symbolic derivations: static vacuum equations, photon sphere, Ignatowski transformations | 0.3–0.7 |
+| `hrcm.readings` | readings of a clock network: relative readings, their group, exhaustive checks for small networks | D5 |
 | `hrcm.registry` | loading, validating and summarising the registry of claims | — |
 
 Each module implements one concrete model and states in its header what it

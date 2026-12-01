@@ -1,6 +1,6 @@
 # HRCM — current formulation
 
-**Version:** 0.8.1 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
+**Version:** 0.8.2 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
 
 This file is the versioned text of the hypothesis. It changes only on `main`,
 and every change bumps the version (see [WORKFLOW.md](WORKFLOW.md)). The
@@ -73,6 +73,10 @@ uv run python -m hrcm.registry --list   # every claim
 
 In short:
 
+- **Proved, with a written proof:**
+  - a network of n pairwise-coupled clocks has at least n + 1 equivalent
+    readings, obtained by describing every clock relative to one of them
+    (D5-001), and exactly five for four clocks (D5-002).
 - **Checked by tests, within the adopted models:**
   - conditional evolution from a stationary state;
   - duration recovered from a path;
