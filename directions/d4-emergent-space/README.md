@@ -1,12 +1,19 @@
 # D4 — When relations look like space
 
-**Branch:** `d4-emergent-space` · **Status:** active · **Registry:** `registry/d4.toml` (ids `D4-nnn`)
+**Branch:** `d4-emergent-space` · **State:** parked · **Registry:** `registry/d4.toml` (ids `D4-nnn`)
+
+## Why it is parked
+
+A second review found that everything that can be proved here in the short
+term is a known theorem, and that this direction needs the most literature of
+all. It stays in the programme because it carries the question of how binding
+becomes space, but no work is planned until D3, D5 and D1 have produced results.
 
 ## Question
 
 Which properties of a structure of relations make different probes (signal
-propagation, diffusion, static response) agree on one geometry? Which of
-them force dimension three and isotropy?
+propagation, diffusion, static response) agree on one geometry? Which of them
+force dimension three and isotropy?
 
 ## Starting point on main
 
@@ -16,18 +23,24 @@ them force dimension three and isotropy?
   attraction.
 - ARC-033 (reported) and ARC-045 (open).
 
-## First tasks
+## The one task kept for now
 
-1. Collect the theorems on graphs of polynomial growth: integer growth
-   dimension (Gromov; Breuillard–Green–Tao) and scaling limits that are tori with
-   Finsler metrics (Benjamini–Finucane–Tessera). Check their hypotheses
-   against the models of 0.7.
-2. State the consequence of Bombelli–Henson–Sorkin: no finite-valency graph is
-   compatible with Lorentz invariance. Decide what this rules out for graph
-   realisations of binding.
-3. Make ARC-033 precise: give conditions under which the volume and walk
-   dimensions determine the force law, and test them on candidate families.
-4. Define probe consistency (graph distance, resistance distance, diffusion,
+Write the list of known theorems that limit graph realisations of binding, each
+with its hypotheses checked against the models of 0.7:
+
+- graphs of polynomial growth have an integer growth dimension, and their
+  scaling limits are tori with Finsler metrics (Gromov; Breuillard–Green–Tao;
+  Benjamini–Finucane–Tessera);
+- the hop distance of a periodic lattice has a polyhedral unit ball, so it is
+  never isotropic;
+- no finite-valency graph is compatible with Lorentz invariance
+  (Bombelli–Henson–Sorkin).
+
+## Tasks for when the direction is reopened
+
+1. Make ARC-033 precise: give conditions under which the volume and walk
+   dimensions determine the force law.
+2. Define probe consistency (graph distance, resistance distance, diffusion,
    spectral dimension) and measure it on the families of ARC-027.
 
 ## Exit criteria
@@ -36,10 +49,6 @@ them force dimension three and isotropy?
 - **Refutation:** a proof that graph realisations with finite valency cannot
   give isotropic, Lorentz-compatible geometry. This would close the graph branch
   of binding, not binding itself.
-
-## Out of scope
-
-Dynamics of the graph (rewiring rules) until a static criterion exists.
 
 ## Literature
 

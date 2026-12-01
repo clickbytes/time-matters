@@ -1,44 +1,28 @@
-# D2 — Interacting quantum clocks
+# D2 — Interacting quantum clocks (closed)
 
-**Branch:** `d2-quantum-clocks` · **Status:** active · **Registry:** `registry/d2.toml` (ids `D2-nnn`)
+**State:** closed in hypothesis version 0.8.1 (2026-12-01) · **Tag:** `closed/d2-quantum-clocks` · **Continued in:** [D5](../d5-subsystems/README.md)
 
-## Question
+## Why it was closed
 
-When does a clock that interacts with its surroundings have a sharp,
-classical rate? Under what condition is the resulting time dilation the same
-for every kind of clock?
+D2 asked when an interacting clock has a sharp, classical rate, and when time
+dilation is the same for every kind of clock. A second review found that all
+three planned results are already in the literature:
 
-## Starting point on main
+| Planned result | Already known from |
+|---|---|
+| The contrast of a clock is the modulus of the characteristic function of its rate distribution | Cucchietti, Paz, Zurek, *Decoherence from spin environments* (2005): the decoherence factor is the Fourier transform of the distribution of environment energies |
+| Many independent sources sharpen the rate; the decay is Gaussian | Zurek, Cucchietti, Paz, *Gaussian decoherence from spin environments* ([arXiv:quant-ph/0312207](https://arxiv.org/abs/quant-ph/0312207)): central limit theorem |
+| Dilation is universal exactly when the coupling has the energy–energy form | Zych, Brukner, *Quantum formulation of the Einstein equivalence principle* (2018): mass–energy operator M = m + H/c² |
 
-- ARC-001, ARC-002: quantum formalism and weak-field energy–energy couplings are assumed.
-- ARC-016: conditional evolution from a stationary history state.
-- ARC-017 to ARC-020: contrast formula, many-source limit, GHZ counterexample,
-  dephasing versus entanglement.
-- ARC-048 (open): universality of ideal clocks.
+A direction whose results are all known cannot produce a result of its own, so
+it does not stay open as a separate line of work.
 
-## First tasks
+## What remains of it
 
-1. State and prove: for diagonal couplings the contrast of a clock equals the
-   modulus of the characteristic function of its rate distribution.
-2. Derive the many-source results as limit theorems: the central-limit regime
-   for independent sources, the GHZ regime, and the time scale t ~ sqrt(n) at
-   which the limit stops being uniform.
-3. Prove or refute: dilation is identical for every clock type if and only if
-   the coupling has the energy–energy form.
-
-## Exit criteria
-
-- **Result:** theorems 1–3 with proofs and tests.
-- **Refutation of task 3:** a coupling that is not energy–energy but still
-  yields universal dilation, or the converse.
-
-## Out of scope
-
-Realistic gravitational magnitudes (ARC-015 shows they are negligible) and
-experimental proposals.
-
-## Literature
-
-- E. Castro-Ruiz, F. Giacomini, Č. Brukner, *Entanglement of quantum clocks through gravity*, PNAS (2017).
-- A. R. H. Smith, M. Ahmadi, *Quantum clocks observe classical and quantum time dilation*, Nat. Commun. (2020).
-- D. N. Page, W. K. Wootters, *Evolution without evolution* (1983).
+- The clock-network model and its checks stay in the repository: `hrcm.clocks`
+  and the claims ARC-001, ARC-002 and ARC-015 to ARC-020, now assigned to D5.
+- The open claim ARC-048 (universality of ideal clocks) also moved to D5, where
+  the known answer will be recorded as a cited lemma.
+- No claim with an id `D2-nnn` was ever issued.
+- The new question that grew out of D2, how clock rates change when the network
+  is read relative to a different clock, belongs to D5.

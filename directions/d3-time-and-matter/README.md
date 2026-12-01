@@ -1,12 +1,21 @@
 # D3 — What part of time can belong to matter
 
-**Branch:** `d3-time-and-matter` · **Status:** active · **Registry:** `registry/d3.toml` (ids `D3-nnn`)
+**Branch:** `d3-time-and-matter` · **State:** active, first in order · **Registry:** `registry/d3.toml` (ids `D3-nnn`)
 
 ## Question
 
 The programme started from "time is a property of matter". Which part of
-gravitational time dilation can be moved into matter by a change of units,
-and which part cannot be moved under any reinterpretation?
+gravitational time dilation can be moved into matter by a change of units, and
+which part cannot be moved under any reinterpretation?
+
+D3 turns the founding idea into two statements that can be decided:
+
+- **Weak form (to prove).** In a static gravitational field there is an
+  equivalent description in which coordinate time runs uniformly everywhere, and
+  the whole gravitational redshift and the free fall of slow bodies are carried
+  by a position-dependent scale of matter (masses and clock frequencies).
+- **Strong form (to refute).** All of gravity can be carried by the scale of
+  matter, so that nothing is left in the geometry.
 
 ## Starting point on main
 
@@ -15,24 +24,31 @@ and which part cannot be moved under any reinterpretation?
   is not a vacuum solution.
 - ARC-013: the conformal frame moves dilation into clock frequencies (numbers only).
 
-## First tasks
+## Tasks
 
 1. Prove: rescaling the metric by Ω² together with masses and frequencies by
    1/Ω leaves every cycle count and every dimensionless observable unchanged
    (Dicke's transformation of units).
-2. Show what cannot be moved: the Weyl tensor is conformally invariant, so in
-   vacuum the whole curvature, and with it light bending and gravitational
-   waves, stays in the geometry.
-3. Compute the PPN parameter γ of a "time in matter" description and compare
-   with the Cassini bound.
-4. Treat the Sagnac effect: show why a scalar rate field cannot carry it.
+2. Prove the weak form: choose Ω so that the time coefficient of a static metric
+   is constant; show that free fall becomes motion in the gradient of the mass
+   scale, and that what remains in the geometry is the spatial optical metric.
+3. Refute the strong form: the Weyl tensor is conformally invariant, so in
+   vacuum the whole curvature stays in the geometry under any rescaling. A
+   description with a conformally flat geometry bends no light.
+4. Classify the descriptions with a single scalar field by their PPN parameter:
+   variable lapse on flat space gives γ = 0 (half the deflection), a conformally
+   flat geometry gives γ = −1 (no deflection), general relativity gives γ = 1.
+   Compare with the Cassini bound.
+5. Treat the Sagnac effect: the one-form g_0i/g_00 that produces it is
+   conformally invariant, so a scalar rate field cannot carry it.
 
 ## Exit criteria
 
-- **Result:** a theorem that delimits the hypothesis precisely: what part of
-  dilation can be assigned to matter and what part cannot.
-- **Refutation:** the strong version (all of time in matter) fails if task 2
-  holds. Recording that failure is itself the result.
+- **Result:** the weak form proved and the strong form refuted, with tests. The
+  formulation in `HYPOTHESIS.md` is then narrowed accordingly (version 0.9.0).
+- **Refutation of the weak form:** a static field in which no rescaling makes
+  the time coefficient constant, or in which the rescaled description changes a
+  dimensionless observable.
 
 ## Out of scope
 

@@ -1,6 +1,6 @@
 # HRCM — the relational time of matter
 
-**Current version:** 0.8.0 · **Status:** research programme, not a confirmed theory
+**Current version:** 0.8.1 · **Status:** research programme, not a confirmed theory
 
 HRCM began with the question of whether time is a property of matter rather
 than of spacetime. It has grown into a programme that tries to recover time,
@@ -16,22 +16,24 @@ directions in which it is being developed.
 | [HYPOTHESIS.md](HYPOTHESIS.md) | the current formulation (versioned) |
 | [CHANGELOG.md](CHANGELOG.md) | how the hypothesis changed from 0.1 to now |
 | [WORKFLOW.md](WORKFLOW.md) | branches, version numbers, registry rules |
+| [proofs/](proofs/README.md) | written proofs, one file per claim |
 | [docs/HRCM_0_1-0_8_full_record.md](docs/HRCM_0_1-0_8_full_record.md) | full record of versions 0.1–0.8 |
 
 ## Directions
 
-| Id | Direction | Branch |
-|---|---|---|
-| D1 | [Duration from change](directions/d1-duration/README.md) | `d1-duration` |
-| D2 | [Interacting quantum clocks](directions/d2-quantum-clocks/README.md) | `d2-quantum-clocks` |
-| D3 | [What part of time can belong to matter](directions/d3-time-and-matter/README.md) | `d3-time-and-matter` |
-| D4 | [When relations look like space](directions/d4-emergent-space/README.md) | `d4-emergent-space` |
-| D5 | [Subsystems without a privileged split](directions/d5-subsystems/README.md) | `d5-subsystems` |
+| Id | Direction | State | Branch |
+|---|---|---|---|
+| D3 | [What part of time can belong to matter](directions/d3-time-and-matter/README.md) | active, first | `d3-time-and-matter` |
+| D5 | [Reference clocks and subsystems](directions/d5-subsystems/README.md) | active, main bet | `d5-subsystems` |
+| D1 | [Duration from change](directions/d1-duration/README.md) | active, secondary | `d1-duration` |
+| D4 | [When relations look like space](directions/d4-emergent-space/README.md) | parked | `d4-emergent-space` |
+| D2 | [Interacting quantum clocks](directions/d2-quantum-clocks/README.md) | closed | tag `closed/d2-quantum-clocks` |
 
 ## Registry of claims
 
 Every claim of the programme has a permanent id and a status: assumed,
-derived, reproduced, computed, reported, open, refuted or withdrawn.
+derived, checked, reproduced, computed, reported, open, refuted or withdrawn.
+"Derived" means a written proof is in `proofs/`; "checked" means tests only.
 
 ```
 uv run python -m hrcm.registry          # summary by direction and status
@@ -74,3 +76,12 @@ Random rewired graphs agree with the archive only statistically, because the see
 
 - `docs/HRCM_0_1-0_8_full_record.md` — the archive in English; the working reference.
 - `docs/HRCM_0_1-0_8_pelne_opracowanie.md` — the Polish original, kept unchanged as the source of record.
+
+## Licence
+
+Copyright © 2026 Paweł Potępa.
+
+| What | Licence | Text |
+|---|---|---|
+| Text: all `*.md` files, `docs/`, `directions/`, `proofs/`, `registry/` | Creative Commons Attribution 4.0 International (CC BY 4.0) | [LICENSES/CC-BY-4.0.txt](LICENSES/CC-BY-4.0.txt) |
+| Code and configuration: `src/`, `tests/`, `pyproject.toml`, `.github/` | MIT | [LICENSES/MIT.txt](LICENSES/MIT.txt) |

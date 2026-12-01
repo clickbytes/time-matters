@@ -1,6 +1,6 @@
 # HRCM — current formulation
 
-**Version:** 0.8.0 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
+**Version:** 0.8.1 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
 
 This file is the versioned text of the hypothesis. It changes only on `main`,
 and every change bumps the version (see [WORKFLOW.md](WORKFLOW.md)). The
@@ -34,6 +34,23 @@ full record of versions 0.1–0.8 is in [docs/HRCM_0_1-0_8_full_record.md](docs/
 4. **No imposed division.** Matter, objects and subsystems themselves may be emergent.
 5. **Reconstruction of knowability.** The theory should explain how a physical part of reality can obtain information about other parts of it.
 
+## What can be proved
+
+The statement above describes a programme. As it stands it cannot be proved or
+refuted. What can be decided are precise claims inside concrete models, and the
+directions exist to produce them. The first two are the forms of the founding
+idea that [D3](directions/d3-time-and-matter/README.md) is to settle:
+
+- **Weak form (to prove):** in a static gravitational field, the whole redshift
+  and the free fall of slow bodies can be carried by a position-dependent scale
+  of matter.
+- **Strong form (to refute):** all of gravity can be carried by the scale of matter.
+
+Each direction asks the same question for one kind of change of description:
+what stays the same when the scale changes (D3), when the labelling of time
+changes (D1), when the reference clock changes (D5), and when the labels of the
+elements change (D4).
+
 ## Method
 
 - Every assumption can be questioned, including the original hypothesis of material time.
@@ -45,17 +62,18 @@ full record of versions 0.1–0.8 is in [docs/HRCM_0_1-0_8_full_record.md](docs/
 
 ## State of evidence
 
-The registry in `registry/` lists every claim with its status: assumed,
-derived, reproduced, computed, reported, open, refuted or withdrawn. To print it:
+The registry in `registry/` lists every claim with its status. A claim verified
+by tests is `checked`; it becomes `derived` only when a written proof is in
+`proofs/`. To print the registry:
 
 ```
 uv run python -m hrcm.registry          # summary by direction
 uv run python -m hrcm.registry --list   # every claim
 ```
 
-In short, at version 0.8.0:
+In short:
 
-- **Shown, within the adopted models:**
+- **Checked by tests, within the adopted models:**
   - conditional evolution from a stationary state;
   - duration recovered from a path;
   - a joint dynamics of states and relations;
@@ -73,12 +91,14 @@ In short, at version 0.8.0:
   - subsystems;
   - a prediction not put in by hand.
 
-## Directions under way
+Most of the checked results are known physics, and the registry marks them so.
 
-| Id | Direction | Question |
-|---|---|---|
-| D1 | [Duration from change](directions/d1-duration/README.md) | Why do clocks defined by different subsystems agree? |
-| D2 | [Interacting quantum clocks](directions/d2-quantum-clocks/README.md) | When is a clock rate sharp, and when is dilation universal? |
-| D3 | [What part of time can belong to matter](directions/d3-time-and-matter/README.md) | Which part of dilation can be moved into matter? |
-| D4 | [When relations look like space](directions/d4-emergent-space/README.md) | When do different probes agree on one geometry? |
-| D5 | [Subsystems without a privileged split](directions/d5-subsystems/README.md) | Does the dynamics fix the division into subsystems? |
+## Directions
+
+| Id | Direction | State | Question |
+|---|---|---|---|
+| D3 | [What part of time can belong to matter](directions/d3-time-and-matter/README.md) | active, first | Which part of dilation can be moved into matter? |
+| D5 | [Reference clocks and subsystems](directions/d5-subsystems/README.md) | active, main bet | Does the dynamics fix which degrees of freedom are the clocks? |
+| D1 | [Duration from change](directions/d1-duration/README.md) | active, secondary | Which subsystems are good clocks? |
+| D4 | [When relations look like space](directions/d4-emergent-space/README.md) | parked | When do different probes agree on one geometry? |
+| D2 | [Interacting quantum clocks](directions/d2-quantum-clocks/README.md) | closed | Its results are known; continued in D5. |
