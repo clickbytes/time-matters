@@ -17,6 +17,9 @@ with the duration of the whole?
 
 ## Results so far
 
+The [continuous-cell study](continuous-cells/README.md) encloses all warps
+and tilts for the D1-033 failure record and checks both interval endpoints.
+
 The [off-grid coverage study](off-grid/README.md) tests the selected single
 step at intermediate spectra and exhibits a calibration that excludes the true crossing.
 
