@@ -17,6 +17,9 @@ with the duration of the whole?
 
 ## Results so far
 
+The [unresolved survival study](unresolved-survival.md) gives a finite-data
+envelope and a certified first-crossing interval under narrow support.
+
 The [phase and survival study](phase-survival/README.md) extends D1 to a
 nonperiodic readout. D1-007 to D1-012 specify and test two closed models.
 [Resolved-mode spectroscopy](mode-spectroscopy/README.md) answers D1-013:
