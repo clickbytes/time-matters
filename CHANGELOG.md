@@ -9,6 +9,21 @@ and have no tags.
 
 Nothing yet.
 
+## 0.9.4 — 2026-12-01
+
+Second set of results of D1. The formulation is unchanged.
+
+- **D1-004, proved.** A clock read from the length of its path is good when its
+  kinetic energy stays above some T_min and its energy stays within ΔE of the
+  nominal value: the error is at most about ΔE/(2·T_min) of the elapsed time.
+- **D1-005, proved.** A clock that counts its periods runs at the rate
+  P(E0)/P(E): it is good when its period is insensitive to its energy. The
+  harmonic oscillator is exact at every energy. This is classical horology.
+- **D1-006, computed.** In the coupled pair of archive 0.7 the counting clock
+  runs slow by 0.57 %, because the binding changes the oscillator's potential.
+- **Question D1-003 answered:** what makes a good clock depends on how the
+  clock is read.
+
 ## 0.9.3 — 2026-12-01
 
 A consolidating iteration: literature search for the claims whose novelty was unknown.

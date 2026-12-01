@@ -1,6 +1,6 @@
 # HRCM — current formulation
 
-**Version:** 0.9.3 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
+**Version:** 0.9.4 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
 
 This file is the versioned text of the hypothesis. It changes only on `main`,
 and every change bumps the version (see [WORKFLOW.md](WORKFLOW.md)). The
@@ -97,9 +97,12 @@ Decided so far:
   each other reading stays valid for as long as its reference clock does not
   tunnel (D5-010).
 
+- which subsystems are good clocks: read from the length of its path, one whose
+  kinetic energy stays away from zero; read by counting periods, one whose
+  period is insensitive to its energy (D1-004, D1-005).
+
 The next claims to decide are:
 
-- which subsystems are good clocks (D1-003);
 - whether the founding idea has any observable version (D3-007).
 
 ## Method
