@@ -127,7 +127,8 @@ Measurement and single outcomes (ARC-042). Realistic gravitational magnitudes
 Subsystems from the dynamics:
 
 - J. Cotler, G. Penington, D. Ranard, *Locality from the spectrum*, Commun. Math. Phys. (2019), [arXiv:1702.06142](https://arxiv.org/abs/1702.06142).
-- *On the emergence of preferred structures* (2025), [arXiv:2512.07468](https://arxiv.org/abs/2512.07468): review of Cotler et al. versus Stoica.
+- O. C. Stoica, *3D-space and the preferred basis cannot uniquely emerge from the quantum structure*, [arXiv:2102.08620](https://arxiv.org/abs/2102.08620).
+- A. Soulas, G. Franzmann, A. Di Biagio, *On the emergence of preferred structures* (2025), [arXiv:2512.07468](https://arxiv.org/abs/2512.07468): argues that the disagreement between Cotler et al. and Stoica dissolves once absolute and relational uniqueness are distinguished.
 - S. M. Carroll, A. Singh, *Quantum mereology*, Phys. Rev. A 103, 022213 (2021), [arXiv:2005.12938](https://arxiv.org/abs/2005.12938).
 
 Relative descriptions and their symmetry group:

@@ -25,11 +25,11 @@ title = "An oscillator is a square-root clock"
 statement = '''A harmonic oscillator that reads its own Jacobi time with a nominal energy (1 + eps) times its true energy, eps >= 0, undercounts each period by the fraction (2/pi) arctan(sqrt(eps)), which is (2/pi) sqrt(eps) to leading order. A body in free motion undercounts by 1 - (1 + eps)^(-1/2), which is eps/2 to leading order. For eps < 0 the oscillator's reading does not exist near its turning points.'''
 kind = "theorem"
 status = "derived"
-novelty = "unknown"
+novelty = "new"
 direction = "d1"
 since = "0.8.3"
 source = "Review session of 2026-12-01"
-note = "Concerns the reading of duration from the length of the path, not the counting of periods; the period of a harmonic oscillator does not depend on its energy. No literature search was made for this formula."
+note = "Concerns the reading of duration from the length of the path, not the counting of periods; the period of a harmonic oscillator does not depend on its energy. Literature search of 2026-12-01 (relational mechanics and ephemeris time: Barbour; Anderson, arXiv:1209.1266 and gr-qc/0511068): the question of which clocks are good is discussed there in words, and this formula was not found. It is an elementary integral and may exist elsewhere."
 proof = "proofs/D1-002.md"
 assumes = ["ARC-003", "D1-001"]
 evidence = [

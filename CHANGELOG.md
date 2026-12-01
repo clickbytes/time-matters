@@ -9,6 +9,20 @@ and have no tags.
 
 Nothing yet.
 
+## 0.9.3 — 2026-12-01
+
+A consolidating iteration: literature search for the claims whose novelty was unknown.
+
+- **Known or reformulations:** D5-002, D5-004 and D5-007 rest on the folded
+  cube and its automorphism group, which are in the literature (Mirafzal).
+  D5-010 uses a standard bound.
+- **Not found in the search, marked `new`:** D5-009 (tunnelling selects the
+  reading) and D1-002 (an oscillator is a square-root clock). `new` means "not
+  found in a recorded search", not a claim of priority; both are elementary.
+- **Caveat added to D5-009:** outside the n + 1 readings other local
+  descriptions can exist, for example by the Kramers–Wannier duality.
+- No claim is left with novelty `unknown` except open questions.
+
 ## 0.9.2 — 2026-12-01
 
 Third set of results of D5, and the way the programme iterates. The formulation is unchanged.

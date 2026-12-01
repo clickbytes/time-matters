@@ -1,6 +1,6 @@
 # HRCM — current formulation
 
-**Version:** 0.9.2 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
+**Version:** 0.9.3 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
 
 This file is the versioned text of the hypothesis. It changes only on `main`,
 and every change bumps the version (see [WORKFLOW.md](WORKFLOW.md)). The
