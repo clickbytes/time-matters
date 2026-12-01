@@ -1,6 +1,6 @@
 # HRCM — current formulation
 
-**Version:** 0.10.10 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
+**Version:** 0.10.11 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
 
 This file is the versioned text of the hypothesis. It changes only on `main`,
 and every change bumps the version (see [WORKFLOW.md](WORKFLOW.md)). The
@@ -138,8 +138,11 @@ D1-030 evaluates the additional moving readout. Its worst-case probability
 of reducing the crossing width to six steps is 9.56% at 265 and 28.78% at
 the best scanned step, 538. On 100 new records at the same generator,
 D1-031 finds step 538 improves worst-case resolution on 67 records; the
-median paired gain is 2.56 percentage points. Transfer across generators
-and the sharp compatible ranges remain open.
+median paired gain is 2.56 percentage points. D1-032 splits the same
+budget across both times and compares joint counts against the better
+calibration-selected single step. The split wins on 53 of 100 fresh
+records, below the pre-specified evidence threshold. Coverage between
+grid points, transfer across generators and sharp compatible ranges remain open.
 The first seven outstanding archive questions are:
 
 | Claim | Question |

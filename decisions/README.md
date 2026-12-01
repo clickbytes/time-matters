@@ -2,6 +2,7 @@
 
 | Evidence | Decision | Consequence |
 |---|---|---|
+| [Split readout, D1-032](../directions/d1-duration/split-readout/README.md) | Retain the calibration-selected single step as the reference and test coverage between grid points. | The fixed split won on 53 of 100 records. The 95% win-frequency interval includes 50%. |
 | [Independent calibrations, D1-031](../directions/d1-duration/calibration-transfer/README.md) | Test a split between two moving steps at the same total cost. | Step 538 won on 67 of 100 records. Its median worst-case success probability was 12.06%. |
 | [Moving readout, D1-030](../directions/d1-duration/moving-readout/README.md) | Freeze steps 265 and 538 for an independent calibration comparison. | Across 63 candidates the worst-case chance of halving the crossing width rises from 9.56% to 28.78% at the same shot budget. |
 | [Spectral witnesses, D1-028 and D1-029](../directions/d1-duration/spectral-witnesses/README.md) | Test a moving readout at step 265 against the count-compatible candidates. | A twelve-step separation survives the rest calibration in this count record. The perfectly alternating deterministic record needs a separate analysis. |

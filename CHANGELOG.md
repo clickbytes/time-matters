@@ -9,6 +9,12 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.11 — 2026-12-01
+
+D1-032 evaluates a fixed split of 26,249 moving trials with independent
+joint count inversion. The split wins on 53 of 100 fresh calibration
+records. [Protocol, results and next branches](directions/d1-duration/split-readout/README.md).
+
 ## 0.10.10 — 2026-12-01
 
 D1-031 tests two fixed moving readout times on 100 new calibration records.

@@ -5,11 +5,11 @@ Generated from the [claim registry](../registry). Use the permanent ID to link t
 | direction | assumed | derived | reproduced | computed | reported | open | answered | refuted | withdrawn | total |
 |---|---|---|---|---|---|---|---|---|---|---|
 | core |  | 1 | 1 |  |  | 6 |  |  |  | 8 |
-| d1 | 2 | 15 | 1 | 12 |  | 1 | 3 |  |  | 34 |
+| d1 | 2 | 15 | 1 | 13 |  | 1 | 3 |  |  | 35 |
 | d3 | 1 | 9 | 1 |  | 1 |  | 1 | 1 | 1 | 15 |
 | d4 | 2 | 5 | 3 |  | 2 | 1 |  |  |  | 13 |
 | d5 | 2 | 12 | 2 | 2 |  | 1 | 3 |  |  | 22 |
-| all | 7 | 42 | 8 | 14 | 3 | 9 | 7 | 1 | 1 | 92 |
+| all | 7 | 42 | 8 | 15 | 3 | 9 | 7 | 1 | 1 | 93 |
 
 ## CORE
 
@@ -327,7 +327,7 @@ Assumes [D1-007](#d1-007), [D1-014](#d1-014), [D1-015](#d1-015)
 
 For finite spectral resolution and a finite rest observation window, how large is the range of moving survival curves consistent with calibration in a dense product spectrum, through the first half-survival time?
 
-D1-018 and D1-020 treat narrow support and tails. D1-022 to D1-024 bound benchmark ambiguity, certify an upper crossing and cost a finite-count calibration. D1-025 to D1-027 constrain the same seven-band diameter to 1 through 127 steps. D1-028 explains alternating saturation. D1-029 exhibits a 12-step separation for the distinct finite-count record. D1-030 evaluates one moving readout across all 63 count-compatible candidates. D1-031 compares the two fixed designs on independent calibration records. Sharp values and physical readout systematics remain open.
+D1-018 and D1-020 treat narrow support and tails. D1-022 to D1-024 bound benchmark ambiguity, certify an upper crossing and cost a finite-count calibration. D1-025 to D1-027 constrain the same seven-band diameter to 1 through 127 steps. D1-028 explains alternating saturation. D1-029 exhibits a 12-step separation for the distinct finite-count record. D1-030 evaluates one moving readout across all 63 count-compatible candidates. D1-031 compares the two fixed designs on independent calibration records. D1-032 tests joint counts at fixed cost. Coverage outside the candidate grid, sharp compatible ranges and readout systematics remain open.
 
 Assumes [D1-010](#d1-010), [D1-011](#d1-011), [D1-014](#d1-014), [D1-015](#d1-015)
 
@@ -472,6 +472,16 @@ At fixed budget and nominal generator, step 538 improves worst-case six-step res
 Assumes [D1-027](#d1-027), [D1-029](#d1-029), [D1-030](#d1-030)
 
 [Record](../registry/d1.toml) · [test_transfer_and_discovery_control](../tests/test_calibration_transfer.py) · [Study](../directions/d1-duration/calibration-transfer/README.md)
+
+### D1-032
+
+**Joint moving counts at two steps versus a calibration-selected single step** · computation · computed · novelty unknown · since 0.10.11
+
+Splitting 26249 independent trials between steps 265 and 538 with a rectangular joint acceptance rule improves worst-case width-six success on 53 of 100 fresh calibration records, with no ties. The exact 95 percent interval on win frequency includes one half.
+
+Assumes [D1-029](#d1-029), [D1-030](#d1-030), [D1-031](#d1-031)
+
+[Record](../registry/d1.toml) · [test_joint_inversion_against_individual_counts](../tests/test_split_readout.py) · [test_split_against_calibration_selected_step](../tests/test_split_readout.py) · [Study](../directions/d1-duration/split-readout/README.md)
 
 ## D3
 

@@ -17,6 +17,9 @@ with the duration of the whole?
 
 ## Results so far
 
+The [split-readout study](split-readout/README.md) compares joint moving
+counts with the best calibration-selected single step at the same budget.
+
 The [calibration transfer study](calibration-transfer/README.md) compares
 the two fixed moving readout steps on 100 new records.
 

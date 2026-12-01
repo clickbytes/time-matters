@@ -12,22 +12,21 @@ readout = runpy.run_path(str(Path(__file__).resolve().parents[1] / "moving-reado
 prior = readout["prior"]
 
 
-def experiment(seeds=range(1, 101)):
+def calibrated_families(seeds):
     spectrum = prior["star_spectrum"](1024, .12, .014)
     grid = list(prior["calibration_grid"](spectrum))
     params = [(w, t) for w, tilts, _, _ in grid for t in tilts]
     rest = np.concatenate([r for _, _, r, _ in grid], axis=1)
     radial = np.concatenate([b for _, _, _, b in grid], axis=1)
     predictions = {}
-    records = []
     for seed in seeds:
         _, _, frequencies, tails, er, es = prior["observations"](spectrum, seed)
         mask = (np.max(abs(rest-frequencies[:, None]), axis=0) <= er)
         mask &= np.max(abs(radial-tails[:, None]), axis=0) <= es
         family = np.flatnonzero(mask)
         record = dict(seed=seed, size=len(family), eligible=False)
-        records.append(record)
         if not len(family):
+            yield record, None
             continue
         for i in family:
             if i not in predictions:
@@ -39,9 +38,17 @@ def experiment(seeds=range(1, 101)):
         crossing, p265, p538 = np.array([predictions[i] for i in family]).T
         crossing = crossing.astype(int)
         record.update(first=int(min(crossing)), last=int(max(crossing)))
-        if record["last"]-record["first"] <= 6:
+        record["eligible"] = record["last"]-record["first"] > 6
+        yield record, (crossing, p265, p538)
+
+
+def experiment(seeds=range(1, 101)):
+    records = []
+    for record, family in calibrated_families(seeds):
+        records.append(record)
+        if not record["eligible"]:
             continue
-        record["eligible"] = True
+        crossing, p265, p538 = family
         for step, p in ((265, p265), (538, p538)):
             scores = readout["evaluate"](p, crossing)[0]
             record[f"min{step}"] = float(min(scores))
