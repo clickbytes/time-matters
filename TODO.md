@@ -13,16 +13,19 @@ the order of events is not tied to matter (D3-003). These tests follow the
 | 3. Bound the share with the calibrated records (D1-063) | Carry members of the line $a+b=1$ through the delay-weighted rule of D1-039 on the 56 held-out records. | Does the comparison of two couplings become an estimate of one number? The ideal figure is 0.0096 at 26,249 moving trials (D1-062). |
 | 4. A limiting speed for all gaps (D1-047) | Look for a walk whose direction vector has no second component (D1-060): split-step walks and a four-component direction register. | Can the inertia of a walk be proportional to its rest energy, and can D1-042 hold for all excitations of one walk? This is the walk form of ARC-046. |
 
-**For the author.** D1-059 is recorded as an assumption of one study.
-Making it a principle of the hypothesis changes the formulation, which
-needs a pull request and the author's approval.
+**For the author.** D1-059 and D1-042 are recorded as assumptions of two
+studies, and they select the same coupling. Making either a principle of
+the hypothesis changes the formulation, which needs a pull request and the
+author's approval. New data, information or approaches enter the registry
+first, as questions or assumptions with an id.
 
 **Set aside with the position that time does not exist.** The questions
 stay in the registry and are not scheduled: what a resting excitation is
 compared with when no succession is given (D1-057), and which comparisons
 between separated processes survive a change of description (D1-052).
 
-**Parked.** The moving-readout design: clock transfer to motion, a lower
+**Parked.** The moving-readout design, which carries the open question of
+inference with unresolved modes (D1-017): clock transfer to motion, a lower
 moving budget and a physical implementation, as set out after the
 [delay-weighted comparison](directions/d1-duration/weighted-trigger/README.md#decision-and-next-branches).
 It tests which member of the family a device implements. For matter that is

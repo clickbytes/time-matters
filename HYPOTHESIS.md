@@ -1,6 +1,6 @@
 # HRCM — current formulation
 
-**Version:** 0.10.22 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
+**Version:** 0.10.23 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
 
 This file is the versioned text of the hypothesis. It changes only on `main`,
 and every change bumps the version (see [WORKFLOW.md](WORKFLOW.md)). The
@@ -284,10 +284,14 @@ In short:
   half the light deflection and is not a vacuum solution (ARC-011, ARC-012).
 - **Withdrawn:** the cubic correction to Schwarzschild (ARC-014).
 
-**Novelty.** Almost all of these results are known physics or reformulations
-of it, and the registry marks them so. Three elementary results were not found
-in a literature search: D5-009, D1-002 and D1-004. No result predicts anything
-that standard physics does not. The dependence of the limiting speed on the
+**Novelty.** Almost all of the results that have been checked against the
+literature are known physics or reformulations of it, and the registry
+marks them so. Thirty results, D1-009 to D1-040, have no recorded search
+yet and are marked `unknown`. Three elementary results were not found in a
+literature search: D5-009, D1-002 and D1-004. The other claims marked `new`
+are numerical values computed for the models of this repository, and the
+withdrawn ARC-014. No result predicts anything that standard physics does
+not. The dependence of the limiting speed on the
 gap (D1-043) is a known property of the assumed walk, not a prediction of
 the hypothesis.
 

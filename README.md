@@ -1,6 +1,6 @@
 # HRCM — the relational time of matter
 
-**Current version:** 0.10.22 · **Status:** research programme, not a confirmed theory
+**Current version:** 0.10.23 · **Status:** research programme, not a confirmed theory
 
 HRCM began with the question of whether time is a property of matter rather
 than of spacetime. It has grown into a programme that tries to recover time,
@@ -18,7 +18,8 @@ clocks can be assigned to matter, the causal structure cannot. See
 | Start with | What it answers |
 |---|---|
 | [Manuscript](manuscript/README.md) and [current hypothesis](HYPOTHESIS.md) | What does the programme propose, and which results have entered the paper? |
-| [Survival and special relativity (PDF, English and Polish)](output/pdf/Survival_and_special_relativity_EN-PL.pdf) | How does the model's survival observable compare with the clock prediction of special relativity? |
+| [Survival and special relativity (PDF, English and Polish)](output/pdf/Survival_and_special_relativity_EN-PL.pdf) | How does the model's survival observable compare with the clock prediction of special relativity? The note dates from 0.10.16. Its closing question, why the simulated ratio 1.93 differs from the Lorentz factor 1.73, is answered by [D1-043](claims/README.md#d1-043): the ratio follows the Lorentz factor of the excitation's own limiting speed, 1.92. |
+| [Review of 0.10.22](reviews/0.10.23.md) | What do the studies of 0.10.18 to 0.10.22 establish, what do they leave open, and are the records consistent? |
 | [Claims and evidence](claims/README.md) | Which statements are assumptions, theorems, computations or refutations? Each entry links to its evidence where available. |
 | [Entities](entities/README.md) | What is prepared, propagated or measured in each model? |
 | [Open questions](OPEN_QUESTIONS.md) and [research queue](TODO.md) | What remains unresolved and which calculation comes first? |

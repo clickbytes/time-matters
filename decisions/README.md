@@ -22,5 +22,7 @@
 
 Earlier changes are recorded in the [hypothesis changelog](../CHANGELOG.md).
 The [0.9.7 review](../reviews/0.9.7.md) audits early claims against their
-evidence and records corrections.
+evidence and records corrections. The [review of 0.10.22](../reviews/0.10.23.md)
+checks the records of 0.10.18 to 0.10.22 and states what those studies
+establish and what they leave open.
 The [queue](../TODO.md) gives the experiments proposed after the latest decision.

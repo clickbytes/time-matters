@@ -9,6 +9,17 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.23 — 2026-12-01
+
+A consistency review of 0.10.18 to 0.10.22 before new material is taken in.
+The paragraph on novelty in the hypothesis now says that thirty results,
+D1-009 to D1-040, have no recorded literature search. The README states
+that the research note in PDF predates D1-043, which answers its closing
+question. Notes that still called D1-048 open name the release that closed
+it, and the note of direction D1 states its present questions. The review
+records what the five iterations establish and what they leave open.
+[Review](reviews/0.10.23.md).
+
 ## 0.10.22 — 2026-12-01
 
 The author set aside the position that time does not exist and asked for a
