@@ -1,6 +1,6 @@
 # HRCM — current formulation
 
-**Version:** 0.9.5 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
+**Version:** 0.9.6 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
 
 This file is the versioned text of the hypothesis. It changes only on `main`,
 and every change bumps the version (see [WORKFLOW.md](WORKFLOW.md)). The
@@ -46,8 +46,11 @@ than of spacetime? Within general relativity this now has a precise answer
 - **A convention, unless matter has more than one scale.** As long as every
   kind of matter shares one scale, "time dilation belongs to matter" and "time
   dilation belongs to geometry" predict the same observations. The idea becomes
-  a physical claim only if different kinds of matter define different scales,
-  which experiments constrain tightly (D3-007, open).
+  a physical claim only if different kinds of matter define different scales
+  (D3-008). Nothing in the programme distinguishes kinds of matter, so it
+  predicts no such difference, and clock comparisons find none to about
+  3·10⁻⁷ (D3-009). In its present form the founding idea has no observable
+  content of its own.
 
 The founding idea is therefore replaced by this narrower statement:
 
@@ -101,9 +104,13 @@ Decided so far:
   kinetic energy stays away from zero; read by counting periods, one whose
   period is insensitive to its energy (D1-004, D1-005).
 
+- that the founding idea has no observable version of its own: only a
+  difference of scale between kinds of matter would be observable, and the
+  programme predicts none (D3-008).
+
 The next claims to decide are:
 
-- whether the founding idea has any observable version (D3-007).
+- a prediction not put in by hand (ARC-044), which no result so far supplies.
 
 ## Method
 

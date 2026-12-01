@@ -9,6 +9,20 @@ and have no tags.
 
 Nothing yet.
 
+## 0.9.6 — 2026-12-01
+
+The question whether the founding idea has an observable version is answered. The principles are unchanged.
+
+- **D3-008, proved.** Only a *difference* of scale between kinds of matter is
+  observable. A scale common to all matter is either a convention or a
+  different law of redshift, which every description assigns as it likes.
+- **D3-009, reported.** Comparisons of clocks of different kinds find no such
+  difference, to about 3·10⁻⁷ for hydrogen against caesium.
+- **Question D3-007 answered: no.** Nothing in the programme distinguishes
+  kinds of matter, so it predicts no difference, as general relativity does.
+  In its present form the founding idea has no observable content of its own.
+  `HYPOTHESIS.md` now says so.
+
 ## 0.9.5 — 2026-12-01
 
 A consolidating iteration: written proofs for the archive claims that were only checked by tests.
