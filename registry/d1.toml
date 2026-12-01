@@ -244,7 +244,7 @@ novelty = "unknown"
 direction = "d1"
 since = "0.10.2"
 assumes = ["D1-010", "D1-011", "D1-014", "D1-015"]
-note = "D1-018 and D1-020 treat narrow support and tails. D1-022 to D1-024 bound benchmark ambiguity, certify an upper crossing and cost a finite-count calibration. The sharp compatible range and physical readout systematics remain open."
+note = "D1-018 and D1-020 treat narrow support and tails. D1-022 to D1-024 bound benchmark ambiguity, certify an upper crossing and cost a finite-count calibration. D1-025 to D1-027 constrain the same seven-band diameter to 1 through 127 steps. Its sharp value and physical readout systematics remain open."
 
 [[claim]]
 id = "D1-018"
@@ -336,3 +336,42 @@ since = "0.10.5"
 assumes = ["D1-021", "D1-023"]
 source = "directions/d1-duration/finite-counts/README.md"
 evidence = ["tests/test_survival_bands.py::test_ambiguity_multiband_and_finite_counts"]
+
+[[claim]]
+id = "D1-025"
+title = "One-step ambiguity under the full seven-band observation"
+statement = "Opposite translations of 0.00005 preserve every rest probability and all six rounded tail observations of the benchmark. Their moving crossings are 267 and 266."
+kind = "computation"
+status = "computed"
+novelty = "unknown"
+direction = "d1"
+since = "0.10.6"
+assumes = ["D1-022", "D1-024"]
+source = "directions/d1-duration/pair-certificate/README.md"
+evidence = ["tests/test_survival_kernel.py::test_pair_benchmark"]
+
+[[claim]]
+id = "D1-026"
+title = "Continuous pair-kernel enclosure from rest and radial observations"
+statement = "Signed moving survival is bounded by the expectation of a rest-cosine and tail majorant plus a shell-weighted continuous interpolation correction."
+kind = "theorem"
+status = "derived"
+novelty = "unknown"
+direction = "d1"
+since = "0.10.6"
+assumes = ["D1-007", "D1-023"]
+proof = "proofs/D1-026.md"
+evidence = ["tests/test_survival_kernel.py::test_pair_bounds_at_edges_and_between_nodes"]
+
+[[claim]]
+id = "D1-027"
+title = "Tighter bounds and count design under the seven-band calibration"
+statement = "The fixed-data interval is 220 to 347. At 5205000 independent preparations the benchmark design gives width at most 240 with probability at least 0.95."
+kind = "computation"
+status = "computed"
+novelty = "unknown"
+direction = "d1"
+since = "0.10.6"
+assumes = ["D1-024", "D1-026"]
+source = "directions/d1-duration/pair-certificate/README.md"
+evidence = ["tests/test_survival_kernel.py::test_pair_benchmark"]

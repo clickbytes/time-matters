@@ -19,6 +19,8 @@ with the duration of the whole?
 
 The [finite-count experiment](finite-counts/README.md) compares intrinsic
 ambiguity, multiband enclosure and the shot budget for the 266-step crossing.
+The [pair-kernel study](pair-certificate/README.md) narrows the seven-band
+interval and tests translations against every calibrated tail.
 
 The [spectral-tail study](spectral-tails.md) extends unresolved survival
 intervals to narrow resonances inside a broad product band (D1-020/021).
