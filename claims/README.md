@@ -2,14 +2,14 @@
 
 Generated from the [claim registry](../registry). Use the permanent ID to link to a record.
 
-| direction | assumed | derived | reproduced | computed | reported | open | answered | refuted | withdrawn | total |
-|---|---|---|---|---|---|---|---|---|---|---|
-| core |  | 1 | 1 |  |  | 6 |  |  |  | 8 |
-| d1 | 4 | 26 | 1 | 25 |  | 6 | 8 |  |  | 70 |
-| d3 | 1 | 9 | 1 |  | 1 |  | 1 | 1 | 1 | 15 |
-| d4 | 2 | 5 | 3 |  | 2 | 1 |  |  |  | 13 |
-| d5 | 2 | 12 | 2 | 2 |  | 1 | 3 |  |  | 22 |
-| all | 9 | 53 | 8 | 27 | 3 | 14 | 12 | 1 | 1 | 128 |
+| direction | assumed | derived | checked | reproduced | computed | reported | open | answered | refuted | withdrawn | total |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| core |  | 1 |  | 13 |  | 3 | 34 | 1 |  |  | 52 |
+| d1 | 4 | 26 |  | 2 | 25 | 2 | 7 | 8 |  |  | 74 |
+| d3 | 1 | 9 | 1 | 2 |  | 2 |  | 1 | 1 | 1 | 18 |
+| d4 | 2 | 5 |  | 5 |  | 3 | 1 |  |  |  | 16 |
+| d5 | 2 | 12 |  | 2 | 2 |  | 1 | 3 |  |  | 22 |
+| all | 9 | 53 | 1 | 24 | 27 | 10 | 43 | 13 | 1 | 1 | 182 |
 
 ## CORE
 
@@ -41,6 +41,8 @@ Source · 0.1-0.2 Iterations 1 and 2; Can flat galactic rotation curves be descr
 
 Recover lapse, shift, spatial metric, the constraint algebra and propagating vacuum degrees of freedom from relations, with the full light deflection.
 
+Question 17 of the matrix (ARC-077) puts this as a reversal. ARC-091 recovers the linear kinetic term of a tensor field from an assumed gauge symmetry, and ARC-088 the count of its two components; neither derives the geometry.
+
 Source · 0.3 sections 7-9; Synthesis, open direction 11
 
 [Record](../registry/archive.toml)
@@ -51,7 +53,7 @@ Source · 0.3 sections 7-9; Synthesis, open direction 11
 
 Explain why inertial and gravitational mass coincide and where mass, charge and spin of persistent excitations come from.
 
-In the D1-007 walk the mass of an excitation is the strength of the coin that binds its two directions of motion, and the rate of the processes it carries is the expectation of that coin's generator (D1-060). The strength is an input there: the question where it comes from stays open.
+In the D1-007 walk the mass of an excitation is the strength of the coin that binds its two directions of motion, and the rate of the processes it carries is the expectation of that coin's generator (D1-060). The strength is an input there: the question where it comes from stays open. Questions 6, 7 and 16 of the matrix (ARC-066, ARC-067, ARC-076) put it as reversals, and H6 (ARC-056) is the hypothesis of a common microscopic origin. Counting atoms or nucleons fails (ARC-103); the known conditional answer for a massless spin-2 field is ARC-085.
 
 Source · 0.5 sections 2 and 8; 0.7 Iteration 7
 
@@ -63,6 +65,8 @@ Source · 0.5 sections 2 and 8; 0.7 Iteration 7
 
 Derive interference, the probability rule, composition of subsystems and the bound 2 sqrt 2 from independently justified rules, or state quantumness as an assumption of the branch.
 
+Question 19 of the matrix (ARC-079) asks whether constraints on composition are the fundamental facts. Recomputed conditions of that kind: no third-order interference (ARC-089), positivity that survives composition (ARC-092), complete positivity (ARC-093), consistency of processes and of their copies (ARC-086, ARC-087). None of them derives the probability rule or single outcomes.
+
 Source · 0.5 section 6; 0.7 Quantum mechanics: two competing branches
 
 [Record](../registry/archive.toml)
@@ -73,7 +77,7 @@ Source · 0.5 section 6; 0.7 Quantum mechanics: two competing branches
 
 Find the mechanism of the asymmetry of records; reversible entanglement and revivals of coherence do not supply it.
 
-Still open. D1-049 adds one negative fact: the set of states of a unitary history is the same for the history and for its reverse, so the direction of time is not a function of that set.
+Still open. D1-049 adds one negative fact: the set of states of a unitary history is the same for the history and for its reverse, so the direction of time is not a function of that set. ARC-097 adds another: records of the past do not keep the entropy of a system from falling. Question 18 of the matrix (ARC-078) puts the problem as a reversal.
 
 Source · 0.3 section 3; 0.5 section 7
 
@@ -85,6 +89,8 @@ Source · 0.3 section 3; 0.5 section 7
 
 Derive a dimensionless, representation-independent prediction that distinguishes a concrete HRCM realisation from GR and quantum mechanics and could refute it.
 
+The hand-over document of 2026-12-01 calls a formulation with such a prediction HRCM-M and states that it has not been formulated (ARC-055). None of the results of archive 0.36-0.67 is such a prediction; the source says so of each.
+
 Source · 0.2 postulate 10; Synthesis, open direction 12
 
 [Record](../registry/archive.toml)
@@ -95,9 +101,541 @@ Source · 0.2 postulate 10; Synthesis, open direction 12
 
 Explain why different kinds of excitation share the same limiting speed and full Lorentz symmetry.
 
-Still open. ARC-030 shows that two wave sectors on one lattice have different speeds. D1-043 gives the walk form: the limiting speed of an excitation of the D1-007 walk is the cosine of its gap, so different gaps have different limiting speeds. D1-047 asks whether any walk avoids this. D1-044 uses a relativity requirement for one excitation as an assumption (D1-042) and does not explain it.
+Still open. ARC-030 shows that two wave sectors on one lattice have different speeds. D1-043 gives the walk form: the limiting speed of an excitation of the D1-007 walk is the cosine of its gap, so different gaps have different limiting speeds. D1-047 asks whether any walk avoids this. D1-044 uses a relativity requirement for one excitation as an assumption (D1-042) and does not explain it. Question 14 of the matrix (ARC-074) puts the problem as a reversal, and ARC-058 states it as a test: the matrix of rates of several processes under several conditions has rank one.
 
 Source · 0.5 section 4; 0.7 Iteration 6
+
+[Record](../registry/archive.toml)
+
+### ARC-050
+
+**What makes change, persistence and interaction possible, and why do processes agree?** · question · open · novelty unknown · since 0.10.24
+
+What makes it possible for reality to contain existence, change, persistence and mutual interaction at all, and why do very different physical processes show concordant properties that can be represented by one geometry and one time?
+
+The author's newest central question, called the transfer of possibility. It is the fourth of four levels: the original intuition that time is a property of matter, the transfer of responsibility, the common origin, the transfer of possibility. The source keeps the first three and keeps fundamental time as a control. The central question of HYPOTHESIS.md is a different sentence; replacing it changes the formulation and needs the author's approval. The second half of the question is studied model by model in ARC-058, ARC-046 and D1-047.
+
+Source · Hand-over, sections I.8 and I.11
+
+[Record](../registry/archive.toml)
+
+### ARC-051
+
+**H1: matter as a persistent configuration** · conjecture · open · novelty unknown · since 0.10.24
+
+Objects may be autonomous, relatively persistent configurations of a deeper structure.
+
+One of six working hypotheses, H1 to H6; the source states that they are not axioms and that the failure of one does not refute the others. Illustrated in assumed field models: the kink of archive 0.14, the self-bound configurations of ARC-081 and the stable states of ARC-095. In each of them the field, the lattice or the potential is an input. Question 9 (ARC-069) asks the same from the side of identity. Precedents are named in the source; no search is recorded.
+
+Source · Hand-over, section I.2
+
+[Record](../registry/archive.toml)
+
+### ARC-052
+
+**H2: the time of matter** · conjecture · open · novelty unknown · since 0.10.24
+
+Temporal properties may result from the organisation of matter and of its transformations.
+
+The founding idea. Within general relativity it has an answer: the rate of clocks can be assigned to matter (D3-002), the causal structure cannot (D3-003), and the assignment is a convention unless kinds of matter differ in scale (D3-008). In the D1-007 walk the rate of a carried process is tied to the inertia of its internal energy by an identity (D1-065). Open is a mechanism that gives every process the same rate (ARC-058, ARC-041). The author keeps H2 and H3 as equal and parallel hypotheses.
+
+Source · Hand-over, section I.2
+
+[Record](../registry/archive.toml)
+
+### ARC-053
+
+**H3: the history of matter** · conjecture · open · novelty unknown · since 0.10.24
+
+The full nature of a process may include the structure of its history; proper time may be only one of the measures of that history.
+
+The source keeps three variants apart: the full present state suffices; an effective memory sits in degrees of freedom that are not observed; history is an independent part of the fundamental law. The hidden-state model of archive 0.26 is Markov once the hidden variables are included, so it shows the second variant only. In the walk an unlabelled history fixes its order up to reversal and its ratios of durations (D1-049). No effect is known here that separates a fundamental history from the full state with its environment (question 10, ARC-070).
+
+Source · Hand-over, sections I.2 and II.3 (archive 0.26-0.29)
+
+[Record](../registry/archive.toml)
+
+### ARC-054
+
+**H4: geometry from relations, propagation and motion** · conjecture · open · novelty unknown · since 0.10.24
+
+Space and spacetime may result from the organisation of relations, propagation and motion.
+
+The results so far are negative: degree, shortest paths, the pair statistic of an order, random regular graphs and the weight of fluctuating fields do not select a geometry (ARC-027, ARC-029, ARC-090, ARC-094, ARC-098). Direction D4 is parked on the question when different probes agree on one geometry.
+
+Source · Hand-over, section I.2
+
+[Record](../registry/archive.toml)
+
+### ARC-055
+
+**H5: a common origin of matter, history, time and geometry** · conjecture · open · novelty unknown · since 0.10.24
+
+Matter, its history, its temporal properties and the geometry of interactions may have a common origin in the rules by which physical structures exist, transform and compose.
+
+The sentence that the author accepted as the direction of development after archive 0.60. It does not say that matter, history, time and space are one thing; they may be different effects of one organisation, as pressure and temperature are. It is not the Statement of HYPOTHESIS.md: adopting it there changes the formulation and needs the author's approval. The source separates three kinds of success: HRCM-W, a reconstruction with the predictions of standard physics; HRCM-S, one mechanism from which several laws follow; HRCM-M, predictions that differ. HRCM-M has not been formulated (ARC-044). Question 20 (ARC-080) is this hypothesis as a question, and ARC-057 a proposed setting for it.
+
+Source · Hand-over, sections I.2 and II.1
+
+[Record](../registry/archive.toml)
+
+### ARC-056
+
+**H6: gravity from the organisation of matter and fields** · conjecture · open · novelty unknown · since 0.10.24
+
+Inertia, the active and the passive gravitational response and the temporal properties of matter may result from one common organisation of matter and fields.
+
+Opened by the author's suggestion that gravity may be a property of matter that comes straight from atoms. Variants in the source: G1, a source in the elementary constituents; G2, in binding energy and organisation; G3, in the internal dynamics of matter and fields; G4, one mechanism for inertia, gravity and temporal properties; G5, a collective effect. The simplest forms of G1, a charge per atom or per nucleon, fail (ARC-103). G2 to G5 are open. A mechanism has to cover radiation, matter without neutral atoms, neutron stars, the exterior of black holes and waves in vacuum; D3-003 shows that the shape of the light cones cannot be assigned to matter by a change of units. The step at which the work stopped is ARC-059.
+
+Source · Hand-over, sections I.2 and II.6 (branch HRCM-G, archive 0.66-0.67)
+
+[Record](../registry/archive.toml)
+
+### ARC-057
+
+**A structure of admissible transformations behind matter, history, time, space and gravity** · question · open · novelty unknown · since 0.10.24
+
+Is there a structure P of admissible transformations, given without a spacetime, particles or clocks, with explicit maps that recover matter, history, time, space and gravity from it?
+
+An open branch proposed after the matrix of twenty questions. The five maps are named and not constructed. An earlier proposal split the structure into admissible configurations, processes, rules of dependence and composition, and weights or amplitudes. Binding is not defined as P; it stays an open name. The source gives the first check: whether the disappearance of an external parameter is more than a reparametrisation. For one model the repository has that check: dropping the labels of a history of the walk leaves its order up to reversal and its ratios of durations (D1-049), and replacing the succession of states by one stationary state changes no prediction (D1-054).
+
+Source · Hand-over, sections I.9 and IV.3 (branch HRCM-P)
+
+[Record](../registry/archive.toml)
+
+### ARC-059
+
+**Which couplings of the parts of an atom do free-fall tests bound?** · question · open · novelty unknown · since 0.10.24
+
+With the masses and compositions of the materials actually compared in free-fall experiments, and their uncertainties, which combinations of the couplings x and y of ARC-104 are bounded, how tightly, and which stay undetermined?
+
+The step at which the archive stopped; its steps 0.68 to 0.70 were planned and not carried out. First calculation: the matrix of the differences of f_H and f_B for the pairs of materials of published tests, its rank and its null directions. The rules of the source apply: the estimate for pure isotopes (ARC-103) is not a bound for alloys, no bound is reported without the data, and nothing about the active mass follows from the passive one. Analyses of this kind exist for dilaton couplings (Damour and Donoghue, named by the source); the search belongs to this step.
+
+Source · Hand-over, sections II.9 and IV.3 (archive step 0.67)
+
+[Record](../registry/archive.toml)
+
+### ARC-061
+
+**Does time enable change, or does change enable time?** · question · open · novelty unknown · since 0.10.24
+
+Question 1 of the matrix. Does time make change possible, or does change make time possible? Alternative hypothesis: the possibility of transformation is fundamental and time is its measure.
+
+Source: Jacobi's reconstruction of duration is possible and does not prove that there is no fundamental time; the rules of transformation would have to be derived without putting time in first. Repository: duration is recovered from a path (ARC-023); the labels of a history can be dropped (D1-049) and the succession of states replaced by one stationary state with the same predictions (D1-054, D1-055), so no observable of the walk decides which comes first. The succession of steps and the rule of the walk remain inputs. The question is weaker than the position that time does not exist, which the author set aside in 0.10.22 (D1-064): it asks which of the two is prior and keeps fundamental time as a control.
+
+Source · Hand-over, section I.4, question 1
+
+[Record](../registry/archive.toml)
+
+### ARC-062
+
+**Does matter exist in time, or does it have temporal properties of its own?** · question · open · novelty unknown · since 0.10.24
+
+Question 2 of the matrix. Does matter exist in time, or does it possess its own temporal properties? Alternative hypothesis: temporal properties result from the organisation of matter.
+
+Source: mass, phase, decay and motion are linked, but through the dynamics that the models assume; a mechanism of universality is needed. Repository: the same finding in sharper form. Within general relativity the rate of clocks can be assigned to matter and the causal structure cannot (D3-002, D3-003). In the walk the rate of a carried process equals the response of the carrier's motion to its internal energy, for any dispersion (D1-065). That every internal energy has inertia is assumed (D1-042, D1-059). The mechanism of universality is ARC-058, ARC-041 and D1-047.
+
+Source · Hand-over, section I.4, question 2
+
+[Record](../registry/archive.toml)
+
+### ARC-063
+
+**Does gravity change time, or the conditions under which matter transforms?** · question · answered · novelty unknown · since 0.10.24
+
+Question 3 of the matrix. Does gravity change time, or the physical conditions of the transformations of matter? Alternative hypothesis: dilation is the common response of processes to their surroundings.
+
+Answered within general relativity by D3-001, D3-002, D3-003 and D3-008. A change of units moves the whole gravitational redshift and the fall of a body at rest from the metric into a position-dependent scale of matter and changes no count of clock cycles: the two readings are one theory, as the source also concludes. The bending of light, the Sagnac effect and the curvature of empty space cannot be moved. The readings differ in observations only if kinds of matter differ in scale, and clock comparisons bound such a difference at about 3e-7 (D3-009). Why all kinds of matter share one scale is not answered: that is ARC-041 and question 16 (ARC-076).
+
+Source · Hand-over, section I.4, question 3
+
+[Record](../registry/archive.toml)
+
+### ARC-064
+
+**Is time necessary for a history to exist?** · question · open · novelty unknown · since 0.10.24
+
+Question 4 of the matrix. Is time necessary for the existence of a history? Alternative hypothesis: the history may be fundamental and duration secondary.
+
+Source: partial orders and formalisms of histories avoid a single global parameter; order, causality and the interval still need an explanation of their own. Repository: an unlabelled history of the walk keeps its order up to reversal and its ratios of durations unless it repeats exactly (D1-049), and one stationary state holds the decay of a moving excitation without a succession (D1-054). Recomputed from the archive: operations related only by a partial order give one operator in every allowed order (ARC-082), and consistent processes exist without a fixed order of the parties (ARC-086). None of these produces the order or the interval from something else.
+
+Source · Hand-over, section I.4, question 4
+
+[Record](../registry/archive.toml)
+
+### ARC-065
+
+**Do all processes need one time?** · question · open · novelty unknown · since 0.10.24
+
+Question 5 of the matrix. Do all processes need one time? Alternative hypothesis: a common time results from the agreement of different processes.
+
+Source: that the rates factorise is a criterion of agreement and not its origin, and in models with several sectors the agreement can fail. Repository: for clocks coupled through gravity, dilation is the same for all kinds of clocks exactly when the coupling is between their energies (D5-012, which answered ARC-048). For processes carried by one excitation of the walk the rate is common exactly when every internal energy enters through the gap (D1-044, D1-061, D1-065), and that is assumed. Excitations of different gaps have different limiting speeds (D1-043, D1-047), and two wave sectors on one lattice have different speeds (ARC-030). The test of the matrix of rates is ARC-058.
+
+Source · Hand-over, section I.4, question 5
+
+[Record](../registry/archive.toml)
+
+### ARC-066
+
+**Does matter have mass, or does its organisation generate mass?** · question · open · novelty unknown · since 0.10.24
+
+Question 6 of the matrix. Does matter possess mass, or does its organisation generate mass? Alternative hypothesis: mass results from the energetic structure and the interactions.
+
+Source: strong precedents exist, namely binding energy, the mass of the proton from the dynamics of quarks and gluons, and the mass of bound systems; the masses of the elementary particles are not explained. Repository: in the walk the mass of an excitation is the strength of the coin that binds its two directions of motion, and that strength is an input (D1-060, ARC-041). Archive models in which mass follows from an assumed field theory: the kink of 0.14, the self-bound configurations of ARC-081 and the field energy of ARC-101.
+
+Source · Hand-over, section I.4, question 6
+
+[Record](../registry/archive.toml)
+
+### ARC-067
+
+**Does mass cause inertia, or do both come from one structure?** · question · open · novelty unknown · since 0.10.24
+
+Question 7 of the matrix. Does mass cause inertia, or do both result from a common structure? Alternative hypothesis: inertia is the response of a persistent configuration to a change of its motion.
+
+Source: soliton models reproduce the relations conditionally; the symmetry and the relation between energy and momentum still have to be derived. Repository: for a process carried by an excitation, its rate and the inertia of its internal energy are two derivatives of one eigenphase, whatever the dispersion (D1-065), and internal energy without inertia would run on absolute time. The inertia of the carrier itself is not proportional to its rest phase in the walk, and the dispersion is assumed. The source gives a counterexample that belongs here: a dispersion that is homogeneous of degree one in momentum and mass keeps the link between the action and the mass response and is not Lorentz invariant (Hand-over, section III.13; reported, not recomputed).
+
+Source · Hand-over, section I.4, question 7
+
+[Record](../registry/archive.toml)
+
+### ARC-068
+
+**Does matter have a lifetime, or do the available transformations fix how long it lasts?** · question · open · novelty unknown · since 0.10.24
+
+Question 8 of the matrix. Does matter possess a lifetime, or do the available transformations determine its persistence? Alternative hypothesis: stability and decay follow from the structure of the possible final states.
+
+Source: spectral models show such a mechanism and agree with known physics; it is not derived from binding. Repository: in the walk the survival of an excitation at rest is fixed by the weights and positions of its spectral lines, and its survival in motion by those and by the coupling (D1-009, D1-015, D1-044). Recomputed from the archive: a level coupled to a band of masses decays for weak coupling and keeps stable states above the thresholds g^2 = 1.5 and 2.5 (ARC-095). Reported: survival from a spectrum of masses at fixed momentum, and stability that depends on the total momentum in a lattice (ARC-083). The bibliography of those archive reports is where the literature search owed for D1-008 to D1-040 should start.
+
+Source · Hand-over, section I.4, question 8
+
+[Record](../registry/archive.toml)
+
+### ARC-069
+
+**Is matter made of elements, or is it a persistent way of organising them?** · question · open · novelty unknown · since 0.10.24
+
+Question 9 of the matrix. Does matter consist of elements, or is it a persistent way of organising them? Alternative hypothesis: the identity of an object results from the invariants of its transformations.
+
+Source: Q-balls, solitons and defects illustrate the possibility and still assume particular fields, lattices or potentials. Repository: which degrees of freedom count as the parts is fixed by the dynamics in some cases and not in others (D5-004, D5-009; ARC-047 in general). The metastable groups of archive 0.25 show an object that is a set of microstates and not one of them (reported).
+
+Source · Hand-over, section I.4, question 9
+
+[Record](../registry/archive.toml)
+
+### ARC-070
+
+**Does the present state define matter completely?** · question · open · novelty unknown · since 0.10.24
+
+Question 10 of the matrix. Does the present state define matter completely? Alternative hypothesis: the history may hold further physically relevant properties.
+
+Source: effective memory exists; a fundamental memory beyond the full state with its environment has not been shown. Recomputed from the archive: the number of excitations after a change of scale depends on how the scale changed between the same two end values, while the full state stays pure and standard (ARC-100). Reported: a phase picked up around a loop is a fact about the path that no local state holds (ARC-101). Both are properties of the full state. The source proposes the test: different preparations that give the same local state, with the memory of the environment controlled. No such difference is predicted here.
+
+Source · Hand-over, section I.4, question 10
+
+[Record](../registry/archive.toml)
+
+### ARC-071
+
+**Does space enable interactions, or do interactions define space?** · question · open · novelty unknown · since 0.10.24
+
+Question 11 of the matrix. Does space make interactions possible, or do interactions define space? Alternative hypothesis: geometry results from the organisation of physical dependences.
+
+Source: a partial reconstruction is possible; the adjacency matrix alone fixes neither the spectrum of propagating modes, nor the topology, nor the dynamics. Repository: the same shortest path allows different responses (ARC-029), and eliminating a field gives an interaction set by the resistance distance (ARC-031). Reported: on one cube graph the choice of elementary loops changes the propagating modes and leaves the static response alone (ARC-101). Direction D4 is parked on the question when different probes agree on one geometry.
+
+Source · Hand-over, section I.4, question 11
+
+[Record](../registry/archive.toml)
+
+### ARC-072
+
+**Does distance limit interaction, or does limited interaction create distance?** · question · open · novelty unknown · since 0.10.24
+
+Question 12 of the matrix. Does distance limit interaction, or does the limitation of interaction create distance? Alternative hypothesis: distance is an effective measure of how available an influence is.
+
+Source: the strength of an interaction and entanglement are not by themselves measures of distance; independent probes and limits on signalling are needed. Repository: a static response of long range follows from local couplings (ARC-031; archive 0.56, reported in ARC-094), and it says nothing about how fast a change travels. Recomputed from the archive: maps that are equally admissible differ completely in what they let one party signal to another (ARC-093).
+
+Source · Hand-over, section I.4, question 12
+
+[Record](../registry/archive.toml)
+
+### ARC-073
+
+**Does space have three dimensions, or do matter and relations select them?** · question · open · novelty unknown · since 0.10.24
+
+Question 13 of the matrix. Does space possess three dimensions, or do matter and relations select such an organisation? Alternative hypothesis: the dimension results from a mechanism that selects structures.
+
+The reversal form of ARC-045. Source: random graphs, a preference for short cycles and Gaussian fluctuations do not select three dimensions. Repository: degree does not fix dimension (ARC-027), and rewarding short loops favours small clusters (ARC-028). Recomputed from the archive: among the 19,320 connected graphs of degree three on eight labelled vertices the weight of fluctuating fields lowers the share of the cube (ARC-098), and an order with two levels matches the pair statistic of four dimensions without containing a chain of three events (ARC-090). Reported: random graphs of degree six (ARC-094). No rule that selects three dimensions is known here.
+
+Source · Hand-over, section I.4, question 13
+
+[Record](../registry/archive.toml)
+
+### ARC-074
+
+**Does space limit the speed of propagation, or do the rules of propagation define geometry?** · question · open · novelty unknown · since 0.10.24
+
+Question 14 of the matrix. Does space limit the speed of propagation, or do the rules of propagation define geometry? Alternative hypothesis: causal cones emerge from the dynamics of the sectors.
+
+The reversal form of ARC-046. Source: possible in wave models; a common cone guarantees neither a common metric for matter nor universal free fall. Repository: sectors on one lattice have different speeds (ARC-030); the limiting speed of an excitation of the walk is the cosine of its gap (D1-043, D1-047); the cones are the part of gravity that cannot be assigned to matter (D3-003). Reported: a probe coupled to the current of a self-bound configuration sees a cone of its own, and sectors with one cone and different mass responses fall differently (ARC-084), which is the observable difference of D3-008.
+
+Source · Hand-over, section I.4, question 14
+
+[Record](../registry/archive.toml)
+
+### ARC-075
+
+**Is the vacuum empty space, or a separate state of a deeper structure?** · question · open · novelty unknown · since 0.10.24
+
+Question 15 of the matrix. Is the vacuum empty space, or a separate state of a deeper structure? Alternative hypothesis: matter and vacuum are different realisations of one foundation.
+
+Source: an open direction; waves, fields, causality and gravity would have to be recovered without ordinary atoms. Repository: nothing models a vacuum. One constraint is on record: gravitational waves and the curvature of empty space are the same in every description that moves time dilation into matter (D3-003, D3-005), so they are not properties of the matter present. Any account of gravity as a property of matter (ARC-056) has to pass this.
+
+Source · Hand-over, section I.4, question 15
+
+[Record](../registry/archive.toml)
+
+### ARC-076
+
+**Does mass cause gravity, or do both have one microscopic origin?** · question · open · novelty unknown · since 0.10.24
+
+Question 16 of the matrix. Does mass cause gravity, or do both have a common microscopic origin? Alternative hypothesis: mass and the gravitational property result from the organisation of matter and fields.
+
+The reversal form of ARC-041. Source: counting atoms or nucleons is not enough; the MICROSCOPE experiment requires the response to be universal to about 1e-15; the active source has to be studied separately from the passive response. Recomputed from the archive: a gravitational charge per nucleon gives a difference of 9.05e-4 between the free fall of titanium-48 and of platinum-195 (ARC-103), and a comparison of free fall bounds one combination of the couplings of the parts of an atom (ARC-104). Repository: dilation is universal exactly when the coupling is to energy (D5-012), and a difference of scale between kinds of matter is the only observable form of the founding idea (D3-008). The unfinished analysis is ARC-059.
+
+Source · Hand-over, section I.4, question 16
+
+[Record](../registry/archive.toml)
+
+### ARC-077
+
+**Does curvature cause the motion of matter, or do common rules of motion define curvature?** · question · open · novelty unknown · since 0.10.24
+
+Question 17 of the matrix. Does curvature cause the motion of matter, or do common rules of motion define curvature? Alternative hypothesis: geometry is an effective representation of the organisation of physical histories.
+
+The reversal form of ARC-040. Source: a conditional reconstruction is possible; the full dynamics of Einstein's equations, with lensing and waves in vacuum, is not derived. The source adds that in general relativity matter and geometry act on each other, so neither is simply the cause. Repository: a description by a single scalar is classified by the light deflection it gives (D3-004), and a variable lapse on flat space gives half of it (ARC-011). Recomputed from the archive: gauge invariance fixes the kinetic term of a symmetric tensor field and leaves two modes on the light cone (ARC-091), with the spacetime, Lorentz invariance and the gauge symmetry assumed.
+
+Source · Hand-over, section I.4, question 17
+
+[Record](../registry/archive.toml)
+
+### ARC-078
+
+**Does time set the direction of change, or does the asymmetry of change set the direction of time?** · question · open · novelty unknown · since 0.10.24
+
+Question 18 of the matrix. Does time fix the direction of change, or does the asymmetry of change fix the direction of time? Alternative hypothesis: the arrow of time results from the organisation of the available histories.
+
+The reversal form of ARC-043. Source: records are not enough for the local entropy to grow monotonically; boundary conditions or a justified asymmetry of the dynamics are needed. Repository: the set of states of a unitary history is the same for the history and for its reverse, so the direction is not a function of that set (D1-049). Recomputed from the archive: reversible operations lower the entropy of a system while the records of its earlier state are kept (ARC-097). Reported: a direction written into the rules of a stationary process (archive 0.24), and two opposite arrows from a condition of low entropy in the middle of a history (archive 0.28 to 0.29).
+
+Source · Hand-over, section I.4, question 18
+
+[Record](../registry/archive.toml)
+
+### ARC-079
+
+**Do the laws of physics say what must happen, or what may exist?** · question · open · novelty unknown · since 0.10.24
+
+Question 19 of the matrix. Do the laws of physics determine what must happen, or what may exist? Alternative hypothesis: the fundamental facts are constraints on what is admissible and on how processes compose.
+
+Related to ARC-042. Source: the consistency of one model does not guarantee the consistency of a composition, and consistency alone does not select locality or physics. Recomputed from the archive: twelve of the 256 two-party processes are consistent and each of them has an order, while a three-party process is consistent without one (ARC-086); two copies of it are inconsistent for 5,334 of 13,824 joint operations (ARC-087); a measure that is positive on every set of histories turns negative for a composed system (ARC-092); complete positivity does not fix what a map signals (ARC-093). Composition is a real constraint. No single axiom is known here that yields these conditions together with locality.
+
+Source · Hand-over, section I.4, question 19
+
+[Record](../registry/archive.toml)
+
+### ARC-080
+
+**Are matter, space and time independent foundations?** · question · open · novelty unknown · since 0.10.24
+
+Question 20 of the matrix. Are matter, space and time independent foundations? Alternative hypothesis: all three may result from one structure of the possibilities of physical transformation.
+
+The main integrating hypothesis of the source, undecided there and here: several independent laws would have to be recovered from one mechanism. It is H5 (ARC-055) as a question, with ARC-057 as a proposed setting. The repository has no result that derives two of the three from a common structure. Its results so far separate what can be moved between them by a change of description from what cannot, which is the organising principle of HYPOTHESIS.md.
+
+Source · Hand-over, section I.4, question 20
+
+[Record](../registry/archive.toml)
+
+### ARC-081
+
+**Self-bound configurations of a complex field** · computation · reported · novelty known · since 0.10.24
+
+For the complex field with potential U(f) = m^2 f^2 / 2 - lambda f^4 / 4 + g f^6 / 6, m = 1, lambda = 2, g = 1.5, in one space dimension, the archive reports localised solutions f(x) exp(-i omega t) with energy below m Q for nine frequencies (E / Q from 0.853 at omega = 0.72 to 0.993 at omega = 0.98), dE/dQ = omega to 1.2e-8, a solution moving at speed 0.6 whose phase advances at 0.640037 per unit time against the expected 0.64, growth of a perturbed uniform condensate at 0.240430 against the predicted 0.240429 with seven clumps formed, and emission into a second field at the predicted power once twice the frequency exceeds the mass of that field.
+
+Known physics: Q-balls (Coleman 1985) and the fragmentation of a condensate (Kasuya and Kawasaki 2000), both cited by the archive. Not recomputed: the numbers come from field simulations whose scripts are in the archive. The slowing of the phase of the moving solution follows from the Lorentz symmetry of the assumed field equation. A stable profile does not show that such objects form by themselves, and an energy threshold does not show that they decay at once.
+
+Source · Archive 0.36, 0.41 and 0.46 (report 0.36-0.40 section 2, report 0.41-0.45 section 2, report 0.46-0.50)
+
+[Record](../registry/archive.toml)
+
+### ARC-082
+
+**Orders allowed by a partial order of operations give one operator** · computation · reproduced · novelty known · since 0.10.24
+
+Five operations with the relations A before C, B before D, C before D and C before E can be carried out in 7 of the 120 orders, and in 10 when the relation between C and D is dropped. If operations that the relations leave unordered act on different factors, all 7 orders give the same operator and the 3 further orders do not.
+
+Elementary: operations on different factors commute. The counts are recomputed, and the statement about the operators is checked with gates chosen here. The archive's figures for its own gates, an operator distance of 1.47838 and a minimum fidelity of 0.94972 after the relation is dropped, are not recomputed. Commutation makes the result independent of the order chosen; it does not produce the partial order.
+
+Source · Archive 0.37 (report 0.36-0.40 section 3)
+
+[Record](../registry/archive.toml) · [test_orders_allowed_by_a_partial_order_give_one_operator](../tests/test_archive_checks.py)
+
+### ARC-085
+
+**A soft spin-2 field couples to all matter with one strength** · theorem · reported · novelty known · since 0.10.24
+
+If a massless spin-2 field couples to two species with strengths kappa_A and kappa_B, the consistency of the amplitude for emitting a soft quantum in a scattering that exchanges momentum requires (kappa_A - kappa_B) Delta p_A = 0, so the strengths are equal.
+
+Weinberg (1964), cited by the archive, which checks the identity numerically for one scattering. It assumes Lorentz invariance and a massless spin-2 field and derives neither. It is the known conditional answer to why gravity couples to everything alike (ARC-041).
+
+Source · Archive 0.40 (report 0.36-0.40 section 6)
+
+[Record](../registry/archive.toml)
+
+### ARC-086
+
+**Consistent classical processes with and without an order** · computation · reproduced · novelty known · since 0.10.24
+
+A deterministic process returns to each party an input computed from the outputs of the parties, and it is consistent when this loop has exactly one solution for every choice of local operations. Of the 256 processes of two parties with one bit each, 12 are consistent: four without influence and four with influence in each direction, none with influence both ways. For three parties the process i_A = (1 - o_B) o_C, i_B = (1 - o_C) o_A, i_C = (1 - o_A) o_B is consistent for all 64 choices of local operations, although every input depends on the outputs of both other parties.
+
+Known: Baumeler and Wolf (2016), cited by the archive. Consistency does not imply a global order of the parties once there are three of them.
+
+Source · Archive 0.42 (report 0.41-0.45 section 3)
+
+[Record](../registry/archive.toml) · [test_twelve_of_256_two_party_processes_are_consistent](../tests/test_archive_checks.py) · [test_three_parties_without_an_order_have_one_solution_for_every_operation](../tests/test_archive_checks.py)
+
+### ARC-087
+
+**Two copies of a consistent process need not be consistent** · computation · reproduced · novelty known · since 0.10.24
+
+Take two copies of the three-party process of ARC-086 and let each party apply one of the 24 reversible maps to its pair of bits. Of the 13,824 choices, 8,490 leave exactly one solution, 2,784 none, 2,370 two, 126 three and 54 four, so 5,334 are inconsistent. All 4,096 choices that act on each copy by itself are consistent, and so are all 13,824 choices for two copies of a process with a fixed order.
+
+That valid processes need not compose is known for quantum process matrices (Jia and Sakharwade, Phys. Rev. A 97, 032110, 2018; Guérin, Krumm, Budroni and Brukner, New J. Phys. 21, 012001, 2019). The counts for this classical process are values computed for it. Consistency of the parts is weaker than consistency of the whole, which the matrix records under question 19 (ARC-079).
+
+Assumes [ARC-086](#arc-086)
+
+Source · Archive 0.47 (report 0.46-0.50, section 0.47)
+
+[Record](../registry/archive.toml) · [test_two_copies_of_a_consistent_process_need_not_be_consistent](../tests/test_archive_checks.py)
+
+### ARC-088
+
+**Transversality and a vanishing trace leave two tensor components** · computation · reproduced · novelty known · since 0.10.24
+
+A symmetric tensor in three dimensions has six components. The condition k_i E_ij = 0 leaves three, and a vanishing trace as well leaves two. The transverse traceless projection P T P - P tr(P T) / 2, with P the projector across the direction of propagation, has rank two.
+
+Textbook counting, checked numerically for random directions. Not recomputed: the archive's statement that the composite tensor of two free scalar fields has a two-particle continuum, G(t) = 1 / (80 pi^2 t^5), and no isolated massless state. A tensor structure alone gives no graviton, and the theorem of Weinberg and Witten limits composite ones under its own assumptions.
+
+Source · Archive 0.44 and 0.59 (report 0.41-0.45 section 5, report 0.56-0.60 section 0.59)
+
+[Record](../registry/archive.toml) · [test_transversality_leaves_three_components_and_a_vanishing_trace_two](../tests/test_archive_checks.py)
+
+### ARC-089
+
+**No third-order interference for a quadratic measure** · theorem · reproduced · novelty known · since 0.10.24
+
+If the measure of a set of alternatives is the sum of a decoherence functional over the set, then mu(ABC) - mu(AB) - mu(AC) - mu(BC) + mu(A) + mu(B) + mu(C) = 0 for any three alternatives. For three paths with phases 0, 2 pi / 3 and 4 pi / 3 whose records overlap by r, the measure of the three together is (1 - r) / 3 and the records have the spectrum (1 + 2 r) / 3, (1 - r) / 3, (1 - r) / 3.
+
+Known: Sorkin (1994), cited by the archive. The identity follows from the measure being quadratic in amplitudes, which is assumed; the probability rule is not derived (ARC-042).
+
+Source · Archive 0.45 (report 0.41-0.45 section 6)
+
+[Record](../registry/archive.toml) · [test_third_order_interference_vanishes_for_a_quadratic_measure](../tests/test_archive_checks.py)
+
+### ARC-091
+
+**Gauge invariance fixes the kinetic term of a symmetric tensor field** · theorem · reproduced · novelty known · since 0.10.24
+
+For a symmetric tensor field h in four dimensions, the general Lorentz-invariant action that is quadratic in h and of second order in the momentum p has the four terms p^2 h_mn h^mn, (p h)_n (p h)^n, p^m p^n h_mn h and p^2 h^2, h being the trace. It is invariant under h_mn -> h_mn + p_m xi_n + p_n xi_m exactly for coefficients in the ratio 1 : -2 : 2 : -1. With these, the solutions that are not gauge directions number zero for momenta off the light cone and two on it.
+
+Known: the massless theory of Fierz and Pauli. Exact symbolic computation. The spacetime, its dimension, Lorentz invariance, the field and the gauge symmetry are assumed, so this recovers the linear kinetic term of general relativity and not gravity (ARC-040).
+
+Source · Archive 0.49 (report 0.46-0.50, section 0.49)
+
+[Record](../registry/archive.toml) · [test_gauge_invariance_fixes_the_kinetic_term_of_a_tensor_field](../tests/test_archive_checks.py)
+
+### ARC-092
+
+**A positive measure of histories can turn negative when systems are composed** · computation · reproduced · novelty known · since 0.10.24
+
+The functional with rows (2/25, 8/25, 0), (8/25, 2/25, 0), (0, 0, 1/5) on three histories gives a non-negative measure to each of the eight sets of histories, measure one to all three together and no third-order interference, and it is not positive semidefinite. Composed with the positive definite functional with rows (7/10, -1/5), (-1/5, 7/10) of a second system, it gives the measure -2/125 to two of the 64 sets: the first history with one alternative of the second system together with the second history with the other alternative. The product of the second functional with itself gives no negative measure.
+
+Known: weak positivity is not preserved under composition and strong positivity is (Boës and Navascués 2017; Dowker and Wilkes 2022, cited by the archive). Exact rational arithmetic. A product of positive semidefinite functionals is positive semidefinite, so strong positivity is the condition that survives composition; it is not a reconstruction of quantum theory.
+
+Source · Archive 0.50 (report 0.46-0.50, section 0.50)
+
+[Record](../registry/archive.toml) · [test_a_positive_measure_can_turn_negative_when_systems_are_composed](../tests/test_archive_checks.py)
+
+### ARC-093
+
+**Complete positivity does not fix what a map signals** · computation · reproduced · novelty known · since 0.10.24
+
+The map rho -> (1 - p) rho^T + p tr(rho) 1/2 on one qubit is positive for every p between 0 and 1, and its normalised Choi matrix has the eigenvalue (3 p - 2) / 4 once and (2 - p) / 4 three times, so the map is completely positive exactly for p >= 2/3. Three completely positive maps of two qubits, the identity, the swap and the preparation of a fixed Bell state, let a choice at the first qubit change the state of the second by the trace distance 0, 1 and 0.
+
+Textbook facts (Choi 1975, cited by the archive). Whether a map stays admissible beside a bystander is a different property from locality and from the absence of signalling.
+
+Source · Archive 0.51 (report 0.51-0.55, section 0.51)
+
+[Record](../registry/archive.toml) · [test_transposition_with_noise_is_completely_positive_from_two_thirds](../tests/test_archive_checks.py) · [test_valid_channels_differ_in_what_they_signal](../tests/test_archive_checks.py)
+
+### ARC-096
+
+**An energy cost protects an imposed constraint, quadratically** · computation · reproduced · novelty known · since 0.10.24
+
+In the toric code on a periodic 2 x 2 lattice with eight qubits, H = -U sum A_v - sum B_f - h sum Z_e, the field h does not commute with the constraints A_v = 1. In the ground state at h = 0.1 the share of violated constraints is 2.3298 %, 0.5221 %, 0.1264 %, 0.03134 % and 0.007818 % for U = 0.5, 1, 2, 4 and 8, falling as (h / U)^2 for large U.
+
+Known: Kitaev (2003); Halimeh and Hauke (2020), cited by the archive. The form of the constraint and the lattice are put in. The energy cost protects them and does not derive them.
+
+Source · Archive 0.54 (report 0.51-0.55, section 0.54)
+
+[Record](../registry/archive.toml) · [test_an_energy_cost_suppresses_violations_of_a_constraint_quadratically](../tests/test_archive_checks.py)
+
+### ARC-097
+
+**Records do not keep local entropy from falling** · computation · reproduced · novelty known · since 0.10.24
+
+A random bit S is copied reversibly into four record bits and then reset from one of them: the entropy of S goes 1, 1, 0 bit, that of the records 0, 1, 1, and the total stays 1. If a recorded random bit decides whether the reset happens, the entropy of S falls from 1 to 0.811278 bit while the total stays 2 and the records still fix the earlier value of S. Two record states that overlap by r in each of k fragments are told apart with the optimal probability (1 + sqrt(1 - r^(2k))) / 2: 80 % for one fragment and 99.29 % for eight at r = 0.8.
+
+Known: the proposal of Maccone (2009) and the comment of Jennings and Rudolph, and the redundancy of records in quantum Darwinism (Zurek 2009), all cited by the archive. The clean record bits at the start are a resource of low entropy. Records make histories distinguishable and do not by themselves give an arrow of time (ARC-043).
+
+Source · Archive 0.55 (report 0.51-0.55, section 0.55)
+
+[Record](../registry/archive.toml) · [test_records_do_not_keep_local_entropy_from_falling](../tests/test_archive_checks.py) · [test_more_records_make_two_histories_easier_to_tell_apart](../tests/test_archive_checks.py)
+
+### ARC-099
+
+**Ground states of square ice** · computation · reproduced · novelty known · since 0.10.24
+
+Arrows on the bonds of a periodic L x L square lattice with the energy J sum Q_v^2 / 2, Q_v being the number of arrows that leave a vertex minus the number that enter it, have 18, 148, 2,970, 143,224 and 16,448,400 ground states with Q_v = 0 everywhere for L = 2 to 6.
+
+A known model (square ice; the archive cites Henley 2010). Recomputed with a transfer matrix. The constraint Q_v = 0 has the form of Gauss's law and is imposed through the energy, as in ARC-096. Not recomputed: the thermal shares of the constrained sector, and the cost 4 J of a pair of defects at separations up to eleven.
+
+Source · Archive 0.59 (report 0.56-0.60, section 0.59)
+
+[Record](../registry/archive.toml) · [test_ground_states_of_square_ice](../tests/test_archive_checks.py)
+
+### ARC-100
+
+**Excitations created by a changing scale depend on its history** · computation · reproduced · novelty known · since 0.10.24
+
+For a mode with k = m = 1 of a conformally coupled field whose squared scale factor rises from 1 to 4 as 5/2 + (3/2) tanh(eta / T), the number of created excitations is sinh^2(pi T (w_out - w_in) / 2) / (sinh(pi T w_in) sinh(pi T w_out)) with w_in = sqrt 2 and w_out = sqrt 5: 0.04792882, 0.02836042, 0.00626146, 0.00011823 and 1.892e-8 for T = 0.1, 0.25, 0.5, 1 and 2. A massless mode creates none. Two sudden changes of the scale factor, from 1 to 2 and back, separated by a time W leave 4 n (n + 1) sin^2(w_out W) excitations with n = (w_out - w_in)^2 / (4 w_in w_out), at most 9/40.
+
+Known: the solvable expansion that the archive calls the classical example of Birrell and Davies. The closed form is checked against a numerical integration of the mode equation. The scale factor is prescribed, so there is no back-reaction. The same end values of the scale with different histories give different numbers while the state of the field stays pure: a dependence on history that the full state accounts for (question 10, ARC-070).
+
+Source · Archive 0.60 (report 0.56-0.60, section 0.60)
+
+[Record](../registry/archive.toml) · [test_created_excitations_depend_on_how_the_scale_changed](../tests/test_archive_checks.py) · [test_two_sudden_changes_leave_a_number_set_by_the_waiting_phase](../tests/test_archive_checks.py)
+
+### ARC-101
+
+**Matter coupled to its own gauge field** · computation · reported · novelty known · since 0.10.24
+
+For the complex field of ARC-081 in three dimensions coupled to a U(1) gauge field with charge e, the archive reports spherical solutions of charge Q = 125 whose energy per charge rises from 0.953249 at e = 0 to 1.009995 at e = 0.20 and crosses 1 at e = 0.180753, with dE/dQ = omega to 3e-9 and dE/d(e^2) at fixed Q equal to the field energy over e^2. On a lattice of 24^3 sites two configurations of opposite charge exchange energy with the field at a relative energy error below 4.58e-6, with Gauss's law kept to rounding. On the cube graph the number of propagating modes is 0, 4, 5 and 5 when 0, 4, 5 and 6 faces count as elementary loops, with the static response unchanged. The phase exp(i e times the integral of A around a loop) is unchanged by 100 random gauge transformations to 7.2e-16.
+
+Known: gauged Q-balls (Lee and others 1989; Gulamov, Nugaev and Smolyakov 2014), lattice gauge theory and the phase of Aharonov and Bohm, cited by the archive. Not recomputed: these are boundary-value problems and lattice dynamics, and the archive notes that convergence in space was not checked. With growing charge the local phase frequency falls and the global one rises, in flat spacetime: a change of the rate of a process that is not time dilation. The gauge field has spin one and is not gravity; neutral configurations have no electric monopole and still gravitate.
+
+Assumes [ARC-081](#arc-081)
+
+Source · Archive 0.61-0.64 (report 0.61-0.65); Hand-over, section III.11
 
 [Record](../registry/archive.toml)
 
@@ -140,6 +678,56 @@ Assumes [ARC-003](#arc-003)
 Source · 0.7 Iteration 3
 
 [Record](../registry/archive.toml) · [test_reported_run](../tests/test_jacobi.py) · [test_time_is_recovered_from_the_path_alone](../tests/test_jacobi.py) · [test_binding_pair_equations_of_motion](../tests/test_symbolic.py)
+
+### ARC-058
+
+**Common time as rank one of the matrix of rates** · question · open · novelty unknown · since 0.10.24
+
+Let R_ij be the rate of process i under condition j. The processes share a common time exactly when R_ij = a_i b_j, that is when the matrix has rank one and every cross ratio R_ij R_kl / (R_il R_kj) equals one. In which models of the programme does this hold, and what breaks it?
+
+The author's new test, belonging to question 5 (ARC-065). The source states its limits: rank one does not say whether the common factor is geometric, material or relational; a higher rank does not by itself violate relativity; one process alone always passes; the source calls it a criterion and not a prediction. First calculation, in the D1-007 walk. For one carrier at momenta k_j and processes on the line of D1-061 with shares b_i on the step, the rate relative to rest is b_i + (1 - b_i) D_j, with D_j the gap-coupled rate, so a 2 x 2 minor equals (b_i - b_k)(D_l - D_j). This follows from D1-061 by algebra and is not yet a claim with a proof and a test. It would mean that the processes of one carrier share a common time exactly when their shares are equal, which is the assumption behind D1-065, and that D1-063 asks how well finite counts can establish it. Between carriers of different gaps the rates at equal velocity differ (D1-043, D1-047). Archive 0.17 reports the same failure for a kink of two fields: rate factors 0.841609 and 0.812277 at speed 0.6, ratio 0.965.
+
+Source · Hand-over, section I.7
+
+[Record](../registry/archive.toml)
+
+### ARC-083
+
+**Decay and persistence from one spectrum** · computation · reported · novelty known · since 0.10.24
+
+The survival amplitude of an unstable state at fixed momentum p is the transform of its distribution of masses, A_p(t) = integral of d(m) exp(-i t sqrt(m^2 + p^2)) dm. For a distribution with rest survival 1 / (1 + (s tau)^2)^2 and p = 0.75 the archive reports deviations from the rest curve stretched by the nominal Lorentz factor between 0.36 % and 44 %, growing with the width s. For a level coupled to a chain it reports decay rates 0.019456, 0.078946 and 0.336393 against the golden-rule values 0.019365, 0.077460 and 0.309839 at couplings 0.1, 0.2 and 0.4, and two bound states with a late mean survival of 6.42 % at coupling 1.6. In a two-channel lattice model the share of bound states rises from 0.42 % to 94.2 % as the total quasi-momentum goes from 0 to 0.9 pi.
+
+Known: Giacosa (2018), Longhi (2006), Nygaard, Piil and Mølmer (2008), cited by the archive. Not recomputed. The deviations are not a violation of special relativity: components of different mass have different velocities at one momentum. This is the subject that D1-008 to D1-040 study in a walk, and those claims have no recorded literature search; the bibliography of these reports is where that search should start. ARC-095 recomputes the related thresholds of archive 0.53.
+
+Source · Archive 0.38 and 0.58 (report 0.36-0.40 section 4, report 0.56-0.60 section 0.58)
+
+[Record](../registry/archive.toml)
+
+### ARC-095
+
+**A level coupled to a band of masses: decay, then stable states** · computation · reproduced · novelty known · since 0.10.24
+
+A level of mass 3.5 coupled with strength g to the end of a chain whose masses fill the band from 2 to 6 has no eigenstate outside the band for g^2 < 1.5, one below it for 1.5 < g^2 < 2.5 and a second above it for g^2 > 2.5. For g = 0.2, 0.5, 1.4 and 1.8 the number of such states is 0, 0, 1 and 2, and they carry 0, 0, 23.16 % and 55.36 % of the level.
+
+Known: the models of Friedrichs and Lee and of Fano and Anderson. The thresholds follow from the Green function at the end of the chain, which is -1 at the lower edge of the band and 1 at the upper one: a state splits off below when 2 - 3.5 + g^2 > 0 and above when 6 - 3.5 - g^2 < 0. Stronger coupling therefore makes part of the state permanent and does not only speed the decay. Not recomputed: the archive's ratios 0.800012 and 0.800602 of the width at momentum 0.75 times the mass to the width at rest, against 0.8 for a narrow line. The energy sqrt(M^2 + p^2) is assumed there.
+
+Source · Archive 0.53 (report 0.51-0.55, section 0.53)
+
+[Record](../registry/archive.toml) · [test_coupling_to_a_band_of_masses_creates_stable_states](../tests/test_archive_checks.py) · [test_thresholds_of_the_stable_states](../tests/test_archive_checks.py)
+
+### ARC-102
+
+**Duration from the path of matter and field, with gauge directions removed** · computation · reported · novelty reformulation · since 0.10.24
+
+For the lattice model of ARC-101, Jacobi's duration dt = |P dY| / sqrt(2 (E_0 - V(Y))), with Y the configuration of matter and field and P the projection that removes changes along gauge orbits, recovers a run of duration 12 as 11.999665913, 11.999915510 and 11.999978817 for the steps 0.08, 0.04 and 0.02.
+
+Not recomputed. The construction of ARC-023 and ARC-024 extended to a gauge theory. The history was generated by ordinary dynamics with a time variable, and the metric on configurations and the energy are assumed, so a global parameter is recovered and not a local proper time. The error falls by about four when the step is halved.
+
+Assumes [ARC-101](#arc-101)
+
+Source · Archive 0.65 (report 0.61-0.65)
+
+[Record](../registry/archive.toml)
 
 ### D1-001
 
@@ -647,7 +1235,7 @@ Assumes [D1-043](#d1-043), [D1-044](#d1-044)
 
 In the D1-007 walk, and in every walk made of one conditional shift and one special unitary coin, the limiting speed of an excitation is the cosine of its rest phase (D1-043). Is there a unitary walk with a finite direction register in which excitations of different rest phases share one limiting speed, so that D1-042 can hold for all of them with one constant?
 
-The walk form of ARC-046; ARC-030 is the corresponding statement for lattice waves. First steps: the dispersion relations of split-step walks and of walks with a larger direction register. The uniqueness results for Dirac automata (Bisio, D'Ariano and Tosini, arXiv:1212.2839) may already answer it and have not been checked.
+The walk form of ARC-046; ARC-030 is the corresponding statement for lattice waves. First steps: the dispersion relations of split-step walks and of walks with a larger direction register. The uniqueness results for Dirac automata (Bisio, D'Ariano and Tosini, arXiv:1212.2839) may already answer it and have not been checked. ARC-058 states the consequence as a test: between carriers of different gaps the matrix of rates does not have rank one. Archive 0.17 reports the same for a kink of two fields with different speeds.
 
 Assumes [D1-042](#d1-042), [D1-043](#d1-043)
 
@@ -843,7 +1431,7 @@ Assumes [D1-046](#d1-046), [D1-060](#d1-060), [D1-061](#d1-061)
 
 On the line a + b = 1 of D1-061 the share b of a carried process that advances with the steps is one number, and D1-059 says it is zero. With the calibration, the finite counts and the clock errors of D1-039, how tightly do the 56 held-out records bound b at 26,249 and at 1,000 moving trials?
 
-D1-062 gives the ideal figure 0.0096 at 26,249 trials, with the spectrum and the step known. First calculation: carry members of the line through the delay-weighted rule of D1-039 and find the interval of b whose count bands contain the observed moving count. If every record bounds abs(b) below 0.05 at the larger budget, the comparison of two couplings becomes an estimate of one number; if not, the separation of D1-039 is specific to the two end points.
+D1-062 gives the ideal figure 0.0096 at 26,249 trials, with the spectrum and the step known. First calculation: carry members of the line through the delay-weighted rule of D1-039 and find the interval of b whose count bands contain the observed moving count. If every record bounds abs(b) below 0.05 at the larger budget, the comparison of two couplings becomes an estimate of one number; if not, the separation of D1-039 is specific to the two end points. ARC-058 asks for the same number as a test of a common time: on the line the minors of the matrix of rates are proportional to differences of the share.
 
 Assumes [D1-039](#d1-039), [D1-061](#d1-061)
 
@@ -893,7 +1481,7 @@ Assumes [D1-062](#d1-062), [D1-065](#d1-065)
 
 In a D1-007 walk whose gap rises slowly along the line, is the change of the rate of a carried process with position equal to the weight of its internal energy per unit of rest energy, do carriers of different internal energy fall alike, and is an excitation without a gap unaffected?
 
-D1-065 holds for any parameter in place of the momentum, and D3-002 states the tie in general relativity: the redshift and the free fall are carried by one scale of matter, while the light cones are not (D3-003). First calculation: packets of two internal energies released from rest in a gap that rises linearly, a carried process timed at two places, and a packet without a gap. If the three answers are yes, the walk reproduces for one excitation that matter carries the rate of time and not the causal structure. If carriers of different internal energy fall differently, the walk form of the equivalence principle fails and ARC-041 gains a counterexample inside the model.
+D1-065 holds for any parameter in place of the momentum, and D3-002 states the tie in general relativity: the redshift and the free fall are carried by one scale of matter, while the light cones are not (D3-003). First calculation: packets of two internal energies released from rest in a gap that rises linearly, a carried process timed at two places, and a packet without a gap. If the three answers are yes, the walk reproduces for one excitation that matter carries the rate of time and not the causal structure. If carriers of different internal energy fall differently, the walk form of the equivalence principle fails and ARC-041 gains a counterexample inside the model. Archive 0.35 reports a first version, not recomputed here and the first thing to reproduce: with the gap q_i b(x) the semiclassical acceleration is -b'/b up to a relative correction of about -theta^2/3, and the deviations of acceleration and of phase are in the ratio v^2 / (2 (1 - v^2)), 0.28125 at v = 0.6.
 
 Assumes [D1-065](#d1-065), [D3-002](#d3-002), [D3-003](#d3-003)
 
@@ -976,6 +1564,42 @@ Withdrawn in 0.3: it does not follow from any HRCM postulate. The numbers are ke
 Source · 0.1-0.2, First phenomenological model
 
 [Record](../registry/archive.toml) · [test_withdrawn_photon_sphere_ansatz](../tests/test_reference.py) · [test_photon_sphere_condition_of_withdrawn_ansatz](../tests/test_symbolic.py)
+
+### ARC-084
+
+**One background, different cones and different falls** · computation · reported · novelty known · since 0.10.24
+
+A probe field coupled to the current j of a self-bound configuration through zeta (j . d chi)^2 / 2 propagates on the cone of eta + zeta j j, with central speeds 0.96631, 0.88258 and 0.68437 for zeta = 0.5, 2 and 8. Sectors that share one cone and whose masses respond to the background as exp(q_i f^2) have rest rates N exp(q_i f^2) and accelerations -d ln(N exp(q_i f^2)) / dx; for q = 0, 0.05, 0.10 and 0.40 the archive reports central rates 88.26 %, 90.36 %, 92.51 % and 106.55 % and relative accelerations 100 %, 87.54 %, 75.08 % and 0.30 %.
+
+Not recomputed: the numbers depend on the profile of ARC-081. The second statement is the case of D3-008 in a model: when kinds of matter respond to the background with different scales, the difference is observable although the cones are common. If all responses are equal, one conformally rescaled metric serves every sector. Geometries of the first kind are known (Bekenstein 1993, cited by the archive).
+
+Source · Archive 0.39 and 0.43 (report 0.36-0.40 section 5, report 0.41-0.45 section 4)
+
+[Record](../registry/archive.toml)
+
+### ARC-103
+
+**A gravitational charge per atom or per nucleon breaks universal free fall** · computation · reproduced · novelty known · since 0.10.24
+
+If every atom carried the same gravitational charge, equal masses of helium-4, carbon-12, iron-56 and lead-208 would gravitate 25.179 %, 8.399 %, 1.802 % and 0.485 % as strongly as hydrogen. If every nucleon carried the same charge, the charge per atomic mass unit would be 1.001086 for titanium-48 and 1.000181 for platinum-195, and the two would fall with a relative difference of 9.05e-4.
+
+Arithmetic with atomic masses to six decimals, as quoted or used by the source; they were not looked up again. The measured difference for alloys of titanium and of platinum is (-1.5 +- 2.3 +- 1.5)e-15 (MICROSCOPE: Touboul and others, Phys. Rev. Lett. 129, 121102, 2022; quoted from the abstract). The comparison is one of orders of magnitude, between pure isotopes and alloys, and it excludes both counting rules by more than eleven orders. The difference arises because binding energy lowers the mass and not the count. The same test recomputes the mass deficit of four hydrogen atoms against helium-4, 26.73 MeV or 0.712 % of the mass. Free fall tests the passive response only; the active source needs experiments of its own.
+
+Source · Archive 0.66 (Hand-over, sections II.3 and III.12)
+
+[Record](../registry/archive.toml) · [test_a_charge_per_atom_or_per_nucleon_breaks_universal_free_fall](../tests/test_archive_checks.py)
+
+### ARC-104
+
+**Free fall of two atoms bounds one combination of the couplings of their parts** · theorem · checked · novelty reformulation · since 0.10.24
+
+Let the rest energy of a neutral atom be Z m_H + N m_n - B, and let its hydrogen part, its neutron part and its binding energy fall with the factors 1 + delta_H, 1 + delta_n and 1 + delta_B. Then its passive gravitational mass over its inertial mass is exactly 1 + delta_n + x f_H - y f_B, with x = delta_H - delta_n, y = delta_B - delta_n, f_H = Z m_H / M and f_B = B / M, and to first order two atoms fall with the relative difference x (f_H,A - f_H,B) - y (f_B,A - f_B,B). A factor common to all parts drops out. For titanium-48 and platinum-195 the differences of the two shares are 0.05922 and 8.636e-4.
+
+The first-order formula is the one written down when the archive stopped; the exact identity and the two numbers are computed here, by symbolic computation and with the masses of ARC-103. Parametrisations of this kind are standard for tests of the equivalence principle (Damour and Donoghue, named by the source). One pair of materials bounds one combination of x and y, so several pairs are needed, and no comparison of free fall sees a factor common to all parts. If binding energy did not fall at all (x = 0, y = -1) the pair would differ by 8.56e-4, the order of the nucleon count of ARC-103. In the terms of D3-008 the factors are different scales for different kinds of energy. The model says nothing about the active source of gravity. What published tests bound is ARC-059.
+
+Source · Archive 0.67, begun and not finished (Hand-over, sections II.3 and III.12)
+
+[Record](../registry/archive.toml) · [test_free_fall_of_two_atoms_bounds_one_combination_of_couplings](../tests/test_archive_checks.py)
 
 ### D3-001
 
@@ -1255,9 +1879,47 @@ Source · 0.7 Iteration 7
 
 Find a rule for the organisation of relations that yields stable three-dimensional scaling with ordinary transport, without writing the dimension into the model.
 
+Question 13 of the matrix (ARC-073) puts this as a reversal. Three further candidates fail: the weight of fluctuating fields (ARC-098), the pair statistic of an order (ARC-090) and random graphs of fixed degree (ARC-094).
+
 Source · 0.5 section 3; 0.7 Iterations 5 and 7
 
 [Record](../registry/archive.toml)
+
+### ARC-090
+
+**Pair statistics do not fix the dimension of an order** · computation · reproduced · novelty known · since 0.10.24
+
+Two events sprinkled into a causal diamond of d-dimensional Minkowski space are related with probability Gamma(d + 1) Gamma(d / 2) / (2 Gamma(3 d / 2)), which is 1/2 for d = 2 and 1/10 for d = 4. An order with two levels in which one tenth of all pairs are related has exactly the pair statistic of four dimensions and contains no chain of three events.
+
+The recomputation uses an exact order on twenty elements with 19 related pairs. The archive used random two-level orders on 256 and 1,024 elements and found the dimensions 3.988 and 4.000. Its estimates for sprinkled orders (for 1,024 events 1.990, 3.001 and 3.988 from pairs in two, three and four dimensions) are statistical and not recomputed. The estimator of Myrheim and Meyer is known, and so is the caveat that it is meant for orders that come from a spacetime (Surya 2019, cited by the archive).
+
+Source · Archive 0.48 (report 0.46-0.50, section 0.48)
+
+[Record](../registry/archive.toml) · [test_pairs_alone_do_not_fix_the_dimension_of_an_order](../tests/test_archive_checks.py)
+
+### ARC-094
+
+**Random graphs of degree six, and a static response of long range** · computation · reported · novelty known · since 0.10.24
+
+The number of labelled graphs of degree six on N vertices grows as exp(3 N ln N + O(N)), so one cubic lattice has at most the share exp(-2 N ln N + O(N)). For 4,096 vertices the archive reports mean distances 341.75 for a ring, 12.00 for a cubic lattice, 10.68, 8.19 and 5.73 after about 0.2 %, 2 % and 18 % of the edges are rewired and 5.06 for a random graph, with gaps of the normalised Laplacian from 5.49e-6 for the ring to 0.2554 for the random graph. Eliminating a static field of mass mu on a cubic lattice gives the response exp(-mu r) / (4 pi r), within 0.45 % of the inverse-square force at r = 16 for mu = 0.
+
+Known: random regular graphs have distances of order log N (Bollobás and Fernandez de la Vega 1982) and a few rewired edges shorten distances sharply (Watts and Strogatz 1998), both cited by the archive. The mean distances of the ring, the cubic lattice and the random graph are the ones recomputed for ARC-027. The rewiring series, the gaps and the lattice response are not recomputed. Slow transport does not select three dimensions, since the ring transports more slowly still. A static response of long range does not mean that a change is felt at once (ARC-031).
+
+Source · Archive 0.52 and 0.56 (report 0.51-0.55 section 0.52, report 0.56-0.60 section 0.56)
+
+[Record](../registry/archive.toml)
+
+### ARC-098
+
+**The weight of fluctuating fields lowers the share of the cube** · computation · reproduced · novelty unknown · since 0.10.24
+
+There are 19,355 labelled graphs of degree three on eight vertices; 19,320 are connected and 840 of them are cubes. Integrating out n Gaussian fields weights a connected graph by det'(L)^(-n/2), det'(L) being the product of the nonzero eigenvalues of its Laplacian. The share of the cubes is then 4.348 %, 3.249 %, 2.251 %, 0.822 %, 0.04796 % and 0.0000772 % for n = 0, 4, 8, 16, 32 and 64.
+
+The enumeration is elementary. The cube has 384 spanning trees, and the weight favours graphs with few. No search was made for the statement about the weights. The archive adds, for 216 vertices of degree six, that log det' per vertex is smallest for the ring (1.5236), then the triangular lattice (1.6326), the cubic lattice (1.6830) and random graphs (1.6916); that comparison of selected graphs is not recomputed and is not a measure on all graphs.
+
+Source · Archive 0.57 (report 0.56-0.60, section 0.57)
+
+[Record](../registry/archive.toml) · [test_fluctuating_fields_disfavour_the_cube_among_graphs_of_degree_three](../tests/test_archive_checks.py)
 
 ## D5
 

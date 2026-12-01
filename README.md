@@ -1,6 +1,6 @@
 # HRCM — the relational time of matter
 
-**Current version:** 0.10.23 · **Status:** research programme, not a confirmed theory
+**Current version:** 0.10.24 · **Status:** research programme, not a confirmed theory
 
 HRCM began with the question of whether time is a property of matter rather
 than of spacetime. It has grown into a programme that tries to recover time,
@@ -19,6 +19,7 @@ clocks can be assigned to matter, the causal structure cannot. See
 |---|---|
 | [Manuscript](manuscript/README.md) and [current hypothesis](HYPOTHESIS.md) | What does the programme propose, and which results have entered the paper? |
 | [Survival and special relativity (PDF, English and Polish)](output/pdf/Survival_and_special_relativity_EN-PL.pdf) | How does the model's survival observable compare with the clock prediction of special relativity? The note dates from 0.10.16. Its closing question, why the simulated ratio 1.93 differs from the Lorentz factor 1.73, is answered by [D1-043](claims/README.md#d1-043): the ratio follows the Lorentz factor of the excitation's own limiting speed, 1.92. |
+| [Intake of the new approach and of archive 0.36–0.67](reviews/0.10.24.md) | What did the author's hand-over document bring, which of its results were recomputed, and how do its twenty questions relate to what the repository has established? |
 | [Review of 0.10.22](reviews/0.10.23.md) | What do the studies of 0.10.18 to 0.10.22 establish, what do they leave open, and are the records consistent? |
 | [Claims and evidence](claims/README.md) | Which statements are assumptions, theorems, computations or refutations? Each entry links to its evidence where available. |
 | [Entities](entities/README.md) | What is prepared, propagated or measured in each model? |
@@ -112,6 +113,17 @@ give one number, −0.970 against −0.971 at momentum 0.45. That all internal
 energy has inertia is assumed and agrees with three kinds of measurement.
 The order of events is not tied to matter. [Study D1-064 to D1-067](directions/d1-duration/rate-and-inertia/README.md).
 
+What does the author's newest approach ask? For each thing usually taken as
+given, it asks which side of a dependence carries it: does time enable
+change or change enable time, does mass cause gravity or do both have one
+origin. The twenty questions are in the registry with what the repository
+holds for each. One is answered within general relativity; nineteen are
+open. Seventeen results of the later archive, from consistent processes
+without a causal order to the free fall of atoms, were recomputed and agree
+with it. They are known physics used as controls. The next test is whether
+the rates of several processes under several conditions factorise, which
+is what a common time means. [Intake note](reviews/0.10.24.md).
+
 ## Reproduce and inspect
 
 ~~~sh
@@ -126,18 +138,21 @@ uv run pytest
 | Id | Direction | State | Branch |
 |---|---|---|---|
 | D5 | [Reference clocks and subsystems](directions/d5-subsystems/README.md) | active; ARC-047 remains open beyond the clock-network model | `d5-subsystems` |
-| D1 | [Duration from change](directions/d1-duration/README.md) | active; open are survival inference with unresolved modes (D1-017), a limiting speed for all gaps (D1-047), comparisons between separated processes (D1-052), a resting excitation without succession (D1-057), the share of a process that runs on the step (D1-063) and the tie between rate and matter in a field (D1-067) | `d1-duration` |
+| D1 | [Duration from change](directions/d1-duration/README.md) | active; open are survival inference with unresolved modes (D1-017), a limiting speed for all gaps (D1-047), comparisons between separated processes (D1-052), a resting excitation without succession (D1-057), the share of a process that runs on the step (D1-063), the tie between rate and matter in a field (D1-067) and a common time as rank one of the matrix of rates (ARC-058) | `d1-duration` |
 | D3 | [What part of time can belong to matter](directions/d3-time-and-matter/README.md) | completed | `d3-time-and-matter` |
 | D4 | [When relations look like space](directions/d4-emergent-space/README.md) | parked | `d4-emergent-space` |
 | D2 | [Interacting quantum clocks](directions/d2-quantum-clocks/README.md) | closed | tag `closed/d2-quantum-clocks` |
 
 ## Source documents
 
-The [extended Polish archive](docs/HRCM_0_1-0_35_pelne_archiwum_prac.md) covers
-the original research sequence 0.1–0.35. Its introduction identifies preserved
-reports and later reconstructions. Repository releases follow the separate
-[Git changelog](CHANGELOG.md).
+The research was done in conversation before and beside the repository. Its
+Polish records are kept unchanged as sources, and the
+[guide to the source documents](docs/README.md) says what each holds and
+what has been verified. Archive versions above 0.8 are not releases of this
+repository; releases follow the separate [Git changelog](CHANGELOG.md).
 
+- [Hand-over document of 2026-12-01](docs/HRCM_0_1-0_67_kompletny_kontekst_badawczy.md): the newest approach with its twenty questions, and a synthesis of archive versions 0.1–0.67.
+- [Extended Polish archive for versions 0.1–0.35](docs/HRCM_0_1-0_35_pelne_archiwum_prac.md) and its [continuation for 0.36–0.65](docs/HRCM_0_36-0_65_pelne_archiwum_prac.md), with reports, code and data. The introduction of the first identifies preserved reports and later reconstructions.
 - [English archive for versions 0.1–0.8](docs/HRCM_0_1-0_8_full_record.md), the working reference.
 - [Polish original for versions 0.1–0.8](docs/HRCM_0_1-0_8_pelne_opracowanie.md), the source of record.
 

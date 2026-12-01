@@ -40,7 +40,181 @@ Explain why different kinds of excitation share the same limiting speed and full
 
 [ARC-046 and dependencies](claims/README.md#arc-046)
 
+### What makes change, persistence and interaction possible, and why do processes agree?
+
+What makes it possible for reality to contain existence, change, persistence and mutual interaction at all, and why do very different physical processes show concordant properties that can be represented by one geometry and one time?
+
+[ARC-050 and dependencies](claims/README.md#arc-050)
+
+### H1: matter as a persistent configuration
+
+Objects may be autonomous, relatively persistent configurations of a deeper structure.
+
+[ARC-051 and dependencies](claims/README.md#arc-051)
+
+### H2: the time of matter
+
+Temporal properties may result from the organisation of matter and of its transformations.
+
+[ARC-052 and dependencies](claims/README.md#arc-052)
+
+### H3: the history of matter
+
+The full nature of a process may include the structure of its history; proper time may be only one of the measures of that history.
+
+[ARC-053 and dependencies](claims/README.md#arc-053)
+
+### H4: geometry from relations, propagation and motion
+
+Space and spacetime may result from the organisation of relations, propagation and motion.
+
+[ARC-054 and dependencies](claims/README.md#arc-054)
+
+### H5: a common origin of matter, history, time and geometry
+
+Matter, its history, its temporal properties and the geometry of interactions may have a common origin in the rules by which physical structures exist, transform and compose.
+
+[ARC-055 and dependencies](claims/README.md#arc-055)
+
+### H6: gravity from the organisation of matter and fields
+
+Inertia, the active and the passive gravitational response and the temporal properties of matter may result from one common organisation of matter and fields.
+
+[ARC-056 and dependencies](claims/README.md#arc-056)
+
+### A structure of admissible transformations behind matter, history, time, space and gravity
+
+Is there a structure P of admissible transformations, given without a spacetime, particles or clocks, with explicit maps that recover matter, history, time, space and gravity from it?
+
+[ARC-057 and dependencies](claims/README.md#arc-057)
+
+### Which couplings of the parts of an atom do free-fall tests bound?
+
+With the masses and compositions of the materials actually compared in free-fall experiments, and their uncertainties, which combinations of the couplings x and y of ARC-104 are bounded, how tightly, and which stay undetermined?
+
+[ARC-059 and dependencies](claims/README.md#arc-059)
+
+### Does time enable change, or does change enable time?
+
+Question 1 of the matrix. Does time make change possible, or does change make time possible? Alternative hypothesis: the possibility of transformation is fundamental and time is its measure.
+
+[ARC-061 and dependencies](claims/README.md#arc-061)
+
+### Does matter exist in time, or does it have temporal properties of its own?
+
+Question 2 of the matrix. Does matter exist in time, or does it possess its own temporal properties? Alternative hypothesis: temporal properties result from the organisation of matter.
+
+[ARC-062 and dependencies](claims/README.md#arc-062)
+
+### Is time necessary for a history to exist?
+
+Question 4 of the matrix. Is time necessary for the existence of a history? Alternative hypothesis: the history may be fundamental and duration secondary.
+
+[ARC-064 and dependencies](claims/README.md#arc-064)
+
+### Do all processes need one time?
+
+Question 5 of the matrix. Do all processes need one time? Alternative hypothesis: a common time results from the agreement of different processes.
+
+[ARC-065 and dependencies](claims/README.md#arc-065)
+
+### Does matter have mass, or does its organisation generate mass?
+
+Question 6 of the matrix. Does matter possess mass, or does its organisation generate mass? Alternative hypothesis: mass results from the energetic structure and the interactions.
+
+[ARC-066 and dependencies](claims/README.md#arc-066)
+
+### Does mass cause inertia, or do both come from one structure?
+
+Question 7 of the matrix. Does mass cause inertia, or do both result from a common structure? Alternative hypothesis: inertia is the response of a persistent configuration to a change of its motion.
+
+[ARC-067 and dependencies](claims/README.md#arc-067)
+
+### Does matter have a lifetime, or do the available transformations fix how long it lasts?
+
+Question 8 of the matrix. Does matter possess a lifetime, or do the available transformations determine its persistence? Alternative hypothesis: stability and decay follow from the structure of the possible final states.
+
+[ARC-068 and dependencies](claims/README.md#arc-068)
+
+### Is matter made of elements, or is it a persistent way of organising them?
+
+Question 9 of the matrix. Does matter consist of elements, or is it a persistent way of organising them? Alternative hypothesis: the identity of an object results from the invariants of its transformations.
+
+[ARC-069 and dependencies](claims/README.md#arc-069)
+
+### Does the present state define matter completely?
+
+Question 10 of the matrix. Does the present state define matter completely? Alternative hypothesis: the history may hold further physically relevant properties.
+
+[ARC-070 and dependencies](claims/README.md#arc-070)
+
+### Does space enable interactions, or do interactions define space?
+
+Question 11 of the matrix. Does space make interactions possible, or do interactions define space? Alternative hypothesis: geometry results from the organisation of physical dependences.
+
+[ARC-071 and dependencies](claims/README.md#arc-071)
+
+### Does distance limit interaction, or does limited interaction create distance?
+
+Question 12 of the matrix. Does distance limit interaction, or does the limitation of interaction create distance? Alternative hypothesis: distance is an effective measure of how available an influence is.
+
+[ARC-072 and dependencies](claims/README.md#arc-072)
+
+### Does space have three dimensions, or do matter and relations select them?
+
+Question 13 of the matrix. Does space possess three dimensions, or do matter and relations select such an organisation? Alternative hypothesis: the dimension results from a mechanism that selects structures.
+
+[ARC-073 and dependencies](claims/README.md#arc-073)
+
+### Does space limit the speed of propagation, or do the rules of propagation define geometry?
+
+Question 14 of the matrix. Does space limit the speed of propagation, or do the rules of propagation define geometry? Alternative hypothesis: causal cones emerge from the dynamics of the sectors.
+
+[ARC-074 and dependencies](claims/README.md#arc-074)
+
+### Is the vacuum empty space, or a separate state of a deeper structure?
+
+Question 15 of the matrix. Is the vacuum empty space, or a separate state of a deeper structure? Alternative hypothesis: matter and vacuum are different realisations of one foundation.
+
+[ARC-075 and dependencies](claims/README.md#arc-075)
+
+### Does mass cause gravity, or do both have one microscopic origin?
+
+Question 16 of the matrix. Does mass cause gravity, or do both have a common microscopic origin? Alternative hypothesis: mass and the gravitational property result from the organisation of matter and fields.
+
+[ARC-076 and dependencies](claims/README.md#arc-076)
+
+### Does curvature cause the motion of matter, or do common rules of motion define curvature?
+
+Question 17 of the matrix. Does curvature cause the motion of matter, or do common rules of motion define curvature? Alternative hypothesis: geometry is an effective representation of the organisation of physical histories.
+
+[ARC-077 and dependencies](claims/README.md#arc-077)
+
+### Does time set the direction of change, or does the asymmetry of change set the direction of time?
+
+Question 18 of the matrix. Does time fix the direction of change, or does the asymmetry of change fix the direction of time? Alternative hypothesis: the arrow of time results from the organisation of the available histories.
+
+[ARC-078 and dependencies](claims/README.md#arc-078)
+
+### Do the laws of physics say what must happen, or what may exist?
+
+Question 19 of the matrix. Do the laws of physics determine what must happen, or what may exist? Alternative hypothesis: the fundamental facts are constraints on what is admissible and on how processes compose.
+
+[ARC-079 and dependencies](claims/README.md#arc-079)
+
+### Are matter, space and time independent foundations?
+
+Question 20 of the matrix. Are matter, space and time independent foundations? Alternative hypothesis: all three may result from one structure of the possibilities of physical transformation.
+
+[ARC-080 and dependencies](claims/README.md#arc-080)
+
 ## D1
+
+### Common time as rank one of the matrix of rates
+
+Let R_ij be the rate of process i under condition j. The processes share a common time exactly when R_ij = a_i b_j, that is when the matrix has rank one and every cross ratio R_ij R_kl / (R_il R_kj) equals one. In which models of the programme does this hold, and what breaks it?
+
+[ARC-058 and dependencies](claims/README.md#arc-058)
 
 ### Survival inference with unresolved modes
 

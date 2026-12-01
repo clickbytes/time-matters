@@ -1,11 +1,13 @@
 # HRCM — current formulation
 
-**Version:** 0.10.23 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
+**Version:** 0.10.24 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
 
 This file is the versioned text of the hypothesis. It changes only on `main`,
 and every change bumps the version (see [WORKFLOW.md](WORKFLOW.md)). The
 history of earlier formulations is in [CHANGELOG.md](CHANGELOG.md), and the
 full record of versions 0.1–0.8 is in [docs/HRCM_0_1-0_8_full_record.md](docs/HRCM_0_1-0_8_full_record.md).
+The [guide to the source documents](docs/README.md) lists the later archive,
+whose version numbers are not releases of this repository.
 
 ## Statement
 
@@ -223,6 +225,18 @@ D1-048 is closed; the walk does not refute that position. D1-065 answers
 D1-064 for the rate of time. D1-067 asks whether the tie between rate and
 matter holds in a field and stops at the light cones, as D3-002 and D3-003
 state for general relativity.
+
+The author's hand-over document of 2026-12-01 brings a new approach, the
+transfer of possibility and responsibility. It reverses twenty usual
+dependences, one question each (ARC-061 to ARC-080), and states six working
+hypotheses (ARC-051 to ARC-056) and a test of a common time: the rates of
+several processes under several conditions must factorise (ARC-058).
+Question 3 is the founding idea and is answered above; the other nineteen
+are open, and the [intake note](reviews/0.10.24.md) says what the registry
+holds for each. The statement and the central question at the top are
+unchanged. The author's newer sentences, ARC-055 and ARC-050, are recorded
+as claims and would enter this file only as a change of formulation.
+
 The first seven outstanding archive questions are:
 
 | Claim | Question |
@@ -275,10 +289,12 @@ In short:
   the duration recovered from a path).
 - **Recomputed from the archive:** the numerical tables and the three
   simulations (the history state of three clocks, the coupled pair, the lattice
-  fields).
+  fields), and seventeen exact results of archive 0.36–0.67 (ARC-082 to
+  ARC-104, as marked).
 - **Only reported:** the optimisation runs of 0.7, which cannot be reproduced,
-  the force law from volume and walk dimensions, and the measured bounds quoted
-  from the literature.
+  the force law from volume and walk dimensions, the measured bounds quoted
+  from the literature, and the results of archive 0.36–0.65 that were not
+  recomputed (ARC-081, ARC-083 to ARC-085, ARC-094, ARC-101, ARC-102).
 - **Shown false:** all of gravity as a property of matter, for an isolated mass
   (D3-003). A variable lapse on flat space as a description of gravity gives
   half the light deflection and is not a vacuum solution (ARC-011, ARC-012).
@@ -290,8 +306,10 @@ marks them so. Thirty results, D1-009 to D1-040, have no recorded search
 yet and are marked `unknown`. Three elementary results were not found in a
 literature search: D5-009, D1-002 and D1-004. The other claims marked `new`
 are numerical values computed for the models of this repository, and the
-withdrawn ARC-014. No result predicts anything that standard physics does
-not. The dependence of the limiting speed on the
+withdrawn ARC-014. The results taken from archive 0.36–0.67 are known
+physics used as controls; one of them, ARC-098, has no recorded search, and
+neither have the six working hypotheses ARC-051 to ARC-056. No
+result predicts anything that standard physics does not. The dependence of the limiting speed on the
 gap (D1-043) is a known property of the assumed walk, not a prediction of
 the hypothesis.
 

@@ -24,6 +24,12 @@ result moves from a branch into the main line.
 
 The package version in `pyproject.toml` equals the hypothesis version.
 
+The research done in conversation numbers its own archive versions, 0.1 to
+0.67 in steps of 0.01. Up to 0.8 they are the early versions of the
+hypothesis. Above 0.8 they are not versions of this repository: archive 0.36
+is later work than archive 0.35 and is unrelated to any release. The
+[guide to the source documents](docs/README.md) relates the two.
+
 ## Branches
 
 ```

@@ -22,6 +22,7 @@ Run the commands from the repository root with the locked environment.
 
 | Question | Command | Evidence |
 |---|---|---|
+| Do the exact results reported in archive 0.36–0.67 hold when recomputed from their definitions? | `uv run --locked pytest tests/test_archive_checks.py tests/test_sources.py` | [Intake note with the seventeen recomputed results](../reviews/0.10.24.md) and the [guide to the sources](../docs/README.md) |
 | Is the rate of a carried process tied to the inertia of its internal energy? | `uv run --locked python directions/d1-duration/rate-and-inertia/reproduce.py` | [Proof, weighing by packets against timing by returns, and three measurements](../directions/d1-duration/rate-and-inertia/README.md) |
 | Is the rate of a carried process the binding of the two directions of motion, and which coupling does that select? | `uv run --locked python directions/d1-duration/binding-rate/reproduce.py` | [Proofs, the direction vector, rest data for other coupling operators and the share on the step](../directions/d1-duration/binding-rate/README.md) |
 | Can decay and its lengthening be read from one stationary state, with no succession of states? | `uv run --locked python directions/d1-duration/stationary-state/reproduce.py` | [Proofs, half-distances of beams and a pulse summed over its history](../directions/d1-duration/stationary-state/README.md) |
@@ -62,6 +63,7 @@ Run the commands from the repository root with the locked environment.
 | `hrcm.binding` | expectations on the direction register, rates of processes coupled through any operator on it, returns for such couplings, amplitudes split by the number of turns, the share on the step | D1 |
 | `hrcm.inertia` | fibre energies, rates and group velocities on the line of couplings for the walk and its Dirac control, packets on one branch and their centroids | D1 |
 | `hrcm.conformal` | change of units: Weyl tensor, optical metric, mass-gradient acceleration, Sagnac one-form, light deflection in a medium | D3 |
+| `hrcm.archive_checks` | independent recomputation of exact results of the archive: consistent processes and their copies, measures of histories, positive maps, order dimension, the tensor kinetic term, a level coupled to a band, a protected constraint, records and entropy, cubic graphs, square ice, created excitations, free fall of atoms | archive 0.36–0.67 |
 | `hrcm.registry` | loading, validating and summarising the registry of claims | — |
 
 Each module implements one concrete model and states in its header what it
@@ -77,3 +79,15 @@ The archive did not record some details. These were recovered while reproducing 
 - graphs of 0.7: triangular and cubic lattices with periodic boundaries.
 
 Random rewired graphs agree with the archive only statistically, because the seed is unknown.
+
+For archive 0.36–0.67 the scripts are embedded in the
+[continuation of the archive](../docs/HRCM_0_36-0_65_pelne_archiwum_prac.md).
+They were read for their conventions and not run:
+
+- processes of 0.42 and 0.47: a two-bit value is `2 * first + second`, and the joint operations are the 24 permutations of the four values at each party;
+- cubic graphs of 0.57: a graph weighs `trees ** (-n / 2)`, and the cubes are the connected bipartite graphs;
+- toric code of 0.54: the share of violated constraints is the ground-state mean of `(4 - sum of stars) / 8`;
+- square ice of 0.59: a transfer matrix between rows of vertical arrows;
+- free fall of 0.66: atomic masses to six decimals as quoted by the source, and 931.494 MeV per atomic mass unit.
+
+The operators of 0.37 are checked with gates chosen in the test, because the archive's figures belong to its own gates.

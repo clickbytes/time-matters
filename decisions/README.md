@@ -2,6 +2,7 @@
 
 | Evidence | Decision | Consequence |
 |---|---|---|
+| [Intake of the hand-over document, ARC-050 to ARC-104](../reviews/0.10.24.md) | Take the author's new approach and archive 0.36–0.67 into the registry without changing the formulation. Carry out the test of a common time in the walk next (ARC-058). | Twenty questions, six hypotheses and 24 results of the archive have ids. Seventeen results are recomputed and agree with the archive. The two lines of work agree where they overlap, and nothing in the material is a prediction of its own. |
 | [Rate and inertia, D1-064 to D1-067](../directions/d1-duration/rate-and-inertia/README.md) | The author sets aside the position that time does not exist; D1-048 is closed without a refutation. Pursue the tie between the rate of time and matter, next in a field. | The rate of a carried process is tied to the inertia of its internal energy by an identity. That all internal energy has inertia is assumed and measured. The order of events is not tied to matter. |
 | [Rate and binding, D1-058 to D1-063](../directions/d1-duration/binding-rate/README.md) | Record the author's hypothesis as the assumption D1-059, beside D1-042. Treat the choice between the two couplings as one number, the share of a process that runs on the step. | The rate of a gap-coupled process is the expectation of the operator that binds the two directions of motion. Rest data leave that operator and the identity, and both assumptions select the first. |
 | [One stationary state, D1-053 to D1-057](../directions/d1-duration/stationary-state/README.md) | Record that the walk can be stated without a succession of states for moving excitations, with the order of sites in its place. Consolidate the literature of D1 next. | One stationary state contains the decay of a moving excitation along position, with a decay length proportional to momentum for gap coupling. An excitation at rest shows no decay there. The predictions are those of the history. |
@@ -24,5 +25,6 @@ Earlier changes are recorded in the [hypothesis changelog](../CHANGELOG.md).
 The [0.9.7 review](../reviews/0.9.7.md) audits early claims against their
 evidence and records corrections. The [review of 0.10.22](../reviews/0.10.23.md)
 checks the records of 0.10.18 to 0.10.22 and states what those studies
-establish and what they leave open.
+establish and what they leave open. The [intake note of 0.10.24](../reviews/0.10.24.md)
+relates the author's hand-over document and archive 0.36–0.67 to the registry.
 The [queue](../TODO.md) gives the experiments proposed after the latest decision.

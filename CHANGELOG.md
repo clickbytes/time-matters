@@ -9,6 +9,26 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.24 — 2026-12-01
+
+The author handed over the record of the conversation-based research up to
+archive version 0.67 together with a new approach, the transfer of
+possibility and responsibility. The Polish sources are stored without loss
+in two new files, and a guide says how they relate to the archive already
+here. The registry gains 54 records. They are the author's newest central
+question (ARC-050), six working hypotheses (ARC-051 to ARC-056), a proposed
+structure of admissible transformations (ARC-057), a test of a common time
+as rank one of the matrix of rates (ARC-058), the unfinished step on the
+free fall of atoms (ARC-059), the twenty questions of the matrix (ARC-061
+to ARC-080) and 24 results of archive 0.36–0.67 (ARC-081 to ARC-104).
+Seventeen of those results are recomputed from their definitions and agree
+with the archive; seven are recorded as reported. Question 3 of the matrix
+is answered within general relativity by D3, and the other nineteen are
+open. The formulation is unchanged: the new central statement and the new
+central question are recorded as claims and await the author's decision.
+Archive version numbers above 0.8 are not releases of this repository.
+[Intake note](reviews/0.10.24.md) · [guide to the sources](docs/README.md).
+
 ## 0.10.23 — 2026-12-01
 
 A consistency review of 0.10.18 to 0.10.22 before new material is taken in.
