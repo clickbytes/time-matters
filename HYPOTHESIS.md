@@ -1,6 +1,6 @@
 # HRCM — current formulation
 
-**Version:** 0.8.2 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
+**Version:** 0.8.3 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
 
 This file is the versioned text of the hypothesis. It changes only on `main`,
 and every change bumps the version (see [WORKFLOW.md](WORKFLOW.md)). The
@@ -76,7 +76,11 @@ In short:
 - **Proved, with a written proof:**
   - a network of n pairwise-coupled clocks has at least n + 1 equivalent
     readings, obtained by describing every clock relative to one of them
-    (D5-001), and exactly five for four clocks (D5-002).
+    (D5-001), and exactly five for four clocks (D5-002);
+  - a subsystem that reads a duration from its own path runs at a rate fixed
+    by the energy it exchanges with the rest (D1-001); an oscillator read this
+    way loses a fraction of order sqrt(ε) for an energy mismatch ε, a body in
+    free motion only ε/2 (D1-002).
 - **Checked by tests, within the adopted models:**
   - conditional evolution from a stationary state;
   - duration recovered from a path;

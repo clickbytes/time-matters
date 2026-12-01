@@ -9,6 +9,22 @@ and have no tags.
 
 Nothing yet.
 
+## 0.8.3 — 2026-12-01
+
+First results of D1 (duration from change). The formulation is unchanged.
+
+- **D1-001, proved.** A subsystem that reads a duration from its own path, with
+  a fixed nominal energy, runs at the rate (1 + (E0 − E)/T)^(−1/2) relative to
+  the duration of the whole. The original conjecture of D1 was the first-order
+  form of this identity.
+- **D1-002, proved.** Turning points decide the quality of such a clock. An
+  oscillator that misjudges its energy by a fraction ε undercounts each period
+  by about (2/π)·sqrt(ε); a body in free motion only by about ε/2.
+- **Caution recorded with the proofs.** These results concern the reading of
+  duration from the length of the path, not the counting of periods.
+- **Open:** which subsystems are good clocks, and under which reading (D1-003).
+- New module `hrcm.subclocks`.
+
 ## 0.8.2 — 2026-12-01
 
 First results of D5 (reference clocks and subsystems). The formulation is unchanged.

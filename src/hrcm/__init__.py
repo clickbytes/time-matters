@@ -14,8 +14,9 @@ graphs    : degree-6 graph families, distances, short cycles, graph Poisson (0.6
 symbolic  : sympy derivations (static vacuum equations, photon sphere, boosts)
 registry  : the registry of claims in registry/*.toml
 readings  : which degrees of freedom of a clock network are "the clocks" (D5)
+subclocks : the duration a subsystem reads from its own path (D1)
 
 The package version equals the hypothesis version (see WORKFLOW.md).
 """
 
-__version__ = "0.8.2"
+__version__ = "0.8.3"
