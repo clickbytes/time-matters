@@ -24,7 +24,7 @@ id = "D2-001"
 title = "t"
 statement = "s"
 kind = "theorem"
-status = "derived"
+status = "checked"
 novelty = "new"
 direction = "d2"
 since = "0.8.1"
@@ -34,6 +34,38 @@ evidence = ["tests/test_missing.py::test_nothing"]
     )
     problems = registry.validate(registry.load(tmp_path), tmp_path)
     assert len(problems) == 1 and "test_missing.py" in problems[0]
+
+
+DERIVED_CLAIM = """
+[[claim]]
+id = "D5-001"
+title = "t"
+statement = "s"
+kind = "theorem"
+status = "derived"
+novelty = "new"
+direction = "d5"
+since = "0.8.2"
+"""
+
+
+def test_derived_needs_a_written_proof(tmp_path):
+    (tmp_path / "registry").mkdir()
+    (tmp_path / "registry" / "d5.toml").write_text(DERIVED_CLAIM, encoding="utf-8")
+    problems = registry.validate(registry.load(tmp_path), tmp_path)
+    assert len(problems) == 1 and "written proof" in problems[0]
+
+
+def test_proof_must_name_an_existing_file(tmp_path):
+    (tmp_path / "registry").mkdir()
+    (tmp_path / "registry" / "d5.toml").write_text(
+        DERIVED_CLAIM + 'proof = "proofs/D5-001.md#lemma"\n', encoding="utf-8"
+    )
+    problems = registry.validate(registry.load(tmp_path), tmp_path)
+    assert len(problems) == 1 and "D5-001.md" in problems[0]
+    (tmp_path / "proofs").mkdir()
+    (tmp_path / "proofs" / "D5-001.md").write_text("# proof\n", encoding="utf-8")
+    assert registry.validate(registry.load(tmp_path), tmp_path) == []
 
 
 def test_validation_catches_wrong_prefix_and_unknown_reference(tmp_path):

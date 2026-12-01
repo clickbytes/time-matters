@@ -19,8 +19,9 @@ from dataclasses import dataclass
 from pathlib import Path
 
 KINDS = ("assumption", "model", "theorem", "computation", "conjecture", "question")
-STATUSES = ("assumed", "derived", "reproduced", "computed", "reported", "open", "refuted", "withdrawn")
-NEEDS_EVIDENCE = ("derived", "reproduced", "computed", "refuted")
+STATUSES = ("assumed", "derived", "checked", "reproduced", "computed", "reported", "open", "refuted", "withdrawn")
+# "derived" means a written proof exists in the repository; "checked" means tests only.
+NEEDS_EVIDENCE = ("checked", "reproduced", "computed")
 NOVELTY = ("known", "reformulation", "new", "unknown")
 DIRECTIONS = ("core", "d1", "d2", "d3", "d4", "d5")
 ORIGIN_PREFIX = {"archive": "ARC", "core": "CORE", **{f"d{k}": f"D{k}" for k in range(1, 6)}}
@@ -41,6 +42,7 @@ class Claim:
     since: str
     source: str = ""
     note: str = ""
+    proof: str = ""
     assumes: tuple = ()
     evidence: tuple = ()
     file: str = ""
@@ -103,6 +105,12 @@ def validate(claims, root=ROOT):
         problems += [f"{where}: assumes unknown claim {a}" for a in c.assumes if a not in known]
         if c.status in NEEDS_EVIDENCE and not c.evidence:
             problems.append(f"{where}: status {c.status} needs at least one test in evidence")
+        if c.status == "derived" and not c.proof:
+            problems.append(f"{where}: status derived needs a written proof (field proof)")
+        if c.status == "refuted" and not (c.evidence or c.proof):
+            problems.append(f"{where}: status refuted needs a counterexample test or a written proof")
+        if c.proof and not Path(root, c.proof.partition("#")[0]).is_file():
+            problems.append(f"{where}: proof {c.proof!r} does not name an existing file")
         for ref in c.evidence:
             path, _, func = ref.partition("::")
             file = Path(root, path)

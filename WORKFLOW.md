@@ -9,12 +9,12 @@ result moves from a branch into the main line.
 |---|---|---|
 | Git history | every change of text, code and data | commits on all branches |
 | Hypothesis version `X.Y.Z` | the state of the hypothesis | `HYPOTHESIS.md`, `CHANGELOG.md`, `pyproject.toml`, tag `hrcm-X.Y.Z` |
-| Registry of claims | the status of each individual claim | `registry/*.toml` |
+| Registry of claims | the status of each individual claim | `registry/*.toml`, `proofs/*.md` |
 
 ### Hypothesis version numbers
 
-- **Z (patch):** new results or claims, the formulation in `HYPOTHESIS.md` unchanged.
-  Example: D2 proves a limit theorem, so 0.8.0 → 0.8.1.
+- **Z (patch):** new results, claims or corrections, the formulation in
+  `HYPOTHESIS.md` unchanged. Example: D5 records a lemma, so 0.8.1 → 0.8.2.
 - **Y (minor):** the formulation changes. This covers a new or removed
   principle or postulate, a changed statement, or a refuted claim that the
   formulation relied on. Example: D3 shows that the strong "time in matter"
@@ -27,29 +27,38 @@ The package version in `pyproject.toml` equals the hypothesis version.
 ## Branches
 
 ```
-main ─────●──────────────●────────────●── hrcm-0.8.0 … hrcm-0.8.1 …
+main ─────●──────────────●────────────●── hrcm-0.8.1 … hrcm-0.8.2 …
            \            / \          /
-d2-quantum-clocks ──●──●───●──●──●──●──── (long-lived)
-                     \   /
-              d2/limit-theorems (short-lived)
+d5-subsystems ──●──●───●──●──●──●──────── (long-lived)
+                 \   /
+          d5/readings (short-lived)
 ```
 
 - **`main`** is the index and the main line. It holds:
   - the current formulation and the changelog;
-  - the registry of claims;
+  - the registry of claims and the proofs;
   - the direction descriptions;
   - the shared code;
   - only results that are finished and tested.
 
   Every commit on `main` passes `uv run pytest`.
-- **`dN-name`** are long-lived direction branches, one per direction listed in
-  `HYPOTHESIS.md`. Work freely there. Merge `main` into the branch regularly to
-  pick up shared changes.
+- **`dN-name`** are long-lived direction branches, one per active or parked
+  direction listed in `HYPOTHESIS.md`. Work freely there. Merge `main` into the
+  branch regularly to pick up shared changes.
 - **`dN/topic`** are short-lived branches for one task, taken off a direction
   branch and merged back into it.
-- **Closing a direction:** a direction that is refuted, abandoned or fully
-  merged is never deleted. Tag its last commit `closed/dN-name`, set its status
-  in `directions/dN-*/README.md`, and keep its claims in the registry.
+
+### States of a direction
+
+| State | Meaning | Branch |
+|---|---|---|
+| active | work is under way | kept |
+| parked | worth doing later; no work planned now | kept |
+| closed | refuted, abandoned, merged into another direction, or found to be known | removed; its last commit is tagged `closed/dN-name` |
+
+A closed direction is never deleted from the record: its
+`directions/dN-*/README.md` states why it was closed, and its claims stay in
+the registry.
 
 ### What each branch may touch
 
@@ -57,24 +66,27 @@ To keep merges free of conflicts, a direction branch edits only:
 
 - `directions/dN-*/` (notes, drafts, figures);
 - `registry/dN.toml` (its own claims, ids `DN-nnn`);
+- `proofs/DN-*.md`, and proofs of the archive claims assigned to that direction;
 - new modules `src/hrcm/<name>.py` and new tests `tests/test_<name>.py`.
 
 Changes to shared modules, `HYPOTHESIS.md`, `CHANGELOG.md` and
 `registry/archive.toml` go through `main` first, and are then merged into the
-direction branches.
+direction branches. The one exception: when a proof of an archive claim lands,
+the merge commit on `main` updates that claim's `status` and `proof` fields.
 
 ## Moving a result to main
 
 1. On the direction branch, the result has a claim in `registry/dN.toml`. Its
-   status is `derived`, `computed` or `refuted`, and its evidence points at tests.
+   status is `derived` (with a proof), `checked`, `computed` or `refuted`.
 2. Run `uv run pytest` and make sure it passes.
 3. Merge into `main` with `git merge --no-ff dN-name`. Use a message such as
-   `Merge D2: rate distribution limit theorems (D2-001 to D2-003)`.
+   `Merge D5: relative readings of clock networks (D5-001 to D5-006)`.
 4. On `main`:
    - add the result under "Unreleased" in `CHANGELOG.md`;
    - update `HYPOTHESIS.md` if the formulation changed;
-   - when releasing, bump the version in `HYPOTHESIS.md` and `pyproject.toml`,
-     move "Unreleased" to the new version and tag `hrcm-X.Y.Z`.
+   - when releasing, bump the version in `HYPOTHESIS.md`, `README.md`,
+     `pyproject.toml` and `src/hrcm/__init__.py`, move "Unreleased" to the new
+     version and tag `hrcm-X.Y.Z`.
 
 ## Registry of claims
 
@@ -86,24 +98,38 @@ and `d1.toml` … `d5.toml` (`D1-nnn` … `D5-nnn`). Fields:
 | `id` | permanent; never renumbered or reused |
 | `title`, `statement` | the claim, precise enough to be checked |
 | `kind` | `assumption`, `model`, `theorem`, `computation`, `conjecture`, `question` |
-| `status` | `assumed` (input), `derived` (proved), `reproduced` (archive number recomputed), `computed` (new numerical result), `reported` (stated, not checked), `open`, `refuted`, `withdrawn` |
+| `status` | see the table below |
 | `novelty` | `known`, `reformulation`, `new`, `unknown`. Record honestly whether the claim is already known physics. |
 | `direction` | `core` or `d1` … `d5` |
 | `since` | hypothesis version in which the claim appeared |
 | `assumes` | ids of the claims it depends on |
-| `evidence` | tests as `tests/file.py::test_name`; required for `derived`, `reproduced`, `computed` and `refuted` |
-| `source`, `note` | where it comes from; caveats |
+| `evidence` | tests as `tests/file.py::test_name` |
+| `proof` | path to the written proof, `proofs/<ID>.md` |
+| `source`, `note` | where it comes from; caveats and references |
+
+| Status | Meaning | Requires |
+|---|---|---|
+| `assumed` | an input of a model, not a result | kind `assumption` |
+| `derived` | proved: a written proof is in the repository | `proof` |
+| `checked` | verified by tests, numerically or by exact symbolic computation; no written proof yet | `evidence` |
+| `reproduced` | a number reported in the archive, recomputed | `evidence` |
+| `computed` | a new numerical result | `evidence` |
+| `reported` | stated in the archive or in a session, not verified | — |
+| `open` | a question or conjecture without an answer here | — |
+| `refuted` | shown false | `evidence` or `proof` |
+| `withdrawn` | removed from the programme without being refuted | — |
 
 A claim that turns out wrong is not deleted. Its status changes to `refuted`
 (with the counterexample as evidence) or `withdrawn`. `tests/test_registry.py`
-enforces these rules.
+enforces these rules. The layout of proof files is described in
+[proofs/README.md](proofs/README.md).
 
 ## Reproducibility beyond git
 
 - `uv.lock` pins the computational environment. Use `uv sync --locked`.
 - Every random computation takes an explicit seed.
-- When the work becomes public, each hypothesis release can be archived with a
-  DOI (a GitHub release with Zenodo).
+- Each hypothesis release can later be archived with a DOI (a GitHub release
+  with Zenodo).
 
 ## Language
 
