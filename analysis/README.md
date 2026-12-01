@@ -1,0 +1,60 @@
+# Reproducing the analyses
+
+The [finite-count study](../directions/d1-duration/finite-counts/README.md)
+tests how sharply calibration data constrain a moving half-survival time.
+The [pair-kernel study](../directions/d1-duration/pair-certificate/README.md)
+narrows the seven-band crossing interval to 220–347 from the same measurements.
+The [witness search](../directions/d1-duration/spectral-witnesses/README.md)
+finds two count-compatible spectra with crossings twelve steps apart.
+
+The [unresolved survival study](../directions/d1-duration/unresolved-survival.md)
+documents the finite-data interval implemented in `hrcm.survival_interval`.
+
+```
+uv sync                 # environment in .venv (numpy, scipy, sympy, pytest)
+uv run pytest           # all tests, including the registry check
+uv sync --group plot    # adds matplotlib
+```
+
+### Reproduce a study
+
+Run the commands from the repository root with the locked environment.
+
+| Question | Command | Evidence |
+|---|---|---|
+| When does a phase prediction agree with parent survival? | `uv run --locked python directions/d1-duration/phase-survival/reproduce.py` | [Phase and survival](../directions/d1-duration/phase-survival/README.md) |
+| Can two spectra fit the same counts and cross at different steps? | `uv run --locked python directions/d1-duration/spectral-witnesses/reproduce.py` | [Witnesses and residuals](../directions/d1-duration/spectral-witnesses/README.md) |
+| What crossing interval follows from seven bands? | `uv run --locked python directions/d1-duration/pair-certificate/reproduce.py` | [Continuum enclosure](../proofs/D1-026.md) |
+| How many preparations suffice for a finite-count interval? | `uv run --locked python directions/d1-duration/finite-counts/reproduce.py` | [Study and saved counts](../directions/d1-duration/finite-counts/README.md) |
+| Which coupling fits resolved modes? | `uv run --locked python directions/d1-duration/mode-spectroscopy/reproduce.py` | [Mode spectroscopy](../directions/d1-duration/mode-spectroscopy/README.md) |
+
+### Computational modules
+
+| Module | Contents | Archive version |
+|---|---|---|
+| `hrcm.reference` | standard-physics targets: Schwarzschild lapse, Tolman factor, light deflection (PPN), Compton frequency | 0.1–0.4 |
+| `hrcm.clocks` | networks of two-level clocks, Page–Wootters history states, contrast, many-source limit, GHZ | 0.3 |
+| `hrcm.jacobi` | duration reconstructed from Jacobi's principle, coupled state/binding pair | 0.5, 0.7 |
+| `hrcm.lattice` | Green's functions of periodic lattices, dispersion, uniform ball | 0.3, 0.5, 0.7 |
+| `hrcm.graphs` | degree-6 graph families, distances, short cycles, graph Poisson equation | 0.6, 0.7 |
+| `hrcm.symbolic` | symbolic derivations: static vacuum equations, photon sphere, Ignatowski transformations | 0.3–0.7 |
+| `hrcm.readings` | readings of a clock network: relative readings, their group, elementary flips, states and operators in a reading, tunnelling | D5 |
+| `hrcm.subclocks` | the duration a subsystem reads from its own path, its rate relative to the whole | D1 |
+| `hrcm.survival` | spectral calculation of moving-parent survival, phase prediction and finite-time error bound | D1 / archive 0.30–0.35 |
+| `hrcm.spectroscopy` | resolved-mode spacings, coupling discrimination and rest-spectrum weight inversion | D1 |
+| `hrcm.conformal` | change of units: Weyl tensor, optical metric, mass-gradient acceleration, Sagnac one-form, light deflection in a medium | D3 |
+| `hrcm.registry` | loading, validating and summarising the registry of claims | — |
+
+Each module implements one concrete model and states in its header what it
+assumes and what it does not derive.
+
+### Reproduction notes
+
+The archive did not record some details. These were recovered while reproducing it:
+
+- coupled pair of 0.7: `x(0) = 0.3`, `x'(0) = 0.2`, `b(0) = b0`, `b'(0) = 0`, horizon `T = 40`;
+- uniform ball of 0.3: shells of equal thickness out to radius `10a`, exact value imposed at the outer face;
+- lattices of 0.5: field strength taken as a central difference along an axis;
+- graphs of 0.7: triangular and cubic lattices with periodic boundaries.
+
+Random rewired graphs agree with the archive only statistically, because the seed is unknown.

@@ -1,0 +1,1106 @@
+# Claims and evidence
+
+Generated from the [claim registry](../registry). Use the permanent ID to link to a record.
+
+| direction | assumed | derived | reproduced | computed | reported | open | answered | refuted | withdrawn | total |
+|---|---|---|---|---|---|---|---|---|---|---|
+| core |  | 1 | 1 |  |  | 6 |  |  |  | 8 |
+| d1 | 2 | 15 | 1 | 10 |  | 1 | 3 |  |  | 32 |
+| d3 | 1 | 9 | 1 |  | 1 |  | 1 | 1 | 1 | 15 |
+| d4 | 2 | 5 | 3 |  | 2 | 1 |  |  |  | 13 |
+| d5 | 2 | 12 | 2 | 2 |  | 1 | 3 |  |  | 22 |
+| all | 7 | 42 | 8 | 12 | 3 | 9 | 7 | 1 | 1 | 90 |
+
+## CORE
+
+### ARC-026
+
+**One-parameter family of boosts** · theorem · derived · novelty known · since 0.5
+
+The transformations x' = g (x - v t), t' = g (t - K v x) with g = (1 - K v^2)^(-1/2) reduce to Galilei for K = 0, preserve x^2 - t^2/K for K > 0, and compose velocities as (u + v)/(1 + K u v).
+
+Exact symbolic check. That these are the only linear transformations compatible with homogeneity, isotropy and the relativity principle is Ignatowski's theorem; it is cited, not re-derived here.
+
+Source · 0.5 section 4, Model C
+
+[Record](../registry/archive.toml) · [Proof](../proofs/ARC-026.md) · [test_ignatowski_family](../tests/test_symbolic.py)
+
+### ARC-034
+
+**Weak-field clock relations** · computation · reproduced · novelty known · since 0.2
+
+Compton frequencies (electron 1.24e20 Hz, proton and neutron 2.27e23 Hz), fractional shifts g dh / c^2 (1.09e-19 per mm, 1.09e-13 per km) and the clock profile exponent (v/c)^2 = 5.38e-7 for a flat rotation curve at 220 km/s.
+
+Source · 0.1-0.2 Iterations 1 and 2; Can flat galactic rotation curves be described?
+
+[Record](../registry/archive.toml) · [test_compton_frequency](../tests/test_reference.py) · [test_height_shift](../tests/test_reference.py) · [test_flat_rotation_exponent](../tests/test_reference.py)
+
+### ARC-040
+
+**Full geometry and dynamics of general relativity** · question · open · novelty unknown · since 0.3
+
+Recover lapse, shift, spatial metric, the constraint algebra and propagating vacuum degrees of freedom from relations, with the full light deflection.
+
+Source · 0.3 sections 7-9; Synthesis, open direction 11
+
+[Record](../registry/archive.toml)
+
+### ARC-041
+
+**Equivalence principle, mass, charge and spin** · question · open · novelty unknown · since 0.5
+
+Explain why inertial and gravitational mass coincide and where mass, charge and spin of persistent excitations come from.
+
+Source · 0.5 sections 2 and 8; 0.7 Iteration 7
+
+[Record](../registry/archive.toml)
+
+### ARC-042
+
+**Quantum rules, the CHSH bound and single outcomes** · question · open · novelty unknown · since 0.5
+
+Derive interference, the probability rule, composition of subsystems and the bound 2 sqrt 2 from independently justified rules, or state quantumness as an assumption of the branch.
+
+Source · 0.5 section 6; 0.7 Quantum mechanics: two competing branches
+
+[Record](../registry/archive.toml)
+
+### ARC-043
+
+**Thermodynamic arrow of time** · question · open · novelty unknown · since 0.3
+
+Find the mechanism of the asymmetry of records; reversible entanglement and revivals of coherence do not supply it.
+
+Source · 0.3 section 3; 0.5 section 7
+
+[Record](../registry/archive.toml)
+
+### ARC-044
+
+**A prediction not put in by hand** · question · open · novelty unknown · since 0.2
+
+Derive a dimensionless, representation-independent prediction that distinguishes a concrete HRCM realisation from GR and quantum mechanics and could refute it.
+
+Source · 0.2 postulate 10; Synthesis, open direction 12
+
+[Record](../registry/archive.toml)
+
+### ARC-046
+
+**A universal limiting speed** · question · open · novelty unknown · since 0.5
+
+Explain why different kinds of excitation share the same limiting speed and full Lorentz symmetry.
+
+Source · 0.5 section 4; 0.7 Iteration 6
+
+[Record](../registry/archive.toml)
+
+## D1
+
+### ARC-003
+
+**Configuration space with metric, potential and energy** · assumption · assumed · novelty known · since 0.5
+
+Timeless mechanics starts from a configuration space with a positive kinetic metric, a potential V and a fixed total energy E; only the order of configurations along a path is given.
+
+Source · 0.5 section 2, Model A; 0.7 Iteration 2
+
+[Record](../registry/archive.toml)
+
+### ARC-023
+
+**Duration reconstructed from a path** · theorem · derived · novelty known · since 0.5
+
+Jacobi's principle contains no time variable, yet dt = dl / sqrt(2(E - V)) recovers the oscillator period 2 pi sqrt(m/k), and the result does not depend on how the path is labelled.
+
+The oscillator period is an exact symbolic check; independence of the labelling is checked numerically.
+
+Assumes [ARC-003](#arc-003)
+
+Source · 0.5 section 2, Model A
+
+[Record](../registry/archive.toml) · [Proof](../proofs/ARC-023.md) · [test_oscillator_period_without_a_time_variable](../tests/test_jacobi.py) · [test_jacobi_time_ignores_how_the_path_is_labelled](../tests/test_jacobi.py) · [test_jacobi_quarter_period_of_oscillator](../tests/test_symbolic.py)
+
+### ARC-024
+
+**Coupled state and binding share one dynamics** · computation · reproduced · novelty reformulation · since 0.7
+
+In the pair x, b with V = K/2 (b - b0)^2 + 2 kappa b x^2 + mu omega0^2 x^2, the state changes the binding and the binding changes the frequency of the state; the reported run (E = 0.1345, b in 0.77012-0.81708, max deviation 0.08223) is reproduced and Jacobi time is recovered from the path to about 2e-11.
+
+Recovered initial data: x = 0.3, x' = 0.2, b = b0, b' = 0, horizon T = 40.
+
+Assumes [ARC-003](#arc-003)
+
+Source · 0.7 Iteration 3
+
+[Record](../registry/archive.toml) · [test_reported_run](../tests/test_jacobi.py) · [test_time_is_recovered_from_the_path_alone](../tests/test_jacobi.py) · [test_binding_pair_equations_of_motion](../tests/test_symbolic.py)
+
+### D1-001
+
+**Rate of a subsystem clock** · theorem · derived · novelty reformulation · since 0.8.3
+
+A subsystem that reads a duration from its own path by Jacobi's formula, with its own potential and a fixed nominal energy E0, runs at the rate (1 + (E0 - E)/T)^(-1/2) relative to the Jacobi time of the whole, where T is its kinetic energy and E its true energy. The rate is 1 + (E - E0)/(2T) up to less than 0.66 ((E - E0)/T)^2 when |E - E0| <= T/2. The reading does not exist where the subsystem's potential reaches E0.
+
+An identity that follows directly from the definitions. It replaces the original conjecture of D1, which was its first-order form.
+
+Assumes [ARC-003](#arc-003)
+
+Source · Review session of 2026-12-01
+
+[Record](../registry/d1.toml) · [Proof](../proofs/D1-001.md) · [test_rate_identity_on_the_coupled_pair](../tests/test_subclocks.py) · [test_subsystem_reading_fails_near_turning_points_of_the_pair](../tests/test_subclocks.py)
+
+### D1-002
+
+**An oscillator is a square-root clock** · theorem · derived · novelty new · since 0.8.3
+
+A harmonic oscillator that reads its own Jacobi time with a nominal energy (1 + eps) times its true energy, eps >= 0, undercounts each period by the fraction (2/pi) arctan(sqrt(eps)), which is (2/pi) sqrt(eps) to leading order. A body in free motion undercounts by 1 - (1 + eps)^(-1/2), which is eps/2 to leading order. For eps < 0 the oscillator's reading does not exist near its turning points.
+
+Concerns the reading of duration from the length of the path, not the counting of periods; the period of a harmonic oscillator does not depend on its energy. Literature search of 2026-12-01 (relational mechanics and ephemeris time: Barbour; Anderson, arXiv:1209.1266 and gr-qc/0511068): the question of which clocks are good is discussed there in words, and this formula was not found. It is an elementary integral and may exist elsewhere.
+
+Assumes [ARC-003](#arc-003), [D1-001](#d1-001)
+
+Source · Review session of 2026-12-01
+
+[Record](../registry/d1.toml) · [Proof](../proofs/D1-002.md) · [test_oscillator_clock_loses_the_square_root_of_the_mismatch](../tests/test_subclocks.py) · [test_clock_in_free_motion_loses_half_the_mismatch](../tests/test_subclocks.py) · [test_square_root_clock_is_far_worse_for_small_mismatch](../tests/test_subclocks.py) · [test_reading_is_undefined_when_the_energy_is_underestimated](../tests/test_subclocks.py)
+
+### D1-003
+
+**Which subsystems are good clocks** · question · answered · novelty unknown · since 0.8.3
+
+Find a condition on a subsystem and on its way of reading time (length of its path, or count of its periods) under which its duration agrees with the Jacobi time of the whole to first order in the energy it exchanges with the rest, with an explicit bound.
+
+Answered in 0.9.4 by D1-004 and D1-005, with D1-006 as an example. Read from the length of its path, a subsystem is a good clock when its kinetic energy stays away from zero and its energy exchange is small compared with it. Read by counting periods, it is a good clock when its period is insensitive to its energy. The two readings rank clocks differently.
+
+Assumes [D1-001](#d1-001)
+
+Source · Review session of 2026-12-01
+
+[Record](../registry/d1.toml)
+
+### D1-004
+
+**A clock read from the length of its path: when it is good** · theorem · derived · novelty new · since 0.9.4
+
+If the kinetic energy of a subsystem stays above T_min and its energy stays within dE <= T_min / 2 of the nominal value, the duration it reads from the length of its path differs from the true one by at most [dE / (2 T_min) + 0.66 (dE / T_min)^2] t. The first term is attained by free motion and cannot be improved.
+
+A direct corollary of D1-001. Not found in the literature search recorded at D1-002; elementary.
+
+Assumes [D1-001](#d1-001), [D1-002](#d1-002)
+
+Source · D1 task 2
+
+[Record](../registry/d1.toml) · [Proof](../proofs/D1-004.md) · [test_path_length_bound_holds_for_free_motion](../tests/test_good_clocks.py) · [test_path_length_bound_is_sharp_to_first_order](../tests/test_good_clocks.py) · [test_path_length_bound_needs_kinetic_energy_away_from_zero](../tests/test_good_clocks.py) · [test_path_length_bound_on_the_coupled_pair](../tests/test_good_clocks.py)
+
+### D1-005
+
+**A clock that counts its periods: when it is good** · theorem · derived · novelty known · since 0.9.4
+
+A periodic subsystem that counts its periods and credits each with the nominal period runs at the rate P(E0) / P(E), which is 1 - (d ln P / dE)(E - E0) to first order. A harmonic oscillator is exact at every energy; a body moving freely round a ring reads the same as from the length of its path; a pendulum has d ln P / dE = 1 / (8 omega0^2) at small energy.
+
+Isochronism as the criterion for a good pendulum clock is classical horology. Recorded because it completes the answer to D1-003.
+
+Assumes [ARC-003](#arc-003)
+
+Source · D1 task 2
+
+[Record](../registry/d1.toml) · [Proof](../proofs/D1-005.md) · [test_harmonic_oscillator_counts_periods_correctly_at_any_energy](../tests/test_good_clocks.py) · [test_rotor_reads_the_same_either_way](../tests/test_good_clocks.py) · [test_pendulum_is_not_isochronous](../tests/test_good_clocks.py)
+
+### D1-006
+
+**The coupled pair as a clock, read both ways** · computation · computed · novelty new · since 0.9.4
+
+In the coupled pair of ARC-024 over a duration of 400, the state subsystem counting its periods and crediting each with the period at the nominal binding runs slow by 0.57 %. Read from the length of its path with its initial energy, it has no reading on about 1.3 % of the trajectory. The counting clock is slow although the oscillator is harmonic, because the binding weakens when the oscillator is far out and so lengthens the period; the mean binding alone accounts for about half of the effect.
+
+A property of this model, of no interest outside it: it shows that isochronism protects a counting clock against changes of its energy, but not against changes of its potential caused by the rest.
+
+Assumes [ARC-024](#arc-024), [D1-005](#d1-005)
+
+Source · D1 task 3
+
+[Record](../registry/d1.toml) · [test_coupled_pair_counted_periods_run_slow](../tests/test_good_clocks.py) · [test_subsystem_reading_fails_near_turning_points_of_the_pair](../tests/test_subclocks.py)
+
+### D1-007
+
+**Phase and survival experiment** · assumption · assumed · novelty reformulation · since 0.10.1
+
+Prepare a direction spinor and one parent state s. Apply a translation-invariant unitary walk with internal generator G, either inside the gap rotation (A) or as a separate unitary per step (B). Project onto the parent once at readout and sum over direction. The star instance has one zero-energy parent coupled equally to product levels in a symmetric flat band.
+
+[Record](../registry/d1.toml) · [Study](../directions/d1-duration/phase-survival/README.md)
+
+### D1-008
+
+**When does the phase rate predict survival in motion?** · question · answered · novelty unknown · since 0.10.1
+
+Do rest survival and stable propagation fix moving survival? Under which coupling and spectral conditions does the phase prediction extend through the first half-survival time?
+
+D1-009 supplies a counterexample to identifiability. D1-010 bounds the full curve in A. D1-011 establishes the lifetime limit for a flat star bath and exhibits a failure when the bath is held fixed.
+
+Assumes [D1-007](#d1-007)
+
+[Record](../registry/d1.toml)
+
+### D1-009
+
+**Two unitary extensions agree at rest and separate after two steps** · theorem · derived · novelty unknown · since 0.10.1
+
+Both models have identical uncoupled propagation and rest survival at every step. At step two A gives cos(k)^2 P0(2) + sin(k)^2, whereas B gives P0(2).
+
+Assumes [D1-007](#d1-007)
+
+[Record](../registry/d1.toml) · [Proof](../proofs/D1-009.md) · [test_parent_detector_against_full_unitaries](../tests/test_survival.py)
+
+### D1-010
+
+**Finite-time bound for survival inferred from phase** · theorem · derived · novelty unknown · since 0.10.1
+
+For the gap-coupled walk, the probability error of P0(nD) is bounded by the spectral average in the proof. At fixed nonzero momentum and spectral support within h of the central gap, it is O(h) uniformly on n <= C/h. The result extends by averaging to the stated position-inclusive packet detector.
+
+Assumes [D1-007](#d1-007), [D1-009](#d1-009)
+
+[Record](../registry/d1.toml) · [Proof](../proofs/D1-010.md) · [test_finite_time_certificate_and_narrow_band](../tests/test_survival.py)
+
+### D1-011
+
+**Weak-coupling limit through the first half-survival time** · theorem · derived · novelty unknown · since 0.10.1
+
+For the gap-coupled flat star, the moving-to-rest half-survival ratio tends to the reciprocal free-phase derivative at fixed momentum when level spacing divided by the resonance scale vanishes. The independent channel has ratio one. At fixed even level count sufficiently weak coupling precludes a rest half-crossing.
+
+Assumes [D1-007](#d1-007), [D1-009](#d1-009), [D1-010](#d1-010)
+
+[Record](../registry/d1.toml) · [Proof](../proofs/D1-011.md) · [test_weak_coupling_on_lifetime_scale_and_fixed_bath_obstruction](../tests/test_survival.py)
+
+### D1-012
+
+**Finite-width phase and survival comparisons** · computation · computed · novelty unknown · since 0.10.1
+
+For the 22 specified finite runs the maximum absolute walk-to-phase curve discrepancy stays below 0.00434. At k=0.28, 320 products and g=0.014 the walk, phase prediction and matched Dirac control give half-survival ratios of 1.39973, 1.39528 and 1.37211.
+
+Assumes [D1-007](#d1-007), [D1-010](#d1-010)
+
+[Record](../registry/d1.toml) · [test_reproduce_all_saved_rows](../tests/test_survival.py) · [Study](../directions/d1-duration/phase-survival/results.csv)
+
+### D1-013
+
+**An independent criterion for coupling the product channel to motion** · question · answered · novelty unknown · since 0.10.1
+
+Can an independently measurable property of the product sector distinguish gap coupling from step-independent internal evolution before observing moving-parent survival?
+
+D1-014 distinguishes the two D1-007 couplings by a resolved beat. D1-015 identifies sufficient rest data for parent prediction and an exact ambiguity when mode differences coincide. Dense spectra at finite resolution remain open in D1-017.
+
+Assumes [D1-007](#d1-007), [D1-009](#d1-009)
+
+[Record](../registry/d1.toml)
+
+### D1-014
+
+**Contraction of a resolved spectral spacing selects the coupling** · theorem · derived · novelty unknown · since 0.10.2
+
+For two labelled internal modes with rest angles in (0,pi/2) on the same branch at 0<abs(k)<pi/2, the positive gap-coupled spacing is smaller than cos(k) times the rest spacing. Independent coupling preserves the rest spacing. Common phase offsets cancel.
+
+Assumes [D1-007](#d1-007)
+
+[Record](../registry/d1.toml) · [Proof](../proofs/D1-014.md) · [test_beat_from_eigenvalue_ratios_with_common_phase](../tests/test_spectroscopy.py) · [test_finite_resolution_accepts_both_or_neither_when_appropriate](../tests/test_spectroscopy.py)
+
+### D1-015
+
+**Parent weights from rest survival and their ambiguity at repeated gaps** · theorem · derived · novelty unknown · since 0.10.2
+
+For m>=3 known modes with positive weights and distinct pair-difference cosines different from one, 1+m(m-1)/2 exact consecutive rest samples starting at zero fix all parent weights. At three equally spaced shifts two parents can have the same lines and full rest curve, with gap-coupled moving survival differing by 1/18 at step three.
+
+Assumes [D1-007](#d1-007)
+
+[Record](../registry/d1.toml) · [Proof](../proofs/D1-015.md) · [test_known_support_recovers_parent_then_predicts_unseen_steps](../tests/test_spectroscopy.py) · [test_reflected_parent_exact_counterexample](../tests/test_spectroscopy.py)
+
+### D1-016
+
+**Synthetic selection and held-out moving survival** · computation · computed · novelty unknown · since 0.10.2
+
+Eight ideal four-mode runs select the generating coupling using resolved spacings. Rest-inferred weights predict 48 held-out steps per run to absolute probability error below 1e-12. Using the alternative coupling gives a maximum error above 0.08 in every run.
+
+Assumes [D1-007](#d1-007), [D1-014](#d1-014), [D1-015](#d1-015)
+
+[Record](../registry/d1.toml) · [test_reproduce_mode_selection_and_held_out_probabilities](../tests/test_spectroscopy.py) · [Study](../directions/d1-duration/mode-spectroscopy/results.csv)
+
+### D1-017
+
+**Survival inference with unresolved modes** · question · open · novelty unknown · since 0.10.2
+
+For finite spectral resolution and a finite rest observation window, how large is the range of moving survival curves consistent with calibration in a dense product spectrum, through the first half-survival time?
+
+D1-018 and D1-020 treat narrow support and tails. D1-022 to D1-024 bound benchmark ambiguity, certify an upper crossing and cost a finite-count calibration. D1-025 to D1-027 constrain the same seven-band diameter to 1 through 127 steps. D1-028 explains alternating saturation. D1-029 exhibits a 12-step separation for the distinct finite-count record. Sharp values and physical readout systematics remain open.
+
+Assumes [D1-010](#d1-010), [D1-011](#d1-011), [D1-014](#d1-014), [D1-015](#d1-015)
+
+[Record](../registry/d1.toml)
+
+### D1-018
+
+**Moving survival envelope from unresolved rest samples** · theorem · derived · novelty unknown · since 0.10.3
+
+For gap coupling and support within h of the central angle, consecutive rest readings with error epsilon yield a pointwise probability interval of radius epsilon + h^2 r(1-r) + 2h/abs(sin k) + n h^2/abs(tan k), within the calibrated window. Its crossings enclose the first half-survival time when both exist.
+
+Assumes [D1-007](#d1-007), [D1-010](#d1-010)
+
+[Record](../registry/d1.toml) · [Proof](../proofs/D1-018.md) · [test_unresolved_spectra_and_bounded_readout_errors](../tests/test_survival_interval.py) · [test_rest_and_window_boundary](../tests/test_survival_interval.py)
+
+### D1-019
+
+**Half-survival interval in a single unresolved bin** · computation · computed · novelty unknown · since 0.10.3
+
+For the specified 301-level uniform spectrum, alternating rest errors and momentum 0.45, the certified first crossing interval is 496 to 572 steps, and the directly computed crossing is 532.
+
+Assumes [D1-018](#d1-018)
+
+[Record](../registry/d1.toml) · [test_unresolved_spectra_and_bounded_readout_errors](../tests/test_survival_interval.py) · [Study](../directions/d1-duration/unresolved-survival.md)
+
+### D1-020
+
+**Survival certificates with bounded tail weight** · theorem · derived · novelty unknown · since 0.10.4
+
+For gap coupling the unresolved finite-data survival interval extends to spectra with at most eta weight outside the calibrated bin. Tail propagation adds at most 4 eta and interpolation adds at most 2 eta (2-eta). For a dense weak flat star, h=a^beta with 1/2<beta<1 permits vanishing structural error through times O(1/a) with vanishing tail caps.
+
+Assumes [D1-010](#d1-010), [D1-011](#d1-011), [D1-018](#d1-018)
+
+[Record](../registry/d1.toml) · [Proof](../proofs/D1-020.md) · [test_far_tail_and_real_rest_samples](../tests/test_survival_tail.py)
+
+### D1-021
+
+**Tail-calibrated flat-star crossing experiment** · computation · computed · novelty unknown · since 0.10.4
+
+In the specified 1024-level star at g=0.003, tail cap 0.027 gives crossing bounds 3416 and 10476 around direct step 5644. At g=0.014 the upper envelope does not cross by step 623 although the direct curve crosses at 266.
+
+Assumes [D1-020](#d1-020)
+
+[Record](../registry/d1.toml) · [test_star_crossing_certificates](../tests/test_survival_tail.py) · [Study](../directions/d1-duration/spectral-tails.md)
+
+### D1-022
+
+**Translated preparations with the same rest calibration** · computation · computed · novelty unknown · since 0.10.5
+
+Translations of the 1024-level moderate-coupling benchmark by +/-0.002 preserve all rest probabilities and obey the same 0.068 tail cap, with first crossings at 265 and 268. For a separate two-line pair one crosses at 521 and the other stays above half through 623.
+
+Assumes [D1-007](#d1-007), [D1-021](#d1-021)
+
+[Record](../registry/d1.toml) · [test_ambiguity_multiband_and_finite_counts](../tests/test_survival_bands.py) · [Study](../directions/d1-duration/finite-counts/README.md)
+
+### D1-023
+
+**Multiband enclosure with an optional centred phase remainder** · theorem · derived · novelty unknown · since 0.10.5
+
+Cumulative tail caps bound the average fibre error by summation of its radial increments. Centring the convex phase remainder changes neither the reference return norm nor the required data. Squaring amplitude intervals gives simultaneous moving survival bounds when the calibration bounds hold simultaneously.
+
+Assumes [D1-010](#d1-010), [D1-018](#d1-018), [D1-020](#d1-020)
+
+[Record](../registry/d1.toml) · [Proof](../proofs/D1-023.md) · [test_band_enclosures_hold_for_asymmetric_spectra](../tests/test_survival_bands.py)
+
+### D1-024
+
+**Finite-count design for the 266-step crossing** · computation · computed · novelty unknown · since 0.10.5
+
+The original calibration yields crossing bounds 101 to 592. Seven radial bands at the same per-reading precision yield 194 to 381. A benchmark design with 10,810,000 independent preparations suffices for width at most 250 steps at 95 percent simultaneous confidence under the stated assumptions.
+
+Assumes [D1-021](#d1-021), [D1-023](#d1-023)
+
+[Record](../registry/d1.toml) · [test_ambiguity_multiband_and_finite_counts](../tests/test_survival_bands.py) · [Study](../directions/d1-duration/finite-counts/README.md)
+
+### D1-025
+
+**One-step ambiguity under the full seven-band observation** · computation · computed · novelty unknown · since 0.10.6
+
+Opposite translations of 0.00005 preserve every rest probability and all six rounded tail observations of the benchmark. Their moving crossings are 267 and 266.
+
+Assumes [D1-022](#d1-022), [D1-024](#d1-024)
+
+[Record](../registry/d1.toml) · [test_pair_benchmark](../tests/test_survival_kernel.py) · [Study](../directions/d1-duration/pair-certificate/README.md)
+
+### D1-026
+
+**Continuous pair-kernel enclosure from rest and radial observations** · theorem · derived · novelty unknown · since 0.10.6
+
+Signed moving survival is bounded by the expectation of a rest-cosine and tail majorant plus a shell-weighted continuous interpolation correction.
+
+Assumes [D1-007](#d1-007), [D1-023](#d1-023)
+
+[Record](../registry/d1.toml) · [Proof](../proofs/D1-026.md) · [test_pair_bounds_at_edges_and_between_nodes](../tests/test_survival_kernel.py)
+
+### D1-027
+
+**Tighter bounds and count design under the seven-band calibration** · computation · computed · novelty unknown · since 0.10.6
+
+The fixed-data interval is 220 to 347. At 5205000 independent preparations the benchmark design gives width at most 240 with probability at least 0.95.
+
+Assumes [D1-024](#d1-024), [D1-026](#d1-026)
+
+[Record](../registry/d1.toml) · [test_pair_benchmark](../tests/test_survival_kernel.py) · [Study](../directions/d1-duration/pair-certificate/README.md)
+
+### D1-028
+
+**Rest probabilities under alternating saturated errors** · theorem · derived · novelty unknown · since 0.10.7
+
+For shifts in [-H,H] with H at most pi/2, an alternating saturated rest record bounds each compatible rest displacement at position j in a block of L+1 by 2(2 sin H)^L divided by binomial(L,j).
+
+Assumes [D1-007](#d1-007)
+
+[Record](../registry/d1.toml) · [Proof](../proofs/D1-028.md) · [test_difference_multiplier](../tests/test_spectral_witnesses.py)
+
+### D1-029
+
+**Two count-compatible spectra separated by twelve moving steps** · computation · computed · novelty unknown · since 0.10.7
+
+In the seeded D1-027 count record two positive spectra pass all rest and tail intervals with first crossings at 259 and 271. A step-265 readout with 26249 independent preparations suffices to discriminate these two simple hypotheses at error at most 5 percent each.
+
+Assumes [D1-007](#d1-007), [D1-024](#d1-024), [D1-027](#d1-027)
+
+[Record](../registry/d1.toml) · [test_spectral_witness_search](../tests/test_spectral_witnesses.py) · [Study](../directions/d1-duration/spectral-witnesses/README.md)
+
+## D3
+
+### ARC-006
+
+**Static metric with zero shift** · assumption · assumed · novelty known · since 0.2
+
+Static gravitational fields are described by ds^2 = -N^2 c^2 dt^2 + h_ab dx^a dx^b with lapse N and spatial metric h.
+
+Source · 0.1-0.2 Iteration 3; 0.3 section 7
+
+[Record](../registry/archive.toml)
+
+### ARC-010
+
+**Static clock rates and Tolman factors** · computation · reproduced · novelty known · since 0.2
+
+The clock rates and Tolman factors tabulated in the archive (Earth, Sun, a 1.4 solar-mass neutron star of radius 12 km, static clocks at 1.01-10 r_s) agree with N = sqrt(1 - r_s/r) and T/T_inf = 1/N to the quoted precision.
+
+Assumes [ARC-006](#arc-006)
+
+Source · Beginning, macroscale; 0.1-0.2 Iteration 4; Temperature and time
+
+[Record](../registry/archive.toml) · [test_earth_and_sun_clock_rates](../tests/test_reference.py) · [test_neutron_star_clock_rate](../tests/test_reference.py) · [test_black_hole_table](../tests/test_reference.py) · [test_tolman_table](../tests/test_reference.py)
+
+### ARC-011
+
+**Variable lapse on flat space gives half the light deflection** · computation · derived · novelty known · since 0.2
+
+The ansatz ds^2 = -N^2 c^2 dt^2 + flat space has PPN gamma = 0 and deflects light at the solar limb by 0.876 arcsec instead of 1.751 arcsec.
+
+The case gamma = 0 of D3-004. The Cassini bound gamma - 1 = (2.1 +- 2.3)e-5 (reported, not recomputed) excludes it.
+
+Assumes [ARC-006](#arc-006)
+
+Source · 0.1-0.2 Iteration 3; 0.3 section 7
+
+[Record](../registry/archive.toml) · [Proof](../proofs/D3-004.md) · [test_light_deflection_at_solar_limb](../tests/test_reference.py)
+
+### ARC-012
+
+**Newtonian lapse on flat space is not a vacuum solution** · theorem · derived · novelty known · since 0.3
+
+For h_ab = delta_ab and N = 1 - GM/(r c^2), the static vacuum equation Laplace(N) = 0 holds but Ric_ab[h] = D_a D_b N / N fails, because the Hessian of N does not vanish.
+
+Also checked by exact symbolic computation.
+
+Assumes [ARC-006](#arc-006)
+
+Source · 0.3 section 7
+
+[Record](../registry/archive.toml) · [Proof](../proofs/ARC-012.md) · [test_newtonian_lapse_on_flat_space_is_not_a_vacuum_solution](../tests/test_symbolic.py) · [test_schwarzschild_solves_static_vacuum_equations](../tests/test_symbolic.py)
+
+### ARC-013
+
+**Conformal frame moves dilation into clock frequencies** · computation · derived · novelty known · since 0.4
+
+Rescaling g -> Omega^2 g together with nu -> nu/Omega leaves every cycle count nu d(tau) unchanged; for Schwarzschild with Omega^2 = 1/F the static time coefficient becomes constant and the clock frequency becomes nu_0 sqrt(F).
+
+The invariance of cycle counts is D3-001; the Schwarzschild case is D3-002 with Omega = 1/N.
+
+Assumes [ARC-006](#arc-006)
+
+Source · 0.4 section 4
+
+[Record](../registry/archive.toml) · [Proof](../proofs/D3-002.md) · [test_conformal_frame_frequency](../tests/test_reference.py)
+
+### ARC-014
+
+**Cubic correction to Schwarzschild (withdrawn)** · model · withdrawn · novelty new · since 0.2
+
+F = 1 - 2u + epsilon u^3 shifts the photon sphere to 2.9717 and 2.6418 GM/c^2 and the shadow diameter by -0.56 % and -6.74 % for epsilon = 0.1 and 1.
+
+Withdrawn in 0.3: it does not follow from any HRCM postulate. The numbers are kept only as a regression check.
+
+Source · 0.1-0.2, First phenomenological model
+
+[Record](../registry/archive.toml) · [test_withdrawn_photon_sphere_ansatz](../tests/test_reference.py) · [test_photon_sphere_condition_of_withdrawn_ansatz](../tests/test_symbolic.py)
+
+### D3-001
+
+**A change of units leaves every cycle count unchanged** · theorem · derived · novelty known · since 0.9.0
+
+Rescaling the metric by Omega^2 together with every mass and clock frequency by 1/Omega changes no count of clock cycles along any worldline, no light cone, no null geodesic and no worldline of free fall. Every observable built from coincidences and cycle counts has the same value in both descriptions.
+
+Dicke's transformation of units (Phys. Rev. 125, 2163, 1962). Holds only if all matter is rescaled by the same factor.
+
+Assumes [ARC-006](#arc-006)
+
+Source · D3 task 1
+
+[Record](../registry/d3.toml) · [Proof](../proofs/D3-001.md) · [test_cycle_counts_do_not_depend_on_the_units](../tests/test_conformal.py)
+
+### D3-002
+
+**Weak form: dilation and free fall can be carried by matter** · theorem · derived · novelty known · since 0.9.0
+
+In a static field with lapse N, the change of units with Omega = 1/N gives a description in which coordinate time runs uniformly, the whole gravitational redshift is carried by the scale of matter (masses and frequencies multiplied by N), and a body released from rest accelerates along the gradient of its mass, a = -c^2 N^2 h^ab d_b ln N. The only geometry left is the spatial optical metric h/N^2, whose geodesics are the light rays.
+
+The weak form of the founding idea 'time is a property of matter'. An equivalence of descriptions: it predicts nothing new.
+
+Assumes [ARC-006](#arc-006), [D3-001](#d3-001)
+
+Source · D3 task 2
+
+[Record](../registry/d3.toml) · [Proof](../proofs/D3-002.md) · [test_free_fall_is_the_gradient_of_the_mass_scale](../tests/test_conformal.py) · [test_uniform_time_leaves_the_optical_geometry](../tests/test_conformal.py) · [test_full_deflection_in_the_uniform_time_description](../tests/test_conformal.py)
+
+### D3-003
+
+**Strong form: all of gravity can be carried by matter** · conjecture · refuted · novelty known · since 0.9.0
+
+The gravitational field of an isolated mass has a description in which the geometry is flat and every gravitational effect is carried by a position-dependent scale of matter.
+
+Refuted twice: such a description bends no light, against observation; and the Weyl tensor of the Schwarzschild exterior is non-zero and unchanged by any rescaling. The light cones, and with them light bending, the Sagnac effect and gravitational waves, stay in the geometry.
+
+Assumes [D3-001](#d3-001)
+
+Source · D3 task 3; the strong form of the original question of the archive
+
+[Record](../registry/d3.toml) · [Proof](../proofs/D3-003.md) · [test_weyl_tensor_is_unchanged_by_the_rescaling](../tests/test_conformal.py) · [test_flat_geometry_with_a_matter_scale_bends_no_light](../tests/test_conformal.py)
+
+### D3-004
+
+**Single-scalar descriptions classified by light deflection** · theorem · derived · novelty known · since 0.9.0
+
+In a static weak field with N^2 = 1 - 2U and h = (1 + 2 gamma U) delta, light is deflected by (1 + gamma) 2GM/(c^2 b). A variable lapse on flat space has gamma = 0 and half the deflection of general relativity; a flat geometry with a scale of matter has gamma = -1 and none; general relativity has gamma = 1. The Cassini value of gamma excludes both single-scalar descriptions.
+
+The two cases are Einstein's calculation of 1911 and Nordstrom's scalar theory. The Cassini bound is quoted, not recomputed.
+
+Assumes [ARC-006](#arc-006), [D3-002](#d3-002)
+
+Source · D3 task 4
+
+[Record](../registry/d3.toml) · [Proof](../proofs/D3-004.md) · [test_deflection_of_single_scalar_descriptions](../tests/test_conformal.py) · [test_light_deflection_at_solar_limb](../tests/test_reference.py)
+
+### D3-005
+
+**The Sagnac effect belongs to the light cones** · theorem · derived · novelty known · since 0.9.0
+
+In a stationary metric, light sent both ways round a closed loop returns with the time difference 2 |loop integral of (g_0i / g_00) dx^i|. The one-form g_0i / g_00 is unchanged by every rescaling of the metric, so no choice of the scale of matter produces or removes a Sagnac effect, and a scalar rate of clocks on a static background has none.
+
+Assumes [D3-001](#d3-001)
+
+Source · D3 task 5; archive 0.4 section 5
+
+[Record](../registry/d3.toml) · [Proof](../proofs/D3-005.md) · [test_sagnac_one_form](../tests/test_conformal.py)
+
+### D3-006
+
+**For a homogeneous universe the strong form holds** · theorem · derived · novelty known · since 0.9.0
+
+The metric of a homogeneous and isotropic universe has vanishing Weyl tensor for every scale factor and every curvature k = 0, +1, -1. For k = 0 the change of units with Omega = 1/a gives Minkowski space with every mass and clock frequency multiplied by a, and the cosmological redshift 1 + z = a(observed)/a(emitted) is produced entirely by the growth of the scale of matter.
+
+Known reinterpretation (Wetterich, arXiv:1303.6878). An equivalence of descriptions; it stops at inhomogeneities, which have a Weyl tensor.
+
+Assumes [D3-001](#d3-001)
+
+Source · Archive 0.5 section 9, first question
+
+[Record](../registry/d3.toml) · [Proof](../proofs/D3-006.md) · [test_homogeneous_universe_has_no_weyl_tensor](../tests/test_conformal.py) · [test_cosmological_redshift_as_growth_of_the_matter_scale](../tests/test_conformal.py)
+
+### D3-007
+
+**Is there an observable version of the founding idea** · question · answered · novelty unknown · since 0.9.0
+
+By D3-001 the assignment of time dilation to matter or to geometry is a convention as long as all matter shares one scale. The idea has observable content only if different kinds of matter define different scales, that is, if a dimensionless ratio of masses or of clock frequencies depends on position or time. Does the programme predict any such dependence, and how does it compare with the bounds from comparisons of different clocks?
+
+Answered in 0.9.6 by D3-008, with the bounds of D3-009: no. Nothing in the programme distinguishes kinds of matter, so it predicts no difference of scale between them, which is also the prediction of general relativity and agrees with the bounds. An observable version would need a mechanism that makes the scale depend on the composition of matter; none is proposed. ARC-044, the demand for a prediction not put in by hand, stays open.
+
+Assumes [D3-001](#d3-001)
+
+Source · Consequence of D3-001
+
+[Record](../registry/d3.toml)
+
+### D3-008
+
+**Only differences between kinds of matter are observable** · theorem · derived · novelty known · since 0.9.6
+
+If clocks made of a kind of matter A tick nu_A N^(1 + beta_A) cycles per unit of coordinate time in a static field with lapse N, two kinds compared at the same place differ by the factor N^(beta_A - beta_B), which no change of units alters. A common exponent beta is undetectable on the spot and acts between two places exactly as the lapse N^(1 + beta). The assignment of time dilation to matter therefore has observable content only if two kinds of matter have different exponents.
+
+The exponents are the standard parametrisation of violations of local position invariance. The programme predicts all differences to vanish.
+
+Assumes [ARC-006](#arc-006), [D3-001](#d3-001)
+
+Source · D3 task 1
+
+[Record](../registry/d3.toml) · [Proof](../proofs/D3-008.md) · [test_only_differences_between_kinds_of_matter_are_observable](../tests/test_conformal.py)
+
+### D3-009
+
+**Measured bounds on a difference of scale between kinds of matter** · computation · reported · novelty known · since 0.9.6
+
+Comparisons of clocks of different kinds over the annual variation of the Sun's potential at the Earth, 3.3e-10 in U/c^2, find no difference of exponents: for hydrogen masers against caesium fountains the difference is (2.2 +- 2.5 to 2.8)e-7, depending on the version of the analysis; for the coupling of the fine-structure constant to the potential, comparisons of ytterbium-ion clocks give (c^2/alpha) d(alpha)/d(Phi) = (14 +- 11)e-9.
+
+Quoted from abstracts and summaries, not from the full texts, and not recomputed. Only the size of the annual modulation is computed here (tests/test_conformal.py::test_size_of_the_effect_that_clock_comparisons_look_for).
+
+Assumes [D3-008](#d3-008)
+
+Source · Ashby, Parker, Patla, Nature Physics 2018 (arXiv:1706.10244); Lange et al., Phys. Rev. Lett. 126, 011102 (2021) (arXiv:2010.06620)
+
+[Record](../registry/d3.toml)
+
+## D4
+
+### ARC-004
+
+**Imposed lattice geometry** · assumption · assumed · novelty known · since 0.3
+
+Control computations on regular lattices and spherical shells put the dimension and the geometry in by hand.
+
+Source · 0.3 section 6; 0.5 section 3
+
+[Record](../registry/archive.toml)
+
+### ARC-005
+
+**A graph as one realisation of binding** · assumption · assumed · novelty known · since 0.6
+
+In graph models, binding is realised as an undirected graph whose vertices are the elements and whose edges are the direct relations. This is one candidate only; binding itself is an open name.
+
+Source · 0.6 sections 1 and 6
+
+[Record](../registry/archive.toml)
+
+### ARC-021
+
+**Closed graphs reject a net source** · theorem · derived · novelty known · since 0.3
+
+On a finite connected graph, 1^T L = 0, so the static equation L u = q has a solution only if the sources sum to zero; a positive total mass is inconsistent without boundary, compensation or another equation.
+
+Assumes [ARC-005](#arc-005)
+
+Source · 0.3 section 6, Closed graph
+
+[Record](../registry/archive.toml) · [Proof](../proofs/ARC-021.md) · [test_closed_graph_rejects_net_source](../tests/test_graphs.py)
+
+### ARC-022
+
+**Uniform ball control converges at second order** · computation · reproduced · novelty known · since 0.3
+
+The finite-volume graph Laplacian on equal radial shells reproduces the potential of a uniform ball with maximum errors 2.91e-3, 1.82e-4 and 1.14e-5 for 100, 400 and 1600 cells.
+
+Recovered scheme: shells out to 10 ball radii, exact exterior value imposed at the outer face.
+
+Assumes [ARC-004](#arc-004)
+
+Source · 0.3 section 6, Uniform ball
+
+[Record](../registry/archive.toml) · [test_uniform_ball_convergence](../tests/test_lattice.py) · [test_uniform_ball_is_second_order](../tests/test_lattice.py)
+
+### ARC-025
+
+**Flux law on regular lattices** · computation · reproduced · novelty known · since 0.5
+
+For a compensated point source on periodic lattices of side 192, the field decays with fitted exponents 0.101, 1.041 and 2.098 in 1D, 2D and 3D, approaching d - 1.
+
+Assumes [ARC-004](#arc-004)
+
+Source · 0.5 section 3, Numerical lattice simulation
+
+[Record](../registry/archive.toml) · [test_field_decay_table](../tests/test_lattice.py) · [test_one_dimensional_field_is_exactly_linear](../tests/test_lattice.py) · [test_green_function_solves_the_compensated_equation](../tests/test_lattice.py)
+
+### ARC-027
+
+**Degree does not fix dimension** · computation · reproduced · novelty known · since 0.7
+
+Graphs with exactly six neighbours per vertex (ring, triangular torus, cubic torus, degree-preserving random rewiring) have mean distances that scale in different ways with N; the 6-regular tree grows exponentially.
+
+The rewired graphs agree only statistically, because the original seed is unknown.
+
+Assumes [ARC-005](#arc-005)
+
+Source · 0.7 Iteration 5
+
+[Record](../registry/archive.toml) · [test_mean_distance_of_regular_families](../tests/test_graphs.py) · [test_mean_distance_of_rewired_graph](../tests/test_graphs.py) · [test_degree_does_not_fix_dimension](../tests/test_graphs.py)
+
+### ARC-028
+
+**Rewarding short loops favours small clusters** · theorem · derived · novelty known · since 0.7
+
+A graph of maximum degree 6 has at most 5N triangles (attained exactly by disjoint K7) and at most 18.75N four-cycles (attained by disjoint K6,6); objective functions counting short loops therefore favour small dense clusters.
+
+Assumes [ARC-005](#arc-005)
+
+Source · 0.7 Iteration 5, Does rewarding short loops select space?
+
+[Record](../registry/archive.toml) · [Proof](../proofs/ARC-028.md) · [test_triangle_bound_is_attained_by_cliques](../tests/test_graphs.py) · [test_four_cycle_bound_is_attained_by_bipartite_blocks](../tests/test_graphs.py)
+
+### ARC-029
+
+**Shortest path does not fix the response** · theorem · derived · novelty known · since 0.7
+
+Two arrangements with the same shortest path 2 have effective resistances 2 and 1, so the shortest-path length alone cannot serve as a universal physical distance.
+
+Assumes [ARC-005](#arc-005)
+
+Source · 0.7 Iteration 4
+
+[Record](../registry/archive.toml) · [Proof](../proofs/ARC-029.md) · [test_shortest_path_does_not_fix_the_response](../tests/test_graphs.py)
+
+### ARC-030
+
+**A common substrate does not give a common limiting speed** · theorem · derived · novelty known · since 0.7
+
+The wave equation on one cubic lattice has the relativistic form omega^2 = omega0^2 + c0^2 k^2 at long wavelengths, but two sectors with kappa = 1 and 1.44 have speeds in ratio 1.2, and the phase velocity is anisotropic (0.0278 % at |k|a = 0.1, 2.849 % at 1).
+
+Assumes [ARC-004](#arc-004)
+
+Source · 0.7 Iteration 6
+
+[Record](../registry/archive.toml) · [Proof](../proofs/ARC-030.md) · [test_long_wavelength_dispersion_is_relativistic_in_form](../tests/test_lattice.py) · [test_two_sectors_on_one_lattice_have_different_speeds](../tests/test_lattice.py) · [test_lattice_anisotropy](../tests/test_lattice.py)
+
+### ARC-031
+
+**Like sources attract through an eliminated field** · theorem · derived · novelty known · since 0.7
+
+Eliminating a field u with energy kappa/2 u^T L u + q^T u gives V_eff = -(1/2 kappa) q^T L^+ q. On a vertex-transitive graph two sources interact with the energy (q_a q_b / 2 kappa) R_ab, R being the effective resistance between them, so sources of equal sign attract.
+
+Assumes [ARC-005](#arc-005)
+
+Source · 0.7 Iteration 7, Where does attraction come from?
+
+[Record](../registry/archive.toml) · [Proof](../proofs/ARC-031.md) · [test_like_sources_attract_through_the_eliminated_field](../tests/test_graphs.py) · [test_interaction_energy_is_the_resistance_distance](../tests/test_graphs.py)
+
+### ARC-032
+
+**Short-loop optimisation runs stayed connected** · computation · reported · novelty known · since 0.7
+
+Nine optimisations of 60 000 proposed changes each increased the number of rewarded cycles; none broke into components and none reached the known global maximum.
+
+Not reproducible: the objective function and the proposal rule were not recorded.
+
+Source · 0.7 Iteration 5
+
+[Record](../registry/archive.toml)
+
+### ARC-033
+
+**Force law from volume and walk dimensions** · conjecture · reported · novelty known · since 0.7
+
+If the number of elements grows as r^d_V and a probe diffuses with walk dimension d_w < d_V, the static response decays as r^(d_w - d_V) and its gradient as r^-(d_V - d_w + 1); only d_V = 3, d_w = 2 give 1/r^2.
+
+Stated under homogeneity and convergence assumptions that are not made precise.
+
+Source · 0.7 Iteration 7
+
+[Record](../registry/archive.toml)
+
+### ARC-045
+
+**What selects three dimensions** · question · open · novelty unknown · since 0.5
+
+Find a rule for the organisation of relations that yields stable three-dimensional scaling with ordinary transport, without writing the dimension into the model.
+
+Source · 0.5 section 3; 0.7 Iterations 5 and 7
+
+[Record](../registry/archive.toml)
+
+## D5
+
+### ARC-001
+
+**Quantum formalism for clocks** · assumption · assumed · novelty known · since 0.1
+
+Clocks are finite-dimensional quantum systems: states in a Hilbert space split as a tensor product, one factor per clock, with unitary evolution generated by a Hamiltonian.
+
+Source · 0.1-0.2 Iteration 5; 0.3 section 1
+
+[Record](../registry/archive.toml)
+
+### ARC-002
+
+**Weak-field energy-energy coupling** · assumption · assumed · novelty known · since 0.2
+
+Clock couplings follow from the Newtonian potential between masses M_i = m_i + H_i/c^2 at fixed distances, giving H_int = -G H_A H_B / (r c^4).
+
+Assumes [ARC-001](#arc-001)
+
+Source · 0.1-0.2 Iteration 5; 0.3 section 1
+
+[Record](../registry/archive.toml)
+
+### ARC-015
+
+**Gravitational coupling of real clocks is negligible** · computation · reproduced · novelty known · since 0.2
+
+Two 429 THz optical transitions 1 micrometre apart acquire a relative phase at 6.33e-42 rad/s; one radian takes about 5e33 years.
+
+Assumes [ARC-002](#arc-002)
+
+Source · 0.1-0.2 Iteration 5; 0.3 section 5
+
+[Record](../registry/archive.toml) · [test_gravitational_clock_coupling_is_negligible](../tests/test_reference.py)
+
+### ARC-016
+
+**Conditional evolution from a stationary history state** · computation · reproduced · novelty known · since 0.3
+
+For the three-clock network H = n0 + 1.3 n1 + 1.7 n2 - 0.12 n0 n1 - 0.08 n1 n2 and a 256-level reference clock, the state solving (H_R + H - E) Psi = 0 yields, conditioned on each reading t_k, exactly exp(-i H t_k)|+++> up to a global phase, while the network alone is maximally mixed.
+
+Assumes [ARC-001](#arc-001)
+
+Source · 0.3 section 2
+
+[Record](../registry/archive.toml) · [test_energies_are_multiples_of_omega](../tests/test_clocks.py) · [test_history_state_satisfies_constraint](../tests/test_clocks.py) · [test_conditional_states_reproduce_schroedinger_evolution](../tests/test_clocks.py)
+
+### ARC-017
+
+**Contrast of a clock in a diagonal network** · theorem · derived · novelty known · since 0.3
+
+For an initial product of |+> states and couplings -J_ij n_i n_j, the interference contrast of clock i is V_i(t) = prod_j |cos(J_ij t / 2)| and its entropy is h_2((1 + V_i)/2); the rate of clock 0 has mean 0.94 and spread 0.06.
+
+Known: this is the decoherence factor of a central spin with Ising couplings (Cucchietti, Paz, Zurek, Phys. Rev. A 72, 052113, 2005). The proof covers the contrast formula and the entropy; the mean and spread of the rate of clock 0 are checked by test.
+
+Assumes [ARC-001](#arc-001)
+
+Source · 0.3 section 3
+
+[Record](../registry/archive.toml) · [Proof](../proofs/ARC-017.md) · [test_contrast_table](../tests/test_clocks.py) · [test_conditional_rate_of_clock_zero](../tests/test_clocks.py)
+
+### ARC-018
+
+**Many independent sources sharpen the rate** · theorem · derived · novelty known · since 0.3
+
+A clock coupled with strength j0/n to n independent sources in |+> has mean rate 1 - j0/2, spread j0/(2 sqrt n) and contrast |cos(j0 t/(2n))|^n, which tends to 1 at fixed t. The limit is not uniform in t.
+
+Known: Gaussian suppression of coherence by many independent spins follows from the central limit theorem (Zurek, Cucchietti, Paz, arXiv:quant-ph/0312207; Cucchietti, Paz, Zurek, 2005).
+
+Assumes [ARC-001](#arc-001)
+
+Source · 0.3 section 4
+
+[Record](../registry/archive.toml) · [Proof](../proofs/ARC-018.md) · [test_many_independent_sources](../tests/test_clocks.py) · [test_independent_sources_brute_force](../tests/test_clocks.py)
+
+### ARC-019
+
+**GHZ-correlated sources do not average out** · theorem · derived · novelty known · since 0.3
+
+With the same total coupling, n sources in a GHZ state give spread 0.06 and contrast |cos(0.06 t)| for every n.
+
+Same mechanism as ARC-018 with fully correlated sources; no claim of novelty.
+
+Assumes [ARC-001](#arc-001)
+
+Source · 0.3 section 4, GHZ counterexample
+
+[Record](../registry/archive.toml) · [Proof](../proofs/ARC-019.md) · [test_ghz_sources_do_not_average_out](../tests/test_clocks.py)
+
+### ARC-020
+
+**Dephasing does not prove entanglement** · theorem · derived · novelty known · since 0.3
+
+Under a diagonal coupling the local contrast of A is the same whether B starts in |+> (A and B become entangled) or in I/2 (they never do): it depends only on the distribution of B's energy.
+
+Assumes [ARC-001](#arc-001)
+
+Source · 0.3 section 5
+
+[Record](../registry/archive.toml) · [Proof](../proofs/ARC-020.md) · [test_dephasing_does_not_prove_entanglement](../tests/test_clocks.py)
+
+### ARC-047
+
+**Subsystems without a privileged split** · question · open · novelty unknown · since 0.8
+
+Does the dynamics itself fix the division of the world into subsystems, or is the division a choice of description?
+
+Answered in part, for networks of two-level clocks with a diagonal pairwise Hamiltonian: such a network has exactly n + 1 divisions into n clocks (D5-004, D5-007), and a tunnelling term on every clock leaves one (D5-009). Whether a Hamiltonian fixes the division into subsystems in general is disputed in the literature (Cotler, Penington, Ranard; Stoica; Soulas, Franzmann, Di Biagio) and stays open.
+
+Source · 0.8 sections 2, 6 and 8
+
+[Record](../registry/archive.toml)
+
+### ARC-048
+
+**Universality of ideal clocks** · question · answered · novelty unknown · since 0.2
+
+Different ideal clocks on the same trajectory must show the same proper time; find the condition on the couplings that guarantees it.
+
+Answered in 0.9.7 by D5-012: the coupling must be proportional to the energies of both clocks. Known from the literature: universal dilation of composite quantum systems requires the mass-energy operator M = m + H/c^2 (Zych, Brukner, Nature Physics 2018, arXiv:1502.00971). Why nature satisfies the condition is ARC-041.
+
+Source · 0.2 postulate 8; 0.3 postulate 7
+
+[Record](../registry/archive.toml)
+
+### D5-001
+
+**Relative readings keep the pairwise form** · theorem · derived · novelty reformulation · since 0.8.2
+
+Relabel the configurations of n >= 2 two-level clocks by n_i -> n_i XOR n_k for every i != k, so that each clock is described as agreeing or disagreeing with clock k. Every energy with only constant, single-clock and pairwise terms is mapped to an energy of the same form, with gaps and couplings given in closed form. With the symmetries of the cube these maps generate a group of order 2^n (n+1)!, and a network with distinct energy levels has at least n + 1 inequivalent readings as n pairwise-coupled clocks. In particular, free clocks read relative to one of them are all coupled to it.
+
+The map is the Ising transformation that trades a field for a coupling to an extra spin, and the group is that of permutations and switchings of the cuts of a complete graph; on basis states it is the Z2 change of quantum reference frame (de la Hamette, Galley 2020, Example 2). The reading as an ambiguity of the division into clocks is the reformulation.
+
+Assumes [ARC-001](#arc-001)
+
+Source · Review session of 2026-12-01
+
+[Record](../registry/d5.toml) · [Proof](../proofs/D5-001.md) · [test_relative_reading_keeps_pairwise_form](../tests/test_readings.py) · [test_closed_form_of_the_relative_parameters](../tests/test_readings.py) · [test_order_of_the_reading_group](../tests/test_readings.py) · [test_relative_readings_are_not_cube_symmetries](../tests/test_readings.py) · [test_free_clocks_look_coupled_in_a_relative_reading](../tests/test_readings.py)
+
+### D5-002
+
+**Four clocks have exactly five readings** · theorem · derived · novelty reformulation · since 0.8.2
+
+For n = 4 the relabellings that map every pairwise energy to a pairwise energy are exactly the 1920 elements of the group of D5-001. A network of four pairwise-coupled clocks with generic gaps and couplings therefore has exactly five readings: the original one and the four relative ones.
+
+Computer-assisted: one step enumerates the 65536 sign functions on 16 configurations. Superseded by D5-004, which proves the statement for every n >= 4 without computation; the group is the automorphism group of the folded cube, which is known.
+
+Assumes [ARC-001](#arc-001), [D5-001](#d5-001)
+
+Source · Review session of 2026-12-01
+
+[Record](../registry/d5.toml) · [Proof](../proofs/D5-002.md) · [test_four_clocks_have_exactly_five_readings](../tests/test_readings.py) · [test_order_of_the_reading_group](../tests/test_readings.py) · [test_an_arbitrary_relabelling_breaks_pairwise_form](../tests/test_readings.py)
+
+### D5-003
+
+**Three clocks are exceptional** · computation · computed · novelty known · since 0.8.2
+
+For n = 3 exactly 1152 relabellings keep every pairwise energy pairwise, against 192 in the group of D5-001. A network of three clocks with generic couplings has 24 readings, and the chain of archive 0.3, which has no 0-2 coupling, has 48. For three clocks the pairwise condition is a single linear equation, so it constrains much less than for larger networks.
+
+Exhaustive over all 40320 relabellings. Explained by D5-004: for three clocks the folded cube is the complete bipartite graph K_{4,4}, which has 1152 automorphisms. The order also matches the exceptional isometry group Sym(3) x Sym(4) of the cut cone on four nodes (Deza, Goldengorin, Pasechnik 2006): 1152 / 8 = 144.
+
+Assumes [ARC-001](#arc-001), [D5-001](#d5-001)
+
+Source · Review session of 2026-12-01
+
+[Record](../registry/d5.toml) · [test_three_clocks_are_exceptional](../tests/test_readings.py) · [test_archive_chain_has_48_readings](../tests/test_readings.py)
+
+### D5-004
+
+**Exactly n + 1 readings for every n >= 4** · theorem · derived · novelty reformulation · since 0.8.2
+
+For every n >= 4 the group of D5-001 contains all relabellings that map every pairwise energy to a pairwise energy, so that a generic network of n pairwise-coupled clocks has exactly n + 1 readings.
+
+Stated as a conjecture in 0.8.2, proved in 0.9.2. The relabellings that keep the pairwise form are the automorphisms of the folded cube, the graph that joins configurations related by an elementary flip, because the projector onto pairwise energies depends only on d (n + 1 - d). The automorphism group of the folded cube is known (Mirafzal, arXiv:1103.4351); the reduction of the question about clock networks to that graph is the contribution here.
+
+Assumes [D5-001](#d5-001)
+
+Source · Review session of 2026-12-01
+
+[Record](../registry/d5.toml) · [Proof](../proofs/D5-004.md) · [test_projector_depends_only_on_the_folded_distance](../tests/test_readings_folded_cube.py) · [test_reading_group_consists_of_automorphisms_of_the_folded_cube](../tests/test_readings_folded_cube.py) · [test_folded_cube_has_exactly_the_automorphisms_of_the_reading_group](../tests/test_readings_folded_cube.py) · [test_two_steps_apart_means_two_common_neighbours](../tests/test_readings_folded_cube.py) · [test_three_clocks_all_pairwise_relabellings_are_automorphisms_of_k44](../tests/test_readings_folded_cube.py)
+
+### D5-005
+
+**What is the same in every reading** · question · answered · novelty unknown · since 0.8.2
+
+How do the rate, the contrast and the entanglement of a clock change between the readings of one network, and which statements about clock networks (ARC-017 to ARC-020) hold in every reading?
+
+Answered in 0.9.1 by D5-007 and D5-008. The same in every reading: the energy levels and their probabilities, the return amplitude, and the frequencies of each elementary flip. Dependent on the reading: which flips count as clocks, the gaps and couplings, the contrast of a clock and the entanglement between clocks. ARC-017 holds in every reading with that reading's couplings; ARC-018 (many sources sharpen the rate) does not carry over, because the couplings to the reference clock are not small.
+
+Assumes [D5-001](#d5-001)
+
+Source · Review session of 2026-12-01
+
+[Record](../registry/d5.toml)
+
+### D5-006
+
+**Which terms select a single reading** · question · answered · novelty unknown · since 0.8.2
+
+Which non-commuting terms added to a pairwise-coupled network, for example tunnelling between the two levels of each clock, leave only one reading in which the Hamiltonian is a sum of single-clock and pairwise terms?
+
+Answered in 0.9.1 by D5-009 for the n + 1 readings of D5-001: tunnelling of every clock leaves exactly one. The general question, over all divisions into subsystems, is the subject of the theorem of Cotler, Penington and Ranard and of the opposing result of Stoica (review: arXiv:2512.07468) and is not settled here.
+
+Assumes [D5-001](#d5-001)
+
+Source · Review session of 2026-12-01
+
+[Record](../registry/d5.toml)
+
+### D5-007
+
+**A reading is a choice of n of the n + 1 elementary flips** · theorem · derived · novelty reformulation · since 0.9.1
+
+A network of n clocks has n + 1 elementary flips: the flip of each clock and the flip of all clocks at once; their product is the identity. Every labelling of D5-001 uses n of them as its clocks and is determined by the one it leaves out: the original reading leaves out the flip of everything, the reading relative to clock k leaves out the flip of clock k. The transition frequencies of each flip do not depend on the reading.
+
+The n + 1 elementary flips are the generators of the folded cube as a Cayley graph, a standard object (Mirafzal, arXiv:1103.4351). Reading them as n + 1 candidate clocks, of which a description uses n, is the reformulation.
+
+Assumes [D5-001](#d5-001)
+
+Source · D5 task 3
+
+[Record](../registry/d5.toml) · [Proof](../proofs/D5-007.md) · [test_every_reading_uses_n_of_the_elementary_flips](../tests/test_readings_invariants.py) · [test_a_relabelling_outside_the_group_uses_other_flips](../tests/test_readings_invariants.py) · [test_frequencies_of_a_flip_do_not_depend_on_the_reading](../tests/test_readings_invariants.py) · [test_frequencies_of_the_flip_of_everything](../tests/test_readings_invariants.py)
+
+### D5-008
+
+**Contrast and entanglement of a clock depend on the reading** · theorem · derived · novelty reformulation · since 0.9.1
+
+The state with every clock in |+> is the same in every reading, but its later contrast is not: in the reading relative to clock k the contrast of clock i is the product of |cos(J'_ij t / 2)| with the couplings of that reading. Free clocks never entangle in the original reading and are periodically maximally entangled in a relative one, with contrast |cos(gap_i t)|. Every reading agrees on the energy levels, their probabilities and the return amplitude.
+
+That entanglement depends on the reference frame is known for quantum reference frames (Giacomini, Castro-Ruiz, Brukner 2019). Consequence for archive 0.3: the time at which a clock becomes unreadable belongs to one reading; for the archive network clock 0 has contrast 0.995 in the original reading and 0.07 relative to clock 2 at t = 1.6.
+
+Assumes [D5-001](#d5-001), [ARC-017](#arc-017)
+
+Source · D5 task 3
+
+[Record](../registry/d5.toml) · [Proof](../proofs/D5-008.md) · [test_uniform_state_is_the_same_in_every_reading](../tests/test_readings_invariants.py) · [test_contrast_in_a_relative_reading](../tests/test_readings_invariants.py) · [test_archive_clock_loses_contrast_much_sooner_in_a_relative_reading](../tests/test_readings_invariants.py) · [test_free_clocks_entangle_only_in_the_relative_reading](../tests/test_readings_invariants.py) · [test_a_product_state_can_be_entangled_in_another_reading_at_once](../tests/test_readings_invariants.py) · [test_what_every_reading_agrees_on](../tests/test_readings_invariants.py)
+
+### D5-009
+
+**Tunnelling selects the reading** · theorem · derived · novelty new · since 0.9.1
+
+Add to a pairwise-coupled network of n >= 3 clocks the terms g_a F_a over the n + 1 elementary flips. Among the n + 1 readings of D5-001, the one that leaves out the flip F_b has only single-clock and pairwise terms if and only if g_b = 0. The number of such readings equals the number of vanishing amplitudes: all n + 1 without tunnelling, exactly one when every clock of one reading tunnels.
+
+Meets the refutation criterion of D5 within the readings compared: the ambiguity of the division into clocks exists only for diagonal, hence degenerate, dynamics. In the spirit of the uniqueness theorem of Cotler, Penington and Ranard, but much weaker: it compares n + 1 readings, not all divisions into subsystems. Literature search of 2026-12-01 (tensor product structures from the Hamiltonian: Cotler-Penington-Ranard; Stoica, arXiv:2102.08620; Soulas-Franzmann-Di Biagio, arXiv:2512.07468): this statement was not found; it is elementary and may be folklore. Outside the n + 1 readings other local descriptions can exist, for example the Kramers-Wannier dual of a chain in a transverse field.
+
+Assumes [D5-001](#d5-001), [D5-007](#d5-007)
+
+Source · D5 task 4
+
+[Record](../registry/d5.toml) · [Proof](../proofs/D5-009.md) · [test_pauli_weights_of_simple_operators](../tests/test_readings_invariants.py) · [test_tunnelling_of_every_clock_selects_the_original_reading](../tests/test_readings_invariants.py) · [test_number_of_local_readings_is_the_number_of_absent_flips](../tests/test_readings_invariants.py) · [test_flip_of_everything_is_one_clock_in_a_relative_reading](../tests/test_readings_invariants.py)
+
+### D5-010
+
+**A wrong reading is good for as long as its reference clock does not tunnel** · theorem · derived · novelty reformulation · since 0.9.2
+
+For a pairwise-coupled network with tunnelling amplitudes g_a on the n + 1 elementary flips, the reading that leaves out the flip F_b describes the network by a Hamiltonian with only single-clock and pairwise terms, up to an error of at most |g_b| t in every amplitude. The reading relative to clock k is therefore a valid local description for times short compared with 1/|g_k|.
+
+The bound itself is the standard estimate for a perturbed unitary evolution; its reading as the lifetime of a description relative to a clock is what is recorded here.
+
+Assumes [D5-009](#d5-009)
+
+Source · D5 task 6
+
+[Record](../registry/d5.toml) · [Proof](../proofs/D5-010.md) · [test_a_wrong_reading_is_good_for_as_long_as_its_reference_does_not_tunnel](../tests/test_readings_folded_cube.py)
+
+### D5-011
+
+**Off-resonant tunnelling keeps a wrong reading good for much longer** · computation · computed · novelty known · since 0.9.2
+
+When the tunnelling amplitude g of the reference clock is small compared with the smallest transition frequency omega of its flip, the error of the reading relative to it stays near 2 g / omega for times up to the order of omega / g^2, far beyond the time 1/g of D5-010. In the computed example g = 0.01 and omega > 0.5: the error at t = 100 is below 3 g / omega while g t = 1.
+
+The behaviour is that of first-order perturbation theory with a second-order level shift g^2 / omega. One example, four clocks; no bound is proved.
+
+Assumes [D5-010](#d5-010)
+
+Source · D5 task 6
+
+[Record](../registry/d5.toml) · [test_off_resonant_tunnelling_keeps_the_wrong_reading_good_for_much_longer](../tests/test_readings_folded_cube.py)
+
+### D5-012
+
+**Dilation is universal exactly for energy-energy coupling** · theorem · derived · novelty known · since 0.9.7
+
+In a network with gaps a_i and couplings J_ij, co-located clocks of different gaps are shifted by the same fraction for every configuration of the sources if and only if J_ij = a_i g_j, with g_j independent of the clock. Applied to every clock as a source as well, this gives J_ij = kappa_ij a_i a_j: a coupling between the energies of the clocks.
+
+The quantum formulation of the equivalence principle (Zych, Brukner 2018). Answers ARC-048 for the model; why nature satisfies the condition is ARC-041. The form of the couplings is not preserved by relative readings, so universality is a statement about one reading.
+
+Assumes [ARC-001](#arc-001)
+
+Source · D5 task 5; archive 0.2 postulate 8
+
+[Record](../registry/d5.toml) · [Proof](../proofs/D5-012.md) · [test_dilation_is_universal_exactly_for_energy_energy_coupling](../tests/test_clocks.py)

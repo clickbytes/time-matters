@@ -1,0 +1,12 @@
+# Research entities
+
+| Entity | Operational meaning | Where it enters the argument |
+|---|---|---|
+| Binding | Proposed underlying structure from which admissible processes and histories might be recovered. Its mathematical form is open. | [Hypothesis](../HYPOTHESIS.md) |
+| Subsystem clock | A subsystem whose path supplies an elapsed-duration reading. Its rate can be compared with the rate of the whole system. | [D1-001](../claims/README.md#d1-001) |
+| Reference clock and reading | A choice of reference within a clock network determines which relative degrees of freedom describe the other clocks. | [D5-001](../claims/README.md#d5-001) |
+| Parent and product channels | The prepared excitation occupies the parent channel. A projection back onto that channel measures survival after propagation. | [D1-007](../claims/README.md#d1-007) |
+| Parent spectral measure | The shifts and nonnegative weights of the generator as seen by the prepared parent. They determine the rest return probabilities. | [D1-015](../claims/README.md#d1-015) |
+| Half-survival step | First integer step at which the moving parent return probability reaches or falls below one half. | [D1-017](../claims/README.md#d1-017) |
+| Calibrated spectral tail | An upper bound on the parent weight beyond a specified distance from the central gap. Several radii constrain how much unresolved modes can change survival. | [D1-023](../claims/README.md#d1-023) |
+| Light cone | The local causal structure that a change of units preserves. It limits how far gravity can be reassigned to the scale of matter. | [D3-003](../claims/README.md#d3-003) |

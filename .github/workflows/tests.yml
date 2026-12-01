@@ -13,3 +13,5 @@ jobs:
       - run: uv sync --locked
       - run: uv run pytest
       - run: uv run python -m hrcm.registry --check
+      - run: uv run python build.py --check
+        if: github.ref == 'refs/heads/main' || github.base_ref == 'main'

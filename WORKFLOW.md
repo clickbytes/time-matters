@@ -175,6 +175,15 @@ enforces these rules. The layout of proof files is described in
 
 ## Reproducibility beyond git
 
+The public reading order starts at [README.md](README.md). Edit claim and
+question records in `registry/*.toml`. When integrating on `main`, run
+`uv run python build.py` to refresh [claims](claims/README.md) and
+[open questions](OPEN_QUESTIONS.md). Use `uv run python build.py --check`
+to verify those pages without writing. Update the [decision index](decisions/README.md)
+and [research queue](TODO.md) when a result changes the next test. Add new
+observables to [entities](entities/README.md) and reproduction commands to
+the [analysis guide](analysis/README.md) when they first enter a study.
+
 - `uv.lock` pins the computational environment. Use `uv sync --locked`.
 - Every random computation takes an explicit seed.
 - Each hypothesis release can later be archived with a DOI (a GitHub release
