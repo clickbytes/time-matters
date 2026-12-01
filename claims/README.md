@@ -5,11 +5,11 @@ Generated from the [claim registry](../registry). Use the permanent ID to link t
 | direction | assumed | derived | reproduced | computed | reported | open | answered | refuted | withdrawn | total |
 |---|---|---|---|---|---|---|---|---|---|---|
 | core |  | 1 | 1 |  |  | 6 |  |  |  | 8 |
-| d1 | 2 | 16 | 1 | 18 |  | 1 | 3 |  |  | 41 |
+| d1 | 2 | 17 | 1 | 19 |  | 1 | 3 |  |  | 43 |
 | d3 | 1 | 9 | 1 |  | 1 |  | 1 | 1 | 1 | 15 |
 | d4 | 2 | 5 | 3 |  | 2 | 1 |  |  |  | 13 |
 | d5 | 2 | 12 | 2 | 2 |  | 1 | 3 |  |  | 22 |
-| all | 7 | 43 | 8 | 20 | 3 | 9 | 7 | 1 | 1 | 99 |
+| all | 7 | 44 | 8 | 21 | 3 | 9 | 7 | 1 | 1 | 101 |
 
 ## CORE
 
@@ -542,6 +542,26 @@ For a simulated stationary oscillator trigger shared by rest and motion, the bia
 Assumes [D1-009](#d1-009), [D1-024](#d1-024), [D1-026](#d1-026), [D1-037](#d1-037)
 
 [Record](../registry/d1.toml) · [test_trigger_validation_and_clamped_readout](../tests/test_oscillator_clock.py) · [test_saved_oscillator_comparison](../tests/test_oscillator_clock.py) · [Study](../directions/d1-duration/oscillator-clock/README.md)
+
+### D1-039
+
+**Moving model discrimination using the measured trigger distribution** · computation · computed · novelty unknown · since 0.10.17
+
+At label 265 the delay-weighted count bands at 26249 moving trials are disjoint on all 56 D1-038 records, resolving the 17 previous overlaps, and on all 56 fresh calibrations with independent clock logs. At 1000 trials every pair overlaps in both cohorts.
+
+Assumes [D1-038](#d1-038), [D1-040](#d1-040)
+
+[Record](../registry/d1.toml) · [test_paired_and_heldout_weighted_predictions](../tests/test_weighted_trigger.py) · [Study](../directions/d1-duration/weighted-trigger/README.md)
+
+### D1-040
+
+**A return bound for uncertain trigger weights** · theorem · derived · novelty unknown · since 0.10.17
+
+In the D1-007 walks a one-step change in the return probability is bounded by twice the parent mean absolute spectral shift. Simultaneous bounds on finite delay bins and overflow therefore control the difference between true and reference clock averages, and give a delay-weighted pair-kernel enclosure.
+
+Assumes [D1-007](#d1-007), [D1-023](#d1-023), [D1-026](#d1-026)
+
+[Record](../registry/d1.toml) · [Proof](../proofs/D1-040.md) · [test_timing_allowance_for_asymmetric_delays_and_unbounded_overflow](../tests/test_weighted_trigger.py) · [test_common_trigger_convolves_both_kernels_and_clamps_at_preparation](../tests/test_survival_kernel.py) · [Study](../directions/d1-duration/weighted-trigger/README.md)
 
 ## D3
 

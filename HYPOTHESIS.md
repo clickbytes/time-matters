@@ -1,6 +1,6 @@
 # HRCM — current formulation
 
-**Version:** 0.10.16 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
+**Version:** 0.10.17 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
 
 This file is the versioned text of the hypothesis. It changes only on `main`,
 and every change bumps the version (see [WORKFLOW.md](WORKFLOW.md)). The
@@ -159,7 +159,11 @@ count bands overlaps. D1-038 propagates independently calibrated trigger
 errors through both rest and moving observations. For this simulated clock,
 39 of 56 fresh calibrations separate the model count bands at 26,249 moving
 trials. The result assumes discrete evolution steps and the same stationary
-trigger response in both experiments.
+trigger response in both experiments. D1-039 uses the observed delay
+histogram and the D1-040 timing bound to separate both count predictions
+on all 56 of those records and all 56 held-out calibrations at the larger
+budget. The held-out observations simulate the same seven sources and
+a stationary clock. Transfer of the clock response to motion remains open.
 The first seven outstanding archive questions are:
 
 | Claim | Question |

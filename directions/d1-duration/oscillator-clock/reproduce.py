@@ -73,10 +73,26 @@ def prediction_intervals(freq, histogram, timing):
     return np.clip(np.array([a, b]) + [-.01, .01], 0, 1), float(timing_error)
 
 
+def source_observables(source, offsets, pmf):
+    """Stationary-clock population probabilities used to generate and score counts."""
+    times = prior["times"]
+    rest = source.rest(np.arange(max(times) + max(offsets) + 1))
+    timed_rest = observed(rest, times, offsets, pmf)
+    walk = prior["direct_curve"](source)
+    truth = np.array([observed(walk, np.array([LABEL]), offsets, pmf)[0], timed_rest[LABEL]])
+    return timed_rest, prior["prior"]["tails"](source), truth
+
+
+def sample_counts(seed, timed_rest, tails):
+    rng = np.random.default_rng(seed)
+    freq = rng.binomial(REST_SHOTS, timed_rest.clip(0, 1)) / REST_SHOTS
+    histogram = rng.multinomial(SPECTRAL_SHOTS, -np.diff(np.r_[1., tails, 0.]))
+    return freq, histogram
+
+
 def experiment(replicates=8, sources=None):
     timing = clock_calibration()
     offsets, pmf = response()
-    times = prior["times"]
     base = prior["star_spectrum"](1024, .12, .014)
     if sources is None:
         sources = window["off_grid"]["CENTRES"] + [(0., 0.)]
@@ -84,16 +100,10 @@ def experiment(replicates=8, sources=None):
     records = []
     for j, (warp, tilt) in enumerate(sources):
         source = prior["deform"](base, warp, tilt)
-        rest = source.rest(np.arange(max(times) + max(offsets) + 1))
-        timed_rest = observed(rest, times, offsets, pmf)
-        walk = prior["direct_curve"](source)
-        truth = np.array([observed(walk, np.array([LABEL]), offsets, pmf)[0], timed_rest[LABEL]])
-        tails = prior["prior"]["tails"](source)
+        timed_rest, tails, truth = source_observables(source, offsets, pmf)
         for rep in range(replicates):
             seed = 40000 + 100 * j + rep
-            rng = np.random.default_rng(seed)
-            freq = rng.binomial(REST_SHOTS, timed_rest.clip(0, 1)) / REST_SHOTS
-            histogram = rng.multinomial(SPECTRAL_SHOTS, -np.diff(np.r_[1., tails, 0.]))
+            freq, histogram = sample_counts(seed, timed_rest, tails)
             intervals, timing_error = prediction_intervals(freq, histogram, timing)
             row = dict(seed=seed, warp=warp, tilt=tilt, timing_error=timing_error,
                        gap=float(intervals[0, 0] - intervals[1, 1]), intervals=intervals.tolist(),

@@ -9,6 +9,13 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.17 — 2026-12-01
+
+D1-039 resolves 17 earlier overlaps at 26,249 moving trials and checks
+the delay-weighted predictions on 56 new calibrations. D1-040 derives
+an error bound for uncertain delay weights shared by rest and motion.
+[Comparison and code](directions/d1-duration/weighted-trigger/README.md) · [Proof](proofs/D1-040.md).
+
 ## 0.10.16 — 2026-12-01
 
 D1-038 calibrates a simulated oscillator on independent trigger records and

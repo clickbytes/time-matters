@@ -1,6 +1,6 @@
 # HRCM — the relational time of matter
 
-**Current version:** 0.10.16 · **Status:** research programme, not a confirmed theory
+**Current version:** 0.10.17 · **Status:** research programme, not a confirmed theory
 
 HRCM began with the question of whether time is a property of matter rather
 than of spacetime. It has grown into a programme that tries to recover time,
@@ -65,6 +65,11 @@ When the same calibrated oscillator times both rest and moving observations,
 the predicted count bands separate for 39 of 56 fresh calibrations at
 26,249 moving trials and for none at 1,000. On six records the probability
 intervals already overlap before moving-count uncertainty enters. [Study D1-038](directions/d1-duration/oscillator-clock/README.md).
+
+Using the observed frequencies of individual clock delays separates the
+two predicted count bands on all 56 previous records and all 56 new records
+at 26,249 moving trials. The new records have independent clock calibrations.
+At 1,000 moving trials every pair overlaps. [Study D1-039 and timing bound D1-040](directions/d1-duration/weighted-trigger/README.md).
 
 ## Reproduce and inspect
 

@@ -518,3 +518,30 @@ since = "0.10.16"
 assumes = ["D1-009", "D1-024", "D1-026", "D1-037"]
 source = "directions/d1-duration/oscillator-clock/README.md"
 evidence = ["tests/test_oscillator_clock.py::test_trigger_validation_and_clamped_readout", "tests/test_oscillator_clock.py::test_saved_oscillator_comparison"]
+
+[[claim]]
+id = "D1-039"
+title = "Moving model discrimination using the measured trigger distribution"
+statement = "At label 265 the delay-weighted count bands at 26249 moving trials are disjoint on all 56 D1-038 records, resolving the 17 previous overlaps, and on all 56 fresh calibrations with independent clock logs. At 1000 trials every pair overlaps in both cohorts."
+kind = "computation"
+status = "computed"
+novelty = "unknown"
+direction = "d1"
+since = "0.10.17"
+assumes = ["D1-038", "D1-040"]
+source = "directions/d1-duration/weighted-trigger/README.md"
+evidence = ["tests/test_weighted_trigger.py::test_paired_and_heldout_weighted_predictions"]
+
+[[claim]]
+id = "D1-040"
+title = "A return bound for uncertain trigger weights"
+statement = "In the D1-007 walks a one-step change in the return probability is bounded by twice the parent mean absolute spectral shift. Simultaneous bounds on finite delay bins and overflow therefore control the difference between true and reference clock averages, and give a delay-weighted pair-kernel enclosure."
+kind = "theorem"
+status = "derived"
+novelty = "unknown"
+direction = "d1"
+since = "0.10.17"
+assumes = ["D1-007", "D1-023", "D1-026"]
+source = "directions/d1-duration/weighted-trigger/README.md"
+proof = "proofs/D1-040.md"
+evidence = ["tests/test_weighted_trigger.py::test_timing_allowance_for_asymmetric_delays_and_unbounded_overflow", "tests/test_survival_kernel.py::test_common_trigger_convolves_both_kernels_and_clamps_at_preparation"]
