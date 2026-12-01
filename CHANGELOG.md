@@ -9,6 +9,14 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.3 — 2026-12-01
+
+- D1-018 bounds moving survival from finitely many noisy rest readings when
+  the parent spectrum lies in a calibrated bin. D1-019 gives an interval
+  of 496–572 steps for the first half-survival crossing in a synthetic
+  example. The [iteration report](directions/d1-duration/unresolved-survival.md)
+  identifies the extension to spectral tails as the next priority.
+
 ## 0.10.2 — 2026-12-01
 
 - **Independent spectroscopy (D1-013 to D1-017).** A relative beat of two

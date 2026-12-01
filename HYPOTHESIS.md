@@ -1,6 +1,6 @@
 # HRCM — current formulation
 
-**Version:** 0.10.2 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
+**Version:** 0.10.3 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
 
 This file is the versioned text of the hypothesis. It changes only on `main`,
 and every change bumps the version (see [WORKFLOW.md](WORKFLOW.md)). The
@@ -119,8 +119,10 @@ models, and the directions exist to produce them.
 
 ### What remains
 
-D1-017 asks how precisely moving survival can be inferred when internal modes
-are unresolved. The first seven outstanding archive questions are:
+D1-018 partially answers D1-017. For gap coupling and known narrow spectral
+support, noisy rest samples enclose moving survival even when individual lines
+are unresolved. The effect of spectral weight outside the calibrated bin is
+the next question. The first seven outstanding archive questions are:
 
 | Claim | Question |
 |---|---|

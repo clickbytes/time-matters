@@ -1,6 +1,6 @@
 # HRCM — the relational time of matter
 
-**Current version:** 0.10.2 · **Status:** research programme, not a confirmed theory
+**Current version:** 0.10.3 · **Status:** research programme, not a confirmed theory
 
 HRCM began with the question of whether time is a property of matter rather
 than of spacetime. It has grown into a programme that tries to recover time,
@@ -49,6 +49,9 @@ uv run python -m hrcm.registry --list   # every claim
 ```
 
 ## Computational backend
+
+The [unresolved survival study](directions/d1-duration/unresolved-survival.md)
+documents the finite-data interval implemented in `hrcm.survival_interval`.
 
 ```
 uv sync                 # environment in .venv (numpy, scipy, sympy, pytest)

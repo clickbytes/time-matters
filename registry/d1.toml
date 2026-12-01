@@ -244,3 +244,30 @@ novelty = "unknown"
 direction = "d1"
 since = "0.10.2"
 assumes = ["D1-010", "D1-011", "D1-014", "D1-015"]
+note = "D1-018 gives an outer interval for known narrow support and coupling A. Unknown tails and the sharp compatible range remain open."
+
+[[claim]]
+id = "D1-018"
+title = "Moving survival envelope from unresolved rest samples"
+statement = "For gap coupling and support within h of the central angle, consecutive rest readings with error epsilon yield a pointwise probability interval of radius epsilon + h^2 r(1-r) + 2h/abs(sin k) + n h^2/abs(tan k), within the calibrated window. Its crossings enclose the first half-survival time when both exist."
+kind = "theorem"
+status = "derived"
+novelty = "unknown"
+direction = "d1"
+since = "0.10.3"
+assumes = ["D1-007", "D1-010"]
+proof = "proofs/D1-018.md"
+evidence = ["tests/test_survival_interval.py::test_unresolved_spectra_and_bounded_readout_errors", "tests/test_survival_interval.py::test_rest_and_window_boundary"]
+
+[[claim]]
+id = "D1-019"
+title = "Half-survival interval in a single unresolved bin"
+statement = "For the specified 301-level uniform spectrum, alternating rest errors and momentum 0.45, the certified first crossing interval is 496 to 572 steps, and the directly computed crossing is 532."
+kind = "computation"
+status = "computed"
+novelty = "unknown"
+direction = "d1"
+since = "0.10.3"
+assumes = ["D1-018"]
+source = "directions/d1-duration/unresolved-survival.md"
+evidence = ["tests/test_survival_interval.py::test_unresolved_spectra_and_bounded_readout_errors"]
