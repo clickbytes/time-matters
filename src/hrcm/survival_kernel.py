@@ -34,6 +34,16 @@ class _PairGrid:
         c, s = np.cos(n*self.phase), np.sin(n*self.phase)
         return c[self.i]*c[self.j] + s[self.i]*s[self.j]*self.dot
 
+    def observation_kernels(self, moving_steps, rest_steps, weights):
+        if len(weights) == 1:
+            return self.kernel(moving_steps[0]), np.cos(np.outer(self.delta, rest_steps[0]))
+        target = np.zeros_like(self.delta)
+        rest = np.zeros((len(self.delta), rest_steps.shape[1]))
+        for n, times, weight in zip(moving_steps, rest_steps, weights, strict=True):
+            target += weight * self.kernel(n)
+            rest += weight * np.cos(np.outer(self.delta, times))
+        return target, rest
+
 
 @dataclass
 class _Majorant:
@@ -72,26 +82,43 @@ class PairCertificate:
         self.indicators = ((self.train.shell_i[:, None] > thresholds).astype(float)
                            + (self.train.shell_j[:, None] > thresholds))/2
 
-    def interval(self, samples, noise, n, *, design=None):
-        """Return pointwise lower and upper bounds without a fitted parent spectrum."""
+    def interval(self, samples, noise, n, *, design=None, delay_law=None):
+        """Bound return at label n. Optional (offsets, weights) times all observations.
+
+        For a fixed finite delay law the true step is max(0, label + offset).
+        Callers with an estimated law must supply their calibration uncertainty.
+        """
         y = np.asarray(samples, dtype=float)
         if (y.ndim != 1 or not y.size or not np.all(np.isfinite(y)) or not 0 <= noise < np.inf
                 or not isinstance(n, (int, np.integer)) or n < 0):
             raise ValueError("invalid rest data, readout error or step")
-        if n == 0:
+        if delay_law is None:
+            offsets, weights = np.array([0]), np.array([1.])
+        else:
+            offsets = np.asarray(delay_law[0])
+            weights = np.asarray(delay_law[1], dtype=float)
+            if (offsets.ndim != 1 or not np.issubdtype(offsets.dtype, np.signedinteger)
+                    or weights.shape != offsets.shape or not np.all(weights >= 0)
+                    or not np.isclose(weights.sum(), 1, atol=1e-12, rtol=0)):
+                raise ValueError("use integer offsets and nonnegative weights summing to one")
+            active = weights > 0
+            offsets, weights = offsets[active], weights[active] / weights.sum()
+        moving_steps = np.maximum(0, offsets + n)
+        if not moving_steps.any():
             return 1., 1.
         # Optional fixed design chooses coefficients before the measurements arrive.
         fit_y, fit_noise, fit_caps = (y, noise, self.caps) if design is None else design
         around = round(n*self.rate)
         choices = [1, 16, 48, around-16, around-5, around, around+5, around+16]
         times = np.array(sorted({m for m in choices if 0 < m < len(y)}), dtype=int)
-        training_cos = np.cos(np.outer(self.train.delta, times))
+        rest_steps = np.maximum(0, offsets[:, None] + times)
+        target, training_cos = self.train.observation_kernels(moving_steps, rest_steps, weights)
         design = np.column_stack((np.ones(len(training_cos)), training_cos, -training_cos, self.indicators))
-        target = self.train.kernel(n)
         obj = np.r_[1., fit_y[times]+fit_noise, -fit_y[times]+fit_noise, fit_caps]
         fine = self.verify
-        fine_cos = np.cos(np.outer(fine.delta, times))
-        exact = fine.kernel(n)
+        exact, fine_cos = fine.observation_kernels(moving_steps, rest_steps, weights)
+        moving_curvature = weights @ moving_steps.astype(float)**2
+        rest_curvature = weights @ rest_steps.astype(float)**2
         answers = []
         for sign in (-1, 1):
             fit = linprog(obj, A_ub=-design, b_ub=-sign*target,
@@ -106,7 +133,7 @@ class PairCertificate:
             cumulative = np.r_[0., np.cumsum(penalties)]
             shells = (cumulative[fine.shell_i]+cumulative[fine.shell_j])/2
             residual = sign*exact-c-fine_cos@coeff-shells
-            curvature = float(n)**2 + np.abs(coeff) @ times.astype(float)**2
+            curvature = moving_curvature + np.abs(coeff) @ rest_curvature
             count = len(self.caps)+1
             errors = np.zeros((count, count))
             np.maximum.at(errors, (fine.shell_i, fine.shell_j), residual + curvature*fine.interpolation)
