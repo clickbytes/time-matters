@@ -38,7 +38,16 @@ Code: `hrcm.readings`. Tests: `tests/test_readings.py`.
 - **D5-003 (computed).** n = 3 is exceptional: 24 readings for generic
   couplings, 48 for the archive chain, because the pairwise condition is a
   single equation there.
-- **D5-004 (open conjecture).** Exactly n + 1 readings for every n ≥ 4.
+- **D5-004 (derived, [proof](../../proofs/D5-004.md)) — exactly n + 1 readings
+  for every n ≥ 4.** The relabellings that keep the pairwise form are the
+  automorphisms of the *folded cube*, the graph that joins configurations
+  related by an elementary flip. Its automorphism group is known and has order
+  2^n (n+1)!. For three clocks the graph is K_{4,4}, which explains D5-003.
+- **D5-010 (derived, [proof](../../proofs/D5-010.md)) — weak tunnelling.** The
+  reading relative to clock k stays a valid local description up to an error of
+  at most g_k·t: for as long as clock k does not change its own level.
+- **D5-011 (computed).** Off resonance the error stays near 2g/ω for times up
+  to about ω/g², much longer.
 - **D5-007 (derived, [proof](../../proofs/D5-007.md)) — n + 1 candidate
   clocks.** A network has n + 1 elementary flips: one per clock, and the flip of
   all clocks at once. A reading uses n of them as its clocks and is fixed by the
@@ -81,9 +90,8 @@ for degenerate dynamics, genuinely open.
 ## Tasks
 
 1. ~~Record the findings above as claims with tests and proofs.~~ Done in 0.8.2.
-2. Decide the conjecture D5-004. The group is that of permutations and
-   switchings of the cut polytope; find out whether the published theorem
-   covers affine symmetries or only isometries, or prove it directly.
+2. ~~Decide the conjecture D5-004.~~ Proved directly in 0.9.2, through the
+   folded cube.
 3. ~~Work out how rate, contrast and entanglement of a clock change between
    readings.~~ Done in 0.9.1 (D5-007, D5-008).
 4. ~~Add non-commuting terms and find which ones leave only one reading.~~ Done
@@ -94,9 +102,12 @@ for degenerate dynamics, genuinely open.
    as the characteristic function of the rate distribution, and universality of
    dilation as equivalent to energy–energy coupling. The contrast formula now
    has a proof (ARC-017).
-6. Weak tunnelling: when the amplitudes are small compared with the gaps, the
-   other n readings are local up to small terms. Quantify how well a "wrong"
-   reading describes the network, and for how long.
+6. ~~Weak tunnelling: quantify how well a "wrong" reading describes the
+   network, and for how long.~~ Done in 0.9.2 (D5-010, D5-011). Still open: a
+   proved bound for the off-resonant case.
+7. Readings outside the n + 1: a chain with a transverse field has a second
+   local description by the Kramers–Wannier duality, which is not a relabelling
+   of configurations. Say how such dualities relate to the readings studied here.
 
 ## Exit criteria
 
@@ -124,6 +135,7 @@ Relative descriptions and their symmetry group:
 - A.-C. de la Hamette, T. D. Galley, *Quantum reference frames for general symmetry groups*, Quantum 4, 367 (2020), [arXiv:2004.14292](https://arxiv.org/abs/2004.14292).
 - M. Laurent, M. Deza, V. Grishukhin, *The symmetries of the cut polytope and of some relatives*, in *Applied Geometry and Discrete Mathematics: The Victor Klee Festschrift*, DIMACS Series 4, AMS (1991), pp. 205–220.
 - A. Deza, B. Goldengorin, D. Pasechnik, *The isometries of the cut, metric and hypermetric cones*, J. Algebraic Combin. 23 (2006), [arXiv:math/0306049](https://arxiv.org/abs/math/0306049).
+- S. M. Mirafzal, *Some other algebraic properties of folded hypercubes*, Ars Combinatoria 124 (2016), [arXiv:1103.4351](https://arxiv.org/abs/1103.4351).
 
 Clock networks (inherited from D2):
 
