@@ -1,6 +1,6 @@
 # HRCM — the relational time of matter
 
-**Current version:** 0.10.12 · **Status:** research programme, not a confirmed theory
+**Current version:** 0.10.13 · **Status:** research programme, not a confirmed theory
 
 HRCM began with the question of whether time is a property of matter rather
 than of spacetime. It has grown into a programme that tries to recover time,
@@ -47,6 +47,10 @@ For six intermediate source spectra the estimated crossing coverage drops
 to 90.50%, against 96.33% at matched grid controls. One calibration accepts
 only grid crossings from 320 to 328 although the source crosses at 318.
 [Study D1-033](directions/d1-duration/off-grid/README.md).
+
+Enclosing the continuous deformation cells on that record recovers the
+crossing at 318. Compatible spectra attain both endpoints of the resulting
+316–328 interval. [Study D1-035](directions/d1-duration/continuous-cells/README.md).
 
 ## Reproduce and inspect
 

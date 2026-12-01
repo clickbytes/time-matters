@@ -2,6 +2,7 @@
 
 | Evidence | Decision | Consequence |
 |---|---|---|
+| [Continuous cells, D1-034 and D1-035](../directions/d1-duration/continuous-cells/README.md) | Validate the cell method on fresh matched calibrations. | For seed 11026 a width of 12 covers the true crossing at 318, with both extremes 316 and 328 attained in the specified family. |
 | [Off-grid coverage, D1-033](../directions/d1-duration/off-grid/README.md) | Bound the observables between trial spectra, starting with calibration seed 11026. | The true spectrum passes calibration and crosses at 318, while every accepted grid candidate crosses at 320 or later. |
 | [Split readout, D1-032](../directions/d1-duration/split-readout/README.md) | Retain the calibration-selected single step as the reference and test coverage between grid points. | The fixed split won on 53 of 100 records. The 95% win-frequency interval includes 50%. |
 | [Independent calibrations, D1-031](../directions/d1-duration/calibration-transfer/README.md) | Test a split between two moving steps at the same total cost. | Step 538 won on 67 of 100 records. Its median worst-case success probability was 12.06%. |

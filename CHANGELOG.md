@@ -9,6 +9,12 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.13 — 2026-12-01
+
+D1-034 derives within-cell bounds for rest, tails and moving survival.
+D1-035 recovers the off-grid crossing on calibration 11026 and exhibits
+spectra attaining both bounds, 316 and 328. [Proof and reproduction](directions/d1-duration/continuous-cells/README.md).
+
 ## 0.10.12 — 2026-12-01
 
 D1-033 tests crossing coverage for intermediate spectra and matched grid

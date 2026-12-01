@@ -1,6 +1,6 @@
 # HRCM — current formulation
 
-**Version:** 0.10.12 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
+**Version:** 0.10.13 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
 
 This file is the versioned text of the hypothesis. It changes only on `main`,
 and every change bumps the version (see [WORKFLOW.md](WORKFLOW.md)). The
@@ -144,8 +144,10 @@ calibration-selected single step. The split wins on 53 of 100 fresh
 records, below the pre-specified evidence threshold. D1-033 obtains 90.50%
 coverage at six cell centres versus 96.33% at matched grid controls. A
 compatible off-grid spectrum crosses at 318 while its calibration retains
-only grid crossings from 320 to 328. Uniform coverage between grid points,
-transfer across generators and sharp compatible ranges remain open.
+only grid crossings from 320 to 328. D1-034 bounds survival throughout
+parameter cells. For the same record D1-035 finds the enclosing interval
+316–328 in the continuous warp–tilt family, with witnesses at both ends.
+Performance on fresh records and transfer beyond this family remain open.
 The first seven outstanding archive questions are:
 
 | Claim | Question |

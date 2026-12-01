@@ -5,11 +5,11 @@ Generated from the [claim registry](../registry). Use the permanent ID to link t
 | direction | assumed | derived | reproduced | computed | reported | open | answered | refuted | withdrawn | total |
 |---|---|---|---|---|---|---|---|---|---|---|
 | core |  | 1 | 1 |  |  | 6 |  |  |  | 8 |
-| d1 | 2 | 15 | 1 | 14 |  | 1 | 3 |  |  | 36 |
+| d1 | 2 | 16 | 1 | 15 |  | 1 | 3 |  |  | 38 |
 | d3 | 1 | 9 | 1 |  | 1 |  | 1 | 1 | 1 | 15 |
 | d4 | 2 | 5 | 3 |  | 2 | 1 |  |  |  | 13 |
 | d5 | 2 | 12 | 2 | 2 |  | 1 | 3 |  |  | 22 |
-| all | 7 | 42 | 8 | 16 | 3 | 9 | 7 | 1 | 1 | 94 |
+| all | 7 | 43 | 8 | 17 | 3 | 9 | 7 | 1 | 1 | 96 |
 
 ## CORE
 
@@ -327,7 +327,7 @@ Assumes [D1-007](#d1-007), [D1-014](#d1-014), [D1-015](#d1-015)
 
 For finite spectral resolution and a finite rest observation window, how large is the range of moving survival curves consistent with calibration in a dense product spectrum, through the first half-survival time?
 
-D1-018 and D1-020 treat narrow support and tails. D1-022 to D1-024 bound benchmark ambiguity, certify an upper crossing and cost a finite-count calibration. D1-025 to D1-027 constrain the same seven-band diameter to 1 through 127 steps. D1-028 explains alternating saturation. D1-029 exhibits a 12-step separation for the distinct finite-count record. D1-030 evaluates one moving readout across all 63 count-compatible candidates. D1-031 compares the two fixed designs on independent calibration records. D1-032 tests joint counts at fixed cost. D1-033 finds a calibration that excludes the true off-grid crossing. Continuous-cell coverage, sharp compatible ranges and readout systematics remain open.
+D1-018 and D1-020 treat narrow support and tails. D1-022 to D1-024 bound benchmark ambiguity, certify an upper crossing and cost a finite-count calibration. D1-025 to D1-027 constrain the same seven-band diameter to 1 through 127 steps. D1-028 explains alternating saturation. D1-029 exhibits a 12-step separation for the distinct finite-count record. D1-030 evaluates one moving readout across all 63 count-compatible candidates. D1-031 compares the two fixed designs on independent calibration records. D1-032 tests joint counts at fixed cost. D1-033 finds a calibration that excludes the true off-grid crossing. D1-034 and D1-035 enclose the continuous deformation family for seed 11026. Transfer of the enclosure and readout systematics remain open.
 
 Assumes [D1-010](#d1-010), [D1-011](#d1-011), [D1-014](#d1-014), [D1-015](#d1-015)
 
@@ -492,6 +492,26 @@ At six specified off-grid sources with 30 calibrations each, mean crossing cover
 Assumes [D1-029](#d1-029), [D1-030](#d1-030), [D1-032](#d1-032)
 
 [Record](../registry/d1.toml) · [test_calibration_excludes_crossing_despite_compatible_source](../tests/test_off_grid.py) · [test_saved_controlled_comparison](../tests/test_off_grid.py) · [Study](../directions/d1-duration/off-grid/README.md)
+
+### D1-034
+
+**Survival bounds throughout a continuous spectral deformation cell** · theorem · derived · novelty unknown · since 0.10.13
+
+For shell-preserving warp affine within a cell and normalised affine tilt weights, rest and gap-walk survival are enclosed by corner extrema with a second-order warp interpolation error and a one-sided tilt mixing correction. Tail extrema occur at tilt endpoints.
+
+Assumes [D1-007](#d1-007), [D1-029](#d1-029)
+
+[Record](../registry/d1.toml) · [Proof](../proofs/D1-034.md) · [test_continuous_cells_enclose_interiors](../tests/test_continuous_cells.py)
+
+### D1-035
+
+**Attained continuous-family crossing bounds for calibration 11026** · computation · computed · novelty unknown · since 0.10.13
+
+Continuous cell enclosure yields crossings bounded by 316 and 328 with both endpoints witnessed. The true crossing 318 is covered with probability 98.93 percent after independent moving counts for this fixed record and source.
+
+Assumes [D1-033](#d1-033), [D1-034](#d1-034)
+
+[Record](../registry/d1.toml) · [test_continuous_extrema_and_moving_readout](../tests/test_continuous_cells.py) · [Study](../directions/d1-duration/continuous-cells/README.md)
 
 ## D3
 
