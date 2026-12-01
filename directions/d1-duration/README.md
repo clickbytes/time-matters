@@ -24,6 +24,17 @@ are open now are listed in the [research queue](../../TODO.md) and in the
 
 ## Results so far
 
+The [common-time study](common-time/README.md) carries out the author's
+test of a common time (ARC-058): the rates of several processes under
+several conditions must factorise. Inside one carrier they do exactly when
+every process has the same share of internal energy without inertia
+(D1-068). Between carriers of different gaps they do not, and the squared
+rates miss it by one term, a product of a factor of the carrier and a
+factor of the speed (D1-069). With one lattice step for all matter
+(D1-071) the deviation grows with the square of the mass, so a clock on
+ions bounds what a muon lifetime may show (D1-072). What the gap of a
+composite is stays open (D1-073).
+
 The [rate-and-inertia study](rate-and-inertia/README.md) takes up the
 author's aim to prove that time is strictly tied to matter (D1-064). For
 the rate of processes the tie is an identity: a carried process is slowed
