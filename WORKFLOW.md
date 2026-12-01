@@ -116,6 +116,7 @@ and `d1.toml` … `d5.toml` (`D1-nnn` … `D5-nnn`). Fields:
 | `computed` | a new numerical result | `evidence` |
 | `reported` | stated in the archive or in a session, not verified | — |
 | `open` | a question or conjecture without an answer here | — |
+| `answered` | a question settled by other claims | kind `question`; `note` naming those claims |
 | `refuted` | shown false | `evidence` or `proof` |
 | `withdrawn` | removed from the programme without being refuted | — |
 

@@ -56,6 +56,18 @@ def test_derived_needs_a_written_proof(tmp_path):
     assert len(problems) == 1 and "written proof" in problems[0]
 
 
+def test_answered_question_must_name_its_answer(tmp_path):
+    (tmp_path / "registry").mkdir()
+    question = DERIVED_CLAIM.replace('kind = "theorem"', 'kind = "question"').replace(
+        'status = "derived"', 'status = "answered"'
+    )
+    (tmp_path / "registry" / "d5.toml").write_text(question, encoding="utf-8")
+    problems = registry.validate(registry.load(tmp_path), tmp_path)
+    assert len(problems) == 1 and "answered" in problems[0]
+    (tmp_path / "registry" / "d5.toml").write_text(question + 'note = "Answered by D5-007."\n', encoding="utf-8")
+    assert registry.validate(registry.load(tmp_path), tmp_path) == []
+
+
 def test_proof_must_name_an_existing_file(tmp_path):
     (tmp_path / "registry").mkdir()
     (tmp_path / "registry" / "d5.toml").write_text(

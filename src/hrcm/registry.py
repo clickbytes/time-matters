@@ -19,7 +19,9 @@ from dataclasses import dataclass
 from pathlib import Path
 
 KINDS = ("assumption", "model", "theorem", "computation", "conjecture", "question")
-STATUSES = ("assumed", "derived", "checked", "reproduced", "computed", "reported", "open", "refuted", "withdrawn")
+STATUSES = (
+    "assumed", "derived", "checked", "reproduced", "computed", "reported", "open", "answered", "refuted", "withdrawn",
+)
 # "derived" means a written proof exists in the repository; "checked" means tests only.
 NEEDS_EVIDENCE = ("checked", "reproduced", "computed")
 NOVELTY = ("known", "reformulation", "new", "unknown")
@@ -107,6 +109,8 @@ def validate(claims, root=ROOT):
             problems.append(f"{where}: status {c.status} needs at least one test in evidence")
         if c.status == "derived" and not c.proof:
             problems.append(f"{where}: status derived needs a written proof (field proof)")
+        if c.status == "answered" and (c.kind != "question" or not c.note):
+            problems.append(f"{where}: status answered is for questions and needs a note naming the claims that answer it")
         if c.status == "refuted" and not (c.evidence or c.proof):
             problems.append(f"{where}: status refuted needs a counterexample test or a written proof")
         if c.proof and not Path(root, c.proof.partition("#")[0]).is_file():
