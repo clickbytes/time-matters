@@ -17,6 +17,13 @@ with the duration of the whole?
 
 ## Results so far
 
+The [unlabelled-history study](unlabelled-history/README.md) takes up the
+author's question whether time is only a convention (D1-048). With the
+labels removed, the set of states of a history still fixes the order up to
+reversal and the ratios of durations, unless the history repeats exactly.
+It does not fix the labels, the unit or the direction (D1-049). Dilation
+remains as a relation between two processes (D1-050).
+
 The [coupling-selection study](coupling-selection/README.md) answers D1-041
 inside the family spanned by the two couplings of D1-007. Gap coupling is
 the only member whose carried process runs at the rate of a moving clock
