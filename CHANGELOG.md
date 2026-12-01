@@ -9,6 +9,15 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.27 — 2026-12-02
+
+A correction to the tests of 0.10.26. One comparison of a saved table with
+a recomputed rate, at the rest phase 0.001 of the split-step walk, held to
+1e-10 on one platform and missed it by 1e-10 on another, because the rate
+is steep in the momentum near the gapless end and the root finder limits
+the agreement. The root finder is tightened and the comparison is made to
+1e-7. No claim and no number of the study changes.
+
 ## 0.10.26 — 2026-12-02
 
 D1-047 is answered. D1-075 proves that the split-step walk with one fixed

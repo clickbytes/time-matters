@@ -68,7 +68,7 @@ def split_momentum_at_speed(speed, theta_1, theta_2):
     top = split_fastest_momentum(theta_1, theta_2)
     if not 0 < speed < split_limiting_speed(theta_1, theta_2):
         raise ValueError("the speed must lie between 0 and the limiting speed")
-    return brentq(lambda k: split_velocity(k, theta_1, theta_2) - speed, 1e-12, top)
+    return brentq(lambda k: split_velocity(k, theta_1, theta_2) - speed, 1e-12, top, xtol=1e-15, rtol=1e-14)
 
 
 def hessian_determinant(omega, k, m):
