@@ -12,10 +12,10 @@ prior = runpy.run_path(str(Path(__file__).resolve().parents[1] / "spectral-witne
 SHOTS = 26249
 
 
-def partition(p, crossings, shots):
+def partition(p, crossings, shots, tail=.025):
     """Partition all counts at the inclusive equal-tail acceptance boundaries."""
-    low = binom.ppf(.025, shots, p).astype(int)
-    high = binom.ppf(.975, shots, p).astype(int)
+    low = binom.ppf(tail, shots, p).astype(int)
+    high = binom.ppf(1-tail, shots, p).astype(int)
     edges = np.unique(np.r_[0, low, high+1, shots+1])
     start, stop = edges[:-1], edges[1:]-1
     valid = (low <= start[:, None]) & (start[:, None] <= high)

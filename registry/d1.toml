@@ -244,7 +244,7 @@ novelty = "unknown"
 direction = "d1"
 since = "0.10.2"
 assumes = ["D1-010", "D1-011", "D1-014", "D1-015"]
-note = "D1-018 and D1-020 treat narrow support and tails. D1-022 to D1-024 bound benchmark ambiguity, certify an upper crossing and cost a finite-count calibration. D1-025 to D1-027 constrain the same seven-band diameter to 1 through 127 steps. D1-028 explains alternating saturation. D1-029 exhibits a 12-step separation for the distinct finite-count record. D1-030 evaluates one moving readout across all 63 count-compatible candidates. D1-031 compares the two fixed designs on independent calibration records. Sharp values and physical readout systematics remain open."
+note = "D1-018 and D1-020 treat narrow support and tails. D1-022 to D1-024 bound benchmark ambiguity, certify an upper crossing and cost a finite-count calibration. D1-025 to D1-027 constrain the same seven-band diameter to 1 through 127 steps. D1-028 explains alternating saturation. D1-029 exhibits a 12-step separation for the distinct finite-count record. D1-030 evaluates one moving readout across all 63 count-compatible candidates. D1-031 compares the two fixed designs on independent calibration records. D1-032 tests joint counts at fixed cost. Coverage outside the candidate grid, sharp compatible ranges and readout systematics remain open."
 
 [[claim]]
 id = "D1-018"
@@ -427,3 +427,16 @@ since = "0.10.10"
 assumes = ["D1-027", "D1-029", "D1-030"]
 source = "directions/d1-duration/calibration-transfer/README.md"
 evidence = ["tests/test_calibration_transfer.py::test_transfer_and_discovery_control"]
+
+[[claim]]
+id = "D1-032"
+title = "Joint moving counts at two steps versus a calibration-selected single step"
+statement = "Splitting 26249 independent trials between steps 265 and 538 with a rectangular joint acceptance rule improves worst-case width-six success on 53 of 100 fresh calibration records, with no ties. The exact 95 percent interval on win frequency includes one half."
+kind = "computation"
+status = "computed"
+novelty = "unknown"
+direction = "d1"
+since = "0.10.11"
+assumes = ["D1-029", "D1-030", "D1-031"]
+source = "directions/d1-duration/split-readout/README.md"
+evidence = ["tests/test_split_readout.py::test_joint_inversion_against_individual_counts", "tests/test_split_readout.py::test_split_against_calibration_selected_step"]
