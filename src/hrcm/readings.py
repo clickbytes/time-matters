@@ -170,6 +170,120 @@ def relative_parameters(gaps, couplings, k):
     return new_gaps, new_couplings
 
 
+# --- what a reading calls a clock (D5-007) ----------------------------------------------------
+
+
+def flip_classes(n):
+    """The n + 1 elementary flips of a network, each as a set of unordered pairs of configurations.
+
+    Flip i < n changes clock i only. Flip n changes every clock at once. The
+    product of all n + 1 flips is the identity, so any n of them generate the
+    rest; a reading calls n of them its clocks.
+    """
+    everything = 2**n - 1
+    masks = [1 << (n - 1 - i) for i in range(n)] + [everything]
+    return [frozenset(frozenset((z, z ^ mask)) for z in range(2**n)) for mask in masks]
+
+
+def clock_flips(relabelling):
+    """The flips a labelling treats as its clocks, as sets of pairs of original configurations.
+
+    Entry i is the set of pairs of configurations whose labels differ in bit i.
+    """
+    p = list(relabelling)
+    n = len(p).bit_length() - 1
+    return [frozenset(frozenset((p[z], p[z ^ (1 << (n - 1 - i))])) for z in range(2**n)) for i in range(n)]
+
+
+def omitted_flip(relabelling):
+    """Index of the one elementary flip that the labelling does not use as a clock, or None.
+
+    None means the labelling's clocks are not elementary flips at all, which
+    happens only outside the group of D5-001.
+    """
+    n = len(relabelling).bit_length() - 1
+    classes = flip_classes(n)
+    used = clock_flips(relabelling)
+    if any(flip not in classes for flip in used) or len(set(used)) != n:
+        return None
+    return next(a for a, flip in enumerate(classes) if flip not in used)
+
+
+def transition_frequencies(energies, flip):
+    """Sorted |E(z) - E(z')| over the pairs of a flip: the frequencies of the clock this flip defines."""
+    energies = np.asarray(energies, dtype=float)
+    return np.sort([abs(energies[a] - energies[b]) for a, b in (tuple(pair) for pair in flip)])
+
+
+def clock_frequencies(gaps, couplings, i):
+    """Sorted |gap_i - sum_j J_ij z_j| over the configurations of the other clocks."""
+    n = len(gaps)
+    row = np.zeros(n)
+    for (a, b), value in couplings.items():
+        if i in (a, b):
+            row[b if a == i else a] = value
+    occ = occupations(n)
+    occ = occ[occ[:, i] == 0]
+    return np.sort(np.abs(gaps[i] - occ @ row))
+
+
+# --- states and operators in a reading (D5-008, D5-009) ------------------------------------
+
+
+def relabelled_state(psi, relabelling):
+    """State vector in the new labelling: the amplitude of label z is that of configuration p[z]."""
+    return np.asarray(psi)[list(relabelling)]
+
+
+def relabelled_operator(operator, relabelling):
+    """Matrix of an operator in the new labelling."""
+    p = list(relabelling)
+    return np.asarray(operator)[np.ix_(p, p)]
+
+
+def flip_operator(n, a):
+    """Matrix of the elementary flip a: clock a for a < n, every clock for a = n."""
+    mask = 2**n - 1 if a == n else 1 << (n - 1 - a)
+    z = np.arange(2**n)
+    out = np.zeros((2**n, 2**n))
+    out[z ^ mask, z] = 1.0
+    return out
+
+
+def network_hamiltonian(energies, amplitudes):
+    """Diagonal energies plus tunnelling: H = diag(E) + sum_a g_a F_a over the n + 1 elementary flips."""
+    energies = np.asarray(energies, dtype=float)
+    n = energies.size.bit_length() - 1
+    if len(amplitudes) != n + 1:
+        raise ValueError("one amplitude per elementary flip is needed: n clocks and the flip of all")
+    return np.diag(energies) + sum(g * flip_operator(n, a) for a, g in enumerate(amplitudes))
+
+
+def pauli_weight_norms(operator):
+    """norms[k] = size of the part of the operator that acts on exactly k clocks.
+
+    The operator is expanded in products of single-clock operators X^x Z^m; a
+    term acts on the clocks in x | m. A sum of single-clock and pairwise terms
+    has norms[k] = 0 for k > 2.
+    """
+    operator = np.asarray(operator)
+    size = operator.shape[0]
+    n = size.bit_length() - 1
+    z = np.arange(size)
+    signs = (-1.0) ** np.bitwise_count(z[:, None] & z[None, :])
+    norms = np.zeros(n + 1)
+    for x in range(size):
+        coefficients = operator[z ^ x, z] @ signs / size
+        np.add.at(norms, np.bitwise_count(x | z), np.abs(coefficients) ** 2)
+    return np.sqrt(norms)
+
+
+def interaction_order(operator, tol=1e-9):
+    """Largest number of clocks on which a single term of the operator acts."""
+    norms = pauli_weight_norms(operator)
+    return int(np.max(np.nonzero(norms > tol)[0], initial=0))
+
+
 # --- exhaustive checks for small n ---------------------------------------------------------
 
 
