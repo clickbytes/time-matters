@@ -9,6 +9,21 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.22 — 2026-12-01
+
+The author set aside the position that time does not exist and asked for a
+proof that time is strictly tied to matter (D1-064); D1-048 is closed.
+D1-065 proves the tie for the rate of time: the rate of a carried process
+and the group velocity of its carrier are the two first derivatives of one
+eigenphase, so a process is slowed by motion exactly as much as its energy
+changes the motion of the carrier. On the line of D1-061 the share on the
+step is the part of the internal energy that has no inertia. D1-066 checks
+that weighing by packets and timing by returns give one number on the walk
+and quotes three measurements of the share. That all internal energy has
+inertia stays an assumption, and the order of events is not tied to matter
+(D3-003). D1-067 asks whether the tie holds in a field.
+[Study, proof and tables](directions/d1-duration/rate-and-inertia/README.md).
+
 ## 0.10.21 — 2026-12-01
 
 D1-058 records the author's hypothesis that time results from the binding

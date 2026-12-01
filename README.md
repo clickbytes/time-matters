@@ -1,6 +1,6 @@
 # HRCM — the relational time of matter
 
-**Current version:** 0.10.21 · **Status:** research programme, not a confirmed theory
+**Current version:** 0.10.22 · **Status:** research programme, not a confirmed theory
 
 HRCM began with the question of whether time is a property of matter rather
 than of spacetime. It has grown into a programme that tries to recover time,
@@ -103,6 +103,14 @@ leave the internal generator acting through that operator or on the step
 alone, and the hypothesis selects the first, as the relativity requirement
 does. Both are assumptions, and the coin is an input. [Study D1-058 to D1-063](directions/d1-duration/binding-rate/README.md).
 
+Is time strictly tied to matter? For the rate of processes the tie is an
+identity: a carried process is slowed by motion exactly as much as its
+energy changes the motion of its carrier. On the walk, weighing the
+internal energy by the lag of a packet and timing the process by its return
+give one number, −0.970 against −0.971 at momentum 0.45. That all internal
+energy has inertia is assumed and agrees with three kinds of measurement.
+The order of events is not tied to matter. [Study D1-064 to D1-067](directions/d1-duration/rate-and-inertia/README.md).
+
 ## Reproduce and inspect
 
 ~~~sh
@@ -117,7 +125,7 @@ uv run pytest
 | Id | Direction | State | Branch |
 |---|---|---|---|
 | D5 | [Reference clocks and subsystems](directions/d5-subsystems/README.md) | active; ARC-047 remains open beyond the clock-network model | `d5-subsystems` |
-| D1 | [Duration from change](directions/d1-duration/README.md) | active; open are survival inference with unresolved modes (D1-017), a limiting speed for all gaps (D1-047), time as a convention (D1-048), comparisons between separated processes (D1-052), a resting excitation without succession (D1-057) and the share of a process that runs on the step (D1-063) | `d1-duration` |
+| D1 | [Duration from change](directions/d1-duration/README.md) | active; open are survival inference with unresolved modes (D1-017), a limiting speed for all gaps (D1-047), comparisons between separated processes (D1-052), a resting excitation without succession (D1-057), the share of a process that runs on the step (D1-063) and the tie between rate and matter in a field (D1-067) | `d1-duration` |
 | D3 | [What part of time can belong to matter](directions/d3-time-and-matter/README.md) | completed | `d3-time-and-matter` |
 | D4 | [When relations look like space](directions/d4-emergent-space/README.md) | parked | `d4-emergent-space` |
 | D2 | [Interacting quantum clocks](directions/d2-quantum-clocks/README.md) | closed | tag `closed/d2-quantum-clocks` |

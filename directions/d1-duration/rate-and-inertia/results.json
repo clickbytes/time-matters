@@ -1,0 +1,50 @@
+{
+  "shares": [
+    {
+      "share": 0.0,
+      "packet_speeds": [
+        0.8329456959385334,
+        0.7941318730472824
+      ],
+      "weighed_slope": -0.9703455722812754,
+      "expected_slope": -0.9695517599685614,
+      "timed_rate": 0.5216302492606137,
+      "expected_rate": 0.5218612424053186,
+      "timed_slope": -0.9709200897544434,
+      "expected_difference_quotient": -0.9710310746110967
+    },
+    {
+      "share": 0.3,
+      "packet_speeds": [
+        0.827185316293019,
+        0.8000026675262801
+      ],
+      "weighed_slope": -0.6795662191684704,
+      "expected_slope": -0.6786862319779928,
+      "timed_rate": 0.6651897963241346,
+      "expected_rate": 0.665302869683723,
+      "timed_slope": -0.6796669832003854,
+      "expected_difference_quotient": -0.6797217522277688
+    },
+    {
+      "share": 1.0,
+      "packet_speeds": [
+        0.8136467629593642,
+        0.8136467629593644
+      ],
+      "weighed_slope": 5.551115123125783e-15,
+      "expected_slope": -0.0,
+      "timed_rate": 1.0000000000000002,
+      "expected_rate": 1.0,
+      "timed_slope": 0.0,
+      "expected_difference_quotient": 0.0
+    }
+  ],
+  "weighing_interval": [
+    -5.800000000000001e-07,
+    3e-07
+  ],
+  "clock_share": 3.7e-08,
+  "decay_share": 7.1e-05,
+  "walk_inertia_per_rest_energy": 1.095688915322547
+}

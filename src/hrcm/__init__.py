@@ -20,9 +20,10 @@ dilation  : limiting speed of the walk and the family spanned by its two couplin
 histories : what the set of states of a history fixes without a time variable (D1)
 stationary : stationary states of the walk on a line and decay along position (D1)
 binding   : the rate of a carried process as an expectation on the direction register (D1)
+inertia   : the rate of a carried process against the inertia of its internal energy (D1)
 conformal : change of units and what it cannot remove (D3)
 
 The package version equals the hypothesis version (see WORKFLOW.md).
 """
 
-__version__ = "0.10.21"
+__version__ = "0.10.22"

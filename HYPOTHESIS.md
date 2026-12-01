@@ -1,6 +1,6 @@
 # HRCM — current formulation
 
-**Version:** 0.10.21 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
+**Version:** 0.10.22 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
 
 This file is the versioned text of the hypothesis. It changes only on `main`,
 and every change bumps the version (see [WORKFLOW.md](WORKFLOW.md)). The
@@ -147,6 +147,14 @@ models, and the directions exist to produce them.
   read as the assumption D1-059, selects the first, as the relativity
   requirement D1-042 does (D1-061). Both are assumptions, the coin and its
   strength are inputs, and the succession of steps is not produced.
+- **Rate and inertia (D1).** The rate of a carried process and the group
+  velocity of its carrier are the two first derivatives of one eigenphase.
+  A process is therefore slowed by motion exactly as much as its energy
+  changes the motion of the carrier, whatever the dispersion, and internal
+  energy without inertia runs on absolute time (D1-065). This ties the rate
+  of time to matter as an identity. That all internal energy has inertia
+  is assumed (D1-059, D1-042) and agrees with a weighing and two timings
+  (D1-066). The order of events is not tied to matter (D3-003).
 
 ### What remains
 
@@ -210,6 +218,11 @@ process is the binding of the two directions of motion, under the
 assumption D1-059. For a preparation on one branch the two couplings of
 D1-041 become one number, the share of a process that runs on the step,
 and D1-063 asks how tightly the calibrated records bound it.
+The author has set aside the position that time does not exist, and
+D1-048 is closed; the walk does not refute that position. D1-065 answers
+D1-064 for the rate of time. D1-067 asks whether the tie between rate and
+matter holds in a field and stops at the light cones, as D3-002 and D3-003
+state for general relativity.
 The first seven outstanding archive questions are:
 
 | Claim | Question |

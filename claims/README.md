@@ -5,11 +5,11 @@ Generated from the [claim registry](../registry). Use the permanent ID to link t
 | direction | assumed | derived | reproduced | computed | reported | open | answered | refuted | withdrawn | total |
 |---|---|---|---|---|---|---|---|---|---|---|
 | core |  | 1 | 1 |  |  | 6 |  |  |  | 8 |
-| d1 | 4 | 25 | 1 | 24 |  | 6 | 6 |  |  | 66 |
+| d1 | 4 | 26 | 1 | 25 |  | 6 | 8 |  |  | 70 |
 | d3 | 1 | 9 | 1 |  | 1 |  | 1 | 1 | 1 | 15 |
 | d4 | 2 | 5 | 3 |  | 2 | 1 |  |  |  | 13 |
 | d5 | 2 | 12 | 2 | 2 |  | 1 | 3 |  |  | 22 |
-| all | 9 | 52 | 8 | 26 | 3 | 14 | 10 | 1 | 1 | 124 |
+| all | 9 | 53 | 8 | 27 | 3 | 14 | 12 | 1 | 1 | 128 |
 
 ## CORE
 
@@ -655,11 +655,11 @@ Assumes [D1-042](#d1-042), [D1-043](#d1-043)
 
 ### D1-048
 
-**Is time only a convention?** · question · open · novelty unknown · since 0.10.19
+**Is time only a convention?** · question · answered · novelty unknown · since 0.10.19
 
 Time may not exist as something of its own, and may be only a convention of description with no clock at its root. Which statements about time are fixed by a convention, and which are facts about the relations between processes?
 
-Answered in part, for one history of a closed quantum system. D1-049: the labels, the origin, the unit and the direction of time are not functions of the unlabelled history, while the order up to reversal and the ratios of durations are, unless the history closes on itself. D1-050: dilation remains as a relation between two processes. D3-008 is the corresponding statement for gravity: which of matter and geometry carries the rate of clocks is a convention. D1-054 and D1-055 (0.10.20): for a moving excitation the succession of states can be left out altogether, with the order of sites in its place. It is not derived, and the two descriptions have the same predictions. Open: the pairing of separated processes (D1-052), the direction (ARC-043), and what a resting excitation is compared with (D1-057). The position has precedents in Mach, Poincare, Barbour (arXiv:0903.3489) and Rovelli (arXiv:0903.3832).
+Closed in 0.10.22. On 2026-12-01 the author set aside the position that time does not exist (D1-064). The walk does not refute that position: the description without succession has the same predictions. The question which statements are conventions is answered for one history of a closed quantum system by D1-049, D1-050, D1-054 and D1-055, as follows. D1-049: the labels, the origin, the unit and the direction of time are not functions of the unlabelled history, while the order up to reversal and the ratios of durations are, unless the history closes on itself. D1-050: dilation remains as a relation between two processes. D3-008 is the corresponding statement for gravity: which of matter and geometry carries the rate of clocks is a convention. D1-054 and D1-055 (0.10.20): for a moving excitation the succession of states can be left out altogether, with the order of sites in its place. It is not derived, and the two descriptions have the same predictions. Left as separate questions: the pairing of separated processes (D1-052), the direction (ARC-043), and what a resting excitation is compared with (D1-057). The position has precedents in Mach, Poincare, Barbour (arXiv:0903.3489) and Rovelli (arXiv:0903.3832).
 
 Source · The author, session of 2026-12-01
 
@@ -849,6 +849,56 @@ Assumes [D1-039](#d1-039), [D1-061](#d1-061)
 
 [Record](../registry/d1.toml) · [Study](../directions/d1-duration/binding-rate/README.md)
 
+### D1-064
+
+**Is time strictly tied to matter?** · question · answered · novelty unknown · since 0.10.22
+
+The position that time does not exist is set aside. Time is strictly tied to matter. In which precise form can that be proved, and in which forms is it false?
+
+Answered in 0.10.22 by separating four senses. Rate: the rate of a carried process is tied to the inertia of its internal energy by an identity (D1-065), and in a gravitational field the corresponding tie is D3-002. Existence: a moving carrier without a gap carries no process, to first order (D1-060). Strictness: that no part of a process runs without inertia is the assumption D1-059 or D1-042, in agreement with three kinds of measurement (D1-066) and not derived from the principles of HYPOTHESIS.md. Order: the causal order of events is not carried by matter (D3-003, D3-005). The position that time does not exist is set aside by the author's decision; the walk does not refute it (D1-054). What a model can prove is the first two; the third is decided by measurement.
+
+Assumes [D1-048](#d1-048), [D1-058](#d1-058)
+
+Source · The author, session of 2026-12-01
+
+[Record](../registry/d1.toml)
+
+### D1-065
+
+**The rate of a carried process and the inertia of its internal energy** · theorem · derived · novelty reformulation · since 0.10.22
+
+Let a step commute with translations and with an internal generator, and let eps(k, x) be the eigenphase of one branch for quasi-momentum k and internal eigenvalue x, twice continuously differentiable on a rectangle that contains k = 0. With the group velocity v = d eps / d k, the rate R = d eps / d x and the kinetic part T = eps(k, x) - eps(0, x): dR/dk = dv/dx; R(k, x) = R(0, x) + dT/dx; and R does not depend on k on the rectangle exactly when v does not depend on x there. On the line a + b = 1 of D1-061 the walk has eps = b x + omega(k, theta + (1 - b) x): the rest energy is theta + x for every b, eps - b x is the eigenphase of a free carrier with the gap theta + (1 - b) x, R = b + (1 - b) D, and dv/dx = -(1 - b) sin(k) sin(theta) / sin(omega)^3 at x = 0. For the Dirac control eps = b x + sqrt(k^2 + m^2) with m = theta + (1 - b) x: the rest energy exceeds the mass by b x, and v^2 + (m / sqrt(k^2 + m^2))^2 = 1 for every gap. For a preparation on the positive branch, abs(P(n, k) - P0(n R)) obeys the bound of D1-010 with (1 - b) x in place of x. In the walk, for a coupling through b + a . sigma, the identity reads d<b + a . sigma>/dk = d<Z>/dx in the eigenvector of the fibre.
+
+The identity is the equality of two mixed derivatives and needs neither D1-042 nor D1-059. It ties the rate to the inertia; it does not say that all internal energy has inertia. Known content: the time dilation of internal dynamics follows from the contribution of internal energy to the mass, and the equality of the rest and the inertial internal energy is local Lorentz invariance in the quantum formulation of the equivalence principle (Zych and Brukner, arXiv:1502.00971). Galilean mechanics is the case b = 1. With a position in place of k the same identity ties the change of the rate with position to the weight of the internal energy, which in general relativity is D3-002. On the walk the inertia tan(u) of a carrier with gap u is not proportional to its rest phase, so the walk agrees with the proportionality of mass and rest energy to second order in the gap only (D1-047). Literature search of 2026-12-01, limited to these topics.
+
+Assumes [D1-007](#d1-007), [D1-009](#d1-009), [D1-010](#d1-010), [D1-044](#d1-044), [D1-060](#d1-060), [D1-061](#d1-061)
+
+[Record](../registry/d1.toml) · [Proof](../proofs/D1-065.md) · [test_rate_changes_with_momentum_as_velocity_changes_with_internal_energy](../tests/test_inertia.py) · [test_reciprocity_holds_for_every_coupling_operator](../tests/test_inertia.py) · [test_no_dilation_without_inertia_and_the_share_without_inertia](../tests/test_inertia.py) · [test_a_branch_packet_moves_at_its_group_velocity](../tests/test_inertia.py) · [test_return_on_the_line_follows_the_rest_curve_at_its_rate](../tests/test_inertia.py) · [Study](../directions/d1-duration/rate-and-inertia/README.md)
+
+### D1-066
+
+**Weighing and timing on the walk, and three measurements of the share without inertia** · computation · computed · novelty new · since 0.10.22
+
+At gap 0.3 and the momenta 0.12, 0.28, 0.45, 0.80 and 1.20 the common value of dR/dk and dv/dx for gap coupling is -1.1119, -1.3124, -0.9696, -0.5100 and -0.3336 on the walk and -1.0672, -1.2155, -0.8534, -0.3848 and -0.1902 for the Dirac control. At momentum 0.45, two packets on one branch whose internal energies differ by 0.04, advanced for 800 steps by the local rule, move at 0.8329 and 0.7941 sites per step for b = 0 and give dv/dx = -0.9703; a narrow three-level parent timed by its half-return step at the momenta 0.40, 0.45 and 0.50 gives R = 0.5216 and the slope -0.9709. For b = 0.3 the two figures are -0.6796 and -0.6797 with R = 0.6652, and for b = 1 both vanish with R = 1. A direct comparison of mass differences with the energy released gives 1 - (mass difference) c^2 / energy = (-1.4 +- 4.4)e-7, which in the Dirac control is the share b; the two bounds of D1-062 from timing are 3.7e-8 and 7.1e-5.
+
+Numbers for this repository, of no interest outside it, and conditional comparisons. The weighing figure is quoted from the abstract of Rainville et al., Nature 438, 1096 (2005), for isotopes of silicon and sulphur, and not recomputed. A walk on a line is not a model of a nucleus, an ion or a muon. The finite differences in the internal energy and in the momentum limit the agreement of weighing and timing to about one part in a thousand.
+
+Assumes [D1-062](#d1-062), [D1-065](#d1-065)
+
+[Record](../registry/d1.toml) · [test_weighing_and_timing_give_the_same_number](../tests/test_inertia.py) · [test_saved_study_and_headline_numbers](../tests/test_inertia.py) · [Study](../directions/d1-duration/rate-and-inertia/README.md)
+
+### D1-067
+
+**Does the tie between rate and matter hold in a field, and does it stop at the light cones?** · question · open · novelty unknown · since 0.10.22
+
+In a D1-007 walk whose gap rises slowly along the line, is the change of the rate of a carried process with position equal to the weight of its internal energy per unit of rest energy, do carriers of different internal energy fall alike, and is an excitation without a gap unaffected?
+
+D1-065 holds for any parameter in place of the momentum, and D3-002 states the tie in general relativity: the redshift and the free fall are carried by one scale of matter, while the light cones are not (D3-003). First calculation: packets of two internal energies released from rest in a gap that rises linearly, a carried process timed at two places, and a packet without a gap. If the three answers are yes, the walk reproduces for one excitation that matter carries the rate of time and not the causal structure. If carriers of different internal energy fall differently, the walk form of the equivalence principle fails and ARC-041 gains a counterexample inside the model.
+
+Assumes [D1-065](#d1-065), [D3-002](#d3-002), [D3-003](#d3-003)
+
+[Record](../registry/d1.toml) · [Study](../directions/d1-duration/rate-and-inertia/README.md)
+
 ## D3
 
 ### ARC-006
@@ -947,7 +997,7 @@ Source · D3 task 1
 
 In a static field with lapse N, the change of units with Omega = 1/N gives a description in which coordinate time runs uniformly, the whole gravitational redshift is carried by the scale of matter (masses and frequencies multiplied by N), and a body released from rest accelerates along the gradient of its mass, a = -c^2 N^2 h^ab d_b ln N. The only geometry left is the spatial optical metric h/N^2, whose geodesics are the light rays.
 
-The weak form of the founding idea 'time is a property of matter'. An equivalence of descriptions: it predicts nothing new.
+The weak form of the founding idea 'time is a property of matter'. An equivalence of descriptions: it predicts nothing new. D1-065 gives the corresponding identity for one excitation in motion, where the rate of a carried process is tied to the inertia of its internal energy; D1-067 asks for the form of this claim in a walk whose gap depends on position.
 
 Assumes [ARC-006](#arc-006), [D3-001](#d3-001)
 

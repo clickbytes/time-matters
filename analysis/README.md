@@ -22,6 +22,7 @@ Run the commands from the repository root with the locked environment.
 
 | Question | Command | Evidence |
 |---|---|---|
+| Is the rate of a carried process tied to the inertia of its internal energy? | `uv run --locked python directions/d1-duration/rate-and-inertia/reproduce.py` | [Proof, weighing by packets against timing by returns, and three measurements](../directions/d1-duration/rate-and-inertia/README.md) |
 | Is the rate of a carried process the binding of the two directions of motion, and which coupling does that select? | `uv run --locked python directions/d1-duration/binding-rate/reproduce.py` | [Proofs, the direction vector, rest data for other coupling operators and the share on the step](../directions/d1-duration/binding-rate/README.md) |
 | Can decay and its lengthening be read from one stationary state, with no succession of states? | `uv run --locked python directions/d1-duration/stationary-state/reproduce.py` | [Proofs, half-distances of beams and a pulse summed over its history](../directions/d1-duration/stationary-state/README.md) |
 | What does a history fix once the labels of its states are removed? | `uv run --locked python directions/d1-duration/unlabelled-history/reproduce.py` | [Proofs, a reordered shuffle and the relation between two processes](../directions/d1-duration/unlabelled-history/README.md) |
@@ -59,6 +60,7 @@ Run the commands from the repository root with the locked environment.
 | `hrcm.histories` | unlabelled histories: transition probabilities, orderings with one step size, states of carried processes, path lengths | D1 |
 | `hrcm.stationary` | stationary states of the walk on a line: the step in position form, beams, parent weight along a beam, decay length, transfer matrix along sites | D1 |
 | `hrcm.binding` | expectations on the direction register, rates of processes coupled through any operator on it, returns for such couplings, amplitudes split by the number of turns, the share on the step | D1 |
+| `hrcm.inertia` | fibre energies, rates and group velocities on the line of couplings for the walk and its Dirac control, packets on one branch and their centroids | D1 |
 | `hrcm.conformal` | change of units: Weyl tensor, optical metric, mass-gradient acceleration, Sagnac one-form, light deflection in a medium | D3 |
 | `hrcm.registry` | loading, validating and summarising the registry of claims | — |
 
