@@ -1,6 +1,6 @@
 # HRCM — the relational time of matter
 
-**Current version:** 0.10.8 · **Status:** research programme, not a confirmed theory
+**Current version:** 0.10.9 · **Status:** research programme, not a confirmed theory
 
 HRCM began with the question of whether time is a property of matter rather
 than of spacetime. It has grown into a programme that tries to recover time,
@@ -31,7 +31,9 @@ Can two spectra agree with the same rest measurements and still yield different
 lifetimes in motion? In the current synthetic count record two compatible
 spectra first cross half-survival at steps 259 and 271. A proposed moving
 readout at step 265 is predicted to distinguish this pair within the assumed walk.
-[Study D1-029](directions/d1-duration/spectral-witnesses/README.md).
+Across the 63 candidates the chance of halving the crossing interval at
+that step ranges from 9.56% to 78.43%. On this family step 538 gives the
+best worst-case probability, 28.78%. [Study D1-030](directions/d1-duration/moving-readout/README.md).
 
 ## Reproduce and inspect
 

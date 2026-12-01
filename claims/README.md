@@ -5,11 +5,11 @@ Generated from the [claim registry](../registry). Use the permanent ID to link t
 | direction | assumed | derived | reproduced | computed | reported | open | answered | refuted | withdrawn | total |
 |---|---|---|---|---|---|---|---|---|---|---|
 | core |  | 1 | 1 |  |  | 6 |  |  |  | 8 |
-| d1 | 2 | 15 | 1 | 10 |  | 1 | 3 |  |  | 32 |
+| d1 | 2 | 15 | 1 | 11 |  | 1 | 3 |  |  | 33 |
 | d3 | 1 | 9 | 1 |  | 1 |  | 1 | 1 | 1 | 15 |
 | d4 | 2 | 5 | 3 |  | 2 | 1 |  |  |  | 13 |
 | d5 | 2 | 12 | 2 | 2 |  | 1 | 3 |  |  | 22 |
-| all | 7 | 42 | 8 | 12 | 3 | 9 | 7 | 1 | 1 | 90 |
+| all | 7 | 42 | 8 | 13 | 3 | 9 | 7 | 1 | 1 | 91 |
 
 ## CORE
 
@@ -327,7 +327,7 @@ Assumes [D1-007](#d1-007), [D1-014](#d1-014), [D1-015](#d1-015)
 
 For finite spectral resolution and a finite rest observation window, how large is the range of moving survival curves consistent with calibration in a dense product spectrum, through the first half-survival time?
 
-D1-018 and D1-020 treat narrow support and tails. D1-022 to D1-024 bound benchmark ambiguity, certify an upper crossing and cost a finite-count calibration. D1-025 to D1-027 constrain the same seven-band diameter to 1 through 127 steps. D1-028 explains alternating saturation. D1-029 exhibits a 12-step separation for the distinct finite-count record. Sharp values and physical readout systematics remain open.
+D1-018 and D1-020 treat narrow support and tails. D1-022 to D1-024 bound benchmark ambiguity, certify an upper crossing and cost a finite-count calibration. D1-025 to D1-027 constrain the same seven-band diameter to 1 through 127 steps. D1-028 explains alternating saturation. D1-029 exhibits a 12-step separation for the distinct finite-count record. D1-030 evaluates one moving readout across all 63 count-compatible candidates. Sharp values and physical readout systematics remain open.
 
 Assumes [D1-010](#d1-010), [D1-011](#d1-011), [D1-014](#d1-014), [D1-015](#d1-015)
 
@@ -452,6 +452,16 @@ In the seeded D1-027 count record two positive spectra pass all rest and tail in
 Assumes [D1-007](#d1-007), [D1-024](#d1-024), [D1-027](#d1-027)
 
 [Record](../registry/d1.toml) · [test_spectral_witness_search](../tests/test_spectral_witnesses.py) · [Study](../directions/d1-duration/spectral-witnesses/README.md)
+
+### D1-030
+
+**Moving-readout resolution across the finite candidate family** · computation · computed · novelty unknown · since 0.10.9
+
+For all 63 D1-029 candidates and 26249 independent moving trials, an equal-tail 95 percent acceptance rule yields a nonempty crossing interval of width at most six at step 265 with worst-case probability 0.0956 and median 0.3433. Among steps 0 through 623, step 538 maximises the worst case at 0.2878.
+
+Assumes [D1-007](#d1-007), [D1-027](#d1-027), [D1-029](#d1-029)
+
+[Record](../registry/d1.toml) · [test_count_partition_against_individual_outcomes](../tests/test_moving_readout.py) · [test_full_family_and_saved_results](../tests/test_moving_readout.py) · [Study](../directions/d1-duration/moving-readout/README.md)
 
 ## D3
 

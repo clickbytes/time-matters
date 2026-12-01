@@ -17,6 +17,9 @@ with the duration of the whole?
 
 ## Results so far
 
+The [moving readout](moving-readout/README.md) tests step 265 against all
+63 count-compatible spectra and compares single-step designs at fixed cost.
+
 The [finite-count experiment](finite-counts/README.md) compares intrinsic
 ambiguity, multiband enclosure and the shot budget for the 266-step crossing.
 The [pair-kernel study](pair-certificate/README.md) narrows the seven-band

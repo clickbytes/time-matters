@@ -1,6 +1,6 @@
 # HRCM — current formulation
 
-**Version:** 0.10.8 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
+**Version:** 0.10.9 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
 
 This file is the versioned text of the hypothesis. It changes only on `main`,
 and every change bumps the version (see [WORKFLOW.md](WORKFLOW.md)). The
@@ -133,7 +133,11 @@ the benchmark to 5,205,000. D1-028 shows that alternating saturated errors
 in the deterministic benchmark tightly constrain rest probabilities. For
 the seeded finite-count record, D1-029 exhibits two compatible spectra
 whose moving crossings differ by twelve steps. They predict distinguishable
-moving return probabilities at step 265. The sharp compatible ranges remain open.
+moving return probabilities at step 265. Across the 63 candidates of D1-029,
+D1-030 evaluates the additional moving readout. Its worst-case probability
+of reducing the crossing width to six steps is 9.56% at 265 and 28.78% at
+the best scanned step, 538. Generalisation across calibration records and
+the sharp compatible ranges remain open.
 The first seven outstanding archive questions are:
 
 | Claim | Question |

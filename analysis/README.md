@@ -22,6 +22,7 @@ Run the commands from the repository root with the locked environment.
 
 | Question | Command | Evidence |
 |---|---|---|
+| How often does one moving readout halve the crossing interval? | `uv run --locked python directions/d1-duration/moving-readout/reproduce.py` | [Count inversion](../directions/d1-duration/moving-readout/README.md) |
 | When does a phase prediction agree with parent survival? | `uv run --locked python directions/d1-duration/phase-survival/reproduce.py` | [Phase and survival](../directions/d1-duration/phase-survival/README.md) |
 | Can two spectra fit the same counts and cross at different steps? | `uv run --locked python directions/d1-duration/spectral-witnesses/reproduce.py` | [Witnesses and residuals](../directions/d1-duration/spectral-witnesses/README.md) |
 | What crossing interval follows from seven bands? | `uv run --locked python directions/d1-duration/pair-certificate/reproduce.py` | [Continuum enclosure](../proofs/D1-026.md) |

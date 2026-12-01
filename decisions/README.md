@@ -2,6 +2,7 @@
 
 | Evidence | Decision | Consequence |
 |---|---|---|
+| [Moving readout, D1-030](../directions/d1-duration/moving-readout/README.md) | Freeze steps 265 and 538 for an independent calibration comparison. | Across 63 candidates the worst-case chance of halving the crossing width rises from 9.56% to 28.78% at the same shot budget. |
 | [Spectral witnesses, D1-028 and D1-029](../directions/d1-duration/spectral-witnesses/README.md) | Test a moving readout at step 265 against the count-compatible candidates. | A twelve-step separation survives the rest calibration in this count record. The perfectly alternating deterministic record needs a separate analysis. |
 | [Pair certificate, D1-025 through D1-027](../directions/d1-duration/pair-certificate/README.md) | Search for two compatible spectra with different weights and line positions. | The deterministic crossing was enclosed between steps 220 and 347, while translations demonstrated only a one-step ambiguity. |
 | [Finite counts, D1-022 through D1-024](../directions/d1-duration/finite-counts/README.md) | Tighten inference from existing observations. | Seven bands give an upper crossing for the benchmark and establish a baseline for preparation cost. |

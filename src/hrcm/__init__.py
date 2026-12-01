@@ -21,4 +21,4 @@ conformal : change of units and what it cannot remove (D3)
 The package version equals the hypothesis version (see WORKFLOW.md).
 """
 
-__version__ = "0.10.8"
+__version__ = "0.10.9"

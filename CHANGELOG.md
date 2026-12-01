@@ -9,6 +9,12 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.9 — 2026-12-01
+
+D1-030 inverts held-out moving counts for every D1-029 candidate and every
+possible count at step 265. Scanning 0–623 at fixed budget selects step
+538 for worst-case resolution. [Study and results](directions/d1-duration/moving-readout/README.md).
+
 ## 0.10.8 — 2026-12-01
 
 The consistency review reconciles the D1 and D5 direction summaries with the
