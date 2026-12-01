@@ -66,6 +66,12 @@ The relation of D1-050 pairs two separated excitations at equal step of the latt
 
 [D1-052 and dependencies](claims/README.md#d1-052)
 
+### What can a resting excitation be compared with, without succession?
+
+In a stationary state the decay of a moving excitation is a relation between its internal state and its site, and a stationary state of an excitation at rest contains no decay (D1-054). Which second system, in one stationary state together with a resting excitation, makes the rest curve P0 appear as a relation between the two, and must it resolve durations much shorter than the lifetime, as a clock does?
+
+[D1-057 and dependencies](claims/README.md#d1-057)
+
 ## D4
 
 ### What selects three dimensions

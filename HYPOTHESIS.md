@@ -1,6 +1,6 @@
 # HRCM — current formulation
 
-**Version:** 0.10.19 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
+**Version:** 0.10.20 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
 
 This file is the versioned text of the hypothesis. It changes only on `main`,
 and every change bumps the version (see [WORKFLOW.md](WORKFLOW.md)). The
@@ -73,7 +73,7 @@ leaves unchanged. The results so far:
 |---|---|---|---|
 | Units: metric by Ω², masses and frequencies by 1/Ω | D3 | counts of clock cycles, light cones, the Weyl tensor, the Sagnac one-form, differences of scale between kinds of matter | whether geometry or matter carries time dilation; whether a homogeneous universe expands |
 | Reference clock: every clock described relative to one of them | D5 | the energy levels and their probabilities; the return amplitude; the frequencies of each of the n + 1 elementary flips; the form "single-clock plus pairwise terms" | which n flips are called clocks; the gaps and couplings; whether the clocks interact; the contrast of a clock and its entanglement with the others; whether dilation is universal |
-| Labelling of time along a history | D1 | the path in configuration space and the duration computed from it; for a quantum history that does not repeat, the order of its states up to reversal, the ratios of durations and the relation between two carried processes | the parameter, its origin, unit and direction; the order of a history that repeats exactly; the reading of a subsystem clock, which depends on the energy it is credited with and on whether it measures its path or counts its periods |
+| Labelling of time along a history | D1 | the path in configuration space and the duration computed from it; for a quantum history that does not repeat, the order of its states up to reversal, the ratios of durations and the relation between two carried processes; the decay of a moving excitation and its decay length when the history is restated as one stationary state | the parameter, its origin, unit and direction; the order of a history that repeats exactly; whether a decay is read along steps or along sites; the reading of a subsystem clock, which depends on the energy it is credited with and on whether it measures its path or counts its periods |
 | Labels of the elements of a structure | D4, parked | not yet studied | not yet studied |
 
 The change of reference clock is a freedom of diagonal dynamics only. If every
@@ -130,6 +130,14 @@ models, and the directions exist to produce them.
   two processes: in the weak-coupling limit the return of a moving sample is
   the return of a resting one raised to the power of the rate (D1-050). The
   succession of states is still an input.
+- **One state without succession (D1).** The walk can be stated in a single
+  stationary state. In it the decay of a moving excitation is a relation
+  between its internal state and its site: the rest curve, stretched by a
+  decay length that for gap coupling is proportional to momentum (D1-054).
+  An excitation at rest shows no decay there. The order of sites takes the
+  place of the order of steps, and in the rule the two differ only through
+  the gap, in one space dimension (D1-055). The predictions are unchanged,
+  so this does not decide whether time exists.
 
 ### What remains
 
@@ -183,9 +191,11 @@ relativity requirement on one excitation (D1-042) leaves gap coupling.
 D1-042 is assumed and no principle above implies it. D1-047 asks whether
 any walk gives excitations of different gaps one limiting speed.
 D1-048 records the author's question whether time is only a convention.
-D1-049 and D1-050 answer it in part for one history. Open are the pairing
-of separated processes (D1-052), the direction (ARC-043) and a rule that
-yields the set of states without assuming their succession.
+D1-049 and D1-050 answer it in part for one history. D1-054 and D1-055
+answer D1-053: the succession of states can be left out for a moving
+excitation, with the order of sites in its place, and it is not derived.
+Open are the pairing of separated processes (D1-052), the direction
+(ARC-043) and what a resting excitation is compared with (D1-057).
 The first seven outstanding archive questions are:
 
 | Claim | Question |

@@ -623,7 +623,7 @@ direction = "d1"
 since = "0.10.18"
 assumes = ["D1-011", "D1-043", "D1-044"]
 source = "directions/d1-duration/coupling-selection/README.md"
-note = "Numbers for one synthetic source of this repository, of no interest outside it. They illustrate D1-043 and D1-044 at finite coupling and do not test them beyond that source."
+note = "Numbers for one synthetic source of this repository, of no interest outside it. They illustrate D1-043 and D1-044 at finite coupling and do not test them beyond that source. The excess over the own factor belongs to the preparation at one momentum: at one quasi-energy it is 0.02 percent at momentum 0.45 (D1-056)."
 evidence = ["tests/test_dilation.py::test_saved_tables_and_headline_numbers"]
 
 [[claim]]
@@ -663,7 +663,7 @@ novelty = "unknown"
 direction = "d1"
 since = "0.10.19"
 source = "The author, session of 2026-12-01"
-note = "Answered in part, for one history of a closed quantum system. D1-049: the labels, the origin, the unit and the direction of time are not functions of the unlabelled history, while the order up to reversal and the ratios of durations are, unless the history closes on itself. D1-050: dilation remains as a relation between two processes. D3-008 is the corresponding statement for gravity: which of matter and geometry carries the rate of clocks is a convention. Open: the pairing of separated processes (D1-052), the direction (ARC-043), and whether the succession of states can be derived instead of assumed. The position has precedents in Mach, Poincare, Barbour (arXiv:0903.3489) and Rovelli (arXiv:0903.3832)."
+note = "Answered in part, for one history of a closed quantum system. D1-049: the labels, the origin, the unit and the direction of time are not functions of the unlabelled history, while the order up to reversal and the ratios of durations are, unless the history closes on itself. D1-050: dilation remains as a relation between two processes. D3-008 is the corresponding statement for gravity: which of matter and geometry carries the rate of clocks is a convention. D1-054 and D1-055 (0.10.20): for a moving excitation the succession of states can be left out altogether, with the order of sites in its place. It is not derived, and the two descriptions have the same predictions. Open: the pairing of separated processes (D1-052), the direction (ARC-043), and what a resting excitation is compared with (D1-057). The position has precedents in Mach, Poincare, Barbour (arXiv:0903.3489) and Rovelli (arXiv:0903.3832)."
 
 [[claim]]
 id = "D1-049"
@@ -731,3 +731,83 @@ since = "0.10.19"
 assumes = ["D1-042", "D1-050"]
 source = "directions/d1-duration/unlabelled-history/README.md"
 note = "In special relativity the simultaneity of separated events is the standard example of a convention, while comparisons at a meeting are not (Reichenbach; Stanford Encyclopedia of Philosophy, Conventionality of Simultaneity). For Dirac automata even the coincidence of events is reported to depend on the observer (Bibeau-Delisle et al., arXiv:1310.6760). First test: two excitations on a ring that part and meet again."
+
+[[claim]]
+id = "D1-053"
+title = "What if time does not exist?"
+statement = "Suppose there is no succession of states at all, only one state. Can the decay of a D1-007 excitation and its lengthening in motion still be stated, and what is lost?"
+kind = "question"
+status = "answered"
+novelty = "unknown"
+direction = "d1"
+since = "0.10.20"
+assumes = ["D1-007", "D1-049"]
+source = "The author, session of 2026-12-01"
+note = "Answered in 0.10.20 for the walk. D1-054: one stationary state contains the decay of a moving excitation as a relation between its internal state and its site, with a decay length that for gap coupling is proportional to the momentum, while an excitation at rest shows no decay in any stationary state. D1-055: the order of the sites takes the place of the order of the steps, and in the rule the two differ only through the gap. The stationary state and the history are two descriptions with the same predictions, so the answer does not decide whether time exists. That question is D1-048 and stays open. What a resting excitation can be compared with is D1-057."
+
+[[claim]]
+id = "D1-054"
+title = "Decay along a stationary state"
+statement = "On a line of sites, let the fibre of each internal eigenvalue x of the family of D1-044 carry the wave exp(i k(x) r) chi(x) with cos k(x) cos(theta + a x) = cos(Omega - b x), 0 < k(x) < pi, where chi(x) is the eigenvector of W(k(x), theta + a x) for exp(-i (Omega - b x)). For any amplitudes c(x) the sum over the fibres is a bounded solution of U Psi = exp(-i Omega) Psi: one state, defined without a succession of states. Given the site r, the detector of D1-007 finds the parent with probability Q(r) = norm(sum sqrt(w) c exp(i k(x) r) chi(x))^2 / sum abs(c)^2. At x = 0, dk/dx = -(b + a D) / v. For c = sqrt(w) and spinors of positive overlap with the central one, abs(Q(r) - P0(r / L)) <= min(1, 2 sum w min(2, abs(r) rho + sigma)) with L = v / (b + a D), where rho = abs(k(x) - k(0) + x / L) is of second order and sigma = norm(chi(x) - chi(0)) of first order in x. For gap coupling L = tan(k) / tan(theta) = cos(theta) P / m in the variables of D1-043, unbounded in k; for the independent coupling L = v < cos(theta); their ratio is (1 - v^2 / cos(theta)^2)^(-1/2). A stationary state that is uniform along the line holds at most one fibre on each branch and has a constant parent weight, and L tends to zero with k. For a pulse psi_0 = g(r) eta times the parent, the sum over n of exp(i Omega n) U^n psi_0 is such a state, with c(x) = sqrt(w) f(k(x)) <chi(x)|eta> / v(x) when the transform f of g is negligible at -k(x)."
+kind = "theorem"
+status = "derived"
+novelty = "reformulation"
+direction = "d1"
+since = "0.10.20"
+assumes = ["D1-007", "D1-009", "D1-043", "D1-044"]
+source = "directions/d1-duration/stationary-state/README.md"
+proof = "proofs/D1-054.md"
+note = "Known content stated for the D1-007 family. Stationary scattering states and transfer matrices of quantum walks are standard (Tarasinski, Asboth and Dahlhaus, arXiv:1401.2673), and the passage from a pulse to a stationary state is textbook scattering theory. A decay length proportional to momentum is the form in which the lengthening was observed for cosmic-ray muons (Rossi and Hall, Phys. Rev. 59, 223, 1941; Frisch and Smith, Am. J. Phys. 31, 342, 1963). A quantum state conditioned on position, with time as the measured quantity, is formulated by Dias and Parisio (arXiv:1605.03121). The site stands where the reference clock stands in ARC-016. Literature search of 2026-12-01, limited to these topics. The line of sites, its neighbour relation and the amplitudes of the fibres are inputs. The stationary state and the history have the same predictions. The stretched rest curve is a first-order statement: one momentum and one quasi-energy are different preparations and differ beyond it (D1-056)."
+evidence = [
+    "tests/test_stationary.py::test_position_step_is_the_walk_of_the_fibres",
+    "tests/test_stationary.py::test_a_beam_is_stationary_under_the_local_rule",
+    "tests/test_stationary.py::test_parent_weight_along_a_beam_is_the_rest_curve_stretched_by_the_decay_length",
+    "tests/test_stationary.py::test_decay_length_is_proportional_to_momentum_for_gap_coupling_alone",
+    "tests/test_stationary.py::test_the_sum_over_a_history_of_a_pulse_is_the_stationary_beam",
+    "tests/test_stationary.py::test_a_stationary_state_at_rest_holds_one_internal_eigenstate",
+]
+
+[[claim]]
+id = "D1-055"
+title = "The rule read along sites, and what tells steps from sites"
+statement = "Every history psi(n, r) of a fibre of the D1-007 walk with gap u, abs(u) < pi/2, satisfies psi(n+1, r) + psi(n-1, r) = cos(u) [psi(n, r+1) + psi(n, r-1)]. A pattern with U psi = exp(-i Omega) psi continues along sites by psi(r+1) = M psi(r), where M has determinant one and trace 2 cos(Omega) / cos(u). If abs(cos Omega) < cos(u) every such pattern is bounded. If abs(cos Omega) > cos(u) every nonzero one grows as exp(kappa abs(r)) in one direction, with cosh(kappa) = abs(cos Omega) / cos(u), while along steps the norm of every row is conserved. For u = 0, M(Omega, 0) = W(-Omega, 0) and exchanging steps and sites maps histories to histories; for 0 < abs(u) < pi/2 the exchanged plane wave of a history is a history only at k = pi/2 and k = -pi/2. In a beam of quasi-energy Omega (D1-054) the fibre x propagates exactly when abs(cos(Omega - b x)) <= cos(theta + a x)."
+kind = "theorem"
+status = "derived"
+novelty = "reformulation"
+direction = "d1"
+since = "0.10.20"
+assumes = ["D1-007", "D1-054"]
+source = "directions/d1-duration/stationary-state/README.md"
+proof = "proofs/D1-055.md"
+note = "In this walk on a line the gap is the only thing in the rule that tells the direction of succession from the direction of position. That is special to one space dimension: for the wave equation in more dimensions the motion across the chosen direction acts as a gap. The continuum form is known: exchanging t and x in the Dirac equation in one space dimension leaves the massless equation unchanged and turns a mass into an imaginary one. Circuits that are unitary along both lattice directions are a studied class (Bertini, Kos and Prosen, arXiv:1904.02140), and scattering states of walks are standard (Tarasinski, Asboth and Dahlhaus, arXiv:1401.2673). Literature search of 2026-12-01, limited to these topics. The threshold of a beam is conservation of the quasi-energy."
+evidence = [
+    "tests/test_stationary.py::test_histories_obey_a_relation_that_the_gap_alone_makes_asymmetric",
+    "tests/test_stationary.py::test_transfer_matrix_continues_patterns_and_grows_inside_the_gap",
+]
+
+[[claim]]
+id = "D1-056"
+title = "Half-distances of stationary beams of the benchmark"
+statement = "For the 1024-level star with coupling 0.014 and gap 0.3, beams at the quasi-energies of the momenta 0.28, 0.45, 0.80 and 1.20 have gap-coupled half-distances of 128.47, 215.83, 461.60 and 1153.90 sites, within 0.43 percent of 446.7 tan(k), and their parent weight stays within 0.008 of the stretched rest curve up to 1.6 half-distances. The independent coupling gives 92.55, 112.71, 126.89 and 131.15 sites, all below 138.18 cos(theta) = 132.0. The ratio of the two half-distances is within 0.52 percent of (1 - v^2 / cos(theta)^2)^(-1/2). At the quasi-energy of momentum 0.45 the gap-coupled half-distance exceeds its first-order value by 0.02 percent, against 0.45 percent for the half-survival step at that momentum. At the momenta 0.12, 0.06 and 0.03 the parent weight outside its band is 0.030, 0.132 and 0.333, and the half-distance is 1.05, 1.20 and 1.77 times the first-order value. A pulse of a five-level parent, advanced for 1300 steps by the local rule and summed with the phases exp(i Omega n), agrees with the beam of D1-054 to better than 1e-9 in amplitude for both couplings."
+kind = "computation"
+status = "computed"
+novelty = "new"
+direction = "d1"
+since = "0.10.20"
+assumes = ["D1-045", "D1-054", "D1-055"]
+source = "directions/d1-duration/stationary-state/README.md"
+note = "Numbers for one synthetic source of this repository, of no interest outside it. They illustrate D1-054 and D1-055 and do not test them beyond that source."
+evidence = ["tests/test_stationary.py::test_saved_study_and_headline_numbers"]
+
+[[claim]]
+id = "D1-057"
+title = "What can a resting excitation be compared with, without succession?"
+statement = "In a stationary state the decay of a moving excitation is a relation between its internal state and its site, and a stationary state of an excitation at rest contains no decay (D1-054). Which second system, in one stationary state together with a resting excitation, makes the rest curve P0 appear as a relation between the two, and must it resolve durations much shorter than the lifetime, as a clock does?"
+kind = "question"
+status = "open"
+novelty = "unknown"
+direction = "d1"
+since = "0.10.20"
+assumes = ["D1-050", "D1-054"]
+source = "directions/d1-duration/stationary-state/README.md"
+note = "In the mechanism of Page and Wootters the second system is a reference clock (ARC-016), and D1-050 relates two processes inside a history. First calculation: the stationary states of a resting excitation together with a second resting excitation, with a moving one, and with the reference clock of hrcm.clocks. If only a system whose spectrum is much wider than the line reproduces P0, the author's remark that time is not about a clock (D1-048) holds for moving excitations only."

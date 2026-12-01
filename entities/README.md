@@ -10,6 +10,9 @@
 | Half-survival step | First integer step at which the moving parent return probability reaches or falls below one half. | [D1-017](../claims/README.md#d1-017) |
 | History and pile | A history is the sequence of states produced by repeating one step. Its pile is the set of those states without labels, order or direction. | [D1-049](../claims/README.md#d1-049) |
 | Relation between two processes | The pairs of return probabilities of two excitations, one pair for each state of their joint pile. It needs no time variable. | [D1-050](../claims/README.md#d1-050) |
+| Stationary state and beam | A stationary state is one bounded solution of the eigenvalue equation of the step, on a line of sites. A beam is a stationary state in which every internal eigenvalue carries one wave towards larger sites. | [D1-054](../claims/README.md#d1-054) |
+| Parent weight along a beam and decay length | The probability of finding the parent, given the site. The decay length is the number of sites per unit argument of the rest curve. | [D1-054](../claims/README.md#d1-054) |
+| Pattern | The values of a history on the lattice of steps and sites, regarded as one object. The rule that relates neighbouring values can be read along steps or along sites. | [D1-055](../claims/README.md#d1-055) |
 | Family of couplings | The internal eigenvalue enters the step through the gap with weight $a$ and through a step-independent phase with weight $b$. Gap coupling and the independent coupling are the two members that share the rest data. | [D1-044](../claims/README.md#d1-044) |
 | Limiting speed of an excitation | Supremum of its group velocity over momenta. In the D1-007 walk it is the cosine of the gap. | [D1-043](../claims/README.md#d1-043) |
 | Carried process and its rate | The internal evolution of a moving excitation, read through the relative phases of its internal eigenvalues. The rate compares those phases with their values at rest. | [D1-044](../claims/README.md#d1-044) |

@@ -1,6 +1,6 @@
 # HRCM — the relational time of matter
 
-**Current version:** 0.10.19 · **Status:** research programme, not a confirmed theory
+**Current version:** 0.10.20 · **Status:** research programme, not a confirmed theory
 
 HRCM began with the question of whether time is a property of matter rather
 than of spacetime. It has grown into a programme that tries to recover time,
@@ -86,6 +86,14 @@ processes: when half of a resting sample has returned, the fraction
 $2^{-D}$ of the moving sample has. The succession of states is still an
 input. [Study D1-048 to D1-052](directions/d1-duration/unlabelled-history/README.md).
 
+What if time does not exist? With the succession of states removed
+altogether, one stationary state of the walk still contains the decay of a
+moving excitation, as a pattern along position. For gap coupling the decay
+length is proportional to momentum, and the benchmark follows that law
+within 0.43%. An excitation at rest shows no decay in any stationary state,
+and the order of sites takes the place of the order of steps. The
+predictions are those of the history. [Study D1-053 to D1-057](directions/d1-duration/stationary-state/README.md).
+
 ## Reproduce and inspect
 
 ~~~sh
@@ -100,7 +108,7 @@ uv run pytest
 | Id | Direction | State | Branch |
 |---|---|---|---|
 | D5 | [Reference clocks and subsystems](directions/d5-subsystems/README.md) | active; ARC-047 remains open beyond the clock-network model | `d5-subsystems` |
-| D1 | [Duration from change](directions/d1-duration/README.md) | active; open are survival inference with unresolved modes (D1-017), a limiting speed for all gaps (D1-047), time as a convention (D1-048) and comparisons between separated processes (D1-052) | `d1-duration` |
+| D1 | [Duration from change](directions/d1-duration/README.md) | active; open are survival inference with unresolved modes (D1-017), a limiting speed for all gaps (D1-047), time as a convention (D1-048), comparisons between separated processes (D1-052) and a resting excitation without succession (D1-057) | `d1-duration` |
 | D3 | [What part of time can belong to matter](directions/d3-time-and-matter/README.md) | completed | `d3-time-and-matter` |
 | D4 | [When relations look like space](directions/d4-emergent-space/README.md) | parked | `d4-emergent-space` |
 | D2 | [Interacting quantum clocks](directions/d2-quantum-clocks/README.md) | closed | tag `closed/d2-quantum-clocks` |

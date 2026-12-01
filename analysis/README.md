@@ -22,6 +22,7 @@ Run the commands from the repository root with the locked environment.
 
 | Question | Command | Evidence |
 |---|---|---|
+| Can decay and its lengthening be read from one stationary state, with no succession of states? | `uv run --locked python directions/d1-duration/stationary-state/reproduce.py` | [Proofs, half-distances of beams and a pulse summed over its history](../directions/d1-duration/stationary-state/README.md) |
 | What does a history fix once the labels of its states are removed? | `uv run --locked python directions/d1-duration/unlabelled-history/reproduce.py` | [Proofs, a reordered shuffle and the relation between two processes](../directions/d1-duration/unlabelled-history/README.md) |
 | Does a requirement select the coupling, and which Lorentz factor does the simulated lifetime follow? | `uv run --locked python directions/d1-duration/coupling-selection/reproduce.py` | [Proofs, two tables and a measured lifetime](../directions/d1-duration/coupling-selection/README.md) |
 | Does using the delay histogram resolve the 17 previous overlap cases? | `uv run --locked python directions/d1-duration/weighted-trigger/reproduce.py` | [Paired records, independent validation and proof](../directions/d1-duration/weighted-trigger/README.md) |
@@ -55,6 +56,7 @@ Run the commands from the repository root with the locked environment.
 | `hrcm.spectroscopy` | resolved-mode spacings, coupling discrimination and rest-spectrum weight inversion | D1 |
 | `hrcm.dilation` | group velocity and limiting speed of the walk, the family of couplings spanned by its two models, deformed boosts, the gap allowed by a measured lifetime | D1 |
 | `hrcm.histories` | unlabelled histories: transition probabilities, orderings with one step size, states of carried processes, path lengths | D1 |
+| `hrcm.stationary` | stationary states of the walk on a line: the step in position form, beams, parent weight along a beam, decay length, transfer matrix along sites | D1 |
 | `hrcm.conformal` | change of units: Weyl tensor, optical metric, mass-gradient acceleration, Sagnac one-form, light deflection in a medium | D3 |
 | `hrcm.registry` | loading, validating and summarising the registry of claims | — |
 

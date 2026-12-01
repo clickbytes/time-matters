@@ -1,0 +1,48 @@
+{
+  "rest_half": 138.18494963494314,
+  "gap_half_distance_per_momentum": 446.71437572974406,
+  "independent_half_distance_limit": 132.01312463424526,
+  "towards_rest": [
+    {
+      "k": 0.12,
+      "weight_outside_band": 0.03021703398190539,
+      "weight_at_origin": 0.9965575490355685,
+      "half_distance_over_first_order": 1.0522949120096987,
+      "largest_distance": 0.03530663048192406
+    },
+    {
+      "k": 0.06,
+      "weight_outside_band": 0.13215583148870488,
+      "weight_at_origin": 0.9941126490919701,
+      "half_distance_over_first_order": 1.2022235098004055,
+      "largest_distance": 0.08875084392802657
+    },
+    {
+      "k": 0.03,
+      "weight_outside_band": 0.3325503024338989,
+      "weight_at_origin": 0.9928172617925124,
+      "half_distance_over_first_order": 1.772412835988071,
+      "largest_distance": 0.2441676793404406
+    }
+  ],
+  "exposure": {
+    "gap": {
+      "largest_amplitude": 3.7144413387023105,
+      "amplitude_error": 2.1625944898428475e-12,
+      "weight_error": 4.1444625509257094e-13,
+      "weight_range": [
+        0.0030336842419368235,
+        0.3104093678378826
+      ]
+    },
+    "independent": {
+      "largest_amplitude": 3.676150088154176,
+      "amplitude_error": 2.2117686882387596e-12,
+      "weight_error": 2.6000035457940385e-13,
+      "weight_range": [
+        0.003437982946839967,
+        0.6695185207967305
+      ]
+    }
+  }
+}

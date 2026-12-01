@@ -9,6 +9,20 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.20 — 2026-12-01
+
+D1-053 records the author's question what follows if time does not exist.
+D1-054 removes the succession of states from the walk: one stationary state
+contains the decay of a moving excitation as a pattern along position, the
+rest curve stretched by a decay length. For gap coupling the length is
+proportional to momentum, and for the independent coupling it is capped. An
+excitation at rest shows no decay in any stationary state. D1-055 reads the
+rule along sites: the order of sites replaces the order of steps, and the
+two differ only through the gap. D1-056 gives the half-distances for the
+benchmark. D1-057 asks what a resting excitation can be compared with. The
+predictions are those of the history, and the result is known physics
+stated for the walk. [Study, proofs and tables](directions/d1-duration/stationary-state/README.md).
+
 ## 0.10.19 — 2026-12-01
 
 D1-048 records the author's question whether time is only a convention.

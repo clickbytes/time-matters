@@ -17,6 +17,14 @@ with the duration of the whole?
 
 ## Results so far
 
+The [stationary-state study](stationary-state/README.md) takes up the
+author's question what follows if time does not exist (D1-053). One
+stationary state, with no succession of states, contains the decay of a
+moving excitation as a pattern along position, and its lengthening as a
+decay length proportional to momentum (D1-054). An excitation at rest shows
+no decay there. The order of sites replaces the order of steps, and in the
+rule the two differ only through the gap (D1-055).
+
 The [unlabelled-history study](unlabelled-history/README.md) takes up the
 author's question whether time is only a convention (D1-048). With the
 labels removed, the set of states of a history still fixes the order up to
