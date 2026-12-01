@@ -33,7 +33,18 @@ Code: `hrcm.subclocks`. Tests: `tests/test_subclocks.py`.
 - **In the coupled pair of ARC-024** the state subsystem, reading time with its
   initial energy, has no reading on about 1.3 % of the trajectory, all of it
   near turning points.
-- **D1-003 (open question).** Task 2 below.
+- **D1-004 (derived, [proof](../../proofs/D1-004.md)) — good clocks read from
+  the path.** If the kinetic energy stays above T_min and the energy within ΔE
+  of the nominal value, the reading is off by at most about ΔE/(2·T_min) of the
+  elapsed time. Free motion attains this.
+- **D1-005 (derived, [proof](../../proofs/D1-005.md)) — good clocks that count
+  periods.** The rate is P(E0)/P(E). A harmonic oscillator is exact at every
+  energy; a pendulum is not.
+- **D1-006 (computed).** In the coupled pair the counting clock runs slow by
+  0.57 %, because the binding changes the oscillator's potential.
+- **D1-003 (answered)** by D1-004 and D1-005: a good clock is one whose reading
+  is insensitive to what it exchanges with the rest, and which property that
+  requires depends on how the clock is read.
 
 A caution that the proofs state as well: these results concern the reading of
 duration from the *length of the path*. A clock that counts its periods reads
@@ -43,12 +54,13 @@ its energy at all.
 ## Tasks
 
 1. ~~Record the findings above as claims with tests and proofs.~~ Done in 0.8.3.
-2. Characterise good clocks (D1-003): state a condition on a subsystem and on
-   its way of reading time (path length, or count of periods) under which its
-   duration agrees with the whole to first order in the energy exchange, with an
-   explicit bound. For the path-length reading the candidate condition is a
-   kinetic energy bounded away from zero.
-3. Test the condition on the coupled pair (ARC-024) and on a small N-body system.
+2. ~~Characterise good clocks (D1-003).~~ Done in 0.9.4 (D1-004, D1-005).
+3. ~~Test the condition on the coupled pair (ARC-024)~~ (D1-006). Still open:
+   a small N-body system, where the clocks are orbits.
+5. Many clocks: Barbour's criterion is that good clocks agree with each other.
+   Show that subsystems satisfying D1-004 agree pairwise within the sum of their
+   bounds, and find what a set of mutually agreeing clocks determines when none
+   of them is known to be good.
 4. Compare with Barbour's criterion that good clocks "march in step", and with
    the proposals for which change a Machian time should be abstracted from.
 

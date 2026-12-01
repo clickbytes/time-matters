@@ -44,10 +44,66 @@ id = "D1-003"
 title = "Which subsystems are good clocks"
 statement = '''Find a condition on a subsystem and on its way of reading time (length of its path, or count of its periods) under which its duration agrees with the Jacobi time of the whole to first order in the energy it exchanges with the rest, with an explicit bound.'''
 kind = "question"
-status = "open"
+status = "answered"
 novelty = "unknown"
 direction = "d1"
 since = "0.8.3"
 source = "Review session of 2026-12-01"
-note = "D1-001 and D1-002 suggest the condition for the path-length reading: kinetic energy bounded away from zero. In the coupled pair of ARC-024 the state subsystem has no reading on about 1.3 % of the trajectory."
+note = "Answered in 0.9.4 by D1-004 and D1-005, with D1-006 as an example. Read from the length of its path, a subsystem is a good clock when its kinetic energy stays away from zero and its energy exchange is small compared with it. Read by counting periods, it is a good clock when its period is insensitive to its energy. The two readings rank clocks differently."
 assumes = ["D1-001"]
+
+[[claim]]
+id = "D1-004"
+title = "A clock read from the length of its path: when it is good"
+statement = '''If the kinetic energy of a subsystem stays above T_min and its energy stays within dE <= T_min / 2 of the nominal value, the duration it reads from the length of its path differs from the true one by at most [dE / (2 T_min) + 0.66 (dE / T_min)^2] t. The first term is attained by free motion and cannot be improved.'''
+kind = "theorem"
+status = "derived"
+novelty = "new"
+direction = "d1"
+since = "0.9.4"
+source = "D1 task 2"
+note = "A direct corollary of D1-001. Not found in the literature search recorded at D1-002; elementary."
+proof = "proofs/D1-004.md"
+assumes = ["D1-001", "D1-002"]
+evidence = [
+    "tests/test_good_clocks.py::test_path_length_bound_holds_for_free_motion",
+    "tests/test_good_clocks.py::test_path_length_bound_is_sharp_to_first_order",
+    "tests/test_good_clocks.py::test_path_length_bound_needs_kinetic_energy_away_from_zero",
+    "tests/test_good_clocks.py::test_path_length_bound_on_the_coupled_pair",
+]
+
+[[claim]]
+id = "D1-005"
+title = "A clock that counts its periods: when it is good"
+statement = '''A periodic subsystem that counts its periods and credits each with the nominal period runs at the rate P(E0) / P(E), which is 1 - (d ln P / dE)(E - E0) to first order. A harmonic oscillator is exact at every energy; a body moving freely round a ring reads the same as from the length of its path; a pendulum has d ln P / dE = 1 / (8 omega0^2) at small energy.'''
+kind = "theorem"
+status = "derived"
+novelty = "known"
+direction = "d1"
+since = "0.9.4"
+source = "D1 task 2"
+note = "Isochronism as the criterion for a good pendulum clock is classical horology. Recorded because it completes the answer to D1-003."
+proof = "proofs/D1-005.md"
+assumes = ["ARC-003"]
+evidence = [
+    "tests/test_good_clocks.py::test_harmonic_oscillator_counts_periods_correctly_at_any_energy",
+    "tests/test_good_clocks.py::test_rotor_reads_the_same_either_way",
+    "tests/test_good_clocks.py::test_pendulum_is_not_isochronous",
+]
+
+[[claim]]
+id = "D1-006"
+title = "The coupled pair as a clock, read both ways"
+statement = '''In the coupled pair of ARC-024 over a duration of 400, the state subsystem counting its periods and crediting each with the period at the nominal binding runs slow by 0.57 %. Read from the length of its path with its initial energy, it has no reading on about 1.3 % of the trajectory. The counting clock is slow although the oscillator is harmonic, because the binding weakens when the oscillator is far out and so lengthens the period; the mean binding alone accounts for about half of the effect.'''
+kind = "computation"
+status = "computed"
+novelty = "new"
+direction = "d1"
+since = "0.9.4"
+source = "D1 task 3"
+note = "A property of this model, of no interest outside it: it shows that isochronism protects a counting clock against changes of its energy, but not against changes of its potential caused by the rest."
+assumes = ["ARC-024", "D1-005"]
+evidence = [
+    "tests/test_good_clocks.py::test_coupled_pair_counted_periods_run_slow",
+    "tests/test_subclocks.py::test_subsystem_reading_fails_near_turning_points_of_the_pair",
+]
