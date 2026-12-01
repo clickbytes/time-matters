@@ -1,6 +1,6 @@
 # HRCM — current formulation
 
-**Version:** 0.10.5 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
+**Version:** 0.10.6 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
 
 This file is the versioned text of the hypothesis. It changes only on `main`,
 and every change bumps the version (see [WORKFLOW.md](WORKFLOW.md)). The
@@ -124,10 +124,13 @@ support, noisy rest samples enclose moving survival even when individual lines
 are unresolved. D1-020 extends that interval to a calibrated spectral tail
 through the lifetime scale in the weak flat-star limit. D1-021 shows that
 the finite-data bound can still be inconclusive. For the 266-step benchmark,
-D1-022 exhibits at least three steps of intrinsic ambiguity. D1-023 and
+D1-022 exhibits at least three steps of ambiguity under the single tail cap. D1-023 and
 D1-024 give a finite upper crossing from the original calibration, tighter
-multiband bounds and a finite-count design. The sharp range compatible with
-the data remains open. The first seven outstanding archive questions are:
+multiband bounds and a finite-count design. Under the full seven-band observation
+D1-025 exhibits a one-step ambiguity. D1-026 and D1-027 constrain the first
+crossing to steps 220 through 347 and reduce the sufficient count budget for
+the benchmark to 5,205,000. The sharp compatible range remains open.
+The first seven outstanding archive questions are:
 
 | Claim | Question |
 |---|---|

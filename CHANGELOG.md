@@ -9,6 +9,14 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.6 — 2026-12-01
+
+D1-025 exhibits two spectra compatible with the full seven-band observation.
+D1-026 bounds moving survival using a continuous pair-kernel residual.
+D1-027 narrows the crossing interval to 220–347 and reduces the sufficient
+95% design budget to 5,205,000 independent preparations.
+[Proof, study and reproduction](directions/d1-duration/pair-certificate/README.md).
+
 ## 0.10.5 — 2026-12-01
 
 - D1-022 exhibits indistinguishable rest preparations with different moving

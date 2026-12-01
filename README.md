@@ -1,6 +1,6 @@
 # HRCM — the relational time of matter
 
-**Current version:** 0.10.5 · **Status:** research programme, not a confirmed theory
+**Current version:** 0.10.6 · **Status:** research programme, not a confirmed theory
 
 HRCM began with the question of whether time is a property of matter rather
 than of spacetime. It has grown into a programme that tries to recover time,
@@ -52,6 +52,8 @@ uv run python -m hrcm.registry --list   # every claim
 
 The [finite-count study](directions/d1-duration/finite-counts/README.md)
 tests how sharply calibration data constrain a moving half-survival time.
+The [pair-kernel study](directions/d1-duration/pair-certificate/README.md)
+narrows the seven-band crossing interval to 220–347 from the same measurements.
 
 The [unresolved survival study](directions/d1-duration/unresolved-survival.md)
 documents the finite-data interval implemented in `hrcm.survival_interval`.
