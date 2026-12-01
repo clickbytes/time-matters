@@ -66,6 +66,10 @@ The script writes the CSV and accepts an alternative path via its output option.
 
 ## Interpretation and next question
 
+**Subsequent result, 0.10.2.** D1-013 was answered for resolved modes in the
+[spectroscopy study](../mode-spectroscopy/README.md). The paragraph below
+records the question as posed in 0.10.1.
+
 The limiting ratio depends on the way $G$ enters the step. The two candidate couplings make different predictions even after all rest calibration is shared. Selecting A because it gives the desired moving lifetime would be circular. Open question **D1-013** asks whether the dispersion of independently resolved internal modes selects a coupling *before* measuring moving-parent survival. The same gap convention and detector must be used for both candidates. The present results provide model tests and no experimental evidence for a new law of matter.
 
 The continuum weak-coupling mechanism has a substantial history. Dirac walks and survival at fixed momentum also have established precedents. Scientific priority for the walk-specific formulas has not been established. [Dereziński and De Roeck, Friedrichs weak-coupling limit](https://arxiv.org/abs/math-ph/0604058) · [Bisio, D’Ariano and Tosini, Dirac automaton](https://arxiv.org/abs/1212.2839) · [Giacosa, preparation and decay in motion](https://arxiv.org/abs/1512.00232) · [Giraldi, time regimes of the survival curve](https://arxiv.org/abs/1803.07709).

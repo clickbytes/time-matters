@@ -1,0 +1,9 @@
+coupling,k,rest_spacing,resolved_spacing,contraction,selected,max_parent_error,max_alternative_error
+gap,0.08,0.32,0.3165052928,0.003494707203,gap,0,0.0838960242
+gap,0.28,0.32,0.2826033778,0.03739662219,gap,0,0.5211617928
+gap,0.45,0.32,0.2394674805,0.08053251949,gap,0,0.5322206279
+gap,0.75,0.32,0.1626570051,0.1573429949,gap,0,0.5447428666
+independent,0.08,0.32,0.32,0,independent,0,0.0838960242
+independent,0.28,0.32,0.32,0,independent,0,0.5211617928
+independent,0.45,0.32,0.32,0,independent,0,0.5322206279
+independent,0.75,0.32,0.32,0,independent,0,0.5447428666

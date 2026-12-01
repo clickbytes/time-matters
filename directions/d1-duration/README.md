@@ -19,7 +19,9 @@ with the duration of the whole?
 
 The [phase and survival study](phase-survival/README.md) extends D1 to a
 nonperiodic readout. D1-007 to D1-012 specify and test two closed models.
-D1-013 asks how to select their couplings independently of moving survival.
+[Resolved-mode spectroscopy](mode-spectroscopy/README.md) answers D1-013:
+two mode frequencies discriminate the couplings. D1-017 asks what remains
+inferable with finite resolution in a dense product spectrum.
 
 Code: `hrcm.subclocks`. Tests: `tests/test_subclocks.py`.
 
