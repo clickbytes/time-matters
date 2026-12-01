@@ -9,6 +9,13 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.7 — 2026-12-01
+
+D1-028 derives a finite-difference bound for alternating saturated rest
+readouts. D1-029 exhibits spectra with moving crossings at 259 and 271 for
+the same finite-count calibration and specifies a discriminating readout.
+[Witnesses, proof and reproduction](directions/d1-duration/spectral-witnesses/README.md).
+
 ## 0.10.6 — 2026-12-01
 
 D1-025 exhibits two spectra compatible with the full seven-band observation.

@@ -1,6 +1,6 @@
 # HRCM — current formulation
 
-**Version:** 0.10.6 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
+**Version:** 0.10.7 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
 
 This file is the versioned text of the hypothesis. It changes only on `main`,
 and every change bumps the version (see [WORKFLOW.md](WORKFLOW.md)). The
@@ -129,7 +129,11 @@ D1-024 give a finite upper crossing from the original calibration, tighter
 multiband bounds and a finite-count design. Under the full seven-band observation
 D1-025 exhibits a one-step ambiguity. D1-026 and D1-027 constrain the first
 crossing to steps 220 through 347 and reduce the sufficient count budget for
-the benchmark to 5,205,000. The sharp compatible range remains open.
+the benchmark to 5,205,000. D1-028 shows that alternating saturated errors
+in the deterministic benchmark tightly constrain rest probabilities. For
+the seeded finite-count record, D1-029 exhibits two compatible spectra
+whose moving crossings differ by twelve steps. They predict distinguishable
+moving return probabilities at step 265. The sharp compatible ranges remain open.
 The first seven outstanding archive questions are:
 
 | Claim | Question |
