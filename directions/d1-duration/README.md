@@ -17,6 +17,13 @@ with the duration of the whole?
 
 ## Results so far
 
+The [coupling-selection study](coupling-selection/README.md) answers D1-041
+inside the family spanned by the two couplings of D1-007. Gap coupling is
+the only member whose carried process runs at the rate of a moving clock
+under the relativity requirement D1-042, and that rate is Lorentz's formula
+with the excitation's own limiting speed (D1-043, D1-044). The requirement
+is an assumption, and the limiting speed depends on the gap (D1-047).
+
 The [delay-weighted comparison](weighted-trigger/README.md) resolves all 17
 earlier count-band overlaps at 26,249 trials and checks the updated rule on
 56 new calibrations with independent clock logs.
