@@ -17,6 +17,14 @@ with the duration of the whole?
 
 ## Results so far
 
+The [rate-and-inertia study](rate-and-inertia/README.md) takes up the
+author's aim to prove that time is strictly tied to matter (D1-064). For
+the rate of processes the tie is an identity: a carried process is slowed
+by motion exactly as much as its energy changes the motion of its carrier
+(D1-065). That all internal energy has inertia is assumed and measured, and
+the order of events is not tied to matter (D3-003). The position that time
+does not exist is set aside.
+
 The [binding-rate study](binding-rate/README.md) goes back over the earlier
 results with the author's hypothesis that time results from the binding
 with space (D1-058). The coin of the walk binds the two directions of
