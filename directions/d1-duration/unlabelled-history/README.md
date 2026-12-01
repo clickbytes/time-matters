@@ -19,7 +19,8 @@ history passes through?
 **Decision.** Inside one history of a closed quantum system the time
 variable is dispensable, and part of what it encodes is a convention. The
 succession of states is still an input: the set was produced by repeating
-one step. D1-048 stays open for what the set cannot show.
+one step. D1-048 stayed open at this release for what the set cannot show.
+It was closed in 0.10.22, when the author set the position aside (D1-064).
 
 ## Entities
 
@@ -126,7 +127,7 @@ uv run --locked pytest tests/test_histories.py
 
 Record the time variable of the walk as a labelling. Keep the order of
 states as a fact of a non-repeating history, and the ratio of two processes
-as the content of dilation. D1-048 stays open.
+as the content of dilation. D1-048 stayed open at this release.
 
 | Direction | First test | Decision criterion |
 |---|---|---|

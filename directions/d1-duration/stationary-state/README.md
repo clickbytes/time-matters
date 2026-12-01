@@ -152,7 +152,8 @@ Record that the walk can be stated without succession for moving
 excitations, with position in its place, and that this leaves its
 predictions unchanged. The question of the earlier queue, whether a rule
 without succession singles out the history, is closed by its own criterion:
-the rule contains a neighbour relation, between sites. D1-048 stays open.
+the rule contains a neighbour relation, between sites. D1-048 stayed open
+at this release and was closed in 0.10.22 (D1-064).
 
 | Direction | First test | Decision criterion |
 |---|---|---|

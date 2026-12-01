@@ -743,7 +743,7 @@ direction = "d1"
 since = "0.10.20"
 assumes = ["D1-007", "D1-049"]
 source = "The author, session of 2026-12-01"
-note = "Answered in 0.10.20 for the walk. D1-054: one stationary state contains the decay of a moving excitation as a relation between its internal state and its site, with a decay length that for gap coupling is proportional to the momentum, while an excitation at rest shows no decay in any stationary state. D1-055: the order of the sites takes the place of the order of the steps, and in the rule the two differ only through the gap. The stationary state and the history are two descriptions with the same predictions, so the answer does not decide whether time exists. That question is D1-048 and stays open. What a resting excitation can be compared with is D1-057."
+note = "Answered in 0.10.20 for the walk. D1-054: one stationary state contains the decay of a moving excitation as a relation between its internal state and its site, with a decay length that for gap coupling is proportional to the momentum, while an excitation at rest shows no decay in any stationary state. D1-055: the order of the sites takes the place of the order of the steps, and in the rule the two differ only through the gap. The stationary state and the history are two descriptions with the same predictions, so the answer does not decide whether time exists. That question was D1-048; the author set the position aside in 0.10.22 (D1-064). What a resting excitation can be compared with is D1-057."
 
 [[claim]]
 id = "D1-054"
@@ -823,7 +823,7 @@ direction = "d1"
 since = "0.10.21"
 assumes = ["D1-007", "D1-041"]
 source = "The author, session of 2026-12-01"
-note = "Answered in 0.10.21 for the walk, in the reading recorded as D1-059. D1-060: the rate of a gap-coupled process is the expectation of the generator of the coin, which exchanges the two directions of motion, and Lorentz's factor is the unit length of the direction vector. D1-061: with the rest data this reading selects gap coupling, as the relativity requirement D1-042 does. Not answered: the binding gives the rate of carried processes and not the succession of steps; the coin and its strength are inputs (ARC-041); and whether the coin is the binding of the hypothesis is a reading, since binding has no fixed mathematical form (ARC-005). The author noted that the hypothesis does not make sense at first sight. D1-048 stays open."
+note = "Answered in 0.10.21 for the walk, in the reading recorded as D1-059. D1-060: the rate of a gap-coupled process is the expectation of the generator of the coin, which exchanges the two directions of motion, and Lorentz's factor is the unit length of the direction vector. D1-061: with the rest data this reading selects gap coupling, as the relativity requirement D1-042 does. Not answered: the binding gives the rate of carried processes and not the succession of steps; the coin and its strength are inputs (ARC-041); and whether the coin is the binding of the hypothesis is a reading, since binding has no fixed mathematical form (ARC-005). The author noted that the hypothesis does not make sense at first sight. D1-064 continues it as the aim to prove that time is strictly tied to matter."
 
 [[claim]]
 id = "D1-059"

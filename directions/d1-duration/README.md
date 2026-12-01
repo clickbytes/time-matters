@@ -9,6 +9,13 @@ alone. A subsystem can try to do the same with its own path and its own energy.
 Which subsystems are good clocks, in the sense that their own duration agrees
 with the duration of the whole?
 
+Since D1-007 the direction also studies a process carried by a moving
+excitation of a quantum walk. Which couplings of an internal generator to
+motion share the rest data, what selects one of them, and how is the rate
+of such a process tied to the matter that carries it? The questions that
+are open now are listed in the [research queue](../../TODO.md) and in the
+[open questions](../../OPEN_QUESTIONS.md).
+
 ## Starting point on main
 
 - ARC-003: configuration space, metric, potential and energy are assumed.
@@ -137,6 +144,11 @@ time differently, and the period of a harmonic oscillator does not depend on
 its energy at all.
 
 ## Tasks
+
+These tasks and the exit criteria below concern the subsystem clocks of
+D1-001 to D1-006. The tasks of the walk studies are kept in the
+[research queue](../../TODO.md), and each study note ends with its own next
+branches.
 
 1. ~~Record the findings above as claims with tests and proofs.~~ Done in 0.8.3.
 2. ~~Characterise good clocks (D1-003).~~ Done in 0.9.4 (D1-004, D1-005).
