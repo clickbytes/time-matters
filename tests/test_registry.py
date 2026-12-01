@@ -1,0 +1,58 @@
+"""The registry of claims is consistent and every verified claim points at a real test."""
+
+from hrcm import registry
+
+
+def test_registry_is_valid():
+    claims = registry.load()
+    assert claims
+    assert registry.validate(claims) == []
+
+
+def test_summary_counts_every_claim():
+    claims = registry.load()
+    last_row = registry.summary(claims).splitlines()[-1]
+    assert last_row.endswith(f"| {len(claims)} |")
+
+
+def test_validation_catches_a_missing_test(tmp_path):
+    (tmp_path / "registry").mkdir()
+    (tmp_path / "registry" / "d2.toml").write_text(
+        """
+[[claim]]
+id = "D2-001"
+title = "t"
+statement = "s"
+kind = "theorem"
+status = "derived"
+novelty = "new"
+direction = "d2"
+since = "0.8.1"
+evidence = ["tests/test_missing.py::test_nothing"]
+""",
+        encoding="utf-8",
+    )
+    problems = registry.validate(registry.load(tmp_path), tmp_path)
+    assert len(problems) == 1 and "test_missing.py" in problems[0]
+
+
+def test_validation_catches_wrong_prefix_and_unknown_reference(tmp_path):
+    (tmp_path / "registry").mkdir()
+    (tmp_path / "registry" / "d1.toml").write_text(
+        """
+[[claim]]
+id = "D2-001"
+title = "t"
+statement = "s"
+kind = "question"
+status = "open"
+novelty = "unknown"
+direction = "d1"
+since = "0.9"
+assumes = ["ARC-999"]
+""",
+        encoding="utf-8",
+    )
+    problems = registry.validate(registry.load(tmp_path), tmp_path)
+    assert any("must start with D1-" in p for p in problems)
+    assert any("ARC-999" in p for p in problems)
