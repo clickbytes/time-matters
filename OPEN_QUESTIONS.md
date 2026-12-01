@@ -210,12 +210,6 @@ Question 20 of the matrix. Are matter, space and time independent foundations? A
 
 ## D1
 
-### Common time as rank one of the matrix of rates
-
-Let R_ij be the rate of process i under condition j. The processes share a common time exactly when R_ij = a_i b_j, that is when the matrix has rank one and every cross ratio R_ij R_kl / (R_il R_kj) equals one. In which models of the programme does this hold, and what breaks it?
-
-[ARC-058 and dependencies](claims/README.md#arc-058)
-
 ### Survival inference with unresolved modes
 
 For finite spectral resolution and a finite rest observation window, how large is the range of moving survival curves consistent with calibration in a dense product spectrum, through the first half-survival time?
@@ -251,6 +245,12 @@ On the line a + b = 1 of D1-061 the share b of a carried process that advances w
 In a D1-007 walk whose gap rises slowly along the line, is the change of the rate of a carried process with position equal to the weight of its internal energy per unit of rest energy, do carriers of different internal energy fall alike, and is an excitation without a gap unaffected?
 
 [D1-067 and dependencies](claims/README.md#d1-067)
+
+### What is the gap of a composite carrier?
+
+Gap coupling adds every internal energy to the gap, so the limiting speed cos(theta) of a carrier falls as its rest energy grows, and no excitation has a rest phase above pi/2 per step. Is a composite body one excitation with the gap of its total rest energy, as D1-071 takes it, or do its constituents keep gaps of their own, and which of the two do the deviations of D1-069 follow?
+
+[D1-073 and dependencies](claims/README.md#d1-073)
 
 ## D4
 

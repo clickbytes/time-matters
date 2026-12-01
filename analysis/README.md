@@ -22,6 +22,7 @@ Run the commands from the repository root with the locked environment.
 
 | Question | Command | Evidence |
 |---|---|---|
+| Do the processes of the walk share a common time, and what do two measurements say when read through one step? | `uv run --locked python directions/d1-duration/common-time/reproduce.py` | [Proofs, matrices of rates, rates read from returns and the two measurements](../directions/d1-duration/common-time/README.md) |
 | Do the exact results reported in archive 0.36–0.67 hold when recomputed from their definitions? | `uv run --locked pytest tests/test_archive_checks.py tests/test_sources.py` | [Intake note with the seventeen recomputed results](../reviews/0.10.24.md) and the [guide to the sources](../docs/README.md) |
 | Is the rate of a carried process tied to the inertia of its internal energy? | `uv run --locked python directions/d1-duration/rate-and-inertia/reproduce.py` | [Proof, weighing by packets against timing by returns, and three measurements](../directions/d1-duration/rate-and-inertia/README.md) |
 | Is the rate of a carried process the binding of the two directions of motion, and which coupling does that select? | `uv run --locked python directions/d1-duration/binding-rate/reproduce.py` | [Proofs, the direction vector, rest data for other coupling operators and the share on the step](../directions/d1-duration/binding-rate/README.md) |
@@ -62,6 +63,7 @@ Run the commands from the repository root with the locked environment.
 | `hrcm.stationary` | stationary states of the walk on a line: the step in position form, beams, parent weight along a beam, decay length, transfer matrix along sites | D1 |
 | `hrcm.binding` | expectations on the direction register, rates of processes coupled through any operator on it, returns for such couplings, amplitudes split by the number of turns, the share on the step | D1 |
 | `hrcm.inertia` | fibre energies, rates and group velocities on the line of couplings for the walk and its Dirac control, packets on one branch and their centroids | D1 |
+| `hrcm.common_time` | matrices of rates, their minors, cross ratios and singular values for one carrier and for carriers of different gaps; rates read from the returns of a two-level process; a measured agreement turned into a bound on a common step | D1 |
 | `hrcm.conformal` | change of units: Weyl tensor, optical metric, mass-gradient acceleration, Sagnac one-form, light deflection in a medium | D3 |
 | `hrcm.archive_checks` | independent recomputation of exact results of the archive: consistent processes and their copies, measures of histories, positive maps, order dimension, the tensor kinetic term, a level coupled to a band, a protected constraint, records and entropy, cubic graphs, square ice, created excitations, free fall of atoms | archive 0.36–0.67 |
 | `hrcm.registry` | loading, validating and summarising the registry of claims | — |

@@ -1,6 +1,6 @@
 # HRCM — current formulation
 
-**Version:** 0.10.24 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
+**Version:** 0.10.25 · **Date:** 2026-12-02 · **Status:** research programme, not a confirmed theory
 
 This file is the versioned text of the hypothesis. It changes only on `main`,
 and every change bumps the version (see [WORKFLOW.md](WORKFLOW.md)). The
@@ -157,6 +157,16 @@ models, and the directions exist to produce them.
   of time to matter as an identity. That all internal energy has inertia
   is assumed (D1-059, D1-042) and agrees with a weighing and two timings
   (D1-066). The order of events is not tied to matter (D3-003).
+- **A common time (D1).** Several processes share a common time when their
+  rates under several conditions factorise (ARC-058). Processes carried by
+  one excitation of the walk do so exactly when they have the same share of
+  internal energy without inertia (D1-068). Carriers of different gaps do
+  not: their squared rates are the special-relativistic ones minus the
+  product of a factor of the carrier and a factor of the speed, a matrix of
+  rank two (D1-069). No model of the programme explains a common time: it
+  is assumed inside a carrier and built into the Dirac control. With one
+  lattice step for all matter, an assumption (D1-071), the deviation grows
+  with the square of the mass (D1-072).
 
 ### What remains
 
@@ -231,8 +241,10 @@ transfer of possibility and responsibility. It reverses twenty usual
 dependences, one question each (ARC-061 to ARC-080), and states six working
 hypotheses (ARC-051 to ARC-056) and a test of a common time: the rates of
 several processes under several conditions must factorise (ARC-058).
-Question 3 is the founding idea and is answered above; the other nineteen
-are open, and the [intake note](reviews/0.10.24.md) says what the registry
+D1-068 and D1-069 carry the test out in the walk; open after it are a walk
+with a common time for all gaps (D1-047) and the gap of a composite
+(D1-073). Question 3 is the founding idea and is answered above; the other
+nineteen are open, and the [intake note](reviews/0.10.24.md) says what the registry
 holds for each. The statement and the central question at the top are
 unchanged. The author's newer sentences, ARC-055 and ARC-050, are recorded
 as claims and would enter this file only as a change of formulation.

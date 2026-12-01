@@ -4,17 +4,19 @@ Two aims stand side by side. The author's aim of 0.10.22 is to prove that
 time is strictly tied to matter (D1-064): for the rate of processes the tie
 is an identity (D1-065), under the assumption that every internal energy has
 inertia, and the order of events is not tied to matter (D3-003). The
-author's newest approach, taken in with 0.10.24, reverses twenty usual
-dependences and asks first why different processes agree on one time
-([intake note](reviews/0.10.24.md#follow-up-questions)). The first item
-serves both.
+author's newest approach, taken in with 0.10.24, asks first why different
+processes agree on one time. The test of 0.10.25 answers for the walk: a
+common time inside one carrier is that same assumption (D1-068), and
+between carriers of different gaps it fails by one term that grows with the
+square of the gap (D1-069). The queue follows the
+[common-time study](directions/d1-duration/common-time/README.md#decision-and-next-branches).
 
 | Priority | First calculation | Decision it informs |
 |---|---|---|
-| 1. A common time as rank one of the matrix of rates (ARC-058) | Prove that for processes on the line of D1-061 the 2 × 2 minors of the matrix of rates are $(b_i-b_k)(D_l-D_j)$. Compute the cross ratios between carriers of different gaps and compare with the ratio 0.965 of archive 0.17. Then carry members of the line through the delay-weighted rule of D1-039 on the 56 held-out records (D1-063). | Is a common time for the processes of one carrier the same statement as the assumption behind D1-065? How far from one is the cross ratio between gaps (D1-047)? Does the comparison of two couplings become an estimate of one number? The ideal figure is 0.0096 at 26,249 moving trials (D1-062). |
-| 2. Consolidate the literature for D1-008 to D1-040 | Start from the bibliography of archive 0.36–0.40 on the decay of moving unstable states (ARC-083), then Dirac automata, quantum clocks in motion and moment-problem bounds. Set every novelty field. | Which D1 results are known, reformulations or new. Thirty-three claims have no recorded search. Five iterations in a row found their result to be known physics restated. Deferred three times before 0.10.24; it follows item 1. |
-| 3. The tie in a field (D1-067) | Reproduce archive 0.35: the acceleration $-b'/b$ with its correction, and the ratio 0.28125 of the deviations of acceleration and phase at speed 0.6. Then release packets of two internal energies from rest in a gap that rises slowly, time a carried process at two places, and send a packet without a gap. | Does the change of the rate with position equal the weight per unit of rest energy, and is an excitation without a gap unaffected? Then the walk reproduces D3-002 and the limit D3-003 for one excitation. |
-| 4. A limiting speed for all gaps (D1-047) | Look for a walk whose direction vector has no second component (D1-060): split-step walks and a four-component direction register. | Can the inertia of a walk be proportional to its rest energy, and can D1-042 hold for all excitations of one walk? This is the walk form of ARC-046. |
+| 1. A common time for all gaps (D1-047), with the literature for D1-008 to D1-040 | The squared-rate matrix of split-step walks, of walks with a four-component direction register, and of the walk of Apadula and others with the mass as a degree of freedom. Start the search from that paper, from the uniqueness results for Dirac automata and from the bibliography of archive 0.36–0.40 on the decay of moving unstable states (ARC-083). Set every novelty field. | Does a walk exist whose squared rates have rank one for all gaps? If so the direction moves to it. If none exists with a finite register, the square law of D1-069 is a property of every such walk. Thirty-three D1 claims have no recorded search; the consolidation has been deferred since 0.10.18. |
+| 2. The gap of a composite (D1-073) | Two excitations of the walk bound by an interaction: the dispersion of their centre of mass and its limiting speed against the cosine of the summed gaps. | Is a composite one excitation with the gap of its total rest energy (D1-071)? This decides which masses enter D1-072 and whether heavy bodies are inside the model. |
+| 3. Bound the share with the calibrated records (D1-063) | Carry members of the line $a+b=1$ through the delay-weighted rule of D1-039 on the 56 held-out records. | How well do finite counts establish the equal shares that a common time needs (D1-068)? The ideal figure is 0.0096 at 26,249 moving trials (D1-062). |
+| 4. The tie in a field (D1-067) | Reproduce archive 0.35: the acceleration $-b'/b$ with its correction, and the ratio 0.28125 of the deviations of acceleration and phase at speed 0.6. Then release packets of two internal energies from rest in a gap that rises slowly, time a carried process at two places, and send a packet without a gap. | Does the change of the rate with position equal the weight per unit of rest energy, and is an excitation without a gap unaffected? Then the walk reproduces D3-002 and the limit D3-003 for one excitation. |
 | 5. Which couplings free-fall tests bound (ARC-059) | The matrix of the differences of the hydrogen share and the binding share for published pairs of materials; its rank and its null directions. | Do two pairs bound the two couplings of ARC-104 separately? This finishes step 0.67 of the archive. |
 
 **For the author.**
@@ -60,7 +62,7 @@ measured, and on a programmable walk it is chosen. D1-054 adds a variant
 without a clock, and D1-066 a variant that weighs: the two couplings differ
 in how the decay length depends on momentum, and in whether the internal
 energy slows the carrier. The design resumes when a platform is named on
-which the coupling is not known in advance. Item 1 above reuses its records
+which the coupling is not known in advance. Item 3 above reuses its records
 and needs no new design.
 
 The [open questions](OPEN_QUESTIONS.md) cover the full programme. Each

@@ -1,6 +1,6 @@
 # HRCM — the relational time of matter
 
-**Current version:** 0.10.24 · **Status:** research programme, not a confirmed theory
+**Current version:** 0.10.25 · **Status:** research programme, not a confirmed theory
 
 HRCM began with the question of whether time is a property of matter rather
 than of spacetime. It has grown into a programme that tries to recover time,
@@ -124,6 +124,17 @@ with it. They are known physics used as controls. The next test is whether
 the rates of several processes under several conditions factorise, which
 is what a common time means. [Intake note](reviews/0.10.24.md).
 
+Do the processes of the walk share a common time? Inside one carrier they
+do exactly when every process has the same share of internal energy without
+inertia, which is the assumption behind the tie between time and matter.
+Between carriers of different mass they do not. The squared rates are the
+special-relativistic ones minus one term, the product of a factor of the
+carrier and a factor of the speed: at speed 0.6 a carrier with gap 0.3 runs
+at 0.778 and one with gap 0.6 at 0.687, against 0.8. With one lattice step
+for all matter the deviation grows with the square of the mass, so a clock
+on ions bounds what a muon lifetime may show. The walk, the coupling and
+the common step are assumed. [Study D1-068 to D1-073](directions/d1-duration/common-time/README.md).
+
 ## Reproduce and inspect
 
 ~~~sh
@@ -138,7 +149,7 @@ uv run pytest
 | Id | Direction | State | Branch |
 |---|---|---|---|
 | D5 | [Reference clocks and subsystems](directions/d5-subsystems/README.md) | active; ARC-047 remains open beyond the clock-network model | `d5-subsystems` |
-| D1 | [Duration from change](directions/d1-duration/README.md) | active; open are survival inference with unresolved modes (D1-017), a limiting speed for all gaps (D1-047), comparisons between separated processes (D1-052), a resting excitation without succession (D1-057), the share of a process that runs on the step (D1-063), the tie between rate and matter in a field (D1-067) and a common time as rank one of the matrix of rates (ARC-058) | `d1-duration` |
+| D1 | [Duration from change](directions/d1-duration/README.md) | active; open are survival inference with unresolved modes (D1-017), a limiting speed for all gaps (D1-047), comparisons between separated processes (D1-052), a resting excitation without succession (D1-057), the share of a process that runs on the step (D1-063), the tie between rate and matter in a field (D1-067) and the gap of a composite carrier (D1-073) | `d1-duration` |
 | D3 | [What part of time can belong to matter](directions/d3-time-and-matter/README.md) | completed | `d3-time-and-matter` |
 | D4 | [When relations look like space](directions/d4-emergent-space/README.md) | parked | `d4-emergent-space` |
 | D2 | [Interacting quantum clocks](directions/d2-quantum-clocks/README.md) | closed | tag `closed/d2-quantum-clocks` |

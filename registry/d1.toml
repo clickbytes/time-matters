@@ -967,3 +967,100 @@ since = "0.10.22"
 assumes = ["D1-065", "D3-002", "D3-003"]
 source = "directions/d1-duration/rate-and-inertia/README.md"
 note = "D1-065 holds for any parameter in place of the momentum, and D3-002 states the tie in general relativity: the redshift and the free fall are carried by one scale of matter, while the light cones are not (D3-003). First calculation: packets of two internal energies released from rest in a gap that rises linearly, a carried process timed at two places, and a packet without a gap. If the three answers are yes, the walk reproduces for one excitation that matter carries the rate of time and not the causal structure. If carriers of different internal energy fall differently, the walk form of the equivalence principle fails and ARC-041 gains a counterexample inside the model. Archive 0.35 reports a first version, not recomputed here and the first thing to reproduce: with the gap q_i b(x) the semiclassical acceleration is -b'/b up to a relative correction of about -theta^2/3, and the deviations of acceleration and of phase are in the ratio v^2 / (2 (1 - v^2)), 0.28125 at v = 0.6."
+
+[[claim]]
+id = "D1-068"
+title = "Processes of one carrier share a common time exactly when their shares are equal"
+statement = "Let one excitation of the D1-007 walk carry several processes, process i entering the step as exp(-i b_i x) W(k, theta + a_i x), and compare them at momenta k_j with gap-coupled rates D_j. To first order the matrix of rates is R_ij = b_i + a_i D_j. Its minors are R_ij R_kl - R_il R_kj = (b_i a_k - a_i b_k)(D_l - D_j) and its rank is at most two. If two conditions have different D, the processes share a common time, R_ij = alpha_i gamma_j, exactly when b_i a_k = a_i b_k for all pairs. On the line a + b = 1 of D1-061 the minors are (b_i - b_k)(D_l - D_j), and a common time exists exactly when all shares are equal. The same holds for the Dirac control."
+kind = "theorem"
+status = "derived"
+novelty = "reformulation"
+direction = "d1"
+since = "0.10.25"
+assumes = ["D1-007", "D1-044", "D1-061"]
+proof = "proofs/D1-068.md"
+source = "directions/d1-duration/common-time/README.md"
+note = "The first calculation named in ARC-058. For gap coupling of every process the common factor is the rate of a moving clock, so a common time for the processes of one carrier and the absence of internal energy without inertia (D1-059, D1-065) are one statement. The criterion itself is the null test of metrology, that the ratio of the rates of two different clocks does not depend on the conditions (Will, Living Reviews in Relativity; clock comparisons of Ashby and others, 2007 and 2018). The statement is of first order: at fixed momentum, levels of unequal internal energy break rank one in proportion to the energies, in the Dirac control as well."
+evidence = [
+    "tests/test_common_time.py::test_minors_on_one_carrier_are_share_difference_times_rate_difference",
+    "tests/test_common_time.py::test_one_carrier_has_a_common_time_exactly_for_equal_shares",
+    "tests/test_common_time.py::test_the_rate_from_eigenphases_tends_to_the_first_order_matrix",
+    "tests/test_common_time.py::test_unequal_internal_energies_break_rank_one_at_second_order",
+]
+
+[[claim]]
+id = "D1-069"
+title = "Carriers of different gaps have no common time, and the failure has rank one"
+statement = "Let carriers of the D1-007 walk with gaps theta_i carry gap-coupled processes and be compared at common group velocities v_j below every limiting speed. Then R_ij^2 = 1 - v_j^2 / cos(theta_i)^2 = (1 - v_j^2)(1 - g_j t_i) with t_i = tan(theta_i)^2 and g_j = v_j^2 / (1 - v_j^2). The matrix of squared rates has the minors (sec(theta_i)^2 - sec(theta_k)^2)(v_l^2 - v_j^2) and rank exactly two when two gaps differ and two speeds differ. The cross ratio of the rates is one exactly when the two gaps or the two squared speeds are equal; otherwise the carrier with the larger gap is slowed more at the larger speed. For small gaps ln K = -(t_i - t_k)(g_j - g_l) / 2, with t close to the squared rest phase. In the Dirac control R_ij = sqrt(1 - v_j^2) for every gap and the rank is one."
+kind = "theorem"
+status = "derived"
+novelty = "reformulation"
+direction = "d1"
+since = "0.10.25"
+assumes = ["D1-007", "D1-043", "D1-059"]
+proof = "proofs/D1-069.md"
+source = "directions/d1-duration/common-time/README.md"
+note = "D1-047 seen through the test of ARC-058. The walk departs from a common time by one term, the product of a factor of the carrier and a factor of the condition, so three carriers deviate in the ratio of differences of tan(theta)^2. That the limiting speed of such a walk depends on the mass is known (D1-043 and its references), and species-dependent limiting speeds are a standard form of Lorentz violation (Coleman and Glashow, arXiv:hep-ph/9812418). A walk with the mass as a further degree of freedom is studied by Apadula, Bisio, D'Ariano and Perinotti (J. Math. Phys. 61, 082202, 2020; known from its abstract, not examined). The comparison is at equal speed; at equal momentum the rates differ already in special relativity."
+evidence = [
+    "tests/test_common_time.py::test_momentum_at_speed_inverts_the_group_velocity",
+    "tests/test_common_time.py::test_squared_rates_of_different_carriers_have_rank_two",
+    "tests/test_common_time.py::test_different_gaps_have_no_common_time_and_equal_gaps_have_one",
+    "tests/test_common_time.py::test_small_gaps_break_the_common_time_by_the_square_of_the_rest_phase",
+    "tests/test_common_time.py::test_returns_of_a_two_level_process_give_the_same_rates",
+]
+
+[[claim]]
+id = "D1-070"
+title = "Matrices of rates of the benchmark walk and their rank"
+statement = "At gap 0.3 and the momenta 0.12, 0.28, 0.45, 0.80 and 1.20, processes with the shares 0, 0, 0.1, 0.3 and 1 give a matrix of rates with relative singular values 1, 0.2268 and less than 1e-15, and a largest minor of 0.8118. Carriers with the gaps 0.1, 0.3, 0.6 and 0.9 at the speeds 0.1, 0.2, 0.4 and 0.6 give rates from 0.9949 to 0.2614, relative singular values 1, 0.1099, 1.74e-3 and 1.8e-6 for the rates and 1, 0.1314 and less than 1e-15 for their squares, and a second singular value of zero for the Dirac control. The cross ratio is 0.99865 for the gaps 0.1 and 0.3 at the speeds 0.1 and 0.2, 0.8894 for the gaps 0.3 and 0.6 at the speeds 0.2 and 0.6, and 0.3303 for the gaps 0.1 and 0.9 at the speeds 0.1 and 0.6. Read from the returns of a two-level process over 1,200 steps, the rates at the speeds 0.2 and 0.6 are 0.9782 and 0.7792 at gap 0.3 and 0.9691 and 0.6856 at gap 0.6, against 0.9778, 0.7782, 0.9702 and 0.6867."
+kind = "computation"
+status = "computed"
+novelty = "new"
+direction = "d1"
+since = "0.10.25"
+assumes = ["D1-068", "D1-069"]
+source = "directions/d1-duration/common-time/README.md"
+note = "Numbers for the benchmark of this repository, of no interest outside it. The returns are read at whole steps, which limits them to about half a percent."
+evidence = [
+    "tests/test_common_time.py::test_saved_tables_are_reproduced",
+    "tests/test_common_time.py::test_returns_of_a_two_level_process_give_the_same_rates",
+]
+
+[[claim]]
+id = "D1-071"
+title = "One step for all carriers, and a gap equal to the rest energy times the step"
+statement = "One lattice with one step serves every carrier. Speeds are measured against the speed of gapless excitations, one site per step. A carrier, elementary or composite, is one excitation whose gap is its total rest energy times the step divided by the reduced Planck constant."
+kind = "assumption"
+status = "assumed"
+novelty = "known"
+direction = "d1"
+since = "0.10.25"
+source = "directions/d1-duration/common-time/README.md"
+note = "The reading under which the walk says anything about two different kinds of matter. The last clause is what gap coupling of every internal energy (D1-059) implies for one excitation. Whether a composite body is one excitation is D1-073. A walk on a line is not a model of a muon or of an ion."
+
+[[claim]]
+id = "D1-072"
+title = "Ion clocks and muon lifetimes read through one step"
+statement = "Under D1-071 and gap coupling, agreement of a clock on lithium-7 ions at speed 0.338 with special relativity within 2.3e-9 requires tan(theta)^2 below 3.566e-8 for the ion, a gap below 1.889e-4, a step below 1.90e-29 s and a spacing below 5.70e-21 m. The step is 706 times shorter than the one that the muon lifetime at Lorentz factor 29.33, known within 2e-3, allows by itself (D1-046). On a lattice with that step the gap of a muon is below 3.05e-6, and its lifetime at Lorentz factor 29.33 can differ from the special-relativistic value by at most 4.0e-9. No single excitation of such a lattice has a rest energy above 5.4e4 GeV, where the gap reaches pi/2."
+kind = "computation"
+status = "computed"
+novelty = "reformulation"
+direction = "d1"
+since = "0.10.25"
+assumes = ["D1-069", "D1-071", "D1-046"]
+source = "directions/d1-duration/common-time/README.md"
+note = "A conditional illustration of the square law of D1-069: the deviation of a carrier grows with the square of its rest energy, so the heavier clock bounds the lighter one. The measured values are quoted from the abstracts of Botermann et al., Phys. Rev. Lett. 113, 120405 (2014), and Bailey et al., Nature 268, 301 (1977), as in D1-046 and D1-062, and not recomputed; the agreement of the first is taken as the relative agreement of the clock rate. It is not a prediction of the hypothesis: the walk, the coupling and D1-071 are assumed. Published bounds on the spacing of quantum cellular automata from data on Lorentz violation are far stronger (Mlodinow and Brun, Phys. Rev. D 112, 074513, 2025) and were not applied."
+evidence = ["tests/test_common_time.py::test_ion_clocks_bound_the_step_and_fix_what_muons_may_show"]
+
+[[claim]]
+id = "D1-073"
+title = "What is the gap of a composite carrier?"
+statement = "Gap coupling adds every internal energy to the gap, so the limiting speed cos(theta) of a carrier falls as its rest energy grows, and no excitation has a rest phase above pi/2 per step. Is a composite body one excitation with the gap of its total rest energy, as D1-071 takes it, or do its constituents keep gaps of their own, and which of the two do the deviations of D1-069 follow?"
+kind = "question"
+status = "open"
+novelty = "unknown"
+direction = "d1"
+since = "0.10.25"
+assumes = ["D1-069", "D1-071"]
+source = "directions/d1-duration/common-time/README.md"
+note = "The square law of D1-069 makes the answer observable in principle: with the total rest energy an ion deviates thousands of times more than an electron or a muon at the same speed, with the gaps of constituents it does not. First calculation: two excitations of the walk bound by an interaction, the dispersion of their centre of mass, and its limiting speed against the cosine of the summed gaps. If the bound pair follows the summed gap, D1-071 stands and bodies beyond pi/2 are outside the model; if it follows the constituents, D1-072 has to be redone with the masses of constituents."

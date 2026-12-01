@@ -9,6 +9,27 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.25 — 2026-12-02
+
+The author's test of a common time (ARC-058) is carried out in the walk and
+the question is answered there. D1-068 proves that processes carried by one
+excitation share a common time exactly when they have the same share of
+internal energy without inertia: the minors of the matrix of rates are
+$(b_i-b_k)(D_l-D_j)$. A common time inside one carrier is therefore the
+assumption behind D1-065 and nothing more. D1-069 proves that carriers of
+different gaps share none: their squared rates are
+$(1-v_j^2)-v_j^2\tan^2\theta_i$, a matrix of rank two, and the carrier with
+the larger gap is always slowed more at the larger speed. The Dirac control
+has a common time in both cases. D1-070 gives the matrices of the benchmark
+and reads four rates from returns. Under the assumption of one lattice step
+for all matter (D1-071), D1-072 reads two measurements through the square
+law: a clock on lithium ions bounds the step at 1.9e-29 s, 706 times below
+the muon bound of D1-046, and then allows the muon lifetime a deviation of
+at most 4.0e-9. D1-073 asks what the gap of a composite is. The results are
+known physics stated for the walk and for the author's test; none is a
+prediction of the hypothesis.
+[Study, proofs and tables](directions/d1-duration/common-time/README.md).
+
 ## 0.10.24 — 2026-12-01
 
 The author handed over the record of the conversation-based research up to

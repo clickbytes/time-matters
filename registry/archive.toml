@@ -701,12 +701,12 @@ id = "ARC-058"
 title = "Common time as rank one of the matrix of rates"
 statement = '''Let R_ij be the rate of process i under condition j. The processes share a common time exactly when R_ij = a_i b_j, that is when the matrix has rank one and every cross ratio R_ij R_kl / (R_il R_kj) equals one. In which models of the programme does this hold, and what breaks it?'''
 kind = "question"
-status = "open"
+status = "answered"
 novelty = "unknown"
 direction = "d1"
 since = "0.10.24"
 source = "Hand-over, section I.7"
-note = '''The author's new test, belonging to question 5 (ARC-065). The source states its limits: rank one does not say whether the common factor is geometric, material or relational; a higher rank does not by itself violate relativity; one process alone always passes; the source calls it a criterion and not a prediction. First calculation, in the D1-007 walk. For one carrier at momenta k_j and processes on the line of D1-061 with shares b_i on the step, the rate relative to rest is b_i + (1 - b_i) D_j, with D_j the gap-coupled rate, so a 2 x 2 minor equals (b_i - b_k)(D_l - D_j). This follows from D1-061 by algebra and is not yet a claim with a proof and a test. It would mean that the processes of one carrier share a common time exactly when their shares are equal, which is the assumption behind D1-065, and that D1-063 asks how well finite counts can establish it. Between carriers of different gaps the rates at equal velocity differ (D1-043, D1-047). Archive 0.17 reports the same failure for a kink of two fields: rate factors 0.841609 and 0.812277 at speed 0.6, ratio 0.965.'''
+note = '''Answered for the D1-007 walk and its Dirac control by D1-068 and D1-069, and for clocks coupled through gravity by D5-012. Processes carried by one excitation share a common time exactly when they have the same share of internal energy without inertia: the minors of the matrix of rates are (b_i - b_k)(D_l - D_j), as the first calculation suggested. Carriers of different gaps do not share one: their squared rates are (1 - v_j^2) - v_j^2 tan(theta_i)^2, a matrix of rank two. The Dirac control has rank one in both cases, because Lorentz invariance is built into it. In clock networks dilation is universal exactly for a coupling between energies (D5-012). The source states the limits of the test: rank one does not say whether the common factor is geometric, material or relational; a higher rank does not by itself violate relativity; one process alone always passes. As a criterion it is the null test of metrology. No model of the programme explains a common time: it is assumed (D1-059) or built in. Open: a walk with a common time for all gaps (D1-047), the gap of a composite (D1-073), and what finite counts establish (D1-063).'''
 
 [[claim]]
 id = "ARC-059"
@@ -782,7 +782,7 @@ novelty = "unknown"
 direction = "core"
 since = "0.10.24"
 source = "Hand-over, section I.4, question 5"
-note = '''Source: that the rates factorise is a criterion of agreement and not its origin, and in models with several sectors the agreement can fail. Repository: for clocks coupled through gravity, dilation is the same for all kinds of clocks exactly when the coupling is between their energies (D5-012, which answered ARC-048). For processes carried by one excitation of the walk the rate is common exactly when every internal energy enters through the gap (D1-044, D1-061, D1-065), and that is assumed. Excitations of different gaps have different limiting speeds (D1-043, D1-047), and two wave sectors on one lattice have different speeds (ARC-030). The test of the matrix of rates is ARC-058.'''
+note = '''Source: that the rates factorise is a criterion of agreement and not its origin, and in models with several sectors the agreement can fail. Repository: for clocks coupled through gravity, dilation is the same for all kinds of clocks exactly when the coupling is between their energies (D5-012, which answered ARC-048). For processes carried by one excitation of the walk the rate is common exactly when every internal energy enters through the gap (D1-044, D1-061, D1-065), and that is assumed. Excitations of different gaps have different limiting speeds (D1-043, D1-047), and two wave sectors on one lattice have different speeds (ARC-030). The test of the matrix of rates is ARC-058, carried out for the walk in D1-068 and D1-069: a common time holds inside one carrier under that assumption and fails between carriers of different gaps, by one term that grows with the square of the gap.'''
 
 [[claim]]
 id = "ARC-066"
