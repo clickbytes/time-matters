@@ -1,6 +1,6 @@
 # HRCM — current formulation
 
-**Version:** 0.10.0 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
+**Version:** 0.10.1 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
 
 This file is the versioned text of the hypothesis. It changes only on `main`,
 and every change bumps the version (see [WORKFLOW.md](WORKFLOW.md)). The
@@ -105,11 +105,17 @@ models, and the directions exist to produce them.
 - **Good clocks (D1).** Read from the length of its path, a subsystem is a good
   clock when its kinetic energy stays away from zero (D1-004). Read by counting
   periods, when its period is insensitive to its energy (D1-005).
+- **Phase and survival (D1).** Two unitary models share the whole rest survival
+  curve and free propagation, yet give different moving survival after two
+  steps (D1-009). Coupling internal evolution through the gap gives a finite-time
+  error bound (D1-010). In a dense, weakly coupled flat product band the free
+  phase derivative fixes the limiting moving-to-rest half-survival ratio
+  (D1-011). The coupling itself is an input.
 
 ### What remains
 
-Every question that the three active directions set themselves has been
-answered. The claims still open are the seven that the archive left open:
+D1-013 asks which independent measurement of the product sector could select
+its coupling to motion. The first seven outstanding archive questions are:
 
 | Claim | Question |
 |---|---|
@@ -121,11 +127,10 @@ answered. The claims still open are the seven that the archive left open:
 | ARC-045 | what selects three dimensions |
 | ARC-046 | a universal limiting speed |
 
-None of the current directions addresses them, and ARC-047 (subsystems) is
-answered only for clock networks. The results so far delimit the hypothesis
-and describe its models; they do not yet give it content that standard physics
-lacks. Where the programme goes from here is a decision about new directions,
-not about the next step inside an existing one.
+ARC-047 (subsystems) is answered only for clock networks. The next D1
+comparison uses the dispersion of resolved internal modes as independent
+data, with moving survival held back for testing. A model-specific survival
+law leaves ARC-044 open.
 
 Smaller questions inside the existing models, for when they are wanted:
 
@@ -181,7 +186,7 @@ that standard physics does not.
 | Id | Direction | State | Question |
 |---|---|---|---|
 | D5 | [Reference clocks and subsystems](directions/d5-subsystems/README.md) | active; its questions are answered | Does the dynamics fix which degrees of freedom are the clocks? |
-| D1 | [Duration from change](directions/d1-duration/README.md) | active; its questions are answered | Which subsystems are good clocks? |
+| D1 | [Duration from change](directions/d1-duration/README.md) | active | When do different processes measure the same duration, and what fixes their coupling to motion? |
 | D3 | [What part of time can belong to matter](directions/d3-time-and-matter/README.md) | completed | Which part of dilation can be moved into matter? |
 | D4 | [When relations look like space](directions/d4-emergent-space/README.md) | parked | When do different probes agree on one geometry? |
 | D2 | [Interacting quantum clocks](directions/d2-quantum-clocks/README.md) | closed | Its results are known; continued in D5. |

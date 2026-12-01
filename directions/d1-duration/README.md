@@ -17,6 +17,10 @@ with the duration of the whole?
 
 ## Results so far
 
+The [phase and survival study](phase-survival/README.md) extends D1 to a
+nonperiodic readout. D1-007 to D1-012 specify and test two closed models.
+D1-013 asks how to select their couplings independently of moving survival.
+
 Code: `hrcm.subclocks`. Tests: `tests/test_subclocks.py`.
 
 - **D1-001 (derived, [proof](../../proofs/D1-001.md)) — rate identity.** A

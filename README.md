@@ -1,6 +1,6 @@
 # HRCM — the relational time of matter
 
-**Current version:** 0.10.0 · **Status:** research programme, not a confirmed theory
+**Current version:** 0.10.1 · **Status:** research programme, not a confirmed theory
 
 HRCM began with the question of whether time is a property of matter rather
 than of spacetime. It has grown into a programme that tries to recover time,
@@ -22,6 +22,7 @@ clocks can be assigned to matter, the causal structure cannot. See
 | [WORKFLOW.md](WORKFLOW.md) | branches, version numbers, registry rules |
 | [proofs/](proofs/README.md) | written proofs, one file per claim |
 | [paper/draft.md](paper/draft.md) | first draft of a paper from the results on units and on clock networks |
+| [Phase and survival](directions/d1-duration/phase-survival/README.md) | moving excitation, three proofs, reproducible computations and an open question |
 | [reviews/](reviews/0.9.7.md) | records of the reviewing iterations |
 | [docs/HRCM_0_1-0_8_full_record.md](docs/HRCM_0_1-0_8_full_record.md) | full record of versions 0.1–0.8 |
 
@@ -30,7 +31,7 @@ clocks can be assigned to matter, the causal structure cannot. See
 | Id | Direction | State | Branch |
 |---|---|---|---|
 | D5 | [Reference clocks and subsystems](directions/d5-subsystems/README.md) | active; its questions are answered | `d5-subsystems` |
-| D1 | [Duration from change](directions/d1-duration/README.md) | active; its questions are answered | `d1-duration` |
+| D1 | [Duration from change](directions/d1-duration/README.md) | active; selection of the internal coupling is open (D1-013) | `d1-duration` |
 | D3 | [What part of time can belong to matter](directions/d3-time-and-matter/README.md) | completed | `d3-time-and-matter` |
 | D4 | [When relations look like space](directions/d4-emergent-space/README.md) | parked | `d4-emergent-space` |
 | D2 | [Interacting quantum clocks](directions/d2-quantum-clocks/README.md) | closed | tag `closed/d2-quantum-clocks` |
@@ -64,6 +65,7 @@ uv sync --group plot    # adds matplotlib
 | `hrcm.symbolic` | symbolic derivations: static vacuum equations, photon sphere, Ignatowski transformations | 0.3–0.7 |
 | `hrcm.readings` | readings of a clock network: relative readings, their group, elementary flips, states and operators in a reading, tunnelling | D5 |
 | `hrcm.subclocks` | the duration a subsystem reads from its own path, its rate relative to the whole | D1 |
+| `hrcm.survival` | spectral calculation of moving-parent survival, phase prediction and finite-time error bound | D1 / archive 0.30–0.35 |
 | `hrcm.conformal` | change of units: Weyl tensor, optical metric, mass-gradient acceleration, Sagnac one-form, light deflection in a medium | D3 |
 | `hrcm.registry` | loading, validating and summarising the registry of claims | — |
 

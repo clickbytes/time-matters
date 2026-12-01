@@ -111,9 +111,15 @@ Who decides what:
 - New intuitions and questions of the author are recorded in the registry as
   questions with an id, whenever they come.
 
-The queue is the list "The next claims to decide" in `HYPOTHESIS.md`. Every
+The queue is the "What remains" section in `HYPOTHESIS.md`. Every
 report after an iteration says what was decided, what it changes in the
 hypothesis, and what it opens.
+
+Record each research iteration in the repository. State the question, define
+the physical entities, preparation and observables, and register the assumptions
+and claims with stable ids. Link mathematical results to written proofs and
+computations to executable Python, tests, parameters and a reproduction command.
+Report counterexamples, limits of the evidence and the next open question.
 
 `uv run python tools/release.py X.Y.Z` bumps the version in every file that
 states it and closes the "Unreleased" section of the changelog.

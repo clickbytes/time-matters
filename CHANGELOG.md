@@ -9,6 +9,16 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.1 — 2026-12-01
+
+- **Phase and survival (D1-007 to D1-013).** Two closed walks share all rest
+  survival data and uncoupled propagation but separate after two steps. The
+  gap-coupled walk admits a finite-time error bound and a weak-coupling
+  theorem through the first half-survival time. A fixed even bath can prevent
+  a half-crossing altogether. The [study](directions/d1-duration/phase-survival/README.md)
+  includes three proofs, the Python experiment, 22 numerical controls and
+  the open question of selecting the coupling independently (D1-013).
+
 ## 0.10.0 — 2026-12-01
 
 **The formulation changes:** principle 4 is narrowed.

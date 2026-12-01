@@ -107,3 +107,90 @@ evidence = [
     "tests/test_good_clocks.py::test_coupled_pair_counted_periods_run_slow",
     "tests/test_subclocks.py::test_subsystem_reading_fails_near_turning_points_of_the_pair",
 ]
+
+[[claim]]
+id = "D1-007"
+title = "Phase and survival experiment"
+statement = "Prepare a direction spinor and one parent state s. Apply a translation-invariant unitary walk with internal generator G, either inside the gap rotation (A) or as a separate unitary per step (B). Project onto the parent once at readout and sum over direction. The star instance has one zero-energy parent coupled equally to product levels in a symmetric flat band."
+kind = "assumption"
+status = "assumed"
+novelty = "reformulation"
+direction = "d1"
+since = "0.10.1"
+source = "directions/d1-duration/phase-survival/README.md"
+
+[[claim]]
+id = "D1-008"
+title = "When does the phase rate predict survival in motion?"
+statement = "Do rest survival and stable propagation fix moving survival? Under which coupling and spectral conditions does the phase prediction extend through the first half-survival time?"
+kind = "question"
+status = "answered"
+novelty = "unknown"
+direction = "d1"
+since = "0.10.1"
+assumes = ["D1-007"]
+note = "D1-009 supplies a counterexample to identifiability. D1-010 bounds the full curve in A. D1-011 establishes the lifetime limit for a flat star bath and exhibits a failure when the bath is held fixed."
+
+[[claim]]
+id = "D1-009"
+title = "Two unitary extensions agree at rest and separate after two steps"
+statement = "Both models have identical uncoupled propagation and rest survival at every step. At step two A gives cos(k)^2 P0(2) + sin(k)^2, whereas B gives P0(2)."
+kind = "theorem"
+status = "derived"
+novelty = "unknown"
+direction = "d1"
+since = "0.10.1"
+assumes = ["D1-007"]
+proof = "proofs/D1-009.md"
+evidence = ["tests/test_survival.py::test_parent_detector_against_full_unitaries"]
+
+[[claim]]
+id = "D1-010"
+title = "Finite-time bound for survival inferred from phase"
+statement = "For the gap-coupled walk, the probability error of P0(nD) is bounded by the spectral average in the proof. At fixed nonzero momentum and spectral support within h of the central gap, it is O(h) uniformly on n <= C/h. The result extends by averaging to the stated position-inclusive packet detector."
+kind = "theorem"
+status = "derived"
+novelty = "unknown"
+direction = "d1"
+since = "0.10.1"
+assumes = ["D1-007", "D1-009"]
+proof = "proofs/D1-010.md"
+evidence = ["tests/test_survival.py::test_finite_time_certificate_and_narrow_band"]
+
+[[claim]]
+id = "D1-011"
+title = "Weak-coupling limit through the first half-survival time"
+statement = "For the gap-coupled flat star, the moving-to-rest half-survival ratio tends to the reciprocal free-phase derivative at fixed momentum when level spacing divided by the resonance scale vanishes. The independent channel has ratio one. At fixed even level count sufficiently weak coupling precludes a rest half-crossing."
+kind = "theorem"
+status = "derived"
+novelty = "unknown"
+direction = "d1"
+since = "0.10.1"
+assumes = ["D1-007", "D1-009", "D1-010"]
+proof = "proofs/D1-011.md"
+evidence = ["tests/test_survival.py::test_weak_coupling_on_lifetime_scale_and_fixed_bath_obstruction"]
+
+[[claim]]
+id = "D1-012"
+title = "Finite-width phase and survival comparisons"
+statement = "For the 22 specified finite runs the maximum absolute walk-to-phase curve discrepancy stays below 0.00434. At k=0.28, 320 products and g=0.014 the walk, phase prediction and matched Dirac control give half-survival ratios of 1.39973, 1.39528 and 1.37211."
+kind = "computation"
+status = "computed"
+novelty = "unknown"
+direction = "d1"
+since = "0.10.1"
+assumes = ["D1-007", "D1-010"]
+source = "directions/d1-duration/phase-survival/results.csv"
+evidence = ["tests/test_survival.py::test_reproduce_all_saved_rows"]
+
+[[claim]]
+id = "D1-013"
+title = "An independent criterion for coupling the product channel to motion"
+statement = "Can an independently measurable property of the product sector distinguish gap coupling from step-independent internal evolution before observing moving-parent survival?"
+kind = "question"
+status = "open"
+novelty = "unknown"
+direction = "d1"
+since = "0.10.1"
+assumes = ["D1-007", "D1-009"]
+note = "Next comparison: use the dispersions of resolved internal modes as independent data, test distinguishability under a common phase convention, and identify any residual ambiguity in the parent spectral weights."

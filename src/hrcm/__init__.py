@@ -1,8 +1,7 @@
 """Computational backend for the HRCM research programme.
 
-Every module implements a concrete control model from the HRCM 0.1-0.8 archive.
-None of them is "the theory": each states what it assumes, and the test suite
-pins the numbers reported in the archive.
+The model modules implement the archive controls and subsequent research
+iterations. Each states its assumptions and is paired with regression tests.
 
 Modules
 -------
@@ -15,9 +14,10 @@ symbolic  : sympy derivations (static vacuum equations, photon sphere, boosts)
 registry  : the registry of claims in registry/*.toml
 readings  : which degrees of freedom of a clock network are "the clocks" (D5)
 subclocks : the duration a subsystem reads from its own path (D1)
+survival  : gap-coupled quantum walks and parent-sector survival (D1)
 conformal : change of units and what it cannot remove (D3)
 
 The package version equals the hypothesis version (see WORKFLOW.md).
 """
 
-__version__ = "0.10.0"
+__version__ = "0.10.1"
