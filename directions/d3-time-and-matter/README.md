@@ -1,6 +1,6 @@
 # D3 — What part of time can belong to matter
 
-**Branch:** `d3-time-and-matter` · **State:** active, first in order · **Registry:** `registry/d3.toml` (ids `D3-nnn`)
+**Branch:** `d3-time-and-matter` · **State:** active, exit criteria met in 0.9.0 · **Registry:** `registry/d3.toml` (ids `D3-nnn`)
 
 ## Question
 
@@ -8,55 +8,71 @@ The programme started from "time is a property of matter". Which part of
 gravitational time dilation can be moved into matter by a change of units, and
 which part cannot be moved under any reinterpretation?
 
-D3 turns the founding idea into two statements that can be decided:
+D3 turned the founding idea into two statements that can be decided:
 
-- **Weak form (to prove).** In a static gravitational field there is an
-  equivalent description in which coordinate time runs uniformly everywhere, and
-  the whole gravitational redshift and the free fall of slow bodies are carried
-  by a position-dependent scale of matter (masses and clock frequencies).
-- **Strong form (to refute).** All of gravity can be carried by the scale of
-  matter, so that nothing is left in the geometry.
+- **Weak form.** In a static gravitational field there is an equivalent
+  description in which coordinate time runs uniformly everywhere, and the whole
+  gravitational redshift and the free fall of bodies at rest are carried by a
+  position-dependent scale of matter (masses and clock frequencies).
+- **Strong form.** All of gravity can be carried by the scale of matter, so
+  that nothing is left in the geometry.
 
-## Starting point on main
+## Results
 
-- ARC-006: static metric with zero shift is assumed.
-- ARC-011, ARC-012: a lapse on flat space gives half the light deflection and
-  is not a vacuum solution.
-- ARC-013: the conformal frame moves dilation into clock frequencies (numbers only).
+Code: `hrcm.conformal`. Tests: `tests/test_conformal.py`.
 
-## Tasks
+| Claim | Status | Content |
+|---|---|---|
+| D3-001 | derived, [proof](../../proofs/D3-001.md) | A change of units (metric by Ω², masses and frequencies by 1/Ω) changes no cycle count, no light cone and no free-fall worldline. |
+| D3-002 | derived, [proof](../../proofs/D3-002.md) | **The weak form is true.** With Ω = 1/N time is uniform, the redshift is in matter, a body at rest falls along the gradient of its mass, and the geometry that remains is the optical metric of space. |
+| D3-003 | refuted, [proof](../../proofs/D3-003.md) | **The strong form is false** for an isolated mass. A flat geometry bends no light, and the Weyl tensor of the field of a mass cannot be rescaled away. |
+| D3-004 | derived, [proof](../../proofs/D3-004.md) | Light deflection is (1 + γ)·2GM/(c²b). Lapse only: γ = 0, half. Matter scale only: γ = −1, none. Both are excluded by measurement. |
+| D3-005 | derived, [proof](../../proofs/D3-005.md) | The Sagnac effect comes from a one-form that no rescaling changes. |
+| D3-006 | derived, [proof](../../proofs/D3-006.md) | **For a homogeneous universe the strong form holds:** cosmic expansion can be described entirely as growth of the scale of matter in a flat geometry. |
+| D3-007 | open | Is there any observable version of the founding idea? |
 
-1. Prove: rescaling the metric by Ω² together with masses and frequencies by
-   1/Ω leaves every cycle count and every dimensionless observable unchanged
-   (Dicke's transformation of units).
-2. Prove the weak form: choose Ω so that the time coefficient of a static metric
-   is constant; show that free fall becomes motion in the gradient of the mass
-   scale, and that what remains in the geometry is the spatial optical metric.
-3. Refute the strong form: the Weyl tensor is conformally invariant, so in
-   vacuum the whole curvature stays in the geometry under any rescaling. A
-   description with a conformally flat geometry bends no light.
-4. Classify the descriptions with a single scalar field by their PPN parameter:
-   variable lapse on flat space gives γ = 0 (half the deflection), a conformally
-   flat geometry gives γ = −1 (no deflection), general relativity gives γ = 1.
-   Compare with the Cassini bound.
-5. Treat the Sagnac effect: the one-form g_0i/g_00 that produces it is
-   conformally invariant, so a scalar rate field cannot carry it.
+Also proved here: the archive claim ARC-012 ([proof](../../proofs/ARC-012.md)).
+
+### What this means for the founding idea
+
+- What can be assigned to matter is one function, the *scale*: enough for the
+  redshift, for the fall of bodies at rest, and for the whole expansion of a
+  homogeneous universe.
+- What cannot be assigned to matter is the *shape of the light cones*: light
+  bending, signal delay, the Sagnac effect, gravitational waves, and all vacuum
+  curvature.
+- As long as all matter shares one scale, the assignment is a convention. The
+  two descriptions predict the same counts of clock cycles. All of these results
+  are known physics; their value here is that they delimit the hypothesis.
+
+## Open tasks
+
+1. D3-007: the only way the founding idea becomes a physical claim is a scale
+   that differs between kinds of matter. Find out whether anything in the
+   programme predicts that, and compare with the bounds from clock comparisons.
+2. Fields that are not static: say which part of the rescaling freedom remains
+   meaningful when no static frame exists (rotating masses, gravitational
+   waves).
+3. Write the field equations in the uniform-time description for the static
+   case, as equations for the scale of matter and the optical metric.
 
 ## Exit criteria
 
-- **Result:** the weak form proved and the strong form refuted, with tests. The
-  formulation in `HYPOTHESIS.md` is then narrowed accordingly (version 0.9.0).
-- **Refutation of the weak form:** a static field in which no rescaling makes
-  the time coefficient constant, or in which the rescaled description changes a
-  dimensionless observable.
+- **Result (met in 0.9.0):** the weak form proved and the strong form refuted,
+  with tests; `HYPOTHESIS.md` narrowed accordingly.
+- **Refutation of the weak form (did not occur):** a static field in which no
+  rescaling makes the time coefficient constant, or in which the rescaled
+  description changes a dimensionless observable.
 
 ## Out of scope
 
-New field equations. D3 classifies reinterpretations of known physics; it does
-not propose new dynamics.
+New field equations with new physics. D3 classifies reinterpretations of known
+physics; it does not propose new dynamics.
 
 ## Literature
 
 - R. H. Dicke, *Mach's principle and invariance under transformation of units*, Phys. Rev. 125, 2163 (1962).
+- R. M. Wald, *General Relativity* (1984), Appendix D (conformal transformations).
 - V. Faraoni, E. Gunzig, P. Nardone, *Conformal transformations in classical gravitational theories and in cosmology* (1999).
 - B. Bertotti, L. Iess, P. Tortora, Cassini test of GR, Nature (2003).
+- C. Wetterich, *A Universe without expansion*, [arXiv:1303.6878](https://arxiv.org/abs/1303.6878) (2013).

@@ -1,0 +1,117 @@
+# Claims of direction D3 - What part of time can belong to matter.
+# Ids D3-nnn are permanent. Field meanings: WORKFLOW.md, section "Registry of claims".
+
+[[claim]]
+id = "D3-001"
+title = "A change of units leaves every cycle count unchanged"
+statement = '''Rescaling the metric by Omega^2 together with every mass and clock frequency by 1/Omega changes no count of clock cycles along any worldline, no light cone, no null geodesic and no worldline of free fall. Every observable built from coincidences and cycle counts has the same value in both descriptions.'''
+kind = "theorem"
+status = "derived"
+novelty = "known"
+direction = "d3"
+since = "0.9.0"
+source = "D3 task 1"
+note = "Dicke's transformation of units (Phys. Rev. 125, 2163, 1962). Holds only if all matter is rescaled by the same factor."
+proof = "proofs/D3-001.md"
+assumes = ["ARC-006"]
+evidence = ["tests/test_conformal.py::test_cycle_counts_do_not_depend_on_the_units"]
+
+[[claim]]
+id = "D3-002"
+title = "Weak form: dilation and free fall can be carried by matter"
+statement = '''In a static field with lapse N, the change of units with Omega = 1/N gives a description in which coordinate time runs uniformly, the whole gravitational redshift is carried by the scale of matter (masses and frequencies multiplied by N), and a body released from rest accelerates along the gradient of its mass, a = -c^2 N^2 h^ab d_b ln N. The only geometry left is the spatial optical metric h/N^2, whose geodesics are the light rays.'''
+kind = "theorem"
+status = "derived"
+novelty = "known"
+direction = "d3"
+since = "0.9.0"
+source = "D3 task 2"
+note = "The weak form of the founding idea 'time is a property of matter'. An equivalence of descriptions: it predicts nothing new."
+proof = "proofs/D3-002.md"
+assumes = ["ARC-006", "D3-001"]
+evidence = [
+    "tests/test_conformal.py::test_free_fall_is_the_gradient_of_the_mass_scale",
+    "tests/test_conformal.py::test_uniform_time_leaves_the_optical_geometry",
+    "tests/test_conformal.py::test_full_deflection_in_the_uniform_time_description",
+]
+
+[[claim]]
+id = "D3-003"
+title = "Strong form: all of gravity can be carried by matter"
+statement = '''The gravitational field of an isolated mass has a description in which the geometry is flat and every gravitational effect is carried by a position-dependent scale of matter.'''
+kind = "conjecture"
+status = "refuted"
+novelty = "known"
+direction = "d3"
+since = "0.9.0"
+source = "D3 task 3; the strong form of the original question of the archive"
+note = "Refuted twice: such a description bends no light, against observation; and the Weyl tensor of the Schwarzschild exterior is non-zero and unchanged by any rescaling. The light cones, and with them light bending, the Sagnac effect and gravitational waves, stay in the geometry."
+proof = "proofs/D3-003.md"
+assumes = ["D3-001"]
+evidence = [
+    "tests/test_conformal.py::test_weyl_tensor_is_unchanged_by_the_rescaling",
+    "tests/test_conformal.py::test_flat_geometry_with_a_matter_scale_bends_no_light",
+]
+
+[[claim]]
+id = "D3-004"
+title = "Single-scalar descriptions classified by light deflection"
+statement = '''In a static weak field with N^2 = 1 - 2U and h = (1 + 2 gamma U) delta, light is deflected by (1 + gamma) 2GM/(c^2 b). A variable lapse on flat space has gamma = 0 and half the deflection of general relativity; a flat geometry with a scale of matter has gamma = -1 and none; general relativity has gamma = 1. The Cassini value of gamma excludes both single-scalar descriptions.'''
+kind = "theorem"
+status = "derived"
+novelty = "known"
+direction = "d3"
+since = "0.9.0"
+source = "D3 task 4"
+note = "The two cases are Einstein's calculation of 1911 and Nordstrom's scalar theory. The Cassini bound is quoted, not recomputed."
+proof = "proofs/D3-004.md"
+assumes = ["ARC-006", "D3-002"]
+evidence = [
+    "tests/test_conformal.py::test_deflection_of_single_scalar_descriptions",
+    "tests/test_reference.py::test_light_deflection_at_solar_limb",
+]
+
+[[claim]]
+id = "D3-005"
+title = "The Sagnac effect belongs to the light cones"
+statement = '''In a stationary metric, light sent both ways round a closed loop returns with the time difference 2 |loop integral of (g_0i / g_00) dx^i|. The one-form g_0i / g_00 is unchanged by every rescaling of the metric, so no choice of the scale of matter produces or removes a Sagnac effect, and a scalar rate of clocks on a static background has none.'''
+kind = "theorem"
+status = "derived"
+novelty = "known"
+direction = "d3"
+since = "0.9.0"
+source = "D3 task 5; archive 0.4 section 5"
+proof = "proofs/D3-005.md"
+assumes = ["D3-001"]
+evidence = ["tests/test_conformal.py::test_sagnac_one_form"]
+
+[[claim]]
+id = "D3-006"
+title = "For a homogeneous universe the strong form holds"
+statement = '''The metric of a homogeneous and isotropic universe has vanishing Weyl tensor for every scale factor and every curvature k = 0, +1, -1. For k = 0 the change of units with Omega = 1/a gives Minkowski space with every mass and clock frequency multiplied by a, and the cosmological redshift 1 + z = a(observed)/a(emitted) is produced entirely by the growth of the scale of matter.'''
+kind = "theorem"
+status = "derived"
+novelty = "known"
+direction = "d3"
+since = "0.9.0"
+source = "Archive 0.5 section 9, first question"
+note = "Known reinterpretation (Wetterich, arXiv:1303.6878). An equivalence of descriptions; it stops at inhomogeneities, which have a Weyl tensor."
+proof = "proofs/D3-006.md"
+assumes = ["D3-001"]
+evidence = [
+    "tests/test_conformal.py::test_homogeneous_universe_has_no_weyl_tensor",
+    "tests/test_conformal.py::test_cosmological_redshift_as_growth_of_the_matter_scale",
+]
+
+[[claim]]
+id = "D3-007"
+title = "Is there an observable version of the founding idea"
+statement = '''By D3-001 the assignment of time dilation to matter or to geometry is a convention as long as all matter shares one scale. The idea has observable content only if different kinds of matter define different scales, that is, if a dimensionless ratio of masses or of clock frequencies depends on position or time. Does the programme predict any such dependence, and how does it compare with the bounds from comparisons of different clocks?'''
+kind = "question"
+status = "open"
+novelty = "unknown"
+direction = "d3"
+since = "0.9.0"
+source = "Consequence of D3-001"
+note = "Position dependence of such ratios is what tests of local position invariance constrain (the archive cites the comparison of hydrogen and caesium clocks of 2018). Connected to ARC-044, the demand for a prediction not put in by hand."
+assumes = ["D3-001"]
