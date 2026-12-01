@@ -67,3 +67,64 @@ def oscillator_loss(eps):
 def free_motion_loss(eps):
     """Fraction that a clock in free motion undercounts: 1 - (1 + eps)^(-1/2), about eps/2."""
     return 1 - (1 + np.asarray(eps, dtype=float)) ** -0.5
+
+
+def path_length_rate_bound(max_mismatch, min_kinetic):
+    """Bound on |dt_local/dt - 1| for a clock read from the length of its path (D1-004).
+
+    Valid when the energy mismatch |E - E0| stays below `max_mismatch`, the
+    kinetic energy stays above `min_kinetic`, and max_mismatch <= min_kinetic / 2.
+    """
+    ratio = max_mismatch / min_kinetic
+    if ratio > 0.5:
+        raise ValueError("the bound needs max_mismatch <= min_kinetic / 2")
+    return ratio / 2 + 4 * (np.sqrt(2) - 1.25) * ratio**2
+
+
+# --- clocks that count their periods (D1-005) ---------------------------------------------
+
+
+def period_count_rate(period, energy, nominal_energy):
+    """Rate of a clock that counts its periods and credits each with the nominal period.
+
+    `period` is the function E -> P(E). N periods last N P(E) but are read as
+    N P(E0), so the rate is P(E0) / P(E).
+    """
+    return period(nominal_energy) / period(energy)
+
+
+def log_period_slope(period, energy, step=1e-6):
+    """d ln P / dE by central difference: the sensitivity of a period-counting clock to its energy."""
+    return (np.log(period(energy + step)) - np.log(period(energy - step))) / (2 * step)
+
+
+def oscillator_period(stiffness=1.0, mass=1.0):
+    """Period function of a harmonic oscillator: independent of the energy."""
+    return lambda energy: 2 * np.pi * np.sqrt(mass / stiffness) + 0.0 * energy
+
+
+def rotor_period(circumference=1.0, mass=1.0):
+    """Period function of a body moving freely round a ring: L sqrt(m / (2E))."""
+    return lambda energy: circumference * np.sqrt(mass / (2 * energy))
+
+
+def pendulum_period(omega0=1.0):
+    """Period function of a pendulum with H = v^2 / 2 + omega0^2 (1 - cos x), for E < 2 omega0^2."""
+    from scipy.special import ellipk
+
+    return lambda energy: 4 / omega0 * ellipk(energy / (2 * omega0**2))
+
+
+def upward_crossings(t, x):
+    """Times at which a sampled signal crosses zero from below, by linear interpolation."""
+    t, x = np.asarray(t, dtype=float), np.asarray(x, dtype=float)
+    i = np.where((x[:-1] < 0) & (x[1:] >= 0))[0]
+    return t[i] - x[i] * (t[i + 1] - t[i]) / (x[i + 1] - x[i])
+
+
+def mean_period(t, x):
+    """Mean period of a sampled oscillation, from its first to its last upward zero crossing."""
+    crossings = upward_crossings(t, x)
+    if len(crossings) < 2:
+        raise ValueError("fewer than two periods in the signal")
+    return (crossings[-1] - crossings[0]) / (len(crossings) - 1)
