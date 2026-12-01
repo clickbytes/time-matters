@@ -22,9 +22,9 @@ def deform(s, warp, tilt):
     return ParentSpectrum(sign*(a+warp*room), weights/weights.sum())
 
 
-def observations(s):
+def observations(s, seed=20261201):
     rest, tail = s.rest(times), prior["tails"](s)
-    rng = np.random.default_rng(20261201)
+    rng = np.random.default_rng(seed)
     r, h = 15000, 300000
     counts = rng.binomial(r, np.clip(rest, 0, 1))
     bins = rng.multinomial(h, -np.diff(np.r_[1., tail, 0.]))
@@ -63,10 +63,8 @@ def direct_curve(s):
     return np.array(curve)
 
 
-def screen(s, data):
-    fixed, caps, frequency, tails, er, es = data
+def calibration_grid(s):
     tilts = np.arange(-12, 13)/20
-    fixed_candidates, counted = [], []
     for warp in np.arange(-15, 16)/50:
         base = deform(s, warp, 0)
         signs = np.sign(base.shifts)
@@ -77,6 +75,13 @@ def screen(s, data):
         even, odd = (phase @ np.column_stack((base.weights, base.weights*signs))).T
         rest = abs((even[:, None]+odd[:, None]*tilts)/(1+(base.weights@signs)*tilts))**2
         radial = (abs(base.shifts)[None, :] > edges[:-1, None]) @ weights
+        yield warp, tilts, rest, radial
+
+
+def screen(s, data):
+    fixed, caps, frequency, tails, er, es = data
+    fixed_candidates, counted = [], []
+    for warp, tilts, rest, radial in calibration_grid(s):
         fixed_ok = (np.max(abs(rest-fixed[:, None]), axis=0) <= .002+1e-13)
         fixed_ok &= np.all(radial <= caps[:, None], axis=0)
         fixed_candidates.extend((warp, tilt) for tilt in tilts[fixed_ok])

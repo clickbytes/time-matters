@@ -17,6 +17,9 @@ with the duration of the whole?
 
 ## Results so far
 
+The [calibration transfer study](calibration-transfer/README.md) compares
+the two fixed moving readout steps on 100 new records.
+
 The [moving readout](moving-readout/README.md) tests step 265 against all
 63 count-compatible spectra and compares single-step designs at fixed cost.
 

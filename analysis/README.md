@@ -22,6 +22,7 @@ Run the commands from the repository root with the locked environment.
 
 | Question | Command | Evidence |
 |---|---|---|
+| Does step 538 retain its advantage on fresh count records? | `uv run --locked python directions/d1-duration/calibration-transfer/reproduce.py` | [Protocol and paired results](../directions/d1-duration/calibration-transfer/README.md) |
 | How often does one moving readout halve the crossing interval? | `uv run --locked python directions/d1-duration/moving-readout/reproduce.py` | [Count inversion](../directions/d1-duration/moving-readout/README.md) |
 | When does a phase prediction agree with parent survival? | `uv run --locked python directions/d1-duration/phase-survival/reproduce.py` | [Phase and survival](../directions/d1-duration/phase-survival/README.md) |
 | Can two spectra fit the same counts and cross at different steps? | `uv run --locked python directions/d1-duration/spectral-witnesses/reproduce.py` | [Witnesses and residuals](../directions/d1-duration/spectral-witnesses/README.md) |

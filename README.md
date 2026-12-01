@@ -1,6 +1,6 @@
 # HRCM — the relational time of matter
 
-**Current version:** 0.10.9 · **Status:** research programme, not a confirmed theory
+**Current version:** 0.10.10 · **Status:** research programme, not a confirmed theory
 
 HRCM began with the question of whether time is a property of matter rather
 than of spacetime. It has grown into a programme that tries to recover time,
@@ -34,6 +34,10 @@ readout at step 265 is predicted to distinguish this pair within the assumed wal
 Across the 63 candidates the chance of halving the crossing interval at
 that step ranges from 9.56% to 78.43%. On this family step 538 gives the
 best worst-case probability, 28.78%. [Study D1-030](directions/d1-duration/moving-readout/README.md).
+
+On 100 new calibrations of the same generator, step 538 improved the
+worst-case probability over step 265 on 67 records. The median paired
+gain was 2.56 percentage points. [Study D1-031](directions/d1-duration/calibration-transfer/README.md).
 
 ## Reproduce and inspect
 

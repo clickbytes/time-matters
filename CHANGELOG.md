@@ -9,6 +9,12 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.10 — 2026-12-01
+
+D1-031 tests two fixed moving readout times on 100 new calibration records.
+Step 538 wins on 67 records and step 265 on 33. The next comparison splits
+the same shot budget between both steps. [Study and protocol](directions/d1-duration/calibration-transfer/README.md).
+
 ## 0.10.9 — 2026-12-01
 
 D1-030 inverts held-out moving counts for every D1-029 candidate and every
