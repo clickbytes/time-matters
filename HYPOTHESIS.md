@@ -1,6 +1,6 @@
 # HRCM — current formulation
 
-**Version:** 0.9.1 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
+**Version:** 0.9.2 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
 
 This file is the versioned text of the hypothesis. It changes only on `main`,
 and every change bumps the version (see [WORKFLOW.md](WORKFLOW.md)). The
@@ -92,12 +92,13 @@ Decided so far:
   for an isolated mass (D3-003) and true for a homogeneous universe (D3-006);
 - what every reading of a clock network agrees on, and that the contrast and
   entanglement of a clock are not among it (D5-007, D5-008);
-- that tunnelling of every clock leaves a single reading (D5-009).
+- that a network of n ≥ 4 clocks has exactly n + 1 readings (D5-004);
+- that tunnelling of every clock leaves a single reading (D5-009), and that
+  each other reading stays valid for as long as its reference clock does not
+  tunnel (D5-010).
 
 The next claims to decide are:
 
-- whether a network of n clocks has exactly n + 1 readings for every n ≥ 4 (D5-004);
-- how well a "wrong" reading describes a network with weak tunnelling, and for how long;
 - which subsystems are good clocks (D1-003);
 - whether the founding idea has any observable version (D3-007).
 
@@ -127,7 +128,7 @@ In short:
   - the results on the founding idea listed above (D3-001, D3-002, D3-004 to D3-006);
   - a network of n pairwise-coupled clocks has at least n + 1 equivalent
     readings, obtained by describing every clock relative to one of them
-    (D5-001), and exactly five for four clocks (D5-002);
+    (D5-001), and exactly n + 1 for n ≥ 4 (D5-004);
   - a reading is a choice of n of the n + 1 elementary flips of the network;
     the contrast and entanglement of a clock depend on that choice, and
     tunnelling of every clock leaves only one choice (D5-007 to D5-009);

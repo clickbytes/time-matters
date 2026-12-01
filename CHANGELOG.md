@@ -9,6 +9,23 @@ and have no tags.
 
 Nothing yet.
 
+## 0.9.2 — 2026-12-01
+
+Third set of results of D5, and the way the programme iterates. The formulation is unchanged.
+
+- **D5-004, proved (was a conjecture).** A network of n ≥ 4 pairwise-coupled
+  clocks has exactly n + 1 readings. The relabellings that keep the pairwise
+  form are the automorphisms of the folded cube, the graph that joins
+  configurations related by an elementary flip. For three clocks that graph is
+  K_{4,4}, which explains the exception D5-003.
+- **D5-010, proved.** With tunnelling, the reading relative to clock k remains
+  a valid local description up to an error g_k·t: for as long as clock k does
+  not change its own level.
+- **D5-011, computed.** Off resonance the error stays near 2g/ω for times up
+  to about ω/g².
+- **`WORKFLOW.md` describes the iterations:** four kinds, who decides what,
+  what the novelty labels mean. New tool `tools/release.py`.
+
 ## 0.9.1 — 2026-12-01
 
 Second set of results of D5. The principles are unchanged; a paragraph on how
