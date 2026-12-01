@@ -1,6 +1,6 @@
 # HRCM — the relational time of matter
 
-**Current version:** 0.10.7 · **Status:** research programme, not a confirmed theory
+**Current version:** 0.10.8 · **Status:** research programme, not a confirmed theory
 
 HRCM began with the question of whether time is a property of matter rather
 than of spacetime. It has grown into a programme that tries to recover time,
@@ -30,7 +30,7 @@ clocks can be assigned to matter, the causal structure cannot. See
 Can two spectra agree with the same rest measurements and still yield different
 lifetimes in motion? In the current synthetic count record two compatible
 spectra first cross half-survival at steps 259 and 271. A proposed moving
-readout at step 265 distinguishes this pair within the assumed walk.
+readout at step 265 is predicted to distinguish this pair within the assumed walk.
 [Study D1-029](directions/d1-duration/spectral-witnesses/README.md).
 
 ## Reproduce and inspect
@@ -46,13 +46,18 @@ uv run pytest
 
 | Id | Direction | State | Branch |
 |---|---|---|---|
-| D5 | [Reference clocks and subsystems](directions/d5-subsystems/README.md) | active; its questions are answered | `d5-subsystems` |
+| D5 | [Reference clocks and subsystems](directions/d5-subsystems/README.md) | active; ARC-047 remains open beyond the clock-network model | `d5-subsystems` |
 | D1 | [Duration from change](directions/d1-duration/README.md) | active; survival inference with unresolved modes is open (D1-017) | `d1-duration` |
 | D3 | [What part of time can belong to matter](directions/d3-time-and-matter/README.md) | completed | `d3-time-and-matter` |
 | D4 | [When relations look like space](directions/d4-emergent-space/README.md) | parked | `d4-emergent-space` |
 | D2 | [Interacting quantum clocks](directions/d2-quantum-clocks/README.md) | closed | tag `closed/d2-quantum-clocks` |
 
 ## Source documents
+
+The [extended Polish archive](docs/HRCM_0_1-0_35_pelne_archiwum_prac.md) covers
+the original research sequence 0.1–0.35. Its introduction identifies preserved
+reports and later reconstructions. Repository releases follow the separate
+[Git changelog](CHANGELOG.md).
 
 - [English archive for versions 0.1–0.8](docs/HRCM_0_1-0_8_full_record.md), the working reference.
 - [Polish original for versions 0.1–0.8](docs/HRCM_0_1-0_8_pelne_opracowanie.md), the source of record.

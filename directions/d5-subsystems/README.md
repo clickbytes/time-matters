@@ -1,6 +1,6 @@
 # D5 — Reference clocks and subsystems
 
-**Branch:** `d5-subsystems` · **State:** active, main bet · **Registry:** `registry/d5.toml` (ids `D5-nnn`)
+**Branch:** `d5-subsystems` · **State:** active · **Registry:** `registry/d5.toml` (ids `D5-nnn`)
 
 Absorbs the closed direction [D2](../d2-quantum-clocks/README.md).
 
@@ -16,10 +16,10 @@ the interaction between two clocks properties of the network, or of the reading?
 
 - ARC-001, ARC-002: quantum formalism and weak-field energy–energy couplings are assumed.
 - ARC-016 to ARC-020: conditional evolution, contrast formula, many-source limit,
-  GHZ counterexample, dephasing versus entanglement. All are `checked`, and all
-  are known results of decoherence theory.
+  GHZ counterexample, dephasing versus entanglement. ARC-016 is reproduced;
+  ARC-017 through ARC-020 have written proofs.
 - ARC-047 (open): subsystems without a privileged split.
-- ARC-048 (open): universality of ideal clocks, answered in the literature.
+- ARC-048 (answered by D5-012): the coupling condition for universal dilation.
 
 ## Results so far
 

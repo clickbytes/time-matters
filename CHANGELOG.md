@@ -9,6 +9,12 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.8 — 2026-12-01
+
+The consistency review reconciles the D1 and D5 direction summaries with the
+work queue and the registry, and adds the extended Polish archive as a source.
+The general subsystem question ARC-047 remains open. See the [review](reviews/0.10.8.md).
+
 ## 0.10.7 — 2026-12-01
 
 D1-028 derives a finite-difference bound for alternating saturated rest

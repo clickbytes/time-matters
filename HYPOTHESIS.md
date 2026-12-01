@@ -1,6 +1,6 @@
 # HRCM — current formulation
 
-**Version:** 0.10.7 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
+**Version:** 0.10.8 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
 
 This file is the versioned text of the hypothesis. It changes only on `main`,
 and every change bumps the version (see [WORKFLOW.md](WORKFLOW.md)). The
@@ -204,7 +204,7 @@ that standard physics does not.
 
 | Id | Direction | State | Question |
 |---|---|---|---|
-| D5 | [Reference clocks and subsystems](directions/d5-subsystems/README.md) | active; its questions are answered | Does the dynamics fix which degrees of freedom are the clocks? |
+| D5 | [Reference clocks and subsystems](directions/d5-subsystems/README.md) | active; ARC-047 remains open beyond the clock-network model | Does the dynamics fix which degrees of freedom are the clocks? |
 | D1 | [Duration from change](directions/d1-duration/README.md) | active | When do different processes measure the same duration, and what fixes their coupling to motion? |
 | D3 | [What part of time can belong to matter](directions/d3-time-and-matter/README.md) | completed | Which part of dilation can be moved into matter? |
 | D4 | [When relations look like space](directions/d4-emergent-space/README.md) | parked | When do different probes agree on one geometry? |

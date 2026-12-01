@@ -1,6 +1,6 @@
 # D1 — Duration from change
 
-**Branch:** `d1-duration` · **State:** active, secondary · **Registry:** `registry/d1.toml` (ids `D1-nnn`)
+**Branch:** `d1-duration` · **State:** active, current research priority · **Registry:** `registry/d1.toml` (ids `D1-nnn`)
 
 ## Question
 
