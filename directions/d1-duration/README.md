@@ -17,6 +17,10 @@ with the duration of the whole?
 
 ## Results so far
 
+The [calibrated oscillator study](oscillator-clock/README.md) propagates the
+same trigger error through rest and moving observations. At 26,249 moving
+trials the model count bands separate on 39 of 56 fresh calibrations.
+
 The [clock-window study](clock-window/README.md) compares both moving
 couplings on fresh calibrations when the readout identifies a range of steps.
 
