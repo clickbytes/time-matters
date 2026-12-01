@@ -9,6 +9,13 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.4 — 2026-12-01
+
+- D1-020 bounds the effect of spectral tails on unresolved survival and
+  connects the bound to the weak flat-star lifetime limit. D1-021 records
+  four finite star controls, including two inconclusive upper crossings.
+  [Proof and numerical study](directions/d1-duration/spectral-tails.md).
+
 ## 0.10.3 — 2026-12-01
 
 - D1-018 bounds moving survival from finitely many noisy rest readings when

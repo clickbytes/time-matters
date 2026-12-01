@@ -17,6 +17,9 @@ with the duration of the whole?
 
 ## Results so far
 
+The [spectral-tail study](spectral-tails.md) extends unresolved survival
+intervals to narrow resonances inside a broad product band (D1-020/021).
+
 The [unresolved survival study](unresolved-survival.md) gives a finite-data
 envelope and a certified first-crossing interval under narrow support.
 

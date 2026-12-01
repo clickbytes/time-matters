@@ -244,7 +244,7 @@ novelty = "unknown"
 direction = "d1"
 since = "0.10.2"
 assumes = ["D1-010", "D1-011", "D1-014", "D1-015"]
-note = "D1-018 gives an outer interval for known narrow support and coupling A. Unknown tails and the sharp compatible range remain open."
+note = "D1-018 treats narrow support and D1-020 extends it to a calibrated tail. The sharp compatible range and independent tail calibration remain open."
 
 [[claim]]
 id = "D1-018"
@@ -271,3 +271,29 @@ since = "0.10.3"
 assumes = ["D1-018"]
 source = "directions/d1-duration/unresolved-survival.md"
 evidence = ["tests/test_survival_interval.py::test_unresolved_spectra_and_bounded_readout_errors"]
+
+[[claim]]
+id = "D1-020"
+title = "Survival certificates with bounded tail weight"
+statement = "For gap coupling the unresolved finite-data survival interval extends to spectra with at most eta weight outside the calibrated bin. Tail propagation adds at most 4 eta and interpolation adds at most 2 eta (2-eta). For a dense weak flat star, h=a^beta with 1/2<beta<1 permits vanishing structural error through times O(1/a) with vanishing tail caps."
+kind = "theorem"
+status = "derived"
+novelty = "unknown"
+direction = "d1"
+since = "0.10.4"
+assumes = ["D1-010", "D1-011", "D1-018"]
+proof = "proofs/D1-020.md"
+evidence = ["tests/test_survival_tail.py::test_far_tail_and_real_rest_samples"]
+
+[[claim]]
+id = "D1-021"
+title = "Tail-calibrated flat-star crossing experiment"
+statement = "In the specified 1024-level star at g=0.003, tail cap 0.027 gives crossing bounds 3416 and 10476 around direct step 5644. At g=0.014 the upper envelope does not cross by step 623 although the direct curve crosses at 266."
+kind = "computation"
+status = "computed"
+novelty = "unknown"
+direction = "d1"
+since = "0.10.4"
+assumes = ["D1-020"]
+source = "directions/d1-duration/spectral-tails.md"
+evidence = ["tests/test_survival_tail.py::test_star_crossing_certificates"]
