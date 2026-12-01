@@ -521,6 +521,7 @@ novelty = "unknown"
 direction = "core"
 since = "0.3"
 source = "0.3 section 3; 0.5 section 7"
+note = "Still open. D1-049 adds one negative fact: the set of states of a unitary history is the same for the history and for its reverse, so the direction of time is not a function of that set."
 
 [[claim]]
 id = "ARC-044"

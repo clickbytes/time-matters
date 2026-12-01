@@ -5,11 +5,11 @@ Generated from the [claim registry](../registry). Use the permanent ID to link t
 | direction | assumed | derived | reproduced | computed | reported | open | answered | refuted | withdrawn | total |
 |---|---|---|---|---|---|---|---|---|---|---|
 | core |  | 1 | 1 |  |  | 6 |  |  |  | 8 |
-| d1 | 3 | 19 | 1 | 21 |  | 2 | 4 |  |  | 50 |
+| d1 | 3 | 21 | 1 | 22 |  | 4 | 4 |  |  | 55 |
 | d3 | 1 | 9 | 1 |  | 1 |  | 1 | 1 | 1 | 15 |
 | d4 | 2 | 5 | 3 |  | 2 | 1 |  |  |  | 13 |
 | d5 | 2 | 12 | 2 | 2 |  | 1 | 3 |  |  | 22 |
-| all | 8 | 46 | 8 | 23 | 3 | 10 | 8 | 1 | 1 | 108 |
+| all | 8 | 48 | 8 | 24 | 3 | 12 | 8 | 1 | 1 | 113 |
 
 ## CORE
 
@@ -70,6 +70,8 @@ Source · 0.5 section 6; 0.7 Quantum mechanics: two competing branches
 **Thermodynamic arrow of time** · question · open · novelty unknown · since 0.3
 
 Find the mechanism of the asymmetry of records; reversible entanglement and revivals of coherence do not supply it.
+
+Still open. D1-049 adds one negative fact: the set of states of a unitary history is the same for the history and for its reverse, so the direction of time is not a function of that set.
 
 Source · 0.3 section 3; 0.5 section 7
 
@@ -648,6 +650,66 @@ The walk form of ARC-046; ARC-030 is the corresponding statement for lattice wav
 Assumes [D1-042](#d1-042), [D1-043](#d1-043)
 
 [Record](../registry/d1.toml) · [Study](../directions/d1-duration/coupling-selection/README.md)
+
+### D1-048
+
+**Is time only a convention?** · question · open · novelty unknown · since 0.10.19
+
+Time may not exist as something of its own, and may be only a convention of description with no clock at its root. Which statements about time are fixed by a convention, and which are facts about the relations between processes?
+
+Answered in part, for one history of a closed quantum system. D1-049: the labels, the origin, the unit and the direction of time are not functions of the unlabelled history, while the order up to reversal and the ratios of durations are, unless the history closes on itself. D1-050: dilation remains as a relation between two processes. D3-008 is the corresponding statement for gravity: which of matter and geometry carries the rate of clocks is a convention. Open: the pairing of separated processes (D1-052), the direction (ARC-043), and whether the succession of states can be derived instead of assumed. The position has precedents in Mach, Poincare, Barbour (arXiv:0903.3489) and Rovelli (arXiv:0903.3832).
+
+Source · The author, session of 2026-12-01
+
+[Record](../registry/d1.toml)
+
+### D1-049
+
+**What an unlabelled history fixes** · theorem · derived · novelty reformulation · since 0.10.19
+
+Let psi_n = U^n psi_0 for n = 0..N and R(d) = abs(<psi_0|U^d psi_0>)^2. The transition probability between two states of the history is R of their separation. If the N + 1 rays are distinct and R(1), ..., R(N) are pairwise distinct, the only orderings of the set of states in which all consecutive pairs have one transition probability are the history order and its reverse; the set therefore fixes the order up to reversal and the number of steps between any two states. It does not fix the direction: the same set is the history of the inverse step from psi_N. If the rays close after T steps, the set has T elements whatever N is, and stepping by any j coprime to T lists it as a history of U^j. For psi(t) = exp(-i H t) psi_0 the Fubini-Study length of the path between two times is the energy spread times the elapsed time; rescaling H and the times inversely gives the same path, so ratios of durations are fixed and the unit is not.
+
+The length statement is the result of Anandan and Aharonov (Phys. Rev. Lett. 65, 1697, 1990) and the quantum counterpart of ARC-023. A history regarded as a set of states without time is Barbour's position, and mechanics as relations between variables is Rovelli's. The ordering statement is elementary. The search of 2026-12-01 was limited to these sources. The step and the state space are inputs: the statement does not derive succession, and transition probabilities between states of one history are properties of the description, not measurements made inside it.
+
+Assumes [ARC-001](#arc-001)
+
+[Record](../registry/d1.toml) · [Proof](../proofs/D1-049.md) · [test_transition_probabilities_depend_on_the_separation_alone](../tests/test_histories.py) · [test_a_shuffled_history_is_reordered_up_to_reversal](../tests/test_histories.py) · [test_the_next_state_need_not_be_the_nearest_one](../tests/test_histories.py) · [test_a_closed_history_has_no_single_order](../tests/test_histories.py) · [test_length_of_a_continuous_history_is_spread_times_duration](../tests/test_histories.py) · [Study](../directions/d1-duration/unlabelled-history/README.md)
+
+### D1-050
+
+**Dilation as a relation between two carried processes** · theorem · derived · novelty reformulation · since 0.10.19
+
+Take one history of two non-interacting D1-007 excitations with the same parent measure, the first at rest and the second with quasi-momentum k, and let p_1 and p_2 be their parent return probabilities. The set of pairs (p_1, p_2) is a function of the unlabelled history. For the independent coupling p_2 = p_1. For gap coupling p_1 = P0(n) and abs(p_2 - P0(D n)) obeys the bound of D1-010, and in the limit of D1-011 p_2 = p_1^D uniformly on the scaled window, with D = sqrt(1 - v^2 / cos(theta)^2). For preparations on the positive branch the Fubini-Study step angles of the moving and the resting process have the ratio abs(b + a D) / abs(b + a) in the limit of a narrow spectrum.
+
+Eliminating the time between two decay laws is elementary, and relations between quantum clocks in relative motion have been formulated without an external time (Page and Wootters, Phys. Rev. D 27, 2885, 1983; Smith and Ahmadi, arXiv:1904.12390). The statement for the walk follows from D1-010, D1-011 and D1-043. The two excitations are paired at equal step of the lattice description; that pairing is part of the joint history and is not derived (D1-052).
+
+Assumes [D1-009](#d1-009), [D1-010](#d1-010), [D1-011](#d1-011), [D1-043](#d1-043), [D1-044](#d1-044), [D1-049](#d1-049)
+
+[Record](../registry/d1.toml) · [Proof](../proofs/D1-050.md) · [test_carried_history_reproduces_the_return_of_the_family](../tests/test_histories.py) · [test_relation_between_two_carried_processes_needs_no_labels](../tests/test_histories.py) · [test_step_angles_of_carried_processes_have_the_ratio_of_their_rates](../tests/test_histories.py) · [Study](../directions/d1-duration/unlabelled-history/README.md)
+
+### D1-051
+
+**A shuffled history of the benchmark, reordered without labels** · computation · computed · novelty new · since 0.10.19
+
+For the joint history of a resting and a moving excitation of the 1024-level star over 401 states, with the labels hidden by a seeded permutation, the rule of D1-049 returns exactly one ordering, the hidden one up to reversal, both for a preparation on one branch and for a generic direction spinor. In the generic case the one-step transition probability 0.675 is below the value 0.806 at separation 11. At the state where the resting return is one half the moving return is 0.7075, against 0.6965 from the power law of D1-050 and 0.5 for the independent coupling. The largest distance from the power law is 0.0237 and falls to 0.020 along the weak-coupling sequence. The ratio of step angles is 0.5207, 0.5218, 0.5218 and 0.5219 for the spectrum scaled by 1, 0.3, 0.1 and 0.03, against D = 0.5219. A closed history of period 12 has two cyclic orderings, of steps one and five.
+
+Numbers for one synthetic source of this repository, of no interest outside it. They illustrate D1-049 and D1-050 and do not test them beyond that source.
+
+Assumes [D1-049](#d1-049), [D1-050](#d1-050)
+
+[Record](../registry/d1.toml) · [test_saved_study_and_headline_numbers](../tests/test_histories.py) · [Study](../directions/d1-duration/unlabelled-history/README.md)
+
+### D1-052
+
+**Which comparisons between separated processes survive a change of description?** · question · open · novelty unknown · since 0.10.19
+
+The relation of D1-050 pairs two separated excitations at equal step of the lattice description. Under the boosts admitted by D1-042, which pairings, and which relations between the returns of two carried processes, are the same in every description? In particular, is the comparison of two excitations that part and meet again a function of the unlabelled history alone?
+
+In special relativity the simultaneity of separated events is the standard example of a convention, while comparisons at a meeting are not (Reichenbach; Stanford Encyclopedia of Philosophy, Conventionality of Simultaneity). For Dirac automata even the coincidence of events is reported to depend on the observer (Bibeau-Delisle et al., arXiv:1310.6760). First test: two excitations on a ring that part and meet again.
+
+Assumes [D1-042](#d1-042), [D1-050](#d1-050)
+
+[Record](../registry/d1.toml) · [Study](../directions/d1-duration/unlabelled-history/README.md)
 
 ## D3
 

@@ -9,6 +9,18 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.19 — 2026-12-01
+
+D1-048 records the author's question whether time is only a convention.
+D1-049 shows what the set of states of a history fixes once the labels are
+removed: the order up to reversal and the ratios of durations, unless the
+history repeats exactly, and neither the origin, the unit nor the
+direction. D1-050 states dilation as a relation between two processes
+without a time variable. D1-051 reorders a shuffled history of the
+benchmark. D1-052 asks which comparisons between separated processes
+survive a change of description. The succession of states remains an input.
+[Study, proofs and results](directions/d1-duration/unlabelled-history/README.md).
+
 ## 0.10.18 — 2026-12-01
 
 D1-041 asks whether a requirement fixes the coupling of D1-007 before any

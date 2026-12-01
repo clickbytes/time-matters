@@ -8,6 +8,8 @@
 | Parent and product channels | The prepared excitation occupies the parent channel. A projection back onto that channel measures survival after propagation. | [D1-007](../claims/README.md#d1-007) |
 | Parent spectral measure | The shifts and nonnegative weights of the generator as seen by the prepared parent. They determine the rest return probabilities. | [D1-015](../claims/README.md#d1-015) |
 | Half-survival step | First integer step at which the moving parent return probability reaches or falls below one half. | [D1-017](../claims/README.md#d1-017) |
+| History and pile | A history is the sequence of states produced by repeating one step. Its pile is the set of those states without labels, order or direction. | [D1-049](../claims/README.md#d1-049) |
+| Relation between two processes | The pairs of return probabilities of two excitations, one pair for each state of their joint pile. It needs no time variable. | [D1-050](../claims/README.md#d1-050) |
 | Family of couplings | The internal eigenvalue enters the step through the gap with weight $a$ and through a step-independent phase with weight $b$. Gap coupling and the independent coupling are the two members that share the rest data. | [D1-044](../claims/README.md#d1-044) |
 | Limiting speed of an excitation | Supremum of its group velocity over momenta. In the D1-007 walk it is the cosine of the gap. | [D1-043](../claims/README.md#d1-043) |
 | Carried process and its rate | The internal evolution of a moving excitation, read through the relative phases of its internal eigenvalues. The rate compares those phases with their values at rest. | [D1-044](../claims/README.md#d1-044) |

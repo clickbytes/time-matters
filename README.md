@@ -1,6 +1,6 @@
 # HRCM — the relational time of matter
 
-**Current version:** 0.10.18 · **Status:** research programme, not a confirmed theory
+**Current version:** 0.10.19 · **Status:** research programme, not a confirmed theory
 
 HRCM began with the question of whether time is a property of matter rather
 than of spacetime. It has grown into a programme that tries to recover time,
@@ -78,6 +78,14 @@ excitation's own limiting speed, the cosine of the gap, and the simulated
 half-survival ratios follow it within 0.51%. The requirement is assumed,
 and the result is known physics stated for a walk. [Study D1-041 to D1-047](directions/d1-duration/coupling-selection/README.md).
 
+Is time in the walk only a convention? With the labels removed, the set of
+states of a history still fixes the order up to reversal and the ratios of
+durations, unless the history repeats exactly. It does not fix the origin,
+the unit or the direction. Dilation remains as a relation between two
+processes: when half of a resting sample has returned, the fraction
+$2^{-D}$ of the moving sample has. The succession of states is still an
+input. [Study D1-048 to D1-052](directions/d1-duration/unlabelled-history/README.md).
+
 ## Reproduce and inspect
 
 ~~~sh
@@ -92,7 +100,7 @@ uv run pytest
 | Id | Direction | State | Branch |
 |---|---|---|---|
 | D5 | [Reference clocks and subsystems](directions/d5-subsystems/README.md) | active; ARC-047 remains open beyond the clock-network model | `d5-subsystems` |
-| D1 | [Duration from change](directions/d1-duration/README.md) | active; survival inference with unresolved modes (D1-017) and a limiting speed for all gaps (D1-047) are open | `d1-duration` |
+| D1 | [Duration from change](directions/d1-duration/README.md) | active; open are survival inference with unresolved modes (D1-017), a limiting speed for all gaps (D1-047), time as a convention (D1-048) and comparisons between separated processes (D1-052) | `d1-duration` |
 | D3 | [What part of time can belong to matter](directions/d3-time-and-matter/README.md) | completed | `d3-time-and-matter` |
 | D4 | [When relations look like space](directions/d4-emergent-space/README.md) | parked | `d4-emergent-space` |
 | D2 | [Interacting quantum clocks](directions/d2-quantum-clocks/README.md) | closed | tag `closed/d2-quantum-clocks` |

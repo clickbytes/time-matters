@@ -1,6 +1,6 @@
 # HRCM — current formulation
 
-**Version:** 0.10.18 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
+**Version:** 0.10.19 · **Date:** 2026-12-01 · **Status:** research programme, not a confirmed theory
 
 This file is the versioned text of the hypothesis. It changes only on `main`,
 and every change bumps the version (see [WORKFLOW.md](WORKFLOW.md)). The
@@ -73,7 +73,7 @@ leaves unchanged. The results so far:
 |---|---|---|---|
 | Units: metric by Ω², masses and frequencies by 1/Ω | D3 | counts of clock cycles, light cones, the Weyl tensor, the Sagnac one-form, differences of scale between kinds of matter | whether geometry or matter carries time dilation; whether a homogeneous universe expands |
 | Reference clock: every clock described relative to one of them | D5 | the energy levels and their probabilities; the return amplitude; the frequencies of each of the n + 1 elementary flips; the form "single-clock plus pairwise terms" | which n flips are called clocks; the gaps and couplings; whether the clocks interact; the contrast of a clock and its entanglement with the others; whether dilation is universal |
-| Labelling of time along a history | D1 | the path in configuration space and the duration computed from it | the parameter; the reading of a subsystem clock, which depends on the energy it is credited with and on whether it measures its path or counts its periods |
+| Labelling of time along a history | D1 | the path in configuration space and the duration computed from it; for a quantum history that does not repeat, the order of its states up to reversal, the ratios of durations and the relation between two carried processes | the parameter, its origin, unit and direction; the order of a history that repeats exactly; the reading of a subsystem clock, which depends on the energy it is credited with and on whether it measures its path or counts its periods |
 | Labels of the elements of a structure | D4, parked | not yet studied | not yet studied |
 
 The change of reference clock is a freedom of diagonal dynamics only. If every
@@ -123,6 +123,13 @@ models, and the directions exist to produce them.
   the limiting speed of the excitation, the cosine of its gap (D1-043,
   D1-044). The requirement is an assumption. An excitation of a different
   gap has a different limiting speed.
+- **Time without labels (D1).** The set of states of a history, without
+  labels, does not contain the origin, the unit or the direction of time. It
+  does fix the order up to reversal and the ratios of durations, unless the
+  history repeats exactly (D1-049). Dilation remains as a relation between
+  two processes: in the weak-coupling limit the return of a moving sample is
+  the return of a resting one raised to the power of the rate (D1-050). The
+  succession of states is still an input.
 
 ### What remains
 
@@ -175,6 +182,10 @@ D1-044 answers D1-041: inside the family spanned by the two couplings, a
 relativity requirement on one excitation (D1-042) leaves gap coupling.
 D1-042 is assumed and no principle above implies it. D1-047 asks whether
 any walk gives excitations of different gaps one limiting speed.
+D1-048 records the author's question whether time is only a convention.
+D1-049 and D1-050 answer it in part for one history. Open are the pairing
+of separated processes (D1-052), the direction (ARC-043) and a rule that
+yields the set of states without assuming their succession.
 The first seven outstanding archive questions are:
 
 | Claim | Question |

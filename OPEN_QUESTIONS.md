@@ -54,6 +54,18 @@ In the D1-007 walk, and in every walk made of one conditional shift and one spec
 
 [D1-047 and dependencies](claims/README.md#d1-047)
 
+### Is time only a convention?
+
+Time may not exist as something of its own, and may be only a convention of description with no clock at its root. Which statements about time are fixed by a convention, and which are facts about the relations between processes?
+
+[D1-048 and dependencies](claims/README.md#d1-048)
+
+### Which comparisons between separated processes survive a change of description?
+
+The relation of D1-050 pairs two separated excitations at equal step of the lattice description. Under the boosts admitted by D1-042, which pairings, and which relations between the returns of two carried processes, are the same in every description? In particular, is the comparison of two excitations that part and meet again a function of the unlabelled history alone?
+
+[D1-052 and dependencies](claims/README.md#d1-052)
+
 ## D4
 
 ### What selects three dimensions
