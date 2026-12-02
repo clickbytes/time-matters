@@ -21,10 +21,10 @@ tested form has (D1-074 to D1-076). The queue follows the
 | 3. [D1-089](proofs/D1-089.md) | D1-089 excludes specified local families. The general existence question D1-077 remains open. |
 | 4. [D1-090](directions/d1-duration/common-time/contact-pair.md) | D1-090 answers the tested D1-073 composite models, not general composition. Ion extrapolation needs a calibrated effective carrier. |
 | 5. [D1-091](directions/d1-duration/rate-and-inertia/field.md) | D1-091 answers D1-067 for the stated scalar profile: the acceleration to logarithmic clock-gradient ratio has the finite-gap factor theta cot(theta). It does not derive gravity or light bending. |
-| 6. D1-085 | Separate time-dilation bounds from primary pion and muon data. |
+| 6. [D1-092](directions/d1-duration/stored-ion-rates/pion-muon.md) | This follows D1-085 and assumes the D1-080 mapping for each separate bound. A composite pion or ion needs independent effective-carrier evidence. |
 | 7. ARC-059 | Earth-source free-fall contrasts bound both passive composition couplings. |
 
-**Next.** Separate time-dilation bounds from primary pion and muon data.
+**Next.** Earth-source free-fall contrasts bound both passive composition couplings.
 
 [Literature screen and recorded novelty decisions](directions/d1-duration/literature-common-time/screen.md).
 

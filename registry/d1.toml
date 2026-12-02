@@ -1259,7 +1259,7 @@ direction = "d1"
 since = "0.10.31"
 assumes = ["ARC-058", "D1-071", "D1-080", "D1-083"]
 source = "directions/d1-duration/stored-ion-rates/README.md"
-note = "The original measurements used hydrogen-like ions in separate series. The published rest-frame columns use the same nominal Lorentz conversion. The search found no independent rest or second-speed comparison in these sources. The model shifts use one carrier per ion, positive coin angles and the lithium tolerance as a benchmark."
+note = "This follows D1-085 and assumes the D1-080 mapping for each separate bound. A composite pion or ion needs independent effective-carrier evidence. The original measurements used hydrogen-like ions in separate series. The published rest-frame columns use the same nominal Lorentz conversion. The search found no independent rest or second-speed comparison in these sources. The model shifts use one carrier per ion, positive coin angles and the lithium tolerance as a benchmark."
 evidence = [
     "tests/test_stored_ion_rates.py::test_moving_electron_capture_ratio_and_uncertainty",
     "tests/test_stored_ion_rates.py::test_lithium_normalised_pair_shifts_against_exact_walks",
@@ -1355,3 +1355,17 @@ source = "directions/d1-duration/rate-and-inertia/field.md"
 note = "D1-091 answers D1-067 for the stated scalar profile: the acceleration to logarithmic clock-gradient ratio has the finite-gap factor theta cot(theta). It does not derive gravity or light bending."
 assumes = ["D1-007", "D1-065"]
 evidence = ["tests/test_gradient_walk.py::test_field_response_converges_towards_the_ray"]
+
+[[claim]]
+id = "D1-092"
+title = "Separate time-dilation bounds from primary pion and muon data"
+statement = "The pion and muon tests have speeds 0.912774 and 0.999418 with normalized flight/rest precision 0.00246 and 0.000911. At the lithium benchmark the larger allowed signal across these speeds is only 2.48e-7. The tests give separate conditional bounds and neither match speed nor resolve a joint two-carrier fit."
+kind = "computation"
+status = "computed"
+novelty = "reformulation"
+direction = "d1"
+since = "0.10.38"
+source = "directions/d1-duration/stored-ion-rates/pion-muon.md"
+note = "This follows D1-085 and assumes the D1-080 mapping for each separate bound. A composite pion or ion needs independent effective-carrier evidence."
+assumes = ["D1-080", "D1-085", "D1-090"]
+evidence = ["tests/test_flight_dilation.py::test_primary_flight_screen_requires_matched_speed_and_more_precision"]

@@ -1,0 +1,51 @@
+{
+  "pion_attenuation_length_m": [
+    17.431555921428842,
+    0.02307125427894161
+  ],
+  "matched_speed_precision_targets": {
+    "at_pion_speed": [
+      1.7346591257710534e-11,
+      4.6217936972634496e-10
+    ],
+    "at_muon_speed": [
+      2.984199562502653e-09,
+      7.951046130299763e-08
+    ]
+  },
+  "rows": [
+    {
+      "species": "charged pion",
+      "beta": 0.9127738968815275,
+      "gamma": 2.4481890239302566,
+      "gamma_error": 0.002092762275738348,
+      "momentum_MeV_c": 311.89,
+      "normalized_lifetime_ratio": 0.999231950844854,
+      "error_one_sigma": 0.0024578056677786782,
+      "conservative_95_amplitude": 0.005585348263992154,
+      "spacing_m": 6.690021207382144e-17,
+      "step_times_tan_phi_s": 5.274805089460575e-27,
+      "lithium_allowed_rate_magnitude": [
+        4.0632708994851285e-11,
+        1.902174329467942e-09
+      ]
+    },
+    {
+      "species": "positive muon",
+      "beta": 0.9994184848700606,
+      "gamma": 29.327,
+      "gamma_error": 0.004,
+      "momentum_MeV_c": 3096.8414022927986,
+      "normalized_lifetime_ratio": 0.999757196303211,
+      "error_one_sigma": 0.0009111342309824723,
+      "conservative_95_amplitude": 0.002028626789514619,
+      "spacing_m": 4.059354948579144e-18,
+      "step_times_tan_phi_s": 1.471072043914979e-29,
+      "lithium_allowed_rate_magnitude": [
+        4.005998719354864e-09,
+        2.477277676648307e-07
+      ]
+    }
+  ],
+  "joint_precision_screen": 0.0026212543347475872
+}

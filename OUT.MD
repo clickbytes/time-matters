@@ -2,6 +2,8 @@
 
 ## Current handover
 
+[D1-092](directions/d1-duration/stored-ion-rates/pion-muon.md). This follows D1-085 and assumes the D1-080 mapping for each separate bound. A composite pion or ion needs independent effective-carrier evidence.
+
 [D1-091](directions/d1-duration/rate-and-inertia/field.md). D1-091 answers D1-067 for the stated scalar profile: the acceleration to logarithmic clock-gradient ratio has the finite-gap factor theta cot(theta). It does not derive gravity or light bending.
 
 [D1-090](directions/d1-duration/common-time/contact-pair.md). D1-090 answers the tested D1-073 composite models, not general composition. Ion extrapolation needs a calibrated effective carrier.

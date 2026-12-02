@@ -5,11 +5,11 @@ Generated from the [claim registry](../registry). Use the permanent ID to link t
 | direction | assumed | derived | checked | reproduced | computed | reported | open | answered | refuted | withdrawn | total |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | core |  | 1 |  | 13 |  | 3 | 34 | 1 |  |  | 52 |
-| d1 | 5 | 37 | 1 | 2 | 33 | 2 | 6 | 12 |  |  | 98 |
+| d1 | 5 | 37 | 1 | 2 | 34 | 2 | 6 | 12 |  |  | 99 |
 | d3 | 1 | 9 | 1 | 2 |  | 2 |  | 1 | 1 | 1 | 18 |
 | d4 | 2 | 5 |  | 5 |  | 3 | 1 |  |  |  | 16 |
 | d5 | 2 | 12 |  | 2 | 2 |  | 1 | 3 |  |  | 22 |
-| all | 10 | 64 | 2 | 24 | 35 | 10 | 42 | 17 | 1 | 1 | 206 |
+| all | 10 | 64 | 2 | 24 | 36 | 10 | 42 | 17 | 1 | 1 | 207 |
 
 ## CORE
 
@@ -1697,7 +1697,7 @@ Assumes [D1-074](#d1-074)
 
 At nominal gamma 1.43 the many-ion electron-capture rates give a moving Pm/Pr ratio of 2.329 with propagated uncertainty 0.078 for independent quoted errors. At the D1-083 lithium tolerance the leading shifts of the moving-to-rest double ratio are about -2.14e-7 and +5.32e-9 in the two walks using mass-number energy ratios. Even an ideal rest calibration leaves a shortfall of about 1.6e5 or 6.3e6 in moving precision.
 
-The original measurements used hydrogen-like ions in separate series. The published rest-frame columns use the same nominal Lorentz conversion. The search found no independent rest or second-speed comparison in these sources. The model shifts use one carrier per ion, positive coin angles and the lithium tolerance as a benchmark.
+This follows D1-085 and assumes the D1-080 mapping for each separate bound. A composite pion or ion needs independent effective-carrier evidence. The original measurements used hydrogen-like ions in separate series. The published rest-frame columns use the same nominal Lorentz conversion. The search found no independent rest or second-speed comparison in these sources. The model shifts use one carrier per ion, positive coin angles and the lithium tolerance as a benchmark.
 
 Assumes [ARC-058](#arc-058), [D1-071](#d1-071), [D1-080](#d1-080), [D1-083](#d1-083)
 
@@ -1776,6 +1776,18 @@ D1-091 answers D1-067 for the stated scalar profile: the acceleration to logarit
 Assumes [D1-007](#d1-007), [D1-065](#d1-065)
 
 [Record](../registry/d1.toml) · [test_field_response_converges_towards_the_ray](../tests/test_gradient_walk.py) · [Study](../directions/d1-duration/rate-and-inertia/field.md)
+
+### D1-092
+
+**Separate time-dilation bounds from primary pion and muon data** · computation · computed · novelty reformulation · since 0.10.38
+
+The pion and muon tests have speeds 0.912774 and 0.999418 with normalized flight/rest precision 0.00246 and 0.000911. At the lithium benchmark the larger allowed signal across these speeds is only 2.48e-7. The tests give separate conditional bounds and neither match speed nor resolve a joint two-carrier fit.
+
+This follows D1-085 and assumes the D1-080 mapping for each separate bound. A composite pion or ion needs independent effective-carrier evidence.
+
+Assumes [D1-080](#d1-080), [D1-085](#d1-085), [D1-090](#d1-090)
+
+[Record](../registry/d1.toml) · [test_primary_flight_screen_requires_matched_speed_and_more_precision](../tests/test_flight_dilation.py) · [Study](../directions/d1-duration/stored-ion-rates/pion-muon.md)
 
 ## D3
 

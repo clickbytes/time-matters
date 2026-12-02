@@ -1,5 +1,7 @@
 # Can stored praseodymium and promethium ions distinguish two laws of clock slowing?
 
+**Follow-up D1-092.** This follows D1-085 and assumes the D1-080 mapping for each separate bound. A composite pion or ion needs independent effective-carrier evidence. [Study and reproduction](../../../directions/d1-duration/stored-ion-rates/pion-muon.md).
+
 **D1-085.** Hydrogen-like Pr-140 and Pm-142 each retain one electron. Its capture by the nucleus supplies a clock with a measurable partial decay rate. At the same nominal speed the two rates have been measured accurately enough for a percent-level comparison. D1-080 would require sensitivity to a few parts in ten million or better for this pair.
 
 ## What the experiments measured

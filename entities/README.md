@@ -2,6 +2,7 @@
 
 | Entity | Operational meaning | Where it enters the argument |
 |---|---|---|
+| Normalized flight/rest ratio | Measured laboratory lifetime divided by its independent rest reference and the measured Lorentz factor. | [D1-092](../directions/d1-duration/stored-ion-rates/pion-muon.md) |
 | Phase response in a field | Derivative of the phase difference between packets with the same initial shape and slightly different internal energy. | [D1-091](../directions/d1-duration/rate-and-inertia/field.md) |
 | Contact-bound mode | A relative-coordinate spectral state separated from the free two-walker continuum. | [D1-090](../directions/d1-duration/common-time/contact-pair.md) |
 | Simple resting branch | An isolated eigenphase that equals the designated positive rest phase at zero momentum and extends analytically nearby. | [D1-089](../proofs/D1-089.md) |

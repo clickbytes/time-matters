@@ -15,6 +15,9 @@ in the publications examined. The search now targets pairs with both
 conditions and enough precision to resolve a model shift.
 [Stored-ion assessment D1-085](../stored-ion-rates/README.md).
 
+D1-092 subsequently screened primary pion and muon data. These are separate tests at different speeds, not a matched pair.
+[Primary-data screen](../stored-ion-rates/pion-muon.md).
+
 ## Question and decision
 
 Does the literature already contain a walk with a common time for all rest

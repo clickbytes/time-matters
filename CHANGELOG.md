@@ -9,6 +9,12 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.38 — 2026-12-02
+
+[D1-092](directions/d1-duration/stored-ion-rates/pion-muon.md). The pion and muon tests have speeds 0.912774 and 0.999418 with normalized flight/rest precision 0.00246 and 0.000911. At the lithium benchmark the larger allowed signal across these speeds is only 2.48e-7. The tests give separate conditional bounds and neither match speed nor resolve a joint two-carrier fit.
+
+This follows D1-085 and assumes the D1-080 mapping for each separate bound. A composite pion or ion needs independent effective-carrier evidence.
+
 ## 0.10.37 — 2026-12-02
 
 [D1-091](directions/d1-duration/rate-and-inertia/field.md). The archive phase-to-acceleration correction ratio tends to 0.28125 at speed 0.6. For gaps 0.2 and 0.4 and gradient scales 128, 256, 512 the full walk approaches both ray predictions. At scale 512 the early acceleration discrepancies are below 1 percent and the phase envelope errors per step are below 0.00261. A gapless sector translates by one site per step, independently of the field.

@@ -1,6 +1,6 @@
 # HRCM — current formulation
 
-**Version:** 0.10.37 · **Date:** 2026-12-02 · **Status:** research programme, not a confirmed theory
+**Version:** 0.10.38 · **Date:** 2026-12-02 · **Status:** research programme, not a confirmed theory
 
 This file is the versioned text of the hypothesis. It changes only on `main`,
 and every change bumps the version (see [WORKFLOW.md](WORKFLOW.md)). The
@@ -192,7 +192,9 @@ models, and the directions exist to produce them.
 four-component family. The general finite-range question (D1-077) is open. The tests in
   D1-083 use one kind of clock each. Electron-capture rates for two ions at
   one nominal speed give a moving ratio with 3.4% uncertainty (D1-085).
-  Their common-time comparison needs an independent second condition and
+  D1-092 gives separate primary pion and muon bounds, at different speeds.
+The stored ions need an independently calibrated effective carrier.
+Their common-time comparison needs an independent second condition and
   much better moving precision at the lithium benchmark.
 
 ### What remains

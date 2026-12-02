@@ -314,6 +314,10 @@ D1-090 answers the tested D1-073 composite models, not general composition. Ion 
 
 D1-091 answers D1-067 for the stated scalar profile: the acceleration to logarithmic clock-gradient ratio has the finite-gap factor theta cot(theta). It does not derive gravity or light bending. [Study and reproduction](../directions/d1-duration/rate-and-inertia/field.md).
 
+### Research update D1-092
+
+This follows D1-085 and assumes the D1-080 mapping for each separate bound. A composite pion or ion needs independent effective-carrier evidence. [Study and reproduction](../directions/d1-duration/stored-ion-rates/pion-muon.md).
+
 ## References
 
 - J. Barbour, B. Bertotti, *Mach's principle and the structure of dynamical theories*, Proc. R. Soc. A 382, 295 (1982).
