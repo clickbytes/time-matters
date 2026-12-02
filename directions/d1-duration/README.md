@@ -24,6 +24,8 @@ are open now are listed in the [research queue](../../TODO.md) and in the
 
 ## Results so far
 
+[D1-102 — A field that scales the whole step makes the red shift universal and leaves free fall to the inertia of the binding](weak-pair/README.md). If the field slows the whole step, motion and binding included, every bound state has the universal red shift and falls with the factor w0 J. For the weakly bound pair this misses one carrier by 0.001 to 0.013 at the smallest step, at first order where it is resolved: the inertia of the binding.
+
 [D1-101 — A weakly bound pair also falls with a deviation of first order in the step, proportional to the contact phase](weak-pair/README.md). With binding of 0.2 to 13 percent of the summed gap the fall factor of the contact pair still deviates at first order in the step, by 0.26 |φ| times the scale of the gaps. Separate constituents are not the limit. The red shift misses the binding, which the field does not slow.
 
 [D1-100 — A contact-bound pair falls by none of the readings of a composite carrier, with a deviation of first order in the step](composite-fall/README.md). The bound state of D1-090 in the field of D1-096 has a fall factor of 0.58 to 0.77 where the readings of D1-073 give 0.88 to 0.99. As the gaps shrink at a fixed contact phase the deviation from 1 halves with them: first order in the step, about one rest phase in size. The step bounds of D1-098 are not established for bound matter. The state is deeply bound and its contact has the range of one site.

@@ -85,11 +85,23 @@ Bound pairs of quantum walkers with a contact interaction and their bound bands 
 
 That 1 − E_A stays at about half the binding fraction as the step shrinks is what variant A puts in. The field scales the gaps and leaves the contact phase alone, so the part of the rest phase that is binding is not slowed by the field. This is the lattice form of a binding energy that does not gravitate. An illustration, and not a result about atoms: if the clock exponent of real matter differed from 1 by half of a nuclear binding fraction, 1e-3 to 1e-2, clocks of different elements would disagree by that much. Measured comparisons (D3-009) allow about 3e-7. Variant B scales the contact phase as well and does not restore free fall (D1-100). Neither variant therefore gives a field that acts on bound matter as the equivalence principle requires. A conjecture to test next is that only a field acting on the whole step does, including the shifts that move the walkers. That would be a field acting on the motion, as geometry does.
 
+## A field that scales the whole step (D1-102, from the saved table)
+
+Branch 0 below can be read off without a new computation, in the ray limit. Take a field that multiplies every phase of the step by b(x), the local form of U^b. The motion and the binding are then slowed along with the gaps. The pair then has the ray Hamiltonian b(x) w(K). Two consequences follow:
+
+- **Red shift.** The rate of every carried process is b times its rate without the field, so the red shift is universal for any bound state.
+- **Fall.** From rest the pair accelerates by −b b′ w0 J. For a static metric N² dt² − dx² with N = b, general relativity gives −b b′. The fall factor is therefore w0 J: the rest phase times the inverse inertia.
+- **Light.** A gapless excitation moves at the speed b, the coordinate speed of light of that metric. The field now acts on motion, as a lapse does.
+
+So under such a field the question is only whether the inertia of a bound pair equals its rest phase. The saved table answers it for these states. Write 1 − w0 J for the shortfall of the pair and θ cot θ for one carrier with the same rest phase. At λ = 1/8 the pair falls short of one carrier by 0.0012, 0.0032, 0.0066 and 0.0129 for |φ| = 0.1, 0.2, 0.4 and 0.8. For |φ| = 0.4 and 0.8 this excess halves with λ (orders 0.93 and 0.99), so it is first order. For the two weaker phases it has not yet reached that regime: it still rises from λ = 1/4 to 1/8 at |φ| = 0.1. A field that scales the whole step removes the red-shift problem and leaves a smaller first-order deviation of the fall, in the inertia of the binding.
+
+On a lattice the rest mass and the kinetic mass of a bound state are known to differ, and the binding energy enters them differently. Lattice QCD handles this as the difference between rest and kinetic masses of heavy-quark bound states: El-Khadra, Kronfeld and Mackenzie, Phys. Rev. D 55, 3933 (1997), and Kronfeld on binding energies in lattice effective theories. Both are recalled from memory and were not checked here. The deviation found here is that effect, in this walk.
+
 ## Decision and next branches
 
 Decision: in this model the deviation of the fall of a bound pair from the general-relativistic one is first order in the step also for weak binding, and its coefficient is proportional to the contact phase. So the first-order deviation of D1-100 does not belong to deep binding alone; it belongs to bound states of a one-site contact at least down to a binding of 0.2 percent. For atoms, with a binding of 1e-8 to 1e-3 and a range of their own, neither bound of D1-098 is confirmed or excluded.
 
-0. **A field that acts on the whole step** (coordinator's addition, the reading above). The pair of this study with the step U replaced locally by its power U^b(x), so that the field also slows the motion. Outcome that decides: whether F and E of a bound pair then tend to 1 at second order, and what the field then does to a gapless excitation.
+0. **The inertia of a bound pair** (after D1-102). Whether w0 J tends to 1 at second order for a pair whose size is many sites, with an interaction of a range of its own. Under a field that scales the whole step that is the only remaining question for free fall. If the shortfall stays of first order, a lattice step must be bounded through bound matter. If it is second order, the bounds of D1-098 are restored for a field that acts on motion.
 1. **Smaller binding and a range.** An interaction spread over several sites or a contact phase shrinking with λ, to see whether c ∝ |φ| becomes c ∝ binding fraction when the pair is much larger than a site. This is the test of the conjecture that the first-order term comes from the range.
 2. **Equal gaps and variant B** with the same machinery.
 3. **Two-particle packets in a gradient** to test the ray limit for a pair.
@@ -97,6 +109,7 @@ Decision: in this model the deviation of the fall of a bound pair from the gener
 ~~~sh
 uv run --locked context D1-101
 uv run --locked check D1-101
+uv run --locked check D1-102
 ~~~
 
 ## Co to dla nas znaczy

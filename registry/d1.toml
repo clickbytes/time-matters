@@ -1517,7 +1517,7 @@ novelty = "unknown"
 direction = "d1"
 since = "0.10.49"
 source = "directions/d1-duration/weak-pair/README.md"
-note = "Answers the first branch of D1-100: the first-order deviation is not confined to deep binding. The protocol was committed before any number of this study was computed (01a4f9b). Its deviations are listed in the note, among them a corrected tracking rule after a first run followed a continuum level. Equal gaps and variant B were not run, nor were an interaction with a range of its own or a contact phase shrinking with the step. The positive contact phase also binds, with anomalous numbers that are not interpreted. Binding fractions are far above those of atoms. The red-shift deviation of zero order is what variant A puts in, a binding that the field does not slow. The conjecture that only a field acting on the whole step makes bound matter obey the equivalence principle is recorded in the note, not tested. No literature search was made."
+note = "Answers the first branch of D1-100: the first-order deviation is not confined to deep binding. The protocol was committed before any number of this study was computed (01a4f9b). Its deviations are listed in the note, among them a corrected tracking rule after a first run followed a continuum level. Equal gaps and variant B were not run, nor were an interaction with a range of its own or a contact phase shrinking with the step. The positive contact phase also binds, with anomalous numbers that are not interpreted. Binding fractions are far above those of atoms. The red-shift deviation of zero order is what variant A puts in, a binding that the field does not slow. The conjecture that only a field acting on the whole step makes bound matter obey the equivalence principle is recorded in the note, not tested. No literature search was made. 0.10.50: D1-102 tests the conjecture of the note in the ray limit. A field that scales the whole step makes the red shift universal, and a smaller first-order deviation of the fall remains in the inertia of the binding."
 assumes = ["D1-090", "D1-096", "D1-097", "D1-100"]
 evidence = [
     "tests/test_weak_pair.py::test_sparse_path_reproduces_the_dense_derivatives_of_a_deeply_bound_state",
@@ -1529,4 +1529,21 @@ evidence = [
     "tests/test_weak_pair.py::test_reading_ii_is_not_the_weak_binding_limit_at_phi_02",
     "tests/test_weak_pair.py::test_red_shift_deviation_follows_the_binding_fraction_and_not_the_step",
     "tests/test_weak_pair.py::test_state_is_connected_to_the_threshold",
+]
+
+[[claim]]
+id = "D1-102"
+title = "A field that scales the whole step makes the red shift universal and leaves free fall to the inertia of the binding"
+statement = "Let a static field multiply every phase of the step by b(x), so that in the ray limit a state of eigenphase w(K) has the Hamiltonian b(x) w(K). Then the rate of every carried process is b times its rate without the field, for any bound state; a gapless excitation moves at the speed b; and a state at rest accelerates by -b b' w0 J, which is the general-relativistic acceleration of the metric b^2 dt^2 - dx^2 times w0 J, the rest phase times the inverse inertia. For the weakly bound contact pair of D1-101 at lambda = 1/8, 1 - w0 J exceeds the one-carrier value 1 - w0 cot(w0) by 0.0012, 0.0032, 0.0066 and 0.0129 for |phi| = 0.1, 0.2, 0.4, 0.8; for |phi| = 0.4 and 0.8 the excess halves with lambda (orders 0.93 and 0.99)."
+kind = "computation"
+status = "computed"
+novelty = "reformulation"
+direction = "d1"
+since = "0.10.50"
+source = "directions/d1-duration/weak-pair/README.md"
+note = "Tests the coordinator's conjecture of D1-101 in the ray limit, from the saved table and without a new simulation. A field acting on the whole step removes the non-universal red shift of bound matter. A first-order deviation of the fall remains, in the inertia of the binding, smaller than in variant A. For |phi| = 0.1 and 0.2 the excess is not yet in its asymptotic regime. That the rest and kinetic masses of a bound state differ on a lattice is known from lattice QCD (El-Khadra, Kronfeld and Mackenzie, Phys. Rev. D 55, 3933 (1997); recalled, not checked). The step U^b(x) is not constructed as a walk here, and the ray limit is assumed. Such a field acts on motion, as a lapse does, and is no longer a field acting on matter alone."
+assumes = ["D1-101", "D1-097"]
+evidence = [
+    "tests/test_weak_pair.py::test_a_field_that_scales_the_whole_step_gives_a_universal_red_shift_and_the_fall_factor_w0_j",
+    "tests/test_weak_pair.py::test_inertia_of_the_weakly_bound_pair_differs_from_its_rest_phase_at_first_order",
 ]
