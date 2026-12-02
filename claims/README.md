@@ -5,11 +5,11 @@ Generated from the [claim registry](../registry). Use the permanent ID to link t
 | direction | assumed | derived | checked | reproduced | computed | reported | open | answered | refuted | withdrawn | total |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | core |  | 1 |  | 13 |  | 3 | 34 | 1 |  |  | 52 |
-| d1 | 5 | 36 | 1 | 2 | 31 | 2 | 7 | 11 |  |  | 95 |
+| d1 | 5 | 37 | 1 | 2 | 31 | 2 | 7 | 11 |  |  | 96 |
 | d3 | 1 | 9 | 1 | 2 |  | 2 |  | 1 | 1 | 1 | 18 |
 | d4 | 2 | 5 |  | 5 |  | 3 | 1 |  |  |  | 16 |
 | d5 | 2 | 12 |  | 2 | 2 |  | 1 | 3 |  |  | 22 |
-| all | 10 | 63 | 2 | 24 | 33 | 10 | 43 | 16 | 1 | 1 | 203 |
+| all | 10 | 64 | 2 | 24 | 33 | 10 | 43 | 16 | 1 | 1 | 204 |
 
 ## CORE
 
@@ -1599,7 +1599,7 @@ Assumes [D1-074](#d1-074)
 
 Is there a family of steps of finite range with a finite register, of more than two components or of range beyond one site, whose eigenphase omega(k, m) satisfies omega_kk omega_mm = omega_km^2 on an interval of rest phases, so that carriers of all those rest phases are slowed alike at equal speed?
 
-What is left of D1-047 after D1-074 to D1-076. Steps with exponentially decaying hopping can do it for rest phases near a given one; two-band walks of the form of D1-076 cannot. For a strictly local step exp(-i omega) is a root of a polynomial whose coefficients are Laurent polynomials in exp(i k), which is the constraint to use. D1-079 closes the two-band case of degree one, including a momentum of rest that moves with m. First calculations now: two bands with higher powers of exp(i k), as in a product of several steps; then a four-component register, for which the determinant condition can be tested on the characteristic polynomial without solving for omega. The walk of Apadula, Bisio, D'Ariano and Perinotti with the mass as a degree of freedom (J. Math. Phys. 61, 082202, 2020) has been read in part: it is the D1-007 walk itself, with the gap made a variable conjugate to proper time, and its symmetry transformations change the gap. It gives no walk with a developable dispersion and does not answer this question (D1-081). D1-082 adds a necessary condition for two bands of any range: the branch points of the dispersion must move in straight lines. A proof that no strictly local family exists would make a deviation from a common time a property of every such model; an example would be the model to move to.
+D1-089 excludes specified local families. The general existence question D1-077 remains open. What is left of D1-047 after D1-074 to D1-076. Steps with exponentially decaying hopping can do it for rest phases near a given one; two-band walks of the form of D1-076 cannot. For a strictly local step exp(-i omega) is a root of a polynomial whose coefficients are Laurent polynomials in exp(i k), which is the constraint to use. D1-079 closes the two-band case of degree one, including a momentum of rest that moves with m. First calculations now: two bands with higher powers of exp(i k), as in a product of several steps; then a four-component register, for which the determinant condition can be tested on the characteristic polynomial without solving for omega. The walk of Apadula, Bisio, D'Ariano and Perinotti with the mass as a degree of freedom (J. Math. Phys. 61, 082202, 2020) has been read in part: it is the D1-007 walk itself, with the gap made a variable conjugate to proper time, and its symmetry transformations change the gap. It gives no walk with a developable dispersion and does not answer this question (D1-081). D1-082 adds a necessary condition for two bands of any range: the branch points of the dispersion must move in straight lines. A proof that no strictly local family exists would make a deviation from a common time a property of every such model; an example would be the model to move to.
 
 Assumes [D1-074](#d1-074), [D1-076](#d1-076)
 
@@ -1738,6 +1738,20 @@ D1-088 answers the synthetic D1-063 design for this conservative continuous-shar
 Assumes [D1-039](#d1-039), [D1-061](#d1-061), [D1-063](#d1-063)
 
 [Record](../registry/d1.toml) · [test_saved_share_inversion_and_frozen_endpoints](../tests/test_share_inversion.py) · [Study](../directions/d1-duration/weighted-trigger/share.md)
+
+### D1-089
+
+**Exact common time fails for selected higher-range local walks** · theorem · derived · novelty unknown · since 0.10.35
+
+The three tested split-step products have non-affine complex branch points, excluding an identically vanishing Hessian on smooth resting branches with 0 < m < pi. In a four-component step with a specified mixing coin and one- and two-site shifts, the coefficient of k^2 in the Hessian determinant is -70-44 sqrt(2) at m=pi/8. The simple resting branch on 0 < m < pi/4 cannot be developable on an open patch.
+
+D1-089 excludes specified local families. The general existence question D1-077 remains open.
+
+Assumes [D1-074](#d1-074), [D1-082](#d1-082)
+
+Source · proofs/D1-089.md
+
+[Record](../registry/d1.toml) · [Proof](../proofs/D1-089.md) · [test_higher_range_branch_points_and_four_band_hessian](../tests/test_local_common_time.py)
 
 ## D3
 

@@ -302,6 +302,10 @@ D1-057 remains open for an unprescribed, exactly stationary preparation. D1-087 
 
 D1-088 answers the synthetic D1-063 design for this conservative continuous-share certificate, not the optimal attainable limit. [Study and reproduction](../directions/d1-duration/weighted-trigger/share.md).
 
+### Research update D1-089
+
+D1-089 excludes specified local families. The general existence question D1-077 remains open. [Study and reproduction](../proofs/D1-089.md).
+
 ## References
 
 - J. Barbour, B. Bertotti, *Mach's principle and the structure of dynamical theories*, Proc. R. Soc. A 382, 295 (1982).

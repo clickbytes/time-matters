@@ -9,6 +9,12 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.35 — 2026-12-02
+
+[D1-089](proofs/D1-089.md). The three tested split-step products have non-affine complex branch points, excluding an identically vanishing Hessian on smooth resting branches with 0 < m < pi. In a four-component step with a specified mixing coin and one- and two-site shifts, the coefficient of k^2 in the Hessian determinant is -70-44 sqrt(2) at m=pi/8. The simple resting branch on 0 < m < pi/4 cannot be developable on an open patch.
+
+D1-089 excludes specified local families. The general existence question D1-077 remains open.
+
 ## 0.10.34 — 2026-12-02
 
 [D1-088](directions/d1-duration/weighted-trigger/share.md). Across 56 frozen D1-039 holdouts the median upper bound on the share spans 0.65 to 0.80 at 1000 trials and 0.55 to 0.70 at 26249 trials when the nominal share is zero. The uniform-record probability of a nonempty bound below 0.05 is about 1.52e-48 and 10^-898.43 respectively.

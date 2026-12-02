@@ -1134,7 +1134,7 @@ direction = "d1"
 since = "0.10.26"
 assumes = ["D1-074", "D1-076"]
 source = "directions/d1-duration/all-gaps/README.md"
-note = "What is left of D1-047 after D1-074 to D1-076. Steps with exponentially decaying hopping can do it for rest phases near a given one; two-band walks of the form of D1-076 cannot. For a strictly local step exp(-i omega) is a root of a polynomial whose coefficients are Laurent polynomials in exp(i k), which is the constraint to use. D1-079 closes the two-band case of degree one, including a momentum of rest that moves with m. First calculations now: two bands with higher powers of exp(i k), as in a product of several steps; then a four-component register, for which the determinant condition can be tested on the characteristic polynomial without solving for omega. The walk of Apadula, Bisio, D'Ariano and Perinotti with the mass as a degree of freedom (J. Math. Phys. 61, 082202, 2020) has been read in part: it is the D1-007 walk itself, with the gap made a variable conjugate to proper time, and its symmetry transformations change the gap. It gives no walk with a developable dispersion and does not answer this question (D1-081). D1-082 adds a necessary condition for two bands of any range: the branch points of the dispersion must move in straight lines. A proof that no strictly local family exists would make a deviation from a common time a property of every such model; an example would be the model to move to."
+note = "D1-089 excludes specified local families. The general existence question D1-077 remains open. What is left of D1-047 after D1-074 to D1-076. Steps with exponentially decaying hopping can do it for rest phases near a given one; two-band walks of the form of D1-076 cannot. For a strictly local step exp(-i omega) is a root of a polynomial whose coefficients are Laurent polynomials in exp(i k), which is the constraint to use. D1-079 closes the two-band case of degree one, including a momentum of rest that moves with m. First calculations now: two bands with higher powers of exp(i k), as in a product of several steps; then a four-component register, for which the determinant condition can be tested on the characteristic polynomial without solving for omega. The walk of Apadula, Bisio, D'Ariano and Perinotti with the mass as a degree of freedom (J. Math. Phys. 61, 082202, 2020) has been read in part: it is the D1-007 walk itself, with the gap made a variable conjugate to proper time, and its symmetry transformations change the gap. It gives no walk with a developable dispersion and does not answer this question (D1-081). D1-082 adds a necessary condition for two bands of any range: the branch points of the dispersion must move in straight lines. A proof that no strictly local family exists would make a deviation from a common time a property of every such model; an example would be the model to move to."
 
 [[claim]]
 id = "D1-078"
@@ -1312,3 +1312,18 @@ source = "directions/d1-duration/weighted-trigger/share.md"
 note = "D1-088 answers the synthetic D1-063 design for this conservative continuous-share certificate, not the optimal attainable limit."
 assumes = ["D1-039", "D1-061", "D1-063"]
 evidence = ["tests/test_share_inversion.py::test_saved_share_inversion_and_frozen_endpoints"]
+
+[[claim]]
+id = "D1-089"
+title = "Exact common time fails for selected higher-range local walks"
+statement = "The three tested split-step products have non-affine complex branch points, excluding an identically vanishing Hessian on smooth resting branches with 0 < m < pi. In a four-component step with a specified mixing coin and one- and two-site shifts, the coefficient of k^2 in the Hessian determinant is -70-44 sqrt(2) at m=pi/8. The simple resting branch on 0 < m < pi/4 cannot be developable on an open patch."
+kind = "theorem"
+status = "derived"
+novelty = "unknown"
+direction = "d1"
+since = "0.10.35"
+source = "proofs/D1-089.md"
+note = "D1-089 excludes specified local families. The general existence question D1-077 remains open."
+proof = "proofs/D1-089.md"
+assumes = ["D1-074", "D1-082"]
+evidence = ["tests/test_local_common_time.py::test_higher_range_branch_points_and_four_band_hessian"]

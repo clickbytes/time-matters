@@ -2,6 +2,7 @@
 
 | Entity | Operational meaning | Where it enters the argument |
 |---|---|---|
+| Simple resting branch | An isolated eigenphase that equals the designated positive rest phase at zero momentum and extends analytically nearby. | [D1-089](../proofs/D1-089.md) |
 | Calibrated step share | Fraction of an internal phase that couples directly to a network step, bounded by inversion of moving count bands. | [D1-088](../directions/d1-duration/weighted-trigger/share.md) |
 | Conditional parent survival | Probability of returning to the prepared parent conditional on a Fourier pointer tick. | [D1-087](../directions/d1-duration/fixed-clock/decay.md) |
 | Finite phase pointer | A projection onto one of the discrete phase states of a fixed energy ladder. A tick selects a conditional probe state. Its trace distance from the ideal state bounds every binary probability error. | [D1-086](../proofs/D1-086.md) |

@@ -2,6 +2,8 @@
 
 ## Current handover
 
+[D1-089](proofs/D1-089.md). D1-089 excludes specified local families. The general existence question D1-077 remains open.
+
 [D1-088](directions/d1-duration/weighted-trigger/share.md). D1-088 answers the synthetic D1-063 design for this conservative continuous-share certificate, not the optimal attainable limit.
 
 [D1-087](directions/d1-duration/fixed-clock/decay.md). D1-057 remains open for an unprescribed, exactly stationary preparation. D1-087 answers only the finite additive ladder benchmark.

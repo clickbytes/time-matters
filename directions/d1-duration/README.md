@@ -24,6 +24,8 @@ are open now are listed in the [research queue](../../TODO.md) and in the
 
 ## Results so far
 
+[D1-089](../../proofs/D1-089.md). D1-089 excludes specified local families. The general existence question D1-077 remains open.
+
 [Claim-by-claim literature screen](literature-common-time/screen.md). Novelty stays unknown where the readings do not decide the full claim.
 
 [D1-088](weighted-trigger/share.md). D1-088 answers the synthetic D1-063 design for this conservative continuous-share certificate, not the optimal attainable limit.
@@ -67,7 +69,7 @@ walk with one fixed coin has one limiting speed for all rest phases and
 still no common time, because the rate follows the coin that carries the
 energy (D1-075). No two-band family of the form
 $\cos\omega=A(m)\cos k-B(m)$ has one (D1-076). Strictly local walks with
-larger registers are open (D1-077).
+larger registers remain open in general (D1-077); D1-089 excludes one four-band branch and the stated split products.
 
 The [common-time study](common-time/README.md) carries out the author's
 test of a common time (ARC-058): the rates of several processes under

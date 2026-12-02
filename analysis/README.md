@@ -22,6 +22,7 @@ Run the commands from the repository root with the locked environment.
 
 | Question | Command | Evidence |
 |---|---|---|
+| Exact common time fails for selected higher-range local walks | `uv run --locked python -m hrcm.local_common_time` | [D1-089](../proofs/D1-089.md) |
 | Finite-count bounds on the calibrated step share | `uv run --locked python directions/d1-duration/weighted-trigger/estimate_share.py` | [D1-088](../directions/d1-duration/weighted-trigger/share.md) |
 | A fixed Fourier clock approximates the D1-056 rest decay | `uv run --locked python -m hrcm.decay_clock` | [D1-087](../directions/d1-duration/fixed-clock/decay.md) |
 | Does one finite clock serve both resting probes? | `uv run --locked python -m hrcm.clock_transfer` | [Parameters, exact-stationarity control and tick errors](../directions/d1-duration/fixed-clock/README.md) |

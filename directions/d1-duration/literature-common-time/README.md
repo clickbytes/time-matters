@@ -1,5 +1,7 @@
 # What the literature says for the two readings of a common time
 
+**Follow-up D1-089.** D1-089 excludes specified local families. The general existence question D1-077 remains open. [Study and reproduction](../../../proofs/D1-089.md).
+
 **D1-081 to D1-084.** A consolidating iteration for D1-077 and D1-080.
 Two papers were read in part, two more were located, and a search was made
 for measurements. The reading produced one exact formula and one new

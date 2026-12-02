@@ -18,13 +18,13 @@ tested form has (D1-074 to D1-076). The queue follows the
 |:--|:--|
 | 1. [D1-087](directions/d1-duration/fixed-clock/decay.md) | D1-057 remains open for an unprescribed, exactly stationary preparation. D1-087 answers only the finite additive ladder benchmark. |
 | 2. [D1-088](directions/d1-duration/weighted-trigger/share.md) | D1-088 answers the synthetic D1-063 design for this conservative continuous-share certificate, not the optimal attainable limit. |
-| 3. D1-077 | Exact common time fails for selected higher-range local walks. |
+| 3. [D1-089](proofs/D1-089.md) | D1-089 excludes specified local families. The general existence question D1-077 remains open. |
 | 4. D1-073 | A contact-bound carrier is not determined by one rest phase. |
 | 5. D1-067 | A slow coin gradient changes motion and the carried phase. |
 | 6. D1-085 | Separate time-dilation bounds from primary pion and muon data. |
 | 7. ARC-059 | Earth-source free-fall contrasts bound both passive composition couplings. |
 
-**Next.** Exact common time fails for selected higher-range local walks.
+**Next.** A contact-bound carrier is not determined by one rest phase.
 
 [Literature screen and recorded novelty decisions](directions/d1-duration/literature-common-time/screen.md).
 

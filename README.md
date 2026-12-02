@@ -1,6 +1,6 @@
 # HRCM — the relational time of matter
 
-**Current version:** 0.10.34 · **Status:** research programme, not a confirmed theory
+**Current version:** 0.10.35 · **Status:** research programme, not a confirmed theory
 
 HRCM began with the question of whether time is a property of matter rather
 than of spacetime. It has grown into a programme that tries to recover time,
@@ -32,6 +32,7 @@ clocks can be assigned to matter, the causal structure cannot. See
 
 - [D1-087 — A fixed Fourier clock approximates the D1-056 rest decay](directions/d1-duration/fixed-clock/decay.md). D1-057 remains open for an unprescribed, exactly stationary preparation. D1-087 answers only the finite additive ladder benchmark.
 - [D1-088 — Finite-count bounds on the calibrated step share](directions/d1-duration/weighted-trigger/share.md). D1-088 answers the synthetic D1-063 design for this conservative continuous-share certificate, not the optimal attainable limit.
+- [D1-089 — Exact common time fails for selected higher-range local walks](proofs/D1-089.md). D1-089 excludes specified local families. The general existence question D1-077 remains open.
 
 ## Earlier investigations and controls
 
