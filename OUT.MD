@@ -2,6 +2,8 @@
 
 ## Current handover
 
+[D1-100 — A contact-bound pair falls by none of the readings of a composite carrier, with a deviation of first order in the step](directions/d1-duration/composite-fall/README.md). A weakly bound pair, or an interaction with a range of its own, in the field of D1-096: does the first-order term of D1-100 stay? Then the paper.
+
 [D1-097 — In a field that scales the gap, the red shift is universal and free fall is not](directions/d1-duration/free-fall/README.md). What a composite carrier is (D1-073) moves the bound by five orders of magnitude. Next: the quantum question D3-014, then the bound pair of D1-090 in the field.
 
 D3-014, the author's question of 2026-12-02: does the change of units stay a convention for quantum matter? Open; second on the [queue](TODO.md).

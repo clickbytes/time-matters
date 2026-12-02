@@ -9,6 +9,34 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.48 — 2026-12-02
+
+Three results, computed in parallel by delegated agents and checked before
+the merge.
+
+[D3-015 — For one quantum particle the change of units is exact when its wave equation is conformally covariant](directions/d3-time-and-matter/quantum-units/README.md). Answers part (a) of the author's question D3-014. The
+Hamiltonian of a particle whose mass contains its internal energy is one
+function in both descriptions. The scalar wave operator transforms into
+itself at the conformal coupling and has a computed residual otherwise,
+about 3e-76 J for a caesium atom at minimal coupling near the Earth. The
+Dirac equation in two dimensions is covariant. A clock on two paths has the
+same visibility in both descriptions. Part (b), quantum fields, stays open:
+six papers were read and none treats a change of units with rescaled masses
+on a fixed background. Novelty: known.
+
+[D1-099 — The time carried by matter as a fifth coordinate: a common time is the absence of independent spreading in it](directions/d1-duration/fifth-coordinate/README.md). Answers the author's question D1-095 for one band. The
+covariance of a packet in position and carried time is exactly
+Sigma^-1/4 + t^2 Cov(grad omega). No new observable. Novelty: reformulation.
+
+[D1-100 — A contact-bound pair falls by none of the readings of a composite carrier, with a deviation of first order in the step](directions/d1-duration/composite-fall/README.md). The second iteration of the queue. The protocol was
+committed before the computation. No reading of D1-073 fits. An addendum,
+written after that result and frozen before its numbers, takes the limit of
+a small step at a fixed contact phase: the deviation of the fall factor from
+1 is 0.034 to 0.050 at one eighth of the gaps and halves with them. The
+threshold of the addendum, set expecting second order, is not met, and this
+is recorded. The bounds of D1-098 on the step are therefore not established
+for bound matter.
+
 ## 0.10.47 — 2026-12-02
 
 [D1-097 — In a field that scales the gap, the red shift is universal and free fall is not](directions/d1-duration/free-fall/README.md). The first iteration of the queue of 0.10.45. D1-096

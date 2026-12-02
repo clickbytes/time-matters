@@ -92,4 +92,6 @@ physics; it does not propose new dynamics.
 
 [D3-012 — A third activity shifts the two-bank duration reading from 32 to 36](../../directions/d3-time-and-matter/third-activity/README.md). At activity 1.5 the mean reading is 36.045 for 32 elapsed units. The precommitted interval excludes 32 and includes 36. Both calibrated controls include 32.
 
+[D3-015 — For one quantum particle the change of units is exact when its wave equation is conformally covariant](../../directions/d3-time-and-matter/quantum-units/README.md). The Hamiltonian of a particle with internal energy is the same function in both descriptions, the conformally coupled scalar and the two-dimensional Dirac equation transform into themselves, and a clock on two paths has the same visibility (first zero at 10.68 s for strontium and one metre). For quantum fields the question stays open; the literature is recorded.
+
 [D3-013 — Marker banks needed to identify a duration, and the error with too few](../../directions/d3-time-and-matter/marker-identifiability/README.md). A duration is identifiable exactly when a combination of the marker responses is constant on the admissible activities: for power-law banks, as many banks as levels. On a range of activities the smallest worst-case error is 1/T_J(κ). A silent interval needs a process that runs without activity.

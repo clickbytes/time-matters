@@ -10,6 +10,8 @@
 | [0.10.43 · D3-012](directions/d3-time-and-matter/third-activity/README.md) | At activity 1.5, 32 elapsed units gave a reading of 36.045 [35.300, 36.790]. Both controls passed. | Decided by D3-013. |
 | [0.10.44 · D3-013](directions/d3-time-and-matter/marker-identifiability/README.md) | Power-law banks identify a duration exactly when there are as many banks as activity levels. On [1, 2] the smallest worst-case error is 1/17 for two banks and 1/99 for three. | None inside the marker model. The series is closed. |
 | [0.10.47 · D1-096 to D1-098](directions/d1-duration/free-fall/README.md) | In a field that scales the gap the red shift is universal and carriers fall differently by θ²/3. Free fall bounds the step at 5.6e-34 s for atoms as carriers and 4.0e-29 s for separate constituents. | What a composite carrier is (D1-073). |
+| [0.10.48 · D3-015, D1-099](directions/d3-time-and-matter/quantum-units/README.md) | For one quantum particle the change of units stays exact; a second time conjugate to mass predicts nothing new. | Quantum fields (D3-014 part b), by reading and not by a calculation of ours. |
+| [0.10.48 · D1-100](directions/d1-duration/composite-fall/README.md) | A contact-bound pair follows no reading of D1-073 and deviates from the general-relativistic fall at first order in the step. | A weakly bound pair. |
 
 ## Next iterations
 
@@ -17,11 +19,10 @@
 
 | Order | Iteration | Core question | First calculation |
 |---:|:--|:--|:--|
-| 1 | Does the change of units stay a convention for quantum matter (D3-014, the author's question) | ARC-042, ARC-052, D3-007 | One particle with an internal clock in a superposition of two paths: amplitudes and visibility in the description with the dilation in the geometry and in the one with the dilation in matter. Then read the three published answers for quantum fields in full. |
-| 2 | What a composite carrier is (D1-073) | ARC-041, ARC-044 | The bound pair of D1-090 in the field of D1-091: its weight and inertia against the two readings of D1-098, one carrier or separate constituents. |
+| 1 | A weakly bound pair in the field of D1-096 (D1-073, after D1-100) | ARC-041, ARC-044 | The bound-state condition of two walkers on the infinite line with a small contact phase, or a contact spread over several sites; fall factor against the binding and the gaps. Outcome that changes the text: whether the first-order deviation of D1-100 belongs to bound matter or to a contact of one site. |
+| 2 | Writing, with a reader from outside | none | A short paper: what is true, what is convention, what is refuted, and the free-fall results D1-097 to D1-100. Proposed to come before D1-077; the author decides. |
 | 3 | Strictly local walks with a common time (D1-077) | ARC-065, ARC-046, ARC-044 | Two bands of any finite range: the straight-line condition on branch points (D1-082) with the algebraic form of det(W(k) − λ). |
 | 4 | When good clocks agree (D1 task 5, D5) | ARC-047, ARC-065, principle 4 | Three clocks satisfying D1-004: pairwise agreement within the sum of their bounds, and the rank test of ARC-058 on the n + 1 readings of D5-004. |
-| 5 | Writing | none | Bring the [draft](paper/draft.md) from 0.9.7 to the common-time results D1-068 to D1-084. |
 
 D1-095, the author's question of a second time conjugate to mass and a five-dimensional description, is recorded and not scheduled on its own. Iteration 2 touches it: a clock in two paths is a carrier in a superposition of rest phases.
 

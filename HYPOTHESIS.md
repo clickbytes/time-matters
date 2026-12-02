@@ -1,6 +1,6 @@
 # HRCM — current formulation
 
-**Version:** 0.10.47 · **Date:** 2026-12-02 · **Status:** research programme, not a confirmed theory
+**Version:** 0.10.48 · **Date:** 2026-12-02 · **Status:** research programme, not a confirmed theory
 
 This file is the versioned text of the hypothesis. It changes only on `main`,
 and every change bumps the version (see [WORKFLOW.md](WORKFLOW.md)). The
@@ -207,7 +207,12 @@ Their common-time comparison needs an independent second condition and
   5.6e-34 s if an atom is one carrier, 34,000 times below the clock bound,
   and at 4.0e-29 s if its constituents keep gaps of their own (D1-098).
   The field is an input, light is not deflected by it, and the mechanism
-  is known for modified dispersions.
+  is known for modified dispersions. These bounds hold for single carriers
+  and free constituents. A pair bound by a contact phase follows neither
+  reading: its fall deviates at first order in the step, by about one rest
+  phase, and its red shift is not universal at the same order (D1-100).
+  That state is deeply bound and its contact has the range of one site;
+  what a weakly bound body does is open.
 - **Calibration under acceleration and binding (D1).** A phase clock
   calibrated at rest predicts the survival of a sample carried with it
   after smooth changes of speed, within 0.14 percentage points for ramps of
@@ -217,6 +222,14 @@ Their common-time comparison needs an independent second condition and
   unresolved (D1-094). Both are computations in prescribed models, and
   they show that a rest calibration has to be checked on the actual motion
   and on the actual probe.
+- **The convention for one quantum particle (D3).** The change of units
+  stays exact for one quantum particle: the Hamiltonian with internal
+  energy is one function in both descriptions, the conformally coupled
+  scalar and the two-dimensional Dirac equation transform into themselves,
+  and a clock held on two paths loses its interference in the same way
+  (D3-015). The time carried by matter can be written as a fifth
+  coordinate conjugate to the rest phase; it gives a geometric reading of
+  the common-time criterion and no new observable (D1-099).
 - **Duration from records (D3).** Irreversible records order two snapshots
   of one history. A duration is a function of the records exactly when a
   combination of the responses of the markers is constant over the
@@ -317,18 +330,20 @@ of different kinds of matter: the general question of strictly local walks
 the field of D1-091, where the acceleration of a carrier depends on its
 gap. The [review of 0.10.45](reviews/0.10.45.md) gives the reasons.
 
-D1-097 and D1-098 carry out the free-fall iteration. The size of every
-deviation of the walk now depends on what a composite carrier is (D1-073).
-D1-095 records the author's question of a second time conjugate to mass.
+D1-097 and D1-098 carry out the free-fall iteration for single carriers.
+D1-100 shows that a bound state need not follow them: for the contact-bound
+pair the deviation is of first order in the step. Whether that holds for a
+weakly bound body, or for a binding with a range of its own, decides how
+strongly free fall constrains the walk and is the next calculation.
 
-D3-014 records the author's question whether the convention of the
-founding idea survives at the quantum level. D3-001 is proved for classical
-matter. For one quantum particle with an internal clock the action is the
-same in both descriptions, which suggests that the equivalence holds and
-has to be checked on amplitudes; for quantum fields the rescaling can be
-anomalous, and the literature disagrees on whether the two descriptions
-stay equivalent. An inequivalence would give the founding idea observable
-content without different kinds of matter.
+The author's question D3-014 is answered for one quantum particle (D3-015):
+the convention of the founding idea survives. For quantum fields it stays
+open. No published treatment covers a change of units with rescaled masses
+on a fixed background; for quantum matter on a classical background the
+descriptions agree when the measure is transformed too, and the papers with
+a dynamical metric disagree. The author's question D1-095 is answered for
+one band (D1-099): a second time conjugate to mass is a description and
+predicts nothing new there.
 
 The author's hand-over document of 2026-12-01 brings a new approach, the
 transfer of possibility and responsibility. It reverses twenty usual

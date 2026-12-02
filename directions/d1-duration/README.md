@@ -24,6 +24,10 @@ are open now are listed in the [research queue](../../TODO.md) and in the
 
 ## Results so far
 
+[D1-100 — A contact-bound pair falls by none of the readings of a composite carrier, with a deviation of first order in the step](composite-fall/README.md). The bound state of D1-090 in the field of D1-096 has a fall factor of 0.58 to 0.77 where the readings of D1-073 give 0.88 to 0.99. As the gaps shrink at a fixed contact phase the deviation from 1 halves with them: first order in the step, about one rest phase in size. The step bounds of D1-098 are not established for bound matter. The state is deeply bound and its contact has the range of one site.
+
+[D1-099 — The time carried by matter as a fifth coordinate: a common time is the absence of independent spreading in it](fifth-coordinate/README.md). The time carried by matter is the Fourier conjugate of the rest phase. A packet spreads in it as in position, and a common time (D1-074) means spreading in one direction only. No observable arises beyond the four-dimensional description.
+
 [D1-097 — In a field that scales the gap, the red shift is universal and free fall is not](free-fall/README.md). Resting clocks of all carriers are slowed alike, and a carrier falls with the general-relativistic acceleration times θ cot θ. If each atom is one carrier, the measured fall of titanium and platinum alloys bounds the step at 5.6e-34 s, 34,000 times below the clock bound. With separate constituents the bound is 4.0e-29 s.
 
 [D1-092](stored-ion-rates/pion-muon.md). This follows D1-085 and assumes the D1-080 mapping for each separate bound. A composite pion or ion needs independent effective-carrier evidence.
