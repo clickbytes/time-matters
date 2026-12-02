@@ -5,11 +5,11 @@ Generated from the [claim registry](../registry). Use the permanent ID to link t
 | direction | assumed | derived | checked | reproduced | computed | reported | open | answered | refuted | withdrawn | total |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | core |  | 1 |  | 13 |  | 3 | 34 | 1 |  |  | 52 |
-| d1 | 5 | 31 | 1 | 2 | 28 | 2 | 8 | 10 |  |  | 87 |
+| d1 | 5 | 34 | 1 | 2 | 29 | 2 | 8 | 10 |  |  | 91 |
 | d3 | 1 | 9 | 1 | 2 |  | 2 |  | 1 | 1 | 1 | 18 |
 | d4 | 2 | 5 |  | 5 |  | 3 | 1 |  |  |  | 16 |
 | d5 | 2 | 12 |  | 2 | 2 |  | 1 | 3 |  |  | 22 |
-| all | 10 | 58 | 2 | 24 | 30 | 10 | 44 | 15 | 1 | 1 | 195 |
+| all | 10 | 61 | 2 | 24 | 31 | 10 | 44 | 15 | 1 | 1 | 199 |
 
 ## CORE
 
@@ -1223,7 +1223,7 @@ Assumes [D1-011](#d1-011), [D1-043](#d1-043), [D1-044](#d1-044)
 
 If the rest energy of a muon set the gap of a gap-coupled D1-007 walk, and its speed were measured against the one-site-per-step speed of gapless excitations, agreement of its lifetime with the Lorentz factor 29.33 to 2e-3 would require a gap below 2.154e-3, that is a step below 1.34e-26 s and a spacing below 4.0e-18 m. The independent coupling predicts no lengthening and misses the same measurement by a factor of 29.
 
-A conditional illustration. A walk on a line is not a model of a muon, and the Lorentz factor is taken from the group velocity; taking it from the momentum changes the bound by a factor of order one. The measured values are quoted from the abstract of Bailey et al., Nature 268, 301 (1977), and not recomputed. Bounds on the spacing of quantum cellular automata from data on Lorentz violation are published and far stronger (Mlodinow and Brun, arXiv:2506.20136; framework of Coleman and Glashow, arXiv:hep-ph/9812418); they were not applied here.
+A conditional illustration. A walk on a line is not a model of a muon, and the Lorentz factor is taken from the group velocity; taking it from the momentum changes the bound by a factor of order one. The measured values are quoted from the abstract of Bailey et al., Nature 268, 301 (1977), and not recomputed. The published bounds on the spacing of quantum cellular automata (Mlodinow and Brun, arXiv:2506.20136) are for massless particles in three dimensions and do not apply to this walk (D1-083); the framework of Coleman and Glashow for limiting speeds that depend on the species (arXiv:hep-ph/9812418) was not applied.
 
 Assumes [D1-043](#d1-043), [D1-044](#d1-044)
 
@@ -1539,7 +1539,7 @@ The reading under which the walk says anything about two different kinds of matt
 
 Under D1-071 and gap coupling, agreement of a clock on lithium-7 ions at speed 0.338 with special relativity within 2.3e-9 requires tan(theta)^2 below 3.566e-8 for the ion, a gap below 1.889e-4, a step below 1.90e-29 s and a spacing below 5.70e-21 m. The step is 706 times shorter than the one that the muon lifetime at Lorentz factor 29.33, known within 2e-3, allows by itself (D1-046). On a lattice with that step the gap of a muon is below 3.05e-6, and its lifetime at Lorentz factor 29.33 can differ from the special-relativistic value by at most 4.0e-9. No single excitation of such a lattice has a rest energy above 5.4e4 GeV, where the gap reaches pi/2.
 
-A conditional illustration of the square law of D1-069: the deviation of a carrier grows with the square of its rest energy, so the heavier clock bounds the lighter one. The measured values are quoted from the abstracts of Botermann et al., Phys. Rev. Lett. 113, 120405 (2014), and Bailey et al., Nature 268, 301 (1977), as in D1-046 and D1-062, and not recomputed; the agreement of the first is taken as the relative agreement of the clock rate. It is not a prediction of the hypothesis: the walk, the coupling and D1-071 are assumed. Published bounds on the spacing of quantum cellular automata from data on Lorentz violation are far stronger (Mlodinow and Brun, Phys. Rev. D 112, 074513, 2025) and were not applied.
+A conditional illustration of the square law of D1-069: the deviation of a carrier grows with the square of its rest energy, so the heavier clock bounds the lighter one. The measured values are quoted from the abstracts of Botermann et al., Phys. Rev. Lett. 113, 120405 (2014), and Bailey et al., Nature 268, 301 (1977), as in D1-046 and D1-062, and not recomputed; the agreement of the first is taken as the relative agreement of the clock rate. It is not a prediction of the hypothesis: the walk, the coupling and D1-071 are assumed. The bounds on the spacing of quantum cellular automata of Mlodinow and Brun (Phys. Rev. D 112, 074513, 2025) are for massless particles in three dimensions and do not apply to this law (D1-083).
 
 Assumes [D1-069](#d1-069), [D1-071](#d1-071), [D1-046](#d1-046)
 
@@ -1575,7 +1575,7 @@ Assumes [D1-059](#d1-059)
 
 The split-step walk W = T_down C(theta_2) T_up C(theta_1) has cos(omega) = cos(k) cos(theta_1) cos(theta_2) - sin(theta_1) sin(theta_2), the rest phase theta_1 + theta_2 and the largest group velocity min(abs(cos(theta_1)), abs(cos(theta_2))). With one coin fixed at phi and the rest phase m = theta_1 + phi, every rest phase between 0 and 2 phi has the limiting speed cos(phi). For a process whose energy enters the first coin, R^2 + v^2 / cos(theta_1)^2 = 1 for all momenta, so the squared rates of carriers at common speeds are 1 - v_j^2 sec(m_i - phi)^2, a matrix of rank two. At m = phi the rate is sqrt(1 - v^2) although no speed exceeds cos(phi). As m tends to 0 the rate tends to Lorentz's with the speed cos(phi), and for small m it exceeds it by the factor 1 + m tan(phi) beta^2 / (1 - beta^2), beta = v / cos(phi).
 
-Answers the literal form of D1-047: excitations of different rest phases can share one limiting speed. A common limiting speed is not a common time, because the rate law follows the coin that carries the energy. A carrier at its limiting speed still ages, except in the gapless limit. The deviation from Lorentz's law is of first order in the rest phase here and of second order in the single-step walk (D1-069), so the square law of D1-072 is a property of that walk and not of the class. The split-step walk and its Dirac limit with a tunable speed are known (Kitagawa and others, Phys. Rev. A 82, 033429, 2010; Mallick and Chandrashekar, 2016, recalled and not checked); the statements here are elementary consequences of its dispersion.
+Answers the literal form of D1-047: excitations of different rest phases can share one limiting speed. A common limiting speed is not a common time, because the rate law follows the coin that carries the energy. A carrier at its limiting speed still ages, except in the gapless limit. The deviation from Lorentz's law is of first order in the rest phase here and of second order in the single-step walk (D1-069), so the square law of D1-072 is a property of that walk and not of the class. The split-step walk and its Dirac limit with a tunable speed are known (Kitagawa and others, Phys. Rev. A 82, 033429, 2010; Mallick and Chandrashekar, Sci. Rep. 6, 25779, 2016, arXiv:1509.08851, located by search and not read); the statements here are elementary consequences of its dispersion.
 
 Assumes [D1-007](#d1-007), [D1-059](#d1-059)
 
@@ -1599,7 +1599,7 @@ Assumes [D1-074](#d1-074)
 
 Is there a family of steps of finite range with a finite register, of more than two components or of range beyond one site, whose eigenphase omega(k, m) satisfies omega_kk omega_mm = omega_km^2 on an interval of rest phases, so that carriers of all those rest phases are slowed alike at equal speed?
 
-What is left of D1-047 after D1-074 to D1-076. Steps with exponentially decaying hopping can do it for rest phases near a given one; two-band walks of the form of D1-076 cannot. For a strictly local step exp(-i omega) is a root of a polynomial whose coefficients are Laurent polynomials in exp(i k), which is the constraint to use. D1-079 closes the two-band case of degree one, including a momentum of rest that moves with m. First calculations now: two bands with higher powers of exp(i k), as in a product of several steps; then a four-component register, for which the determinant condition can be tested on the characteristic polynomial without solving for omega. The walk of Apadula, Bisio, D'Ariano and Perinotti with the mass as a degree of freedom (J. Math. Phys. 61, 082202, 2020) has to be read first. A proof that no strictly local family exists would make a deviation from a common time a property of every such model; an example would be the model to move to.
+What is left of D1-047 after D1-074 to D1-076. Steps with exponentially decaying hopping can do it for rest phases near a given one; two-band walks of the form of D1-076 cannot. For a strictly local step exp(-i omega) is a root of a polynomial whose coefficients are Laurent polynomials in exp(i k), which is the constraint to use. D1-079 closes the two-band case of degree one, including a momentum of rest that moves with m. First calculations now: two bands with higher powers of exp(i k), as in a product of several steps; then a four-component register, for which the determinant condition can be tested on the characteristic polynomial without solving for omega. The walk of Apadula, Bisio, D'Ariano and Perinotti with the mass as a degree of freedom (J. Math. Phys. 61, 082202, 2020) has been read in part: it is the D1-007 walk itself, with the gap made a variable conjugate to proper time, and its symmetry transformations change the gap. It gives no walk with a developable dispersion and does not answer this question (D1-081). D1-082 adds a necessary condition for two bands of any range: the branch points of the dispersion must move in straight lines. A proof that no strictly local family exists would make a deviation from a common time a property of every such model; an example would be the model to move to.
 
 Assumes [D1-074](#d1-074), [D1-076](#d1-076)
 
@@ -1637,11 +1637,59 @@ Assumes [D1-074](#d1-074), [D1-076](#d1-076)
 
 Under D1-071, with speeds in units of the speed of gapless excitations, the single-step walk runs slow against special relativity by theta^2 g / 2 and the split-step walk with fixed coin phi runs fast by m tan(phi) g, with g = beta^2 / (1 - beta^2) and theta, m the rest phases. Agreement of a clock on lithium-7 ions at speed 0.338 within 2.3e-9 bounds the step at 1.90e-29 s for the first walk and the product of the step and tan(phi) at 1.80e-33 s for the second: 5.8e-33, 2.6e-33 and 1.2e-33 s for phi = 0.3, 0.6 and 1.0. A muon lifetime at Lorentz factor 29.33 may then deviate by at most 4.0e-9 in the first walk and 2.5e-7 in the second, for every phi, the ratio of the two being the ratio of the rest energies of ion and muon. The cross ratio of ARC-058 that carries these deviations is made of comparisons of two clocks at one place.
 
-The second reading of D1-078, a common time that is only as exact as it has been measured. Both walks pass every measurement if the step is short enough, and they differ in the sign of the deviation, in its growth with the rest energy, first power against second, and in a free angle. One kind of matter at several speeds cannot tell them apart, because both laws have the same dependence on speed; two kinds at one speed can, by the sign and by the ratio of their deviations. Neither deviation has been seen. Conditional on the walks, on gap coupling and on D1-071, with measured values quoted from abstracts as in D1-072; not a prediction of the hypothesis. Published bounds on the spacing of quantum cellular automata are stronger and were not applied.
+The second reading of D1-078, a common time that is only as exact as it has been measured. Both walks pass every measurement if the step is short enough, and they differ in the sign of the deviation, in its growth with the rest energy, first power against second, and in a free angle. One kind of matter at several speeds cannot tell them apart, because both laws have the same dependence on speed; two kinds at one speed can, by the sign and by the ratio of their deviations. Neither deviation has been seen. Conditional on the walks, on gap coupling and on D1-071, with measured values quoted from abstracts as in D1-072; not a prediction of the hypothesis. D1-083 adds a third published test and what a search found about comparisons of two kinds of clocks.
 
 Assumes [D1-069](#d1-069), [D1-071](#d1-071), [D1-072](#d1-072), [D1-075](#d1-075)
 
 [Record](../registry/d1.toml) · [test_two_walks_two_laws_of_deviation](../tests/test_dispersion.py) · [Study](../directions/d1-duration/two-readings/README.md)
+
+### D1-081
+
+**The rate of the single-step walk is the special-relativistic rate times the cosine of the momentum** · theorem · derived · novelty reformulation · since 0.10.30
+
+For the D1-007 walk let E = sin(omega), P = cos(theta) sin(k) and M = sin(theta). Then E^2 = P^2 + M^2 for every gap, the group velocity is P / E, and the gap-coupled rate is R = (M / E) cos(k) = sqrt(1 - v^2) cos(k). Against the special-relativistic rate with the speed of gapless excitations a carried process is slow by the factor cos(k), whatever the gap. With a lattice spacing a the deviation is 1 - cos(p a / hbar): it depends on the momentum of the carrier alone and is of second order in the spacing.
+
+D1-069 in one line. The vector (E, P, M) and its null condition are equations 10 and 11 of Apadula, Bisio, D'Ariano and Perinotti (J. Math. Phys. 61, 082202, 2020; arXiv:1806.03940), who use this same walk, treat the gap as a variable conjugate to proper time and find a non-linear realisation of the Poincare group that acts on the gap as well. About three fifths of the paper were read in its HTML version; the factor cos(k) was not found in that part. The walk is exactly relativistic in (E, P, M) with one speed for all gaps; what departs is that phases advance by omega and not by E, and that an internal energy is added to theta at fixed k.
+
+Assumes [D1-007](#d1-007), [D1-059](#d1-059)
+
+[Record](../registry/d1.toml) · [Proof](../proofs/D1-081.md) · [test_the_walk_has_an_exact_mass_shell_and_its_rate_is_lorentz_times_cos_k](../tests/test_dispersion.py) · [Study](../directions/d1-duration/literature-common-time/README.md)
+
+### D1-082
+
+**A developable dispersion has branch points that move in straight lines** · theorem · derived · novelty unknown · since 0.10.30
+
+For omega = f(u(k, m)) the determinant of D1-074 is H_omega = f'(u)^2 H_u + f'(u) f''(u) Q with Q = u_kk u_m^2 - 2 u_km u_k u_m + u_mm u_k^2. For two bands, cos(omega) = u, this reads (1 - u^2)^2 H_omega = (1 - u^2) H_u + u Q. If u is analytic in k and H_omega = 0 on an open set, every curve k*(m) of complex momenta with u = 1 or u = -1 and u_k not zero satisfies k*'' = 0: the branch points of the dispersion move along straight lines as the rest phase changes.
+
+A necessary condition for a common time that uses only where the band edges lie in the complex momentum, for two-band steps of any range. The Dirac cone has the branch points k = +- i m. The D1-007 walk has k = +- i arcosh(1 / cos(m)), which is not affine: a second proof of D1-069. The condition is not sufficient. No literature search was made for it.
+
+Assumes [D1-074](#d1-074)
+
+[Record](../registry/d1.toml) · [Proof](../proofs/D1-082.md) · [test_determinant_of_a_function_of_u_and_the_dirac_check](../tests/test_dispersion.py) · [test_branch_points_of_the_walk_do_not_move_in_straight_lines](../tests/test_dispersion.py) · [Study](../directions/d1-duration/literature-common-time/README.md)
+
+### D1-083
+
+**Published tests of time dilation, one kind of clock each, read through both laws** · computation · computed · novelty reformulation · since 0.10.30
+
+Under D1-071, three published agreements of a moving clock with special relativity bound the spacing of the single-step walk through 1 - cos(p a / hbar) and the product of the step and tan(phi) of the split-step walk through m tan(phi) beta^2 / (1 - beta^2). Lithium-7 ions at speed 0.338 within 2.3e-9: 5.70e-21 m and 1.80e-33 s. Lithium-7 ions at speed 0.064 with a test-theory parameter below 8.4e-8: 1.23e-20 m and 8.4e-33 s. Muons at Lorentz factor 29.33 within 2e-3: 4.03e-18 m and 1.45e-29 s. The ions at the higher speed give the strongest bound on both laws.
+
+Each test uses one kind of clock. One search found no published comparison of the time dilation of two different kinds of clocks at one speed, so no existing datum tells a deviation of first order in the rest energy from one of second order; the search was a single query and is not exhaustive. Measured values are quoted and not recomputed: Botermann et al., Phys. Rev. Lett. 113, 120405 (2014), from its abstract; the bound 8.4e-8 of Reinhardt et al., Nature Physics 3, 861 (2007), second-hand, as cited in the 2014 paper, and read here as a relative deviation of the rate of that parameter times the squared speed; Bailey et al., Nature 268, 301 (1977), from its abstract. The bounds on the spacing of quantum cellular automata of Mlodinow and Brun (Phys. Rev. D 112, 074513, 2025) concern a three-dimensional walk for massless particles and a correction of first order in the spacing, from the arrival times of photons and from the isotropy of the speed of light; in the part read they use no test of time dilation and no massive carrier, so they are not bounds on these two laws.
+
+Assumes [D1-071](#d1-071), [D1-080](#d1-080), [D1-081](#d1-081)
+
+[Record](../registry/d1.toml) · [test_published_tests_of_time_dilation_read_through_both_laws](../tests/test_dispersion.py) · [Study](../directions/d1-duration/literature-common-time/README.md)
+
+### D1-084
+
+**An exactly common time on a lattice with hops of unlimited range** · theorem · derived · novelty known · since 0.10.30
+
+For any real function P(k) the step exp(-i (P(k) Z + m X)) is unitary and commutes with translations, with the eigenphase omega = sqrt(m^2 + P(k)^2). Its rate and group velocity satisfy R^2 + v^2 / P'(k)^2 = 1, and the determinant of D1-074 is P^3 P'' / omega^4. Carriers of all rest phases are therefore slowed alike at equal speed exactly when P is linear in k. On a lattice P(k) = c k on (-pi, pi) is such a step, with Lorentz's law for every rest phase and the limiting speed c; its hopping amplitude at distance n is c / n in modulus, so it reaches every distance. No P that is periodic and differentiable is linear.
+
+The exact reading of D1-078 has a lattice model, at the price of locality. The momentum function c k on the zone is the derivative used for lattice fermions by Drell, Weinstein and Yankielowicz (1976), recalled and not checked here; that a local lattice dispersion cannot be exactly relativistic is a commonplace of lattice field theory. With D1-079, two-band steps of degree one allow no common time but an absolute one and steps of unlimited range allow an exact one; finite range beyond degree one and larger registers are D1-077. Within this family an analytic P gives hopping that decays exponentially and no common time.
+
+Assumes [D1-074](#d1-074)
+
+[Record](../registry/d1.toml) · [Proof](../proofs/D1-084.md) · [test_dirac_form_steps_have_a_common_time_only_for_a_linear_momentum_function](../tests/test_dispersion.py) · [test_the_linear_momentum_function_hops_to_every_distance](../tests/test_dispersion.py) · [Study](../directions/d1-duration/literature-common-time/README.md)
 
 ## D3
 

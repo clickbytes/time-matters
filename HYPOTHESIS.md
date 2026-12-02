@@ -1,6 +1,6 @@
 # HRCM — current formulation
 
-**Version:** 0.10.29 · **Date:** 2026-12-02 · **Status:** research programme, not a confirmed theory
+**Version:** 0.10.30 · **Date:** 2026-12-02 · **Status:** research programme, not a confirmed theory
 
 This file is the versioned text of the hypothesis. It changes only on `main`,
 and every change bumps the version (see [WORKFLOW.md](WORKFLOW.md)). The
@@ -183,6 +183,13 @@ models, and the directions exist to produce them.
   split-step walk both pass, with deviations of opposite sign that grow
   with the second and the first power of the rest energy (D1-080). Which
   reading holds is not decided (D1-078).
+- **Locality against an exact common time (D1).** The rate of the walk is
+  the special-relativistic one times the cosine of the momentum, so its
+  deviation depends on the momentum of the carrier alone (D1-081). A step
+  that hops to every distance has Lorentz's law for every rest phase
+  (D1-084); the simplest local steps have no common time but an absolute
+  one (D1-079). Finite range in between is open (D1-077). Published tests
+  of time dilation use one kind of clock each (D1-083).
 
 ### What remains
 

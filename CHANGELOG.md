@@ -9,6 +9,27 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.30 — 2026-12-02
+
+A consolidating iteration for both readings of a common time. The paper of
+Apadula, Bisio, D'Ariano and Perinotti, read in part, uses the D1-007 walk
+itself with the gap as a variable conjugate to proper time; it gives no
+walk with a common time for all rest phases, and D1-077 stays open. From
+its null vector D1-081 proves that the rate of the walk is
+$\sqrt{1-v^2}\cos k$: a carried process is slow against special relativity
+by $1-\cos(pa/\hbar)$, which depends on the momentum of the carrier alone.
+D1-082 proves a necessary condition for two bands of any range: the branch
+points of a developable dispersion move in straight lines as the rest phase
+changes. D1-084 shows that the exact reading has a lattice model, the step
+$\exp(-i(ckZ+mX))$ with Lorentz's law for every rest phase, whose hops
+reach every distance with an amplitude that falls as the inverse distance.
+For the measured reading, D1-083 reads three published tests of time
+dilation through both laws of deviation; each uses one kind of clock, and
+one search found no comparison of two kinds at one speed. The bounds of
+Mlodinow and Brun on lattice spacings concern massless particles and do not
+bound these laws; earlier notes that said otherwise are corrected.
+[Literature note, proofs and table](directions/d1-duration/literature-common-time/README.md).
+
 ## 0.10.29 — 2026-12-02
 
 Both readings of D1-078 are analysed. The author added that what can be

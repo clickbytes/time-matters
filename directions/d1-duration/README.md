@@ -24,6 +24,16 @@ are open now are listed in the [research queue](../../TODO.md) and in the
 
 ## Results so far
 
+The [literature note on a common time](literature-common-time/README.md)
+reads what is published for both readings. The paper that treats the mass
+of a Dirac walk as a variable uses the walk of this direction and does not
+repair it; from its null vector the rate of the walk is the
+special-relativistic one times the cosine of the momentum (D1-081). A
+developable dispersion must have branch points that move in straight lines
+(D1-082). Published tests of time dilation use one kind of clock each
+(D1-083). A step that hops to every distance has an exactly common time
+for all rest phases (D1-084).
+
 The [two-readings study](two-readings/README.md) takes up the author's
 objection that every confirmation of relativity has finite precision and
 that observation is limited by light and perception (D1-078). The test of a

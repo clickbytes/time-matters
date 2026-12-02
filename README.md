@@ -1,6 +1,6 @@
 # HRCM — the relational time of matter
 
-**Current version:** 0.10.29 · **Status:** research programme, not a confirmed theory
+**Current version:** 0.10.30 · **Status:** research programme, not a confirmed theory
 
 HRCM began with the question of whether time is a property of matter rather
 than of spacetime. It has grown into a programme that tries to recover time,
@@ -154,6 +154,17 @@ as exact as measured, both walks pass: one runs slow against special
 relativity by the square of the mass, the other fast in proportion to it,
 and two kinds of matter at one speed could tell them apart.
 [Study D1-078 to D1-080](directions/d1-duration/two-readings/README.md).
+
+What does the literature give for the two readings? The paper that treats
+the mass of a Dirac walk as a variable uses the walk of this repository
+and does not repair it. Its formulas give the deviation in one line: a
+moving clock of the walk is slow against special relativity by
+$1-\cos(pa/\hbar)$, a function of its momentum alone. An exactly common
+time for all masses exists on a lattice if the step may hop to every
+distance, and not for the simplest local steps. Published tests of time
+dilation use one kind of clock each, so none tells the two laws of
+deviation apart.
+[Literature note D1-081 to D1-084](directions/d1-duration/literature-common-time/README.md).
 
 ## Reproduce and inspect
 

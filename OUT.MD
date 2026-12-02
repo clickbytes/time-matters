@@ -221,7 +221,40 @@ kept and you should serve both:
 The cross ratio of the test needs no observer and no signal: it is built
 from comparisons of two clocks at one place.
 
-## 9. Status
+## 9. Added at release 0.10.30 (verify, then build on it)
 
-Written on 2026-12-02 and brought up to date at release 0.10.29. Before you start, check the changelog for a
+- **Apadula and others was read in part** (abstract and about three fifths
+  of the HTML text). It uses the single-step walk itself,
+  cos(omega) = cos(mu) cos(k), makes the mass a variable conjugate to
+  proper time, and finds a non-linear Poincare symmetry that changes the
+  mass. It gives no walk with a developable dispersion. Read the rest
+  (Section IV and Appendix B) and check this.
+- **D1-081 (proved).** With E = sin(omega), P = cos(theta) sin(k),
+  M = sin(theta): E^2 = P^2 + M^2, v = P / E and R = sqrt(1 - v^2) cos(k).
+  The deviation of the single-step walk is 1 - cos(p a / hbar), a function
+  of the momentum alone.
+- **D1-082 (proved).** For two bands, cos(omega) = u(k, m):
+  (1 - u^2)^2 H = (1 - u^2) H_u + u Q with
+  Q = u_kk u_m^2 - 2 u_km u_k u_m + u_mm u_k^2. If H = 0, the complex
+  momenta with u = +-1 move in straight lines in m. Use it as a filter for
+  candidates of higher range.
+- **D1-084 (proved, known physics).** The step exp(-i (P(k) Z + m X)) has
+  R^2 + v^2 / P'(k)^2 = 1 and H = P^3 P'' / omega^4. P = c k on the zone
+  gives Lorentz's law for every rest phase, with hopping c / n at distance
+  n (the lattice derivative of Drell, Weinstein and Yankielowicz). So the
+  exact reading has a lattice model with hops of unlimited range, and Part
+  A is now precisely: finite range beyond degree one, or exponentially
+  decaying hopping over the whole range of rest phases.
+- **D1-083.** Three published tests of time dilation (lithium ions at
+  speeds 0.338 and 0.064, muons at Lorentz factor 29.33) read through both
+  laws. One search found no comparison of two kinds of clocks at one
+  speed. Widen that search.
+- **Mlodinow and Brun** bound a three-dimensional walk for massless
+  particles (photon arrival times, isotropy of the speed of light), with a
+  correction of first order in the spacing. They do not bound the two laws
+  here. Their numerical bound was not verified.
+
+## 10. Status
+
+Written on 2026-12-02 and brought up to date at release 0.10.30. Before you start, check the changelog for a
 later release that mentions D1-077.

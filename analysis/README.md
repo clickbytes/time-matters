@@ -22,6 +22,7 @@ Run the commands from the repository root with the locked environment.
 
 | Question | Command | Evidence |
 |---|---|---|
+| What does the literature give for the two readings, and which lattice step has an exactly common time? | `uv run --locked pytest tests/test_dispersion.py` | [Literature note, proofs and the table of published tests](../directions/d1-duration/literature-common-time/README.md) |
 | What do the two readings of a common time give: exact, and as far as measured? | `uv run --locked pytest tests/test_dispersion.py` | [Proof for two bands, and the two laws of deviation](../directions/d1-duration/two-readings/README.md) |
 | Does another walk give all rest phases one limiting speed, and one time? | `uv run --locked python directions/d1-duration/all-gaps/reproduce.py` | [Proofs, the split-step table and the two-band condition](../directions/d1-duration/all-gaps/README.md) |
 | Do the processes of the walk share a common time, and what do two measurements say when read through one step? | `uv run --locked python directions/d1-duration/common-time/reproduce.py` | [Proofs, matrices of rates, rates read from returns and the two measurements](../directions/d1-duration/common-time/README.md) |

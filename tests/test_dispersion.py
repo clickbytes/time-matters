@@ -194,6 +194,104 @@ def test_two_walks_two_laws_of_deviation():
     assert split / single == pytest.approx(ion / muon, rel=0.01)
 
 
+# --- D1-081: the single-step rate is the special-relativistic one times cos(k) --------------
+
+
+def test_the_walk_has_an_exact_mass_shell_and_its_rate_is_lorentz_times_cos_k():
+    momenta = np.linspace(-1.5, 1.5, 41)
+    for theta in (0.1, 0.3, 0.6, 0.9):
+        energy, momentum, mass = ds.relativistic_vector(momenta, theta)
+        assert energy**2 == pytest.approx(momentum**2 + mass**2, abs=1e-14)
+        speed = dilation.group_velocity(momenta, theta)
+        assert speed == pytest.approx(momentum / energy, abs=1e-14)
+        rate = dilation.gap_rate(momenta, theta)
+        assert rate == pytest.approx(np.sqrt(1 - speed**2) * np.cos(momenta), abs=1e-14)
+        assert 1 - rate / np.sqrt(1 - speed**2) == pytest.approx(ds.momentum_deficit(momenta), abs=1e-11)
+
+
+# --- D1-082: a developable dispersion has branch points that move in straight lines --------
+
+
+def test_determinant_of_a_function_of_u_and_the_dirac_check():
+    u = sp.Function("u")(k, m)
+    omega = sp.acos(u)
+    left = sp.simplify(ds.hessian_determinant(omega, k, m) * (1 - u**2) ** 2)
+    right = (1 - u**2) * ds.hessian_determinant(u, k, m) + u * ds.level_curvature(u, k, m)
+    assert sp.simplify(left - right) == 0
+    square = k**2 + m**2
+    assert sp.simplify(ds.hessian_determinant(square, k, m) / (4 * square) - ds.level_curvature(square, k, m) / (8 * square**2)) == 0
+
+
+def test_branch_points_of_the_walk_do_not_move_in_straight_lines():
+    # cos(omega) = cos(k) cos(m) = 1 at k = i arccosh(1 / cos(m)); the Dirac cone has k = i m
+    walk = sp.cos(k) * sp.cos(m)
+    height = sp.acosh(1 / sp.cos(m))
+    on_branch = {k: sp.I * height}
+    assert sp.simplify(walk.subs(on_branch) - 1) == 0
+    assert abs(float(sp.diff(height, m, 2).subs(m, 0.3))) > 0.1
+    curvature = ds.level_curvature(walk, k, m).subs(on_branch)
+    assert abs(complex(curvature.subs(m, 0.3))) > 1e-3
+    cone = k**2 + m**2
+    assert sp.simplify(ds.level_curvature(cone, k, m).subs(k, sp.I * m)) == 0
+
+
+# --- D1-083: published tests of time dilation, one kind of clock each ----------------------
+
+
+def test_published_tests_of_time_dilation_read_through_both_laws():
+    from scipy import constants
+
+    mev = constants.mega * constants.electron_volt
+    ion = (7.0160034 * constants.atomic_mass - constants.electron_mass) * constants.c**2
+    muon = 105.6583755 * mev
+    # (rest energy, speed, relative agreement of the rate with special relativity)
+    tests = {
+        "lithium ions, 0.338": (ion, 0.338, 2.3e-9),
+        "lithium ions, 0.064": (ion, 0.064, 8.4e-8 * 0.064**2),
+        "muons, Lorentz factor 29.33": (muon, np.sqrt(1 - 1 / 29.33**2), 2e-3),
+    }
+    spacings, products = {}, {}
+    for name, (energy, speed, tolerance) in tests.items():
+        boost = speed**2 / (1 - speed**2)
+        momentum = np.sqrt(boost) * energy / constants.c
+        spacings[name] = ds.spacing_bound(momentum, tolerance)
+        products[name] = tolerance / boost * constants.hbar / energy  # step times tan(phi), first order
+    assert spacings["lithium ions, 0.338"] == pytest.approx(5.70e-21, rel=2e-3)
+    assert spacings["lithium ions, 0.064"] == pytest.approx(1.23e-20, rel=5e-3)
+    assert spacings["muons, Lorentz factor 29.33"] == pytest.approx(4.03e-18, rel=5e-3)
+    assert products["lithium ions, 0.338"] == pytest.approx(1.796e-33, rel=1e-3)
+    assert products["lithium ions, 0.064"] == pytest.approx(8.43e-33, rel=5e-3)
+    assert products["muons, Lorentz factor 29.33"] == pytest.approx(1.45e-29, rel=5e-3)
+    assert min(spacings, key=spacings.get) == min(products, key=products.get) == "lithium ions, 0.338"
+
+
+# --- D1-084: an exactly common time on a lattice needs hops of unlimited range ---------------
+
+
+def test_dirac_form_steps_have_a_common_time_only_for_a_linear_momentum_function():
+    momentum = sp.Function("P")(k)
+    omega = sp.sqrt(m**2 + momentum**2)
+    determinant = sp.simplify(ds.hessian_determinant(omega, k, m) - momentum**3 * sp.diff(momentum, k, 2) / omega**4)
+    assert determinant == 0
+    speed, rate = sp.diff(omega, k), sp.diff(omega, m)
+    assert sp.simplify(rate**2 + speed**2 / sp.diff(momentum, k) ** 2 - 1) == 0
+    for value, mass in ((0.7, 0.4), (-1.9, 1.1), (3.0, 0.2)):
+        step = ds.dirac_form_step(value, mass)
+        assert step @ step.conj().T == pytest.approx(np.eye(2), abs=1e-12)
+        phases = np.angle(np.linalg.eigvals(step))
+        folded = np.hypot(value, mass)
+        assert np.abs(phases).max() == pytest.approx(min(folded % (2 * np.pi), 2 * np.pi - folded % (2 * np.pi)), abs=1e-12)
+
+
+def test_the_linear_momentum_function_hops_to_every_distance():
+    grid = (np.arange(4096) + 0.5) / 4096 * 2 * np.pi - np.pi
+    for distance in (1, 2, 5, 40):
+        numeric = np.mean(0.5 * grid * np.exp(-1j * distance * grid))
+        assert numeric == pytest.approx(ds.sawtooth_hopping(distance, 0.5), abs=1e-4)
+        assert abs(ds.sawtooth_hopping(distance, 0.5)) == pytest.approx(0.5 / distance)
+    assert ds.sawtooth_hopping(0) == 0
+
+
 def test_saved_tables_are_reproduced():
     saved = json.loads((STUDY / "results.json").read_text(encoding="utf-8"))
     for row in saved["split_step"]:
