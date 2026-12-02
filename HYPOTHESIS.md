@@ -1,6 +1,6 @@
 # HRCM — current formulation
 
-**Version:** 0.10.48 · **Date:** 2026-12-02 · **Status:** research programme, not a confirmed theory
+**Version:** 0.10.49 · **Date:** 2026-12-02 · **Status:** research programme, not a confirmed theory
 
 This file is the versioned text of the hypothesis. It changes only on `main`,
 and every change bumps the version (see [WORKFLOW.md](WORKFLOW.md)). The
@@ -212,7 +212,12 @@ Their common-time comparison needs an independent second condition and
   reading: its fall deviates at first order in the step, by about one rest
   phase, and its red shift is not universal at the same order (D1-100).
   That state is deeply bound and its contact has the range of one site;
-  what a weakly bound body does is open.
+  A weakly bound pair deviates at first order too (D1-101). In both
+  cases the field scales the gaps and not the binding, and the red shift
+  of the pair misses the binding. A field that acts on matter only through
+  its rest phase does not treat bound matter as the equivalence principle
+  requires. Whether a field acting on the whole step does is the next
+  question, and such a field would act on motion, as geometry does.
 - **Calibration under acceleration and binding (D1).** A phase clock
   calibrated at rest predicts the survival of a sample carried with it
   after smooth changes of speed, within 0.14 percentage points for ramps of

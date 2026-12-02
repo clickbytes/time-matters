@@ -1063,7 +1063,7 @@ direction = "d1"
 since = "0.10.25"
 assumes = ["D1-069", "D1-071"]
 source = "directions/d1-duration/common-time/README.md"
-note = "D1-090 answers the tested D1-073 composite models, not general composition. Ion extrapolation needs a calibrated effective carrier. The square law of D1-069 makes the answer observable in principle: with the total rest energy an ion deviates thousands of times more than an electron or a muon at the same speed, with the gaps of constituents it does not. First calculation: two excitations of the walk bound by an interaction, the dispersion of their centre of mass, and its limiting speed against the cosine of the summed gaps. If the bound pair follows the summed gap, D1-071 stands and bodies beyond pi/2 are outside the model; if it follows the constituents, D1-072 has to be redone with the masses of constituents. 0.10.48: D1-100 computes the fall of the contact-bound state of D1-090 in the field of D1-096. It follows neither reading, and its deviation from the general-relativistic fall is of first order in the step. Open: a weakly bound pair and an interaction with a range of its own."
+note = "D1-090 answers the tested D1-073 composite models, not general composition. Ion extrapolation needs a calibrated effective carrier. The square law of D1-069 makes the answer observable in principle: with the total rest energy an ion deviates thousands of times more than an electron or a muon at the same speed, with the gaps of constituents it does not. First calculation: two excitations of the walk bound by an interaction, the dispersion of their centre of mass, and its limiting speed against the cosine of the summed gaps. If the bound pair follows the summed gap, D1-071 stands and bodies beyond pi/2 are outside the model; if it follows the constituents, D1-072 has to be redone with the masses of constituents. 0.10.48: D1-100 computes the fall of the contact-bound state of D1-090 in the field of D1-096. It follows neither reading, and its deviation from the general-relativistic fall is of first order in the step. Open: a weakly bound pair and an interaction with a range of its own. 0.10.49: D1-101 extends D1-100 to weak binding, with the same first-order deviation."
 
 [[claim]]
 id = "D1-074"
@@ -1492,7 +1492,7 @@ novelty = "unknown"
 direction = "d1"
 since = "0.10.48"
 source = "directions/d1-duration/composite-fall/README.md"
-note = "Answers D1-073 for this bound state only. The protocol was committed before any pair was computed (6e210b3); the small-step addendum was written after that first result and committed before its numbers (b94402c). By the letter of the addendum the limit of a unit fall factor is not established: its threshold of 0.02 at lambda = 1/8, set expecting second order, is not met, the rings differ by up to 0.0031 where 0.001 was required, and one red-shift deviation is not monotonic. The limit is an extrapolation of a first-order trend. The state is deeply bound: for equal gaps its rest phase tends to the sum of the gaps times sin(|phi|/2), so half or more of it is binding, and it grows out of the band with one walker at negative frequency. The contact has the range of one site, which may be the origin of the first-order term (a conjecture). A weakly bound pair, an interaction with a range of its own and a two-particle simulation in a gradient were not computed. If atoms fell with a deviation of one rest phase, MICROSCOPE would bound the step at 3.5e-41 s; that is an illustration and not a result about atoms. No literature search was made; the bound pair of walkers is from Ahlbrecht et al. (arXiv:1105.1051)."
+note = "Answers D1-073 for this bound state only. The protocol was committed before any pair was computed (6e210b3); the small-step addendum was written after that first result and committed before its numbers (b94402c). By the letter of the addendum the limit of a unit fall factor is not established: its threshold of 0.02 at lambda = 1/8, set expecting second order, is not met, the rings differ by up to 0.0031 where 0.001 was required, and one red-shift deviation is not monotonic. The limit is an extrapolation of a first-order trend. The state is deeply bound: for equal gaps its rest phase tends to the sum of the gaps times sin(|phi|/2), so half or more of it is binding, and it grows out of the band with one walker at negative frequency. The contact has the range of one site, which may be the origin of the first-order term (a conjecture). A weakly bound pair, an interaction with a range of its own and a two-particle simulation in a gradient were not computed. If atoms fell with a deviation of one rest phase, MICROSCOPE would bound the step at 3.5e-41 s; that is an illustration and not a result about atoms. No literature search was made; the bound pair of walkers is from Ahlbrecht et al. (arXiv:1105.1051). 0.10.49: D1-101 finds the first-order deviation also for weak binding, 0.2 to 13 percent of the summed gap, so it does not belong to deep binding alone."
 assumes = ["D1-090", "D1-096", "D1-097", "D1-073"]
 evidence = [
     "tests/test_composite_fall.py::test_single_carrier_control_reproduces_weight_theta_and_inertia_cot_theta",
@@ -1505,4 +1505,28 @@ evidence = [
     "tests/test_composite_fall.py::test_scaling_the_contact_phase_with_the_field_does_not_restore_free_fall",
     "tests/test_composite_fall.py::test_rest_phase_of_the_equal_pair_tends_to_the_sum_of_gaps_times_the_sine_of_half_the_contact_phase",
     "tests/test_composite_fall.py::test_first_order_deviation_of_atoms_would_bound_the_step_near_the_planck_scale",
+]
+
+[[claim]]
+id = "D1-101"
+title = "A weakly bound pair also falls with a deviation of first order in the step, proportional to the contact phase"
+statement = "For the weakly bound state of the contact pair of D1-090, with gaps lambda (0.2, 0.4) for lambda = 1 to 1/8 and an attractive contact phase of size 0.1 to 0.8 (binding 0.2 to 13 percent of the summed gap), in variant A (the field of D1-096 scales the gaps and not the contact phase) and with the ray limit for the centre assumed: 1 - F_A is of first order in lambda (order 1.00 to 1.10 between lambda = 1/4 and 1/8). Its excess over the second-order value of separate constituents is 0.26 |phi| lambda to within 5 percent, so separate constituents are not the weak-binding limit at any phase computed. The red-shift deviation 1 - E_A does not shrink with lambda; it is 0.3 to 0.6 of the binding fraction."
+kind = "computation"
+status = "computed"
+novelty = "unknown"
+direction = "d1"
+since = "0.10.49"
+source = "directions/d1-duration/weak-pair/README.md"
+note = "Answers the first branch of D1-100: the first-order deviation is not confined to deep binding. The protocol was committed before any number of this study was computed (01a4f9b). Its deviations are listed in the note, among them a corrected tracking rule after a first run followed a continuum level. Equal gaps and variant B were not run, nor were an interaction with a range of its own or a contact phase shrinking with the step. The positive contact phase also binds, with anomalous numbers that are not interpreted. Binding fractions are far above those of atoms. The red-shift deviation of zero order is what variant A puts in, a binding that the field does not slow. The conjecture that only a field acting on the whole step makes bound matter obey the equivalence principle is recorded in the note, not tested. No literature search was made."
+assumes = ["D1-090", "D1-096", "D1-097", "D1-100"]
+evidence = [
+    "tests/test_weak_pair.py::test_sparse_path_reproduces_the_dense_derivatives_of_a_deeply_bound_state",
+    "tests/test_weak_pair.py::test_free_pair_control_gives_summed_weight_and_inverse_inertia",
+    "tests/test_weak_pair.py::test_weak_state_lies_just_below_the_threshold_and_is_localized_on_a_converged_ring",
+    "tests/test_weak_pair.py::test_a_cheap_point_is_reproduced_from_the_saved_table",
+    "tests/test_weak_pair.py::test_order_in_lambda_of_the_fall_deviation_is_first_order_at_every_phi",
+    "tests/test_weak_pair.py::test_first_order_coefficient_vanishes_like_the_contact_phase_and_not_like_the_binding_fraction",
+    "tests/test_weak_pair.py::test_reading_ii_is_not_the_weak_binding_limit_at_phi_02",
+    "tests/test_weak_pair.py::test_red_shift_deviation_follows_the_binding_fraction_and_not_the_step",
+    "tests/test_weak_pair.py::test_state_is_connected_to_the_threshold",
 ]

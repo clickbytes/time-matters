@@ -26,6 +26,7 @@ Run the commands from the repository root with the locked environment.
 
 | Question | Command | Evidence |
 |---|---|---|
+| [D1-101 — A weakly bound pair also falls with a deviation of first order in the step, proportional to the contact phase](../directions/d1-duration/weak-pair/README.md) | `uv run --locked check D1-101` | [Protocol](../directions/d1-duration/weak-pair/protocol.md) |
 | [D1-100 — A contact-bound pair falls by none of the readings of a composite carrier, with a deviation of first order in the step](../directions/d1-duration/composite-fall/README.md) | `uv run --locked check D1-100` | [Protocol](../directions/d1-duration/composite-fall/protocol.md) |
 | [D3-015 — For one quantum particle the change of units is exact when its wave equation is conformally covariant](../directions/d3-time-and-matter/quantum-units/README.md) | `uv run --locked check D3-015` | [Proof](../proofs/D3-015.md) |
 | [D1-099 — The time carried by matter as a fifth coordinate: a common time is the absence of independent spreading in it](../directions/d1-duration/fifth-coordinate/README.md) | `uv run --locked check D1-099` | [Proof](../proofs/D1-099.md) |

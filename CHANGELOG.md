@@ -9,6 +9,18 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.49 — 2026-12-02
+
+[D1-101 — A weakly bound pair also falls with a deviation of first order in the step, proportional to the contact phase](directions/d1-duration/weak-pair/README.md). The first branch of D1-100, computed by a delegated agent under
+a protocol committed before its numbers and checked before the merge. A
+pair bound by 0.2 to 13 percent of its summed gap still deviates from
+free fall at first order in the step. The excess over separate
+constituents is 0.26 |φ| times the scale of the gaps. Its red-shift
+exponent misses about half the binding fraction at every step, which is
+what a field that slows the gaps and not the binding puts in. The note
+records the coordinator's conjecture that only a field acting on the whole
+step, motion included, can make bound matter fall and tick as one carrier.
+
 ## 0.10.48 — 2026-12-02
 
 Three results, computed in parallel by delegated agents and checked before

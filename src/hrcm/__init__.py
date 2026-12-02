@@ -29,4 +29,4 @@ archive_checks : exact results reported in archive 0.36-0.67, recomputed from th
 The package version equals the hypothesis version (see WORKFLOW.md).
 """
 
-__version__ = "0.10.48"
+__version__ = "0.10.49"

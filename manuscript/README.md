@@ -23,6 +23,8 @@ is treated in D1-087 below. [ARC-016](../claims/README.md#arc-016) ·
 
 [Consolidation at 0.10.45: literature, drift and the queue](../reviews/0.10.45.md).
 
+- [D1-101 — A weakly bound pair also falls with a deviation of first order in the step, proportional to the contact phase](../directions/d1-duration/weak-pair/README.md). With binding of 0.2 to 13 percent of the summed gap the fall factor of the contact pair still deviates at first order in the step, by 0.26 |φ| times the scale of the gaps. Separate constituents are not the limit. The red shift misses the binding, which the field does not slow.
+
 - [D1-100 — A contact-bound pair falls by none of the readings of a composite carrier, with a deviation of first order in the step](../directions/d1-duration/composite-fall/README.md). The bound state of D1-090 in the field of D1-096 has a fall factor of 0.58 to 0.77 where the readings of D1-073 give 0.88 to 0.99. As the gaps shrink at a fixed contact phase the deviation from 1 halves with them: first order in the step, about one rest phase in size. The step bounds of D1-098 are not established for bound matter. The state is deeply bound and its contact has the range of one site.
 
 - [D3-015 — For one quantum particle the change of units is exact when its wave equation is conformally covariant](../directions/d3-time-and-matter/quantum-units/README.md). The Hamiltonian of a particle with internal energy is the same function in both descriptions, the conformally coupled scalar and the two-dimensional Dirac equation transform into themselves, and a clock on two paths has the same visibility (first zero at 10.68 s for strontium and one metre). For quantum fields the question stays open; the literature is recorded.
