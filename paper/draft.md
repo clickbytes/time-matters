@@ -1,6 +1,6 @@
 # Time, matter and the choice of description
 
-**First draft, HRCM 0.9.7.** Statements only, with the idea of each proof; the
+**Superseded by [paper.md](paper.md) from 0.10.52.** **First draft, HRCM 0.9.7.** Statements only, with the idea of each proof; the
 full proofs are in [`proofs/`](../proofs/README.md), one file per claim, and
 every statement is checked by the tests named there. Claim ids in brackets
 refer to the registry.

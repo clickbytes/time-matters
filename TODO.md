@@ -22,7 +22,7 @@
 | Order | Iteration | Core question | First calculation |
 |---:|:--|:--|:--|
 | 1 | The inertia of a bound pair (after D1-102) | ARC-041, ARC-044 | Rest phase times inverse inertia, w0 J, of a pair many sites in size with an interaction of a range of its own, against the step. Outcome that changes the text: whether the step must be bounded through bound matter (first order) or the bounds of D1-098 return for a field acting on motion (second order). |
-| 2 | Writing, with a reader from outside | none | A short paper: what is true, what is convention, what is refuted, and the free-fall results D1-097 to D1-100. Proposed to come before D1-077; the author decides. |
+| 2 | A reader from outside | none | The [paper](paper/paper.md) of 0.10.52 exists. The author gives it to a physicist; the answers become claims or corrections. |
 | 3 | Strictly local walks with a common time (D1-077) | ARC-065, ARC-046, ARC-044 | Two bands of any finite range: the straight-line condition on branch points (D1-082) with the algebraic form of det(W(k) − λ). |
 | 4 | When good clocks agree (D1 task 5, D5) | ARC-047, ARC-065, principle 4 | Three clocks satisfying D1-004: pairwise agreement within the sum of their bounds, and the rank test of ARC-058 on the n + 1 readings of D5-004. |
 

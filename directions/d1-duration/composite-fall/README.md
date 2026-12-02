@@ -73,6 +73,8 @@ An illustration and not a bound: if every atom fell with a deviation equal to it
 
 Bound pairs of quantum walkers with a contact interaction, their bound bands and isolation from the free spectrum are known: Ahlbrecht et al., [arXiv:1105.1051](https://arxiv.org/abs/1105.1051), the prior work for the model. Novelty of this computation: unknown. No literature search was made for this study.
 
+Added in 0.10.51: the general lesson, that energy which contributes to passive and inertial mass differently breaks free fall for composites and makes the red shift depend on the clock, is known (Schiff's conjecture, Nordtvedt, Haugan; see the [screen for refuting work](../literature-common-time/screen.md)). Novelty in the registry: reformulation.
+
 ## Deviations from the protocol
 
 For the addendum: the cross-check of the inverse inertia used difference steps of 0.01λ and 0.02λ in K on the smaller ring and is not saved (it agrees with the exact value to 0.25 percent or better); the exponents use one difference step, 1e-3. The outcome of its rule is given above as it is.

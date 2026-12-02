@@ -1,6 +1,8 @@
 # Manuscript
 
-The [draft paper](../paper/draft.md) develops the results on changes of
+The [paper](../paper/paper.md) states the programme as it stands at each release: what is true, what is a
+convention, what is refuted and what is known. It is attached to every GitHub release. The earlier
+[draft paper](../paper/draft.md) develops the results on changes of
 units and reference clocks through HRCM 0.9.7. Its abstract introduces the
 two physical questions and the limits of each result.
 

@@ -2,8 +2,8 @@
 
     uv run python tools/release.py 0.9.2
 
-Edits pyproject.toml, src/hrcm/__init__.py, README.md, HYPOTHESIS.md and
-CHANGELOG.md. The "Unreleased" section of the changelog becomes the section of
+Edits pyproject.toml, src/hrcm/__init__.py, README.md, HYPOTHESIS.md,
+CHANGELOG.md and the version line of paper/paper.md. The "Unreleased" section of the changelog becomes the section of
 the new version. Committing, tagging and pushing stay manual (see WORKFLOW.md).
 """
 
@@ -50,6 +50,8 @@ def main(argv):
         r"\*\*Version:\*\* \S+ · \*\*Date:\*\* \S+",
         f"**Version:** {version} · **Date:** {today}",
     )
+    if (ROOT / "paper/paper.md").exists():
+        substitute("paper/paper.md", r"^\*\*Version:\*\* \S+", f"**Version:** {version}")
     print(f"version {version}, dated {today}")
 
 

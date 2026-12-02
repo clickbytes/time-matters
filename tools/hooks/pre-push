@@ -1,0 +1,7 @@
+#!/bin/sh
+# Refuse a push while the README status or the generated indexes are stale.
+# Enable once per clone:  git config core.hooksPath tools/hooks
+if ! uv run --locked python build.py --check; then
+    echo "pre-push: run 'uv run --locked python build.py', commit the result, and push again." >&2
+    exit 1
+fi

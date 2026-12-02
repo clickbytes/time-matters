@@ -27,6 +27,8 @@ jobs:
         run: uv run --locked pytest
       - if: steps.tag.outputs.reuse != 'true'
         run: uv run --locked python -m hrcm.registry --check
+      - if: steps.tag.outputs.reuse != 'true'
+        run: uv run --locked python build.py --check
       - if: steps.tag.outputs.reuse != 'true' && (github.ref == 'refs/heads/main' || github.base_ref == 'main' || github.ref_type == 'tag')
         run: uv run --locked --group book python tools/compile_book.py
       - uses: actions/upload-artifact@v4

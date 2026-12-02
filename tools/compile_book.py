@@ -64,7 +64,7 @@ def compile_book():
     sources = [Path(os.fsdecode(name)) for name in entries.split(b"\0") if name]
     pages = [path for path in sources if path.suffix.lower() == ".md"]
     front = [Path(name) for name in ("README.md", "HYPOTHESIS.md", "manuscript/README.md",
-                                      "paper/draft.md", "claims/README.md", "OPEN_QUESTIONS.md")]
+                                      "paper/paper.md", "paper/draft.md", "claims/README.md", "OPEN_QUESTIONS.md")]
     order = front + [path for path in pages if path not in front]
     index = "\n".join(f'<li><a href="{escape(path.with_suffix(".html").as_posix())}">'
                       f'{escape(path.as_posix())}</a></li>' for path in order)

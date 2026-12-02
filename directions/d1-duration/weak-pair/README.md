@@ -74,6 +74,8 @@ Fit of ln[(1 − F_A) / w₀] on ln f over the four |φ|: at λ = 1/8, 1 − F_A
 
 Bound pairs of quantum walkers with a contact interaction and their bound bands are known: Ahlbrecht et al., [arXiv:1105.1051](https://arxiv.org/abs/1105.1051), the prior work for the model. Novelty of this computation: unknown. No literature search was made for this study.
 
+Added in 0.10.51: the general lesson, that energy which contributes to passive and inertial mass differently breaks free fall for composites and makes the red shift depend on the clock, is known (Schiff's conjecture, Nordtvedt, Haugan; see the [screen for refuting work](../literature-common-time/screen.md)). Novelty in the registry: reformulation.
+
 ## Deviations from the protocol
 
 1. Tracking the connection to the threshold used the previous eigenvalue moved by the weak-coupling law ε ∝ φ², among the four nearest states the one with the largest overlap with the previous eigenvector; with the previous eigenvalue itself as the shift the first run followed a continuum level and failed. The first run's result is not kept.
