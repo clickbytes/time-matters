@@ -5,11 +5,11 @@ Generated from the [claim registry](../registry). Use the permanent ID to link t
 | direction | assumed | derived | checked | reproduced | computed | reported | open | answered | refuted | withdrawn | total |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | core |  | 1 |  | 13 |  | 3 | 33 | 2 |  |  | 52 |
-| d1 | 5 | 37 | 1 | 2 | 35 | 2 | 6 | 12 |  |  | 100 |
+| d1 | 5 | 37 | 1 | 2 | 36 | 2 | 6 | 12 |  |  | 101 |
 | d3 | 1 | 9 | 1 | 2 | 1 | 2 |  | 1 | 1 | 1 | 19 |
 | d4 | 2 | 5 |  | 5 |  | 3 | 1 |  |  |  | 16 |
 | d5 | 2 | 12 |  | 2 | 2 |  | 1 | 3 |  |  | 22 |
-| all | 10 | 64 | 2 | 24 | 38 | 10 | 41 | 18 | 1 | 1 | 209 |
+| all | 10 | 64 | 2 | 24 | 39 | 10 | 41 | 18 | 1 | 1 | 210 |
 
 ## CORE
 
@@ -1800,6 +1800,16 @@ Sharp switching gives a 9.29 percentage point rest-prediction error. All 20 elig
 Assumes [D1-007](#d1-007), [D1-012](#d1-012)
 
 [Record](../registry/d1.toml) · [test_abrupt_switch_misses_rest_and_smooth_pairs_stay_below_threshold](../tests/test_journey_decision.py) · [Study](../directions/d1-duration/matched-journeys/README.md)
+
+### D1-094
+
+**A fourth bound boson can increase the disagreement between two probes** · computation · computed · novelty unknown · since 0.10.41
+
+At U/J=2 and common speed 0.107933 the absolute difference between the normalized one-site and two-site hopping probes grows from 0.01308 for three bosons to 0.06488 for four. The increase exceeds the sum of the two ring-size uncertainty estimates.
+
+Four of nine strength–speed combinations resolve an increase from three particles to four. The other five leave the trend unresolved.
+
+[Record](../registry/d1.toml) · [test_three_to_four_increases_exceed_size_sensitivity](../tests/test_boson_decision.py) · [Study](../directions/d1-duration/boson-probes/README.md)
 
 ## D3
 

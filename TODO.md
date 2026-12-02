@@ -14,6 +14,8 @@ tested form has (D1-074 to D1-076). The queue follows the
 
 [D1-093 — A matched journey clock can miss the rest survival prediction](directions/d1-duration/matched-journeys/README.md). Repeat the matched-clock test with a different ramp shape at fixed endpoints and check whether the sharp-switching residual persists.
 
+[D1-094 — A fourth bound boson can increase the disagreement between two probes](directions/d1-duration/boson-probes/README.md). Refine the momentum sampling at fixed speed and test the trimer-to-tetramer increase on larger rings.
+
 ## Approved series after 0.10.32
 
 | Iteration | Status or next calculation |

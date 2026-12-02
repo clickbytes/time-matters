@@ -1,0 +1,10 @@
+U,fraction,velocity,cap,one_two,two_three,three_four,status
+1,0.25,0.15759657529,0.630386301158,ineligible,ineligible,ineligible,unresolved
+1,0.5,0.315193150579,0.630386301158,unresolved,unresolved,unresolved,unresolved
+1,0.75,0.472789725869,0.630386301158,unresolved,unresolved,unresolved,unresolved
+2,0.25,0.0359776330199,0.143910532079,ineligible,ineligible,unresolved,unresolved
+2,0.5,0.0719552660397,0.143910532079,ineligible,ineligible,increase,counterexample
+2,0.75,0.10793289906,0.143910532079,ineligible,ineligible,increase,counterexample
+4,0.25,0.00498450860765,0.0199380344306,unresolved,unresolved,unresolved,unresolved
+4,0.5,0.0099690172153,0.0199380344306,unresolved,unresolved,increase,counterexample
+4,0.75,0.0149535258229,0.0199380344306,unresolved,unresolved,increase,counterexample

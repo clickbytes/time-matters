@@ -26,6 +26,7 @@ Run the commands from the repository root with the locked environment.
 
 | Question | Command | Evidence |
 |---|---|---|
+| [D1-094 — A fourth bound boson can increase the disagreement between two probes](../directions/d1-duration/boson-probes/README.md) | `uv run --locked python directions/d1-duration/boson-probes/reproduce.py` | [Speed decisions](../directions/d1-duration/boson-probes/decisions.csv) |
 | [D1-093 — A matched journey clock can miss the rest survival prediction](../directions/d1-duration/matched-journeys/README.md) | `uv run --locked --group plot python directions/d1-duration/matched-journeys/reproduce.py` | [Pair comparisons](../directions/d1-duration/matched-journeys/pairs.csv) |
 | Earth-source free-fall contrasts bound both passive composition couplings | `uv run --locked python -m hrcm.fall_composition` | [ARC-105](../directions/d3-time-and-matter/fall-composition.md) |
 | Separate time-dilation bounds from primary pion and muon data | `uv run --locked python -m hrcm.flight_dilation` | [D1-092](../directions/d1-duration/stored-ion-rates/pion-muon.md) |

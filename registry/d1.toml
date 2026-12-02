@@ -1383,3 +1383,17 @@ source = "directions/d1-duration/matched-journeys/README.md"
 note = "Sharp switching gives a 9.29 percentage point rest-prediction error. All 20 eligible comparisons between moving routes lie below one point."
 assumes = ["D1-007", "D1-012"]
 evidence = ["tests/test_journey_decision.py::test_abrupt_switch_misses_rest_and_smooth_pairs_stay_below_threshold"]
+
+[[claim]]
+id = "D1-094"
+title = "A fourth bound boson can increase the disagreement between two probes"
+statement = "At U/J=2 and common speed 0.107933 the absolute difference between the normalized one-site and two-site hopping probes grows from 0.01308 for three bosons to 0.06488 for four. The increase exceeds the sum of the two ring-size uncertainty estimates."
+kind = "computation"
+status = "computed"
+novelty = "unknown"
+direction = "d1"
+since = "0.10.41"
+source = "directions/d1-duration/boson-probes/README.md"
+note = "Four of nine strength–speed combinations resolve an increase from three particles to four. The other five leave the trend unresolved."
+assumes = []
+evidence = ["tests/test_boson_decision.py::test_three_to_four_increases_exceed_size_sensitivity"]

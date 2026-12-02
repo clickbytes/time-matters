@@ -243,3 +243,5 @@ The arrow of time and the order of events (ARC-043). D1 concerns duration only.
 - E. Anderson, *Machian time is to be abstracted from what change?*, [arXiv:1209.1266](https://arxiv.org/abs/1209.1266).
 
 [D1-093 — A matched journey clock can miss the rest survival prediction](../../directions/d1-duration/matched-journeys/README.md). Sharp switching gives a 9.29 percentage point rest-prediction error. All 20 eligible comparisons between moving routes lie below one point.
+
+[D1-094 — A fourth bound boson can increase the disagreement between two probes](../../directions/d1-duration/boson-probes/README.md). Four of nine strength–speed combinations resolve an increase from three particles to four. The other five leave the trend unresolved.
