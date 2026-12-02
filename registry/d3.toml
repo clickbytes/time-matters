@@ -171,3 +171,17 @@ proof = "proofs/D3-011.md"
 source = "directions/d3-time-and-matter/trace-clocks/protocol.md"
 assumes = []
 evidence = ["tests/test_trace_clock_verification.py::test_endpoint_alias_and_pause"]
+
+[[claim]]
+id = "D3-012"
+title = "A third activity shifts the two-bank duration reading from 32 to 36"
+statement = "With 256 markers per bank and 4096 independent histories per activity, the old reader reports a mean of 36.0449 at constant activity 1.5 for 32 units. Its design-based interval is [35.2998,36.7900]. The controls at activities 1 and 2 give means of 32.0386 and 31.8390."
+kind = "computation"
+status = "computed"
+novelty = "unknown"
+direction = "d3"
+since = "0.10.43"
+source = "directions/d3-time-and-matter/third-activity/README.md"
+note = "At activity 1.5 the mean reading is 36.045 for 32 elapsed units. The precommitted interval excludes 32 and includes 36. Both calibrated controls include 32."
+assumes = ["D3-011"]
+evidence = ["tests/test_third_activity.py::test_midlevel_challenge"]

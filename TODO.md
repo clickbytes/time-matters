@@ -6,9 +6,10 @@
 |---|---|---|
 | [0.10.40 · D1-093](directions/d1-duration/matched-journeys/README.md) | Sharp switching produced a 9.29 percentage point survival error against the rest clock. All 20 eligible moving-route comparisons stayed below one point. | No sharp-ramp pair qualified. Change the ramp shape at fixed endpoints. |
 | [0.10.41 · D1-094](directions/d1-duration/boson-probes/README.md) | A fourth boson increased probe disagreement in four of nine strength–speed combinations. Five remained unresolved. | Refine the momentum grid on larger rings at matched speeds. |
-| [0.10.42 · D3-010 and D3-011](directions/d3-time-and-matter/trace-clocks/README.md) | Both marker banks ordered 399,506 of 400,000 pairs, with 494 ties. Two calibrated hazards identify active duration. A silent interval can last arbitrarily long. | Test the old calibration at a third activity. |
+| [0.10.42 · D3-010 and D3-011](directions/d3-time-and-matter/trace-clocks/README.md) | Both marker banks ordered 399,506 of 400,000 pairs, with 494 ties. Two calibrated hazards identify active duration. A silent interval can last arbitrarily long. | Third activity tested in D3-012. |
+| [0.10.43 · D3-012](directions/d3-time-and-matter/third-activity/README.md) | At activity 1.5, 32 elapsed units gave a reading of 36.045 [35.300, 36.790]. Both controls passed. | Test a cubic-response bank on a matched pair of histories. |
 
-**Next experiment.** At activity 1.5 for 32 units, the population-limit reading should be 36. Freeze the sample size and a decision rule before drawing histories. Start with `uv run --locked context D3-010` and `uv run --locked check D3-010`. [Series decision](reviews/0.10.42.md) · [Research commands](WORKFLOW.md#working-on-one-claim)
+**Next experiment.** Test an independently calibrated third bank with rate a³/64. A 32-unit constant exposure at 1.5 and a 36-unit mixed exposure can have identical two-bank records, while their integrated cubic activities are 108 and 120. Freeze the precision required to resolve the difference. Start with `uv run --locked context D3-012`. [Study and design target](directions/d3-time-and-matter/third-activity/README.md)
 
 The [simulation audit through 0.10.39](analysis/simulation-audit.md) records the historical replay separately from the three studies.
 
@@ -27,6 +28,7 @@ common limiting speed can be had with a second coin, and a common time
 cannot: it needs a developable dispersion, which no two-band family of the
 tested form has (D1-074 to D1-076). The queue follows the
 [all-gaps study](directions/d1-duration/all-gaps/README.md#decision-and-next-branches).
+
 
 ## Approved series after 0.10.32
 

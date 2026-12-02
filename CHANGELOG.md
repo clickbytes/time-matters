@@ -9,6 +9,10 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.43 — 2026-12-02
+
+[D3-012 — A third activity shifts the two-bank duration reading from 32 to 36](directions/d3-time-and-matter/third-activity/README.md). With 256 markers per bank and 4096 independent histories per activity, the old reader reports a mean of 36.0449 at constant activity 1.5 for 32 units. Its design-based interval is [35.2998,36.7900]. The controls at activities 1 and 2 give means of 32.0386 and 31.8390.
+
 ## 0.10.42 — 2026-12-02
 
 [D3-010 — Two calibrated marker populations identify active duration](directions/d3-time-and-matter/trace-clocks/README.md). A one-channel endpoint has identical laws at activity 1 for 16 units and activity 2 for eight units. For activity restricted to 1 and 2, the integrated hazards give duration as 32 times the difference between three times the first hazard and the second. Inserting a silent interval leaves both records invariant.

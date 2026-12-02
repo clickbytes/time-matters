@@ -2,6 +2,8 @@
 
 ## Current handover
 
+[D3-012 — A third activity shifts the two-bank duration reading from 32 to 36](directions/d3-time-and-matter/third-activity/README.md). Challenge a third marker bank with a cubic activity response on histories with identical first and second cumulative hazards.
+
 [Three studies of common time and the next experiment](reviews/0.10.42.md).
 
 [D3-010 — Two calibrated marker populations identify active duration](directions/d3-time-and-matter/trace-clocks/README.md). Challenge the two-channel duration calibration with an independently prepared third activity and predict the resulting bias before collecting records.

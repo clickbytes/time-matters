@@ -21,6 +21,14 @@ preparation = "Lowest band on 12-, 18- and 24-site attractive rings with one- an
 module = "src/hrcm/trace_clocks.py"
 tests = ["tests/test_trace_clocks.py", "tests/test_trace_clock_decision.py", "tests/test_trace_clock_verification.py"]
 tables = ["results.csv", "pause-control.csv"]
-next = "At a=1.5 for 32 units, the two-level calibration predicts 36. Freeze the sample size before drawing histories."
+next = "The two-level calibration predicts 36 at a=1.5 for 32 units. See D3-012 for the completed challenge and next experiment."
 limit = "A silent interval has unbounded length. Finite marker banks can saturate."
 preparation = "Independent blank markers, persistent IDs and calibrated rates a/64 and a²/64 at a=1,2."
+
+[D3-012]
+module = "src/hrcm/trace_clocks.py"
+tests = ["tests/test_third_activity.py", "tests/test_trace_clocks.py"]
+tables = ["results.csv", "counts.csv"]
+next = "Test a calibrated cubic-response bank on the 32- and 36-unit histories with identical two-bank exposure."
+limit = "Simulation with known power-law hazards. The interval covers a population reading under the frozen design."
+preparation = "Three constant-activity arms, 32 units, 256 markers per bank and 4096 independent histories per arm."

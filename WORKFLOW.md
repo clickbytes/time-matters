@@ -13,7 +13,7 @@ uv run --locked check D3-010
 uv run --locked check D3-010 --release
 ~~~
 
-The middle command runs the study tests. Other claims with executable registry evidence can run those individual tests. Release recipes currently cover D1-093, D1-094 and D3-010. To add one, register the result in the claim registry and add its files and short experimental handover to [tools/studies.toml](tools/studies.toml). The claim source points to the study note alongside the protocol and the two scripts.
+The middle command runs the study tests. Other claims with executable registry evidence can run those individual tests. Release recipes currently cover D1-093, D1-094, D3-010 and D3-012. To add one, register the result in the claim registry and add its files and short experimental handover to [tools/studies.toml](tools/studies.toml). The claim source points to the study note alongside the protocol and the two scripts.
 
 Release mode runs the generator in a fresh directory, compares every named CSV with its saved table, runs the independent verifier against the **new** tables, then runs the full suite, registry checks and the offline book build (which checks the generated indexes). It reports the first mismatch by file, row and column. Each invocation keeps separate logs under `build/checks/`. Stage new book inputs before the build. Commits, identity checks and publication follow the release procedure below.
 

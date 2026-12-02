@@ -6,10 +6,10 @@ Generated from the [claim registry](../registry). Use the permanent ID to link t
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | core |  | 1 |  | 13 |  | 3 | 33 | 2 |  |  | 52 |
 | d1 | 5 | 37 | 1 | 2 | 36 | 2 | 6 | 12 |  |  | 101 |
-| d3 | 1 | 10 | 1 | 2 | 2 | 2 |  | 1 | 1 | 1 | 21 |
+| d3 | 1 | 10 | 1 | 2 | 3 | 2 |  | 1 | 1 | 1 | 22 |
 | d4 | 2 | 5 |  | 5 |  | 3 | 1 |  |  |  | 16 |
 | d5 | 2 | 12 |  | 2 | 2 |  | 1 | 3 |  |  | 22 |
-| all | 10 | 65 | 2 | 24 | 40 | 10 | 41 | 18 | 1 | 1 | 212 |
+| all | 10 | 65 | 2 | 24 | 41 | 10 | 41 | 18 | 1 | 1 | 213 |
 
 ## CORE
 
@@ -2080,6 +2080,18 @@ Assumes [D3-011](#d3-011)
 For irreversible markers with first-activation hazards a/64 and a²/64, duration is 32(3H1-H2) at any mixture of activities 1 and 2. A single bank admits an exact exposure alias, and arbitrary intervals of zero activity leave both cumulative hazards invariant.
 
 [Record](../registry/d3.toml) · [Proof](../proofs/D3-011.md) · [test_endpoint_alias_and_pause](../tests/test_trace_clock_verification.py) · [Study](../directions/d3-time-and-matter/trace-clocks/protocol.md)
+
+### D3-012
+
+**A third activity shifts the two-bank duration reading from 32 to 36** · computation · computed · novelty unknown · since 0.10.43
+
+With 256 markers per bank and 4096 independent histories per activity, the old reader reports a mean of 36.0449 at constant activity 1.5 for 32 units. Its design-based interval is [35.2998,36.7900]. The controls at activities 1 and 2 give means of 32.0386 and 31.8390.
+
+At activity 1.5 the mean reading is 36.045 for 32 elapsed units. The precommitted interval excludes 32 and includes 36. Both calibrated controls include 32.
+
+Assumes [D3-011](#d3-011)
+
+[Record](../registry/d3.toml) · [test_midlevel_challenge](../tests/test_third_activity.py) · [Study](../directions/d3-time-and-matter/third-activity/README.md)
 
 ## D4
 

@@ -1,6 +1,6 @@
 # HRCM — the relational time of matter
 
-**Current version:** 0.10.42 · **Status:** research programme, not a confirmed theory
+**Current version:** 0.10.43 · **Status:** research programme, not a confirmed theory
 
 HRCM began with the question of whether time is a property of matter rather
 than of spacetime. It has grown into a programme that tries to recover time,
@@ -29,6 +29,8 @@ clocks can be assigned to matter, the causal structure cannot. See
 | [Workflow](WORKFLOW.md) and [changelog](CHANGELOG.md) | How does an iteration become part of the hypothesis? |
 
 ## Current research results
+
+- [D3-012 — A third activity shifts the two-bank duration reading from 32 to 36](directions/d3-time-and-matter/third-activity/README.md). At activity 1.5 the mean reading is 36.045 for 32 elapsed units. The precommitted interval excludes 32 and includes 36. Both calibrated controls include 32.
 
 [Three studies of common time and the next experiment](reviews/0.10.42.md).
 

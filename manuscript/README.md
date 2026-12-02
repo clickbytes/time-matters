@@ -21,6 +21,8 @@ is treated in D1-087 below. [ARC-016](../claims/README.md#arc-016) ·
 
 ## Current research results
 
+- [D3-012 — A third activity shifts the two-bank duration reading from 32 to 36](../directions/d3-time-and-matter/third-activity/README.md). At activity 1.5 the mean reading is 36.045 for 32 elapsed units. The precommitted interval excludes 32 and includes 36. Both calibrated controls include 32.
+
 [Three studies of common time and the next experiment](../reviews/0.10.42.md).
 
 - [D3-010 — Two calibrated marker populations identify active duration](../directions/d3-time-and-matter/trace-clocks/README.md). Two persistent records resolve order in 399,506 of 400,000 histories. Their hazards identify duration across switches between the two calibrated activities. A silent interval has unbounded length.

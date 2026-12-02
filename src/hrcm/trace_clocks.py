@@ -17,7 +17,7 @@ def simulate_pairs(rng, markers, histories, segments):
     partial, total = np.zeros(2), np.zeros(2)
     elapsed = 0.
     for duration, activity in segments:
-        if duration < 0 or activity not in (0, 1, 2):
+        if duration < 0 or activity not in (0, 1, 1.5, 2):
             raise ValueError("invalid segment duration or activity")
         rate = np.array([activity, activity**2])/64
         partial += rate * np.clip(half-elapsed, 0, duration)
