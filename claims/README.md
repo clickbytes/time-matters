@@ -5,11 +5,11 @@ Generated from the [claim registry](../registry). Use the permanent ID to link t
 | direction | assumed | derived | checked | reproduced | computed | reported | open | answered | refuted | withdrawn | total |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | core |  | 1 |  | 13 |  | 3 | 33 | 2 |  |  | 52 |
-| d1 | 5 | 37 | 1 | 2 | 34 | 2 | 6 | 12 |  |  | 99 |
+| d1 | 5 | 37 | 1 | 2 | 35 | 2 | 6 | 12 |  |  | 100 |
 | d3 | 1 | 9 | 1 | 2 | 1 | 2 |  | 1 | 1 | 1 | 19 |
 | d4 | 2 | 5 |  | 5 |  | 3 | 1 |  |  |  | 16 |
 | d5 | 2 | 12 |  | 2 | 2 |  | 1 | 3 |  |  | 22 |
-| all | 10 | 64 | 2 | 24 | 37 | 10 | 41 | 18 | 1 | 1 | 208 |
+| all | 10 | 64 | 2 | 24 | 38 | 10 | 41 | 18 | 1 | 1 | 209 |
 
 ## CORE
 
@@ -1788,6 +1788,18 @@ This follows D1-085 and assumes the D1-080 mapping for each separate bound. A co
 Assumes [D1-080](#d1-080), [D1-085](#d1-085), [D1-090](#d1-090)
 
 [Record](../registry/d1.toml) · [test_primary_flight_screen_requires_matched_speed_and_more_precision](../tests/test_flight_dilation.py) · [Study](../directions/d1-duration/stored-ion-rates/pion-muon.md)
+
+### D1-093
+
+**A matched journey clock can miss the rest survival prediction** · computation · computed · novelty unknown · since 0.10.40
+
+At g=0.022 the single-plateau journey with a one-step ramp reads 64.126 rest steps. Its parent survival is 0.374885 against a rest prediction of 0.467793. The largest actual-age residual falls below 0.00770 and 0.00140 for eight- and 32-step ramps.
+
+Sharp switching gives a 9.29 percentage point rest-prediction error. All 20 eligible comparisons between moving routes lie below one point.
+
+Assumes [D1-007](#d1-007), [D1-012](#d1-012)
+
+[Record](../registry/d1.toml) · [test_abrupt_switch_misses_rest_and_smooth_pairs_stay_below_threshold](../tests/test_journey_decision.py) · [Study](../directions/d1-duration/matched-journeys/README.md)
 
 ## D3
 

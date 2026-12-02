@@ -1,6 +1,6 @@
 # HRCM — the relational time of matter
 
-**Current version:** 0.10.39 · **Status:** research programme, not a confirmed theory
+**Current version:** 0.10.40 · **Status:** research programme, not a confirmed theory
 
 HRCM began with the question of whether time is a property of matter rather
 than of spacetime. It has grown into a programme that tries to recover time,
@@ -29,6 +29,8 @@ clocks can be assigned to matter, the causal structure cannot. See
 | [Workflow](WORKFLOW.md) and [changelog](CHANGELOG.md) | How does an iteration become part of the hypothesis? |
 
 ## Current research results
+
+- [D1-093 — A matched journey clock can miss the rest survival prediction](directions/d1-duration/matched-journeys/README.md). Sharp switching gives a 9.29 percentage point rest-prediction error. All 20 eligible comparisons between moving routes lie below one point.
 
 [Series synthesis and next recommendation](reviews/0.10.39.md).
 

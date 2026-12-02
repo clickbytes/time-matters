@@ -21,6 +21,8 @@ is treated in D1-087 below. [ARC-016](../claims/README.md#arc-016) ·
 
 ## Current research results
 
+- [D1-093 — A matched journey clock can miss the rest survival prediction](../directions/d1-duration/matched-journeys/README.md). Sharp switching gives a 9.29 percentage point rest-prediction error. All 20 eligible comparisons between moving routes lie below one point.
+
 - [D1-087 — A fixed Fourier clock approximates the D1-056 rest decay](../directions/d1-duration/fixed-clock/decay.md). D1-057 remains open for an unprescribed, exactly stationary preparation. D1-087 answers only the finite additive ladder benchmark.
 - [D1-088 — Finite-count bounds on the calibrated step share](../directions/d1-duration/weighted-trigger/share.md). D1-088 answers the synthetic D1-063 design for this conservative continuous-share certificate, not the optimal attainable limit.
 - [D1-089 — Exact common time fails for selected higher-range local walks](../proofs/D1-089.md). D1-089 excludes specified local families. The general existence question D1-077 remains open.

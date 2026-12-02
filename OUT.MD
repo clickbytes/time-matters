@@ -2,6 +2,8 @@
 
 ## Current handover
 
+[D1-093 — A matched journey clock can miss the rest survival prediction](directions/d1-duration/matched-journeys/README.md). Repeat the matched-clock test with a different ramp shape at fixed endpoints and check whether the sharp-switching residual persists.
+
 [Series synthesis and next recommendation](reviews/0.10.39.md).
 
 [ARC-105](directions/d3-time-and-matter/fall-composition.md). ARC-105 answers ARC-059 within the two-parameter passive model and explicit composition envelope. Complete sample assays were not available.

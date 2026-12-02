@@ -26,6 +26,7 @@ Run the commands from the repository root with the locked environment.
 
 | Question | Command | Evidence |
 |---|---|---|
+| [D1-093 — A matched journey clock can miss the rest survival prediction](../directions/d1-duration/matched-journeys/README.md) | `uv run --locked --group plot python directions/d1-duration/matched-journeys/reproduce.py` | [Pair comparisons](../directions/d1-duration/matched-journeys/pairs.csv) |
 | Earth-source free-fall contrasts bound both passive composition couplings | `uv run --locked python -m hrcm.fall_composition` | [ARC-105](../directions/d3-time-and-matter/fall-composition.md) |
 | Separate time-dilation bounds from primary pion and muon data | `uv run --locked python -m hrcm.flight_dilation` | [D1-092](../directions/d1-duration/stored-ion-rates/pion-muon.md) |
 | A slow coin gradient changes motion and the carried phase | `uv run --locked python -m hrcm.gradient_walk` | [D1-091](../directions/d1-duration/rate-and-inertia/field.md) |

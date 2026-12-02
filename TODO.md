@@ -12,6 +12,8 @@ cannot: it needs a developable dispersion, which no two-band family of the
 tested form has (D1-074 to D1-076). The queue follows the
 [all-gaps study](directions/d1-duration/all-gaps/README.md#decision-and-next-branches).
 
+[D1-093 — A matched journey clock can miss the rest survival prediction](directions/d1-duration/matched-journeys/README.md). Repeat the matched-clock test with a different ramp shape at fixed endpoints and check whether the sharp-switching residual persists.
+
 ## Approved series after 0.10.32
 
 | Iteration | Status or next calculation |

@@ -9,6 +9,10 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.40 — 2026-12-02
+
+[D1-093 — A matched journey clock can miss the rest survival prediction](directions/d1-duration/matched-journeys/README.md). At g=0.022 the single-plateau journey with a one-step ramp reads 64.126 rest steps. Its parent survival is 0.374885 against a rest prediction of 0.467793. The largest actual-age residual falls below 0.00770 and 0.00140 for eight- and 32-step ramps.
+
 ## 0.10.39 — 2026-12-02
 
 [ARC-105](directions/d3-time-and-matter/fall-composition.md). The MICROSCOPE TA6V/PtRh10 and Eot-Wash Be/Ti Earth-source matrix has rank two, condition number 27.84 and whitened condition number 1695. Under independent effective Gaussian errors and the baseline composition envelope, the joint 95 percent region lies inside |x| <= 3.64e-12 and |y| <= 2.44e-10. Doubling the mass-fraction allowances still bounds both parameters.

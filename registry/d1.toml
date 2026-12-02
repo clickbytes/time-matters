@@ -1369,3 +1369,17 @@ source = "directions/d1-duration/stored-ion-rates/pion-muon.md"
 note = "This follows D1-085 and assumes the D1-080 mapping for each separate bound. A composite pion or ion needs independent effective-carrier evidence."
 assumes = ["D1-080", "D1-085", "D1-090"]
 evidence = ["tests/test_flight_dilation.py::test_primary_flight_screen_requires_matched_speed_and_more_precision"]
+
+[[claim]]
+id = "D1-093"
+title = "A matched journey clock can miss the rest survival prediction"
+statement = "At g=0.022 the single-plateau journey with a one-step ramp reads 64.126 rest steps. Its parent survival is 0.374885 against a rest prediction of 0.467793. The largest actual-age residual falls below 0.00770 and 0.00140 for eight- and 32-step ramps."
+kind = "computation"
+status = "computed"
+novelty = "unknown"
+direction = "d1"
+since = "0.10.40"
+source = "directions/d1-duration/matched-journeys/README.md"
+note = "Sharp switching gives a 9.29 percentage point rest-prediction error. All 20 eligible comparisons between moving routes lie below one point."
+assumes = ["D1-007", "D1-012"]
+evidence = ["tests/test_journey_decision.py::test_abrupt_switch_misses_rest_and_smooth_pairs_stay_below_threshold"]

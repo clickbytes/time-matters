@@ -241,3 +241,5 @@ The arrow of time and the order of events (ARC-043). D1 concerns duration only.
 - J. Barbour, *The Nature of Time* (2009), [arXiv:0903.3489](https://arxiv.org/abs/0903.3489).
 - *Jacobi's Principle and the Disappearance of Time*, [arXiv:0804.2900](https://arxiv.org/abs/0804.2900).
 - E. Anderson, *Machian time is to be abstracted from what change?*, [arXiv:1209.1266](https://arxiv.org/abs/1209.1266).
+
+[D1-093 — A matched journey clock can miss the rest survival prediction](../../directions/d1-duration/matched-journeys/README.md). Sharp switching gives a 9.29 percentage point rest-prediction error. All 20 eligible comparisons between moving routes lie below one point.

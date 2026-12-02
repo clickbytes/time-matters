@@ -2,6 +2,7 @@
 
 | Entity | Operational meaning | Where it enters the argument |
 |---|---|---|
+| Coherence age along a journey | Accumulated phase of two rest-calibrated internal levels, counted continuously wherever the contrast stays above the readout floor. | [D1-093 — A matched journey clock can miss the rest survival prediction](../directions/d1-duration/matched-journeys/README.md) |
 | Earth-source composition contrast | Difference of hydrogen and signed binding mass shares across one passive free-fall test pair. | [ARC-105](../directions/d3-time-and-matter/fall-composition.md) |
 | Normalized flight/rest ratio | Measured laboratory lifetime divided by its independent rest reference and the measured Lorentz factor. | [D1-092](../directions/d1-duration/stored-ion-rates/pion-muon.md) |
 | Phase response in a field | Derivative of the phase difference between packets with the same initial shape and slightly different internal energy. | [D1-091](../directions/d1-duration/rate-and-inertia/field.md) |
