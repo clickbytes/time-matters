@@ -9,6 +9,12 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.36 — 2026-12-02
+
+[D1-090](directions/d1-duration/common-time/contact-pair.md). For distinguishable walkers with phases (0.2,0.2) or (0.2,0.4) and contact phases plus or minus pi/3 or pi/2, isolated spectrum is certified near selected bands through |K|=0.60, except for the unequal pi/3 case where the connected enclosure reaches 0.4822. Neither the summed rest phase nor the measured rest phase determines both group velocity and response to a symmetric internal phase shift.
+
+D1-090 answers the tested D1-073 composite models, not general composition. Ion extrapolation needs a calibrated effective carrier.
+
 ## 0.10.35 — 2026-12-02
 
 [D1-089](proofs/D1-089.md). The three tested split-step products have non-affine complex branch points, excluding an identically vanishing Hessian on smooth resting branches with 0 < m < pi. In a four-component step with a specified mixing coin and one- and two-site shifts, the coefficient of k^2 in the Hessian determinant is -70-44 sqrt(2) at m=pi/8. The simple resting branch on 0 < m < pi/4 cannot be developable on an open patch.

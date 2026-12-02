@@ -1063,7 +1063,7 @@ direction = "d1"
 since = "0.10.25"
 assumes = ["D1-069", "D1-071"]
 source = "directions/d1-duration/common-time/README.md"
-note = "The square law of D1-069 makes the answer observable in principle: with the total rest energy an ion deviates thousands of times more than an electron or a muon at the same speed, with the gaps of constituents it does not. First calculation: two excitations of the walk bound by an interaction, the dispersion of their centre of mass, and its limiting speed against the cosine of the summed gaps. If the bound pair follows the summed gap, D1-071 stands and bodies beyond pi/2 are outside the model; if it follows the constituents, D1-072 has to be redone with the masses of constituents."
+note = "D1-090 answers the tested D1-073 composite models, not general composition. Ion extrapolation needs a calibrated effective carrier. The square law of D1-069 makes the answer observable in principle: with the total rest energy an ion deviates thousands of times more than an electron or a muon at the same speed, with the gaps of constituents it does not. First calculation: two excitations of the walk bound by an interaction, the dispersion of their centre of mass, and its limiting speed against the cosine of the summed gaps. If the bound pair follows the summed gap, D1-071 stands and bodies beyond pi/2 are outside the model; if it follows the constituents, D1-072 has to be redone with the masses of constituents."
 
 [[claim]]
 id = "D1-074"
@@ -1327,3 +1327,17 @@ note = "D1-089 excludes specified local families. The general existence question
 proof = "proofs/D1-089.md"
 assumes = ["D1-074", "D1-082"]
 evidence = ["tests/test_local_common_time.py::test_higher_range_branch_points_and_four_band_hessian"]
+
+[[claim]]
+id = "D1-090"
+title = "A contact-bound carrier is not determined by one rest phase"
+statement = "For distinguishable walkers with phases (0.2,0.2) or (0.2,0.4) and contact phases plus or minus pi/3 or pi/2, isolated spectrum is certified near selected bands through |K|=0.60, except for the unequal pi/3 case where the connected enclosure reaches 0.4822. Neither the summed rest phase nor the measured rest phase determines both group velocity and response to a symmetric internal phase shift."
+kind = "computation"
+status = "computed"
+novelty = "unknown"
+direction = "d1"
+since = "0.10.36"
+source = "directions/d1-duration/common-time/contact-pair.md"
+note = "D1-090 answers the tested D1-073 composite models, not general composition. Ion extrapolation needs a calibrated effective carrier."
+assumes = ["D1-007", "D1-071"]
+evidence = ["tests/test_contact_pair.py::test_saved_isolation_scan_and_cut_enclosures"]

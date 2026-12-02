@@ -306,6 +306,10 @@ D1-088 answers the synthetic D1-063 design for this conservative continuous-shar
 
 D1-089 excludes specified local families. The general existence question D1-077 remains open. [Study and reproduction](../proofs/D1-089.md).
 
+### Research update D1-090
+
+D1-090 answers the tested D1-073 composite models, not general composition. Ion extrapolation needs a calibrated effective carrier. [Study and reproduction](../directions/d1-duration/common-time/contact-pair.md).
+
 ## References
 
 - J. Barbour, B. Bertotti, *Mach's principle and the structure of dynamical theories*, Proc. R. Soc. A 382, 295 (1982).

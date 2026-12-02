@@ -2,6 +2,7 @@
 
 | Entity | Operational meaning | Where it enters the argument |
 |---|---|---|
+| Contact-bound mode | A relative-coordinate spectral state separated from the free two-walker continuum. | [D1-090](../directions/d1-duration/common-time/contact-pair.md) |
 | Simple resting branch | An isolated eigenphase that equals the designated positive rest phase at zero momentum and extends analytically nearby. | [D1-089](../proofs/D1-089.md) |
 | Calibrated step share | Fraction of an internal phase that couples directly to a network step, bounded by inversion of moving count bands. | [D1-088](../directions/d1-duration/weighted-trigger/share.md) |
 | Conditional parent survival | Probability of returning to the prepared parent conditional on a Fourier pointer tick. | [D1-087](../directions/d1-duration/fixed-clock/decay.md) |

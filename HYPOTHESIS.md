@@ -1,6 +1,6 @@
 # HRCM — current formulation
 
-**Version:** 0.10.35 · **Date:** 2026-12-02 · **Status:** research programme, not a confirmed theory
+**Version:** 0.10.36 · **Date:** 2026-12-02 · **Status:** research programme, not a confirmed theory
 
 This file is the versioned text of the hypothesis. It changes only on `main`,
 and every change bumps the version (see [WORKFLOW.md](WORKFLOW.md)). The
@@ -280,7 +280,7 @@ several processes under several conditions must factorise (ARC-058).
 D1-068 and D1-069 carry the test out in the walk. D1-074 to D1-076 answer
 D1-047: a common limiting speed exists and is not a common time. Open are
 a strictly local walk with a developable dispersion (D1-077), the gap
-of a composite (D1-073), and the author's question whether a common time
+of a general composite (D1-073), and the author's question whether a common time
 is exact or only as exact as it has been measured (D1-078). Question 3 is the founding idea and is answered above; the other
 nineteen are open, and the [intake note](reviews/0.10.24.md) says what the registry
 holds for each. The statement and the central question at the top are

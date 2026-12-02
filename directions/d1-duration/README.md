@@ -24,6 +24,8 @@ are open now are listed in the [research queue](../../TODO.md) and in the
 
 ## Results so far
 
+[D1-090](common-time/contact-pair.md). D1-090 answers the tested D1-073 composite models, not general composition. Ion extrapolation needs a calibrated effective carrier.
+
 [D1-089](../../proofs/D1-089.md). D1-089 excludes specified local families. The general existence question D1-077 remains open.
 
 [Claim-by-claim literature screen](literature-common-time/screen.md). Novelty stays unknown where the readings do not decide the full claim.
@@ -79,8 +81,7 @@ every process has the same share of internal energy without inertia
 rates miss it by one term, a product of a factor of the carrier and a
 factor of the speed (D1-069). With one lattice step for all matter
 (D1-071) the deviation grows with the square of the mass, so a clock on
-ions bounds what a muon lifetime may show (D1-072). What the gap of a
-composite is stays open (D1-073).
+ions bounds what a muon lifetime may show (D1-072). The effective gap of a general composite remains open (D1-073). Neither gap recipe works for the selected contact-pair bands (D1-090).
 
 The [rate-and-inertia study](rate-and-inertia/README.md) takes up the
 author's aim to prove that time is strictly tied to matter (D1-064). For

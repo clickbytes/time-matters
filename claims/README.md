@@ -5,11 +5,11 @@ Generated from the [claim registry](../registry). Use the permanent ID to link t
 | direction | assumed | derived | checked | reproduced | computed | reported | open | answered | refuted | withdrawn | total |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | core |  | 1 |  | 13 |  | 3 | 34 | 1 |  |  | 52 |
-| d1 | 5 | 37 | 1 | 2 | 31 | 2 | 7 | 11 |  |  | 96 |
+| d1 | 5 | 37 | 1 | 2 | 32 | 2 | 7 | 11 |  |  | 97 |
 | d3 | 1 | 9 | 1 | 2 |  | 2 |  | 1 | 1 | 1 | 18 |
 | d4 | 2 | 5 |  | 5 |  | 3 | 1 |  |  |  | 16 |
 | d5 | 2 | 12 |  | 2 | 2 |  | 1 | 3 |  |  | 22 |
-| all | 10 | 64 | 2 | 24 | 33 | 10 | 43 | 16 | 1 | 1 | 204 |
+| all | 10 | 64 | 2 | 24 | 34 | 10 | 43 | 16 | 1 | 1 | 205 |
 
 ## CORE
 
@@ -1551,7 +1551,7 @@ Assumes [D1-069](#d1-069), [D1-071](#d1-071), [D1-046](#d1-046)
 
 Gap coupling adds every internal energy to the gap, so the limiting speed cos(theta) of a carrier falls as its rest energy grows, and no excitation has a rest phase above pi/2 per step. Is a composite body one excitation with the gap of its total rest energy, as D1-071 takes it, or do its constituents keep gaps of their own, and which of the two do the deviations of D1-069 follow?
 
-The square law of D1-069 makes the answer observable in principle: with the total rest energy an ion deviates thousands of times more than an electron or a muon at the same speed, with the gaps of constituents it does not. First calculation: two excitations of the walk bound by an interaction, the dispersion of their centre of mass, and its limiting speed against the cosine of the summed gaps. If the bound pair follows the summed gap, D1-071 stands and bodies beyond pi/2 are outside the model; if it follows the constituents, D1-072 has to be redone with the masses of constituents.
+D1-090 answers the tested D1-073 composite models, not general composition. Ion extrapolation needs a calibrated effective carrier. The square law of D1-069 makes the answer observable in principle: with the total rest energy an ion deviates thousands of times more than an electron or a muon at the same speed, with the gaps of constituents it does not. First calculation: two excitations of the walk bound by an interaction, the dispersion of their centre of mass, and its limiting speed against the cosine of the summed gaps. If the bound pair follows the summed gap, D1-071 stands and bodies beyond pi/2 are outside the model; if it follows the constituents, D1-072 has to be redone with the masses of constituents.
 
 Assumes [D1-069](#d1-069), [D1-071](#d1-071)
 
@@ -1752,6 +1752,18 @@ Assumes [D1-074](#d1-074), [D1-082](#d1-082)
 Source · proofs/D1-089.md
 
 [Record](../registry/d1.toml) · [Proof](../proofs/D1-089.md) · [test_higher_range_branch_points_and_four_band_hessian](../tests/test_local_common_time.py)
+
+### D1-090
+
+**A contact-bound carrier is not determined by one rest phase** · computation · computed · novelty unknown · since 0.10.36
+
+For distinguishable walkers with phases (0.2,0.2) or (0.2,0.4) and contact phases plus or minus pi/3 or pi/2, isolated spectrum is certified near selected bands through |K|=0.60, except for the unequal pi/3 case where the connected enclosure reaches 0.4822. Neither the summed rest phase nor the measured rest phase determines both group velocity and response to a symmetric internal phase shift.
+
+D1-090 answers the tested D1-073 composite models, not general composition. Ion extrapolation needs a calibrated effective carrier.
+
+Assumes [D1-007](#d1-007), [D1-071](#d1-071)
+
+[Record](../registry/d1.toml) · [test_saved_isolation_scan_and_cut_enclosures](../tests/test_contact_pair.py) · [Study](../directions/d1-duration/common-time/contact-pair.md)
 
 ## D3
 

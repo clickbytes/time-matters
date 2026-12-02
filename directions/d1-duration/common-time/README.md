@@ -1,5 +1,7 @@
 # Do the processes of the walk share a common time?
 
+**Follow-up D1-090.** D1-090 answers the tested D1-073 composite models, not general composition. Ion extrapolation needs a calibrated effective carrier. [Study and reproduction](../../../directions/d1-duration/common-time/contact-pair.md).
+
 **D1-068 to D1-073, answering ARC-058.** The author's test of 2026-12-01
 says that several processes share a common time when their rates under
 several conditions factorise: one number for each process times one number
@@ -127,7 +129,7 @@ $\pi/2$.
   different speeds.
 - **Composite carriers.** D1-072 treats an ion as one excitation with the
   gap of its total rest energy. Whether that is right is D1-073, and the
-  bound changes by orders of magnitude if it is not.
+  bound changes by orders of magnitude if it is not. The later [contact-pair test](contact-pair.md) does not justify either single-gap recipe.
 - **Finite counts.** How well count records establish equal shares is still
   D1-063.
 - **A line, and quoted measurements.** The walk has one space dimension. The

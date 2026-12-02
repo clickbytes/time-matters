@@ -2,6 +2,8 @@
 
 ## Current handover
 
+[D1-090](directions/d1-duration/common-time/contact-pair.md). D1-090 answers the tested D1-073 composite models, not general composition. Ion extrapolation needs a calibrated effective carrier.
+
 [D1-089](proofs/D1-089.md). D1-089 excludes specified local families. The general existence question D1-077 remains open.
 
 [D1-088](directions/d1-duration/weighted-trigger/share.md). D1-088 answers the synthetic D1-063 design for this conservative continuous-share certificate, not the optimal attainable limit.
