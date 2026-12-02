@@ -1,0 +1,36 @@
+name: paper
+
+# Compile the paper and the LaTeX supplement on every push that touches them,
+# so that a release tag never meets a document that fails to build.
+
+on:
+  push:
+    paths:
+      - "paper/**"
+      - "tools/render_papers.py"
+      - ".github/workflows/paper.yml"
+  pull_request:
+    paths:
+      - "paper/**"
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --locked
+      - run: uv run --locked python build.py --check
+      - name: Install pandoc and LaTeX
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q --no-install-recommends pandoc latexmk lmodern \
+            texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended
+      - run: uv run --locked python tools/render_papers.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: papers
+          path: build/*.pdf

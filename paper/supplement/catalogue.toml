@@ -1,0 +1,145 @@
+# Catalogue of the supplement "Open paradoxes and the HRCM lattice model".
+#
+# One entry per paradox. build.py turns this file into the catalogue table of
+# the LaTeX supplement (generated/catalogue.tex) and of its README.
+#
+# verdict:
+#   planned       a chapter with a calculation is scheduled
+#   new           the model says something the literature does not, and it can be tested
+#   known         the model reproduces an existing answer under another name
+#   out-of-reach  the model has no means to address the question
+#   solved        resolved in the literature; listed, not tested
+#
+# question: the core question of HYPOTHESIS.md or ARC claim the chapter bears
+# on, as the anti-drift rule of 0.10.45 requires. Empty for entries that are
+# not tested.
+
+[[paradox]]
+id = "P01"
+name = "Tunnelling time"
+literature = "open"
+problem = "How long does a particle spend inside a barrier it crosses by tunnelling? Dwell, phase and Larmor times disagree, and the phase time saturates with barrier length (Hartman effect). Measured with a Larmor clock in rubidium atoms in 2020; the meaning of the number is disputed."
+model = "Every carrier holds its own clock, the rest phase. A barrier on the lattice and the phase the carrier gathers inside it give a carried time to compare with the other clocks, under the strict light cone of the walk."
+question = "Whether carried time is always an ordinary count of ticks: non-negative and never shorter than the light-crossing time (D1-064)."
+verdict = "planned"
+order = 1
+
+[[paradox]]
+id = "P02"
+name = "Time of arrival"
+literature = "open"
+problem = "Quantum mechanics has no time operator (Pauli), so the distribution of the instant a particle reaches a detector has no standard rule. Flux, Kijowski and other proposals differ."
+model = "Time on the lattice is a discrete count of steps carried by the particle, so a first-arrival distribution follows from counting steps."
+question = "Whether time carried by matter fixes an arrival distribution without an added rule, with the detector as a physical interaction (D1-064, principle 2)."
+verdict = "planned"
+order = 2
+
+[[paradox]]
+id = "P03"
+name = "Problem of time in quantum gravity"
+literature = "open"
+problem = "The Wheeler-DeWitt equation contains no time. Page and Wootters (1983) read time as a correlation between a clock and the rest of the matter."
+model = "The relational reading is the thesis of the programme and is not new. The fifth-coordinate study (D1-099) is to be set against the Page-Wootters construction."
+question = "Whether D1-099 is the Page-Wootters construction for one carrier (D1-095)."
+verdict = "planned"
+order = 3
+
+[[paradox]]
+id = "P04"
+name = "Arrow of time (Loschmidt)"
+literature = "open"
+problem = "The microscopic laws are reversible while the world has a direction. The usual answer is a low-entropy initial state, which is itself unexplained."
+model = "The step of the walk is unitary and reversible, so the model inherits the problem."
+question = "None that a calculation could change: the note records why."
+verdict = "planned"
+order = 4
+
+[[paradox]]
+id = "P05"
+name = "Charge in free fall"
+literature = "largely resolved, debated"
+problem = "An accelerated charge radiates, a freely falling one does not accelerate in the sense of Einstein. Whether it radiates, and for whom."
+model = "Free fall is studied in D1-096 to D1-102, but the model has no electromagnetic field."
+question = ""
+verdict = "out-of-reach"
+order = 5
+
+[[paradox]]
+id = "P06"
+name = "Hubble tension"
+literature = "open"
+problem = "Early- and late-universe measurements of the expansion rate differ (about 67 and 73 km/s/Mpc) beyond their errors."
+model = "A change of units (D3-015) can read expansion as growing masses (Wetterich), but it changes no dimensionless observable and so cannot remove a tension between observations."
+question = ""
+verdict = "out-of-reach"
+order = 6
+
+[[paradox]]
+id = "P07"
+name = "Black hole information"
+literature = "open, with recent progress"
+problem = "Whether information that falls into a black hole returns in its radiation. Island computations since 2019 reproduce the Page curve."
+model = "The model has no horizon and no gravity beyond a fixed field."
+question = ""
+verdict = "out-of-reach"
+order = 7
+
+[[paradox]]
+id = "P08"
+name = "Measurement problem"
+literature = "open"
+problem = "Why a measurement yields one outcome (Schroedinger's cat, Wigner's friend, Frauchiger-Renner)."
+model = "The walk is ordinary unitary quantum mechanics and adds no rule for outcomes."
+question = ""
+verdict = "out-of-reach"
+order = 8
+
+[[paradox]]
+id = "P09"
+name = "Cosmological constant"
+literature = "open"
+problem = "Estimates of the vacuum energy exceed the observed value by many orders of magnitude."
+model = "The model has no quantum fields and no gravity of its own."
+question = ""
+verdict = "out-of-reach"
+order = 9
+
+[[paradox]]
+id = "P10"
+name = "Neutron lifetime"
+literature = "open"
+problem = "Beam and bottle measurements of the neutron lifetime differ by about 9 s in about 880 s."
+model = "The model describes no weak decay."
+question = ""
+verdict = "out-of-reach"
+order = 10
+
+[[paradox]]
+id = "P11"
+name = "Dark matter and the lithium problem"
+literature = "open"
+problem = "Galaxies move as if unseen mass were present; primordial nucleosynthesis predicts about three times the observed lithium-7."
+model = "The model has no cosmology."
+question = ""
+verdict = "out-of-reach"
+order = 11
+
+[[paradox]]
+id = "P12"
+name = "Twin paradox"
+literature = "solved"
+problem = "Two twins age differently after one travels."
+model = "Reproduced by the carried rest phase (D1-071) as in special relativity."
+question = ""
+verdict = "solved"
+order = 12
+
+[[paradox]]
+id = "P13"
+name = "Olbers' paradox, Maxwell's demon, Gibbs paradox"
+literature = "solved"
+problem = "Dark night sky; a demon sorting molecules; entropy of mixing identical gases."
+model = "Not tested."
+question = ""
+verdict = "solved"
+order = 13

@@ -35,8 +35,9 @@ def absolute_links(text, ref):
 def notes(changelog, version):
     date, body = section(changelog, version)
     tag = f"hrcm-{version}"
-    head = (f"HRCM {version} of {date}. The paper of this release is attached as Markdown and HTML, "
-            f"and the offline book as a zip. [Changelog]({REPOSITORY}/blob/{tag}/CHANGELOG.md).")
+    head = (f"HRCM {version} of {date}. Attached: the paper as PDF, Markdown and HTML, the supplement "
+            f"on open paradoxes as PDF (LaTeX), and the offline book as a zip. "
+            f"[Changelog]({REPOSITORY}/blob/{tag}/CHANGELOG.md).")
     return head + "\n\n" + absolute_links(body, tag) + "\n"
 
 

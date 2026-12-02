@@ -1,7 +1,8 @@
 name: release
 
 # A pushed tag hrcm-X.Y.Z becomes a GitHub release that carries the paper
-# (Markdown and HTML), the offline book and the changelog section as notes.
+# (PDF, Markdown and HTML), the LaTeX supplement as PDF, the offline book and
+# the changelog section as notes.
 
 on:
   push:
@@ -23,20 +24,21 @@ jobs:
           version="${GITHUB_REF_NAME#hrcm-}"
           grep -q "^version = \"$version\"" pyproject.toml
           grep -q "^\*\*Version:\*\* $version " paper/paper.md
+          grep -q "^\\\\newcommand{\\\\hrcmversion}{$version}" paper/supplement/paradoxes.tex
           uv run --locked python build.py --check
       - run: uv run --locked --group book python tools/compile_book.py
-      - name: Render the paper
+      - name: Install pandoc and LaTeX
         run: |
-          sudo apt-get update -q && sudo apt-get install -y -q pandoc
-          pandoc paper/paper.md --standalone --mathml --metadata pagetitle="HRCM ${GITHUB_REF_NAME#hrcm-}" \
-            --resource-path=paper -o build/paper.html
-          cp paper/paper.md build/paper.md
+          sudo apt-get update -q
+          sudo apt-get install -y -q --no-install-recommends pandoc latexmk lmodern \
+            texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended
+      - run: uv run --locked python tools/render_papers.py
       - run: uv run --locked python tools/release_notes.py "${GITHUB_REF_NAME#hrcm-}" build/release-notes.md
       - name: Create or update the release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          files="build/paper.md build/paper.html build/hrcm-book.zip"
+          files="build/paper.pdf build/supplement-paradoxes.pdf build/paper.md build/paper.html build/hrcm-book.zip"
           if gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1; then
             gh release edit "$GITHUB_REF_NAME" --notes-file build/release-notes.md
             gh release upload "$GITHUB_REF_NAME" $files --clobber

@@ -5,6 +5,7 @@ import re
 from collections import Counter
 from pathlib import Path
 
+from hrcm import supplement
 from hrcm.registry import DIRECTIONS, ROOT, STATUSES, load, summary, validate
 
 REPOSITORY = "https://github.com/clickbytes/time-matters"
@@ -94,6 +95,7 @@ def generated(records):
     block = status_block(records, (ROOT / "CHANGELOG.md").read_text(encoding="utf-8"),
                          (ROOT / "paper/paper.md").exists())
     files[Path("README.md")] = readme_with_status(readme, block)
+    files.update(supplement.generated())
     return files
 
 

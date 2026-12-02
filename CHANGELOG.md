@@ -7,7 +7,7 @@ and have no tags.
 
 ## Unreleased
 
-Nothing yet.
+A [supplement on open paradoxes](paper/supplement/README.md) starts, written in LaTeX with every number generated from Python. Its catalogue lists thirteen paradoxes: four get a chapter with a calculation or a reading (tunnelling time, time of arrival, the problem of time in quantum gravity, the arrow of time), seven are out of reach of the lattice model, two are solved. Each chapter names the question of the hypothesis it bears on and ends with a verdict: new, known or out of reach. No calculation has run yet. Releases now attach the paper as PDF and the supplement as PDF, and a workflow compiles both on every push that touches `paper/`.
 
 ## 0.10.52 — 2026-12-02
 
