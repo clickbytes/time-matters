@@ -3,6 +3,28 @@
 How the hypothesis is versioned, how work is split into branches, and how a
 result moves from a branch into the main line.
 
+## Working on one claim
+
+From a checkout, start with the registry ID. The first command prints the claim, its assumptions, evidence and source. For studies with a replay recipe it also prints the next experiment, limits, protocol and test files.
+
+~~~sh
+uv run --locked context D3-010
+uv run --locked check D3-010
+uv run --locked check D3-010 --release
+~~~
+
+The middle command runs the study tests. Other claims with executable registry evidence can run those individual tests. Release recipes currently cover D1-093, D1-094 and D3-010. To add one, register the result in the claim registry and add its files and short experimental handover to [tools/studies.toml](tools/studies.toml). The claim source points to the study note alongside the protocol and the two scripts.
+
+Release mode runs the generator in a fresh directory, compares every named CSV with its saved table, runs the independent verifier against the **new** tables, then runs the full suite, registry checks and the offline book build (which checks the generated indexes). It reports the first mismatch by file, row and column. Each invocation keeps separate logs under `build/checks/`. Stage new book inputs before the build. Commits, identity checks and publication follow the release procedure below.
+
+On a tag push, CI briefly waits for a simultaneous main push to appear. A successful main push for the exact checked-out commit and its downloadable book satisfy tag verification. The tag summary links to that artifact. Missing, unsuccessful, expired or timed-out evidence triggers full tests and a fresh book build on the tag.
+
+### D3-010 replay benchmark
+
+On 2 December 2026 the study note and next-experiment review at `hrcm-0.10.42` contained 1,456 tokens together (852 for the study note alone). The complete `context D3-010` output took 253 tokens with the same `o200k_base` tokenizer. These counts measure the text supplied to a reader. Conversation overhead depends on the client.
+
+On one Windows workstation, seven manual validation commands in a fresh checkout of `hrcm-0.10.42` took 542.7 s after environment setup. One `check D3-010 --release` invocation took 432.0 s, including the 13 new tooling tests. Both sequential runs used one OpenBLAS thread and reproduced the same 40 settings and two pause controls. This single timing includes variable suite and book-build costs. The focused command ran four study tests in 1.0 s including startup. The independent coverage check differed from simulation by at most 0.000749.
+
 ## Three layers of versioning
 
 | Layer | What it versions | Where |

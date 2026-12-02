@@ -4,21 +4,34 @@ on:
   push:
   pull_request:
 
+permissions:
+  contents: read
+  actions: read
+
 jobs:
   pytest:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Look for a verified book from main
+        id: tag
+        if: github.ref_type == 'tag'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python tools/tag_ci.py
       - uses: astral-sh/setup-uv@v6
-      - run: uv sync --locked
-      - run: uv run pytest
-      - run: uv run python -m hrcm.registry --check
-      - run: uv run python build.py --check
-        if: github.ref == 'refs/heads/main' || github.base_ref == 'main'
-      - run: uv run --locked --group book python tools/compile_book.py
-        if: github.ref == 'refs/heads/main' || github.base_ref == 'main'
+        if: steps.tag.outputs.reuse != 'true'
+      - if: steps.tag.outputs.reuse != 'true'
+        run: uv sync --locked
+      - if: steps.tag.outputs.reuse != 'true'
+        run: uv run --locked pytest
+      - if: steps.tag.outputs.reuse != 'true'
+        run: uv run --locked python -m hrcm.registry --check
+      - if: steps.tag.outputs.reuse != 'true' && (github.ref == 'refs/heads/main' || github.base_ref == 'main' || github.ref_type == 'tag')
+        run: uv run --locked --group book python tools/compile_book.py
       - uses: actions/upload-artifact@v4
-        if: github.ref == 'refs/heads/main' || github.base_ref == 'main'
+        if: steps.tag.outputs.reuse != 'true' && (github.ref == 'refs/heads/main' || github.base_ref == 'main' || github.ref_type == 'tag')
         with:
           name: hrcm-book
           path: build/hrcm-book.zip
+          if-no-files-found: error

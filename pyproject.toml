@@ -12,6 +12,10 @@ dependencies = [
     "sympy>=1.13",
 ]
 
+[project.scripts]
+context = 'hrcm.study_tools:context'
+check = 'hrcm.study_tools:check'
+
 [dependency-groups]
 book = [
     "pypandoc-binary>=1.17",

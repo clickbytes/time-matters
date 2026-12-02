@@ -1,0 +1,26 @@
+# Paths in tests and modules are relative to the repository root.
+# Replays write the named tables with --out. Independent audits accept --data.
+[D1-093]
+module = "src/hrcm/journey_clock.py"
+tests = ["tests/test_journey_clock.py", "tests/test_journey_decision.py", "tests/test_matched_journey_verification.py"]
+tables = ["clock-matches.csv", "results.csv", "pairs.csv", "controls.csv"]
+groups = ["plot"]
+next = "Change the ramp shape at fixed endpoints and retest the 9.29 percentage point residual."
+limit = "No sharp-ramp pair qualified at the same clock age."
+preparation = "Independent positive-X copies, continuous phase tracking and contrast of at least 0.8."
+
+[D1-094]
+module = "src/hrcm/boson_probes.py"
+tests = ["tests/test_boson_probes.py", "tests/test_boson_decision.py", "tests/test_boson_probe_verification.py"]
+tables = ["bands.csv", "responses.csv", "convergence.csv", "decisions.csv"]
+next = "Refine the momentum grid on larger rings at matched speeds and retest the trimer-to-tetramer increase."
+limit = "Five of nine strength-speed combinations were unresolved."
+preparation = "Lowest band on 12-, 18- and 24-site attractive rings with one- and two-site hopping probes."
+
+[D3-010]
+module = "src/hrcm/trace_clocks.py"
+tests = ["tests/test_trace_clocks.py", "tests/test_trace_clock_decision.py", "tests/test_trace_clock_verification.py"]
+tables = ["results.csv", "pause-control.csv"]
+next = "At a=1.5 for 32 units, the two-level calibration predicts 36. Freeze the sample size before drawing histories."
+limit = "A silent interval has unbounded length. Finite marker banks can saturate."
+preparation = "Independent blank markers, persistent IDs and calibrated rates a/64 and a²/64 at a=1,2."

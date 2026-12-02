@@ -1,5 +1,21 @@
 # Research queue
 
+## Completed studies and the next experiment
+
+| Release | Result | Remaining question |
+|---|---|---|
+| [0.10.40 · D1-093](directions/d1-duration/matched-journeys/README.md) | Sharp switching produced a 9.29 percentage point survival error against the rest clock. All 20 eligible moving-route comparisons stayed below one point. | No sharp-ramp pair qualified. Change the ramp shape at fixed endpoints. |
+| [0.10.41 · D1-094](directions/d1-duration/boson-probes/README.md) | A fourth boson increased probe disagreement in four of nine strength–speed combinations. Five remained unresolved. | Refine the momentum grid on larger rings at matched speeds. |
+| [0.10.42 · D3-010 and D3-011](directions/d3-time-and-matter/trace-clocks/README.md) | Both marker banks ordered 399,506 of 400,000 pairs, with 494 ties. Two calibrated hazards identify active duration. A silent interval can last arbitrarily long. | Test the old calibration at a third activity. |
+
+**Next experiment.** At activity 1.5 for 32 units, the population-limit reading should be 36. Freeze the sample size and a decision rule before drawing histories. Start with `uv run --locked context D3-010` and `uv run --locked check D3-010`. [Series decision](reviews/0.10.42.md) · [Research commands](WORKFLOW.md#working-on-one-claim)
+
+The [simulation audit through 0.10.39](analysis/simulation-audit.md) records the historical replay separately from the three studies.
+
+**Research tooling completed.** The per-claim context card, focused checks, one-command release replay and tag CI reuse are implemented. The [D3-010 replay benchmark](WORKFLOW.md#d3-010-replay-benchmark) records context size, command count and runtime.
+
+## Programme background
+
 Two aims stand side by side. The author's aim of 0.10.22 is to prove that
 time is strictly tied to matter (D1-064): for the rate of processes the tie
 is an identity (D1-065), under the assumption that every internal energy has
@@ -11,14 +27,6 @@ common limiting speed can be had with a second coin, and a common time
 cannot: it needs a developable dispersion, which no two-band family of the
 tested form has (D1-074 to D1-076). The queue follows the
 [all-gaps study](directions/d1-duration/all-gaps/README.md#decision-and-next-branches).
-
-[D1-093 — A matched journey clock can miss the rest survival prediction](directions/d1-duration/matched-journeys/README.md). Repeat the matched-clock test with a different ramp shape at fixed endpoints and check whether the sharp-switching residual persists.
-
-[D1-094 — A fourth bound boson can increase the disagreement between two probes](directions/d1-duration/boson-probes/README.md). Refine the momentum sampling at fixed speed and test the trimer-to-tetramer increase on larger rings.
-
-[D3-010 — Two calibrated marker populations identify active duration](directions/d3-time-and-matter/trace-clocks/README.md). Challenge the two-channel duration calibration with an independently prepared third activity and predict the resulting bias before collecting records.
-
-[Three studies of common time and the next experiment](reviews/0.10.42.md). The next experiment tests a third activity against the original two-channel calibration.
 
 ## Approved series after 0.10.32
 
