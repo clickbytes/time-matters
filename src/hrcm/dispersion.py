@@ -101,3 +101,34 @@ def two_band_condition():
         + (1 - b**2) * a1**2 + 2 * a * a1 * b * b1 - a**2 * b * b2
     )
     return symbols, numerator, cubic
+
+
+def two_band_hessian():
+    """H S^6 and Omega_kk S^3 for Omega = arccos(A c - B), as polynomials in c = cos(kappa).
+
+    S = sin(Omega). The symbols are those of two_band_condition. The first
+    polynomial equals -(1 - (A c - B)^2) times the cubic of that function.
+    """
+    (c, a, b, a1, b1, a2, b2), _, _ = two_band_condition()
+    u = a * c - b
+    first, second = a1 * c - b1, a2 * c - b2
+    in_kk = a * c * (1 - u**2) - a**2 * (1 - c**2) * u
+    in_mm = -(second * (1 - u**2) + first**2 * u)
+    in_km_over_sine = a1 * (1 - u**2) + a * first * u
+    return sp.expand(in_kk * in_mm - (1 - c**2) * in_km_over_sine**2), sp.expand(in_kk)
+
+
+def split_excess(beta, mass, phi):
+    """Rate of the split-step walk with fixed coin phi over Lorentz's rate with the common speed, minus one.
+
+    beta is the group velocity divided by the common limiting speed cos(phi).
+    """
+    return np.sqrt((1 - (beta * np.cos(phi) / np.cos(mass - phi)) ** 2) / (1 - beta**2)) - 1
+
+
+def split_mass_bound(beta, tolerance, phi):
+    """Largest rest phase up to phi whose rate exceeds Lorentz's by at most the tolerance."""
+    cosine_squared = (beta * np.cos(phi)) ** 2 / (1 - (1 + tolerance) ** 2 * (1 - beta**2))
+    if cosine_squared >= 1:
+        return phi
+    return phi - np.arccos(np.sqrt(cosine_squared))

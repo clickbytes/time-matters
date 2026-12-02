@@ -144,6 +144,56 @@ def test_the_two_band_condition_has_only_trivial_solutions():
         assert abs(float(cubic.subs(family).subs(sample).subs(mass, 0.5))) > 1e-3
 
 
+# --- D1-079: two bands of degree one have no common time but an absolute one ---------------
+
+
+def test_the_two_band_determinant_is_the_cubic():
+    (c, a, b, a1, b1, a2, b2), _, cubic = ds.two_band_condition()
+    determinant, curvature = ds.two_band_hessian()
+    assert sp.expand(determinant + (1 - (a * c - b) ** 2) * cubic) == 0
+    assert sp.expand(curvature - a * (c * (1 - a**2 - b**2) + a * b * (1 + c**2))) == 0
+
+
+def test_absolute_time_is_the_only_common_time_of_two_bands():
+    shape = sp.acos(sp.Rational(4, 5) * sp.cos(k - m / 3) - sp.Rational(1, 10))
+    absolute = 2 * m + k / 2 + shape
+    assert sp.simplify(ds.hessian_determinant(absolute, k, m)) == 0
+    speed, rate = sp.diff(shape, k), sp.diff(absolute, m)
+    assert sp.simplify(rate - (2 - speed / 3)) == 0  # linear in the speed: no slowing that is even in it
+    point = {k: 0.7, m: 0.4}
+    curved_phase = m**2 + shape
+    curved_shift = sp.acos(sp.Rational(4, 5) * sp.cos(k - m**2) - sp.Rational(1, 10))
+    for family in (curved_phase, curved_shift):
+        assert abs(float(ds.hessian_determinant(family, k, m).subs(point))) > 1e-2
+
+
+# --- D1-080: the two laws of deviation read through the same measurements ------------------
+
+
+def test_two_walks_two_laws_of_deviation():
+    from scipy import constants
+
+    from hrcm import common_time as ct
+
+    mev = constants.mega * constants.electron_volt
+    ion = (7.0160034 * constants.atomic_mass - constants.electron_mass) * constants.c**2
+    muon = 105.6583755 * mev
+    ion_speed, muon_speed, tolerance = 0.338, np.sqrt(1 - 1 / 29.33**2), 2.3e-9
+    # single step: clocks run slow against special relativity, by the square of the rest phase
+    tangent = ct.tangent_bound(ion_speed, tolerance)
+    single = ct.rate_deficit(muon_speed, np.tan(np.arctan(np.sqrt(tangent)) * muon / ion) ** 2)
+    assert single == pytest.approx(4.0e-9, rel=0.01)
+    # split step: clocks run fast against Lorentz's law with the common speed, in proportion to the rest phase
+    for phi, step in ((0.3, 5.81e-33), (0.6, 2.63e-33), (1.0, 1.15e-33)):
+        bound = ds.split_mass_bound(ion_speed, tolerance, phi)
+        assert ds.split_excess(ion_speed, bound, phi) == pytest.approx(tolerance, rel=1e-6)
+        assert bound * np.tan(phi) == pytest.approx(1.783e-8, rel=2e-3)
+        assert bound * constants.hbar / ion == pytest.approx(step, rel=5e-3)
+        split = ds.split_excess(muon_speed, bound * muon / ion, phi)
+        assert split == pytest.approx(2.477e-7, rel=5e-3)
+    assert split / single == pytest.approx(ion / muon, rel=0.01)
+
+
 def test_saved_tables_are_reproduced():
     saved = json.loads((STUDY / "results.json").read_text(encoding="utf-8"))
     for row in saved["split_step"]:
