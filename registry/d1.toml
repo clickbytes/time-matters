@@ -1049,7 +1049,7 @@ direction = "d1"
 since = "0.10.25"
 assumes = ["D1-069", "D1-071", "D1-046"]
 source = "directions/d1-duration/common-time/README.md"
-note = "A conditional illustration of the square law of D1-069: the deviation of a carrier grows with the square of its rest energy, so the heavier clock bounds the lighter one. The measured values are quoted from the abstracts of Botermann et al., Phys. Rev. Lett. 113, 120405 (2014), and Bailey et al., Nature 268, 301 (1977), as in D1-046 and D1-062, and not recomputed; the agreement of the first is taken as the relative agreement of the clock rate. It is not a prediction of the hypothesis: the walk, the coupling and D1-071 are assumed. Published bounds on the spacing of quantum cellular automata from data on Lorentz violation are far stronger (Mlodinow and Brun, Phys. Rev. D 112, 074513, 2025) and were not applied."
+note = "A conditional illustration of the square law of D1-069: the deviation of a carrier grows with the square of its rest energy, so the heavier clock bounds the lighter one. The measured values are quoted from the abstracts of Botermann et al., Phys. Rev. Lett. 113, 120405 (2014), and Bailey et al., Nature 268, 301 (1977), as in D1-046 and D1-062, and not recomputed; the agreement of the first is taken as the relative agreement of the clock rate. It is not a prediction of the hypothesis: the walk, the coupling and D1-071 are assumed. The bounds on the spacing of quantum cellular automata of Mlodinow and Brun (Phys. Rev. D 112, 074513, 2025) are for massless particles in three dimensions and do not apply to this law (D1-083)."
 evidence = ["tests/test_common_time.py::test_ion_clocks_bound_the_step_and_fix_what_muons_may_show"]
 
 [[claim]]
@@ -1096,7 +1096,7 @@ since = "0.10.26"
 assumes = ["D1-007", "D1-059"]
 proof = "proofs/D1-075.md"
 source = "directions/d1-duration/all-gaps/README.md"
-note = "Answers the literal form of D1-047: excitations of different rest phases can share one limiting speed. A common limiting speed is not a common time, because the rate law follows the coin that carries the energy. A carrier at its limiting speed still ages, except in the gapless limit. The deviation from Lorentz's law is of first order in the rest phase here and of second order in the single-step walk (D1-069), so the square law of D1-072 is a property of that walk and not of the class. The split-step walk and its Dirac limit with a tunable speed are known (Kitagawa and others, Phys. Rev. A 82, 033429, 2010; Mallick and Chandrashekar, 2016, recalled and not checked); the statements here are elementary consequences of its dispersion."
+note = "Answers the literal form of D1-047: excitations of different rest phases can share one limiting speed. A common limiting speed is not a common time, because the rate law follows the coin that carries the energy. A carrier at its limiting speed still ages, except in the gapless limit. The deviation from Lorentz's law is of first order in the rest phase here and of second order in the single-step walk (D1-069), so the square law of D1-072 is a property of that walk and not of the class. The split-step walk and its Dirac limit with a tunable speed are known (Kitagawa and others, Phys. Rev. A 82, 033429, 2010; Mallick and Chandrashekar, Sci. Rep. 6, 25779, 2016, arXiv:1509.08851, located by search and not read); the statements here are elementary consequences of its dispersion."
 evidence = [
     "tests/test_dispersion.py::test_split_step_dispersion_and_its_reduction_to_the_walk",
     "tests/test_dispersion.py::test_split_step_derivatives_are_those_of_the_eigenphase",
@@ -1134,7 +1134,7 @@ direction = "d1"
 since = "0.10.26"
 assumes = ["D1-074", "D1-076"]
 source = "directions/d1-duration/all-gaps/README.md"
-note = "What is left of D1-047 after D1-074 to D1-076. Steps with exponentially decaying hopping can do it for rest phases near a given one; two-band walks of the form of D1-076 cannot. For a strictly local step exp(-i omega) is a root of a polynomial whose coefficients are Laurent polynomials in exp(i k), which is the constraint to use. D1-079 closes the two-band case of degree one, including a momentum of rest that moves with m. First calculations now: two bands with higher powers of exp(i k), as in a product of several steps; then a four-component register, for which the determinant condition can be tested on the characteristic polynomial without solving for omega. The walk of Apadula, Bisio, D'Ariano and Perinotti with the mass as a degree of freedom (J. Math. Phys. 61, 082202, 2020) has to be read first. A proof that no strictly local family exists would make a deviation from a common time a property of every such model; an example would be the model to move to."
+note = "What is left of D1-047 after D1-074 to D1-076. Steps with exponentially decaying hopping can do it for rest phases near a given one; two-band walks of the form of D1-076 cannot. For a strictly local step exp(-i omega) is a root of a polynomial whose coefficients are Laurent polynomials in exp(i k), which is the constraint to use. D1-079 closes the two-band case of degree one, including a momentum of rest that moves with m. First calculations now: two bands with higher powers of exp(i k), as in a product of several steps; then a four-component register, for which the determinant condition can be tested on the characteristic polynomial without solving for omega. The walk of Apadula, Bisio, D'Ariano and Perinotti with the mass as a degree of freedom (J. Math. Phys. 61, 082202, 2020) has been read in part: it is the D1-007 walk itself, with the gap made a variable conjugate to proper time, and its symmetry transformations change the gap. It gives no walk with a developable dispersion and does not answer this question (D1-081). D1-082 adds a necessary condition for two bands of any range: the branch points of the dispersion must move in straight lines. A proof that no strictly local family exists would make a deviation from a common time a property of every such model; an example would be the model to move to."
 
 [[claim]]
 id = "D1-078"
@@ -1180,5 +1180,52 @@ direction = "d1"
 since = "0.10.29"
 assumes = ["D1-069", "D1-071", "D1-072", "D1-075"]
 source = "directions/d1-duration/two-readings/README.md"
-note = "The second reading of D1-078, a common time that is only as exact as it has been measured. Both walks pass every measurement if the step is short enough, and they differ in the sign of the deviation, in its growth with the rest energy, first power against second, and in a free angle. One kind of matter at several speeds cannot tell them apart, because both laws have the same dependence on speed; two kinds at one speed can, by the sign and by the ratio of their deviations. Neither deviation has been seen. Conditional on the walks, on gap coupling and on D1-071, with measured values quoted from abstracts as in D1-072; not a prediction of the hypothesis. Published bounds on the spacing of quantum cellular automata are stronger and were not applied."
+note = "The second reading of D1-078, a common time that is only as exact as it has been measured. Both walks pass every measurement if the step is short enough, and they differ in the sign of the deviation, in its growth with the rest energy, first power against second, and in a free angle. One kind of matter at several speeds cannot tell them apart, because both laws have the same dependence on speed; two kinds at one speed can, by the sign and by the ratio of their deviations. Neither deviation has been seen. Conditional on the walks, on gap coupling and on D1-071, with measured values quoted from abstracts as in D1-072; not a prediction of the hypothesis. D1-083 adds a third published test and what a search found about comparisons of two kinds of clocks."
 evidence = ["tests/test_dispersion.py::test_two_walks_two_laws_of_deviation"]
+
+[[claim]]
+id = "D1-081"
+title = "The rate of the single-step walk is the special-relativistic rate times the cosine of the momentum"
+statement = "For the D1-007 walk let E = sin(omega), P = cos(theta) sin(k) and M = sin(theta). Then E^2 = P^2 + M^2 for every gap, the group velocity is P / E, and the gap-coupled rate is R = (M / E) cos(k) = sqrt(1 - v^2) cos(k). Against the special-relativistic rate with the speed of gapless excitations a carried process is slow by the factor cos(k), whatever the gap. With a lattice spacing a the deviation is 1 - cos(p a / hbar): it depends on the momentum of the carrier alone and is of second order in the spacing."
+kind = "theorem"
+status = "derived"
+novelty = "reformulation"
+direction = "d1"
+since = "0.10.30"
+assumes = ["D1-007", "D1-059"]
+proof = "proofs/D1-081.md"
+source = "directions/d1-duration/literature-common-time/README.md"
+note = "D1-069 in one line. The vector (E, P, M) and its null condition are equations 10 and 11 of Apadula, Bisio, D'Ariano and Perinotti (J. Math. Phys. 61, 082202, 2020; arXiv:1806.03940), who use this same walk, treat the gap as a variable conjugate to proper time and find a non-linear realisation of the Poincare group that acts on the gap as well. About three fifths of the paper were read in its HTML version; the factor cos(k) was not found in that part. The walk is exactly relativistic in (E, P, M) with one speed for all gaps; what departs is that phases advance by omega and not by E, and that an internal energy is added to theta at fixed k."
+evidence = ["tests/test_dispersion.py::test_the_walk_has_an_exact_mass_shell_and_its_rate_is_lorentz_times_cos_k"]
+
+[[claim]]
+id = "D1-082"
+title = "A developable dispersion has branch points that move in straight lines"
+statement = "For omega = f(u(k, m)) the determinant of D1-074 is H_omega = f'(u)^2 H_u + f'(u) f''(u) Q with Q = u_kk u_m^2 - 2 u_km u_k u_m + u_mm u_k^2. For two bands, cos(omega) = u, this reads (1 - u^2)^2 H_omega = (1 - u^2) H_u + u Q. If u is analytic in k and H_omega = 0 on an open set, every curve k*(m) of complex momenta with u = 1 or u = -1 and u_k not zero satisfies k*'' = 0: the branch points of the dispersion move along straight lines as the rest phase changes."
+kind = "theorem"
+status = "derived"
+novelty = "unknown"
+direction = "d1"
+since = "0.10.30"
+assumes = ["D1-074"]
+proof = "proofs/D1-082.md"
+source = "directions/d1-duration/literature-common-time/README.md"
+note = "A necessary condition for a common time that uses only where the band edges lie in the complex momentum, for two-band steps of any range. The Dirac cone has the branch points k = +- i m. The D1-007 walk has k = +- i arcosh(1 / cos(m)), which is not affine: a second proof of D1-069. The condition is not sufficient. No literature search was made for it."
+evidence = [
+    "tests/test_dispersion.py::test_determinant_of_a_function_of_u_and_the_dirac_check",
+    "tests/test_dispersion.py::test_branch_points_of_the_walk_do_not_move_in_straight_lines",
+]
+
+[[claim]]
+id = "D1-083"
+title = "Published tests of time dilation, one kind of clock each, read through both laws"
+statement = "Under D1-071, three published agreements of a moving clock with special relativity bound the spacing of the single-step walk through 1 - cos(p a / hbar) and the product of the step and tan(phi) of the split-step walk through m tan(phi) beta^2 / (1 - beta^2). Lithium-7 ions at speed 0.338 within 2.3e-9: 5.70e-21 m and 1.80e-33 s. Lithium-7 ions at speed 0.064 with a test-theory parameter below 8.4e-8: 1.23e-20 m and 8.4e-33 s. Muons at Lorentz factor 29.33 within 2e-3: 4.03e-18 m and 1.45e-29 s. The ions at the higher speed give the strongest bound on both laws."
+kind = "computation"
+status = "computed"
+novelty = "reformulation"
+direction = "d1"
+since = "0.10.30"
+assumes = ["D1-071", "D1-080", "D1-081"]
+source = "directions/d1-duration/literature-common-time/README.md"
+note = "Each test uses one kind of clock. One search found no published comparison of the time dilation of two different kinds of clocks at one speed, so no existing datum tells a deviation of first order in the rest energy from one of second order; the search was a single query and is not exhaustive. Measured values are quoted and not recomputed: Botermann et al., Phys. Rev. Lett. 113, 120405 (2014), from its abstract; the bound 8.4e-8 of Reinhardt et al., Nature Physics 3, 861 (2007), second-hand, as cited in the 2014 paper, and read here as a relative deviation of the rate of that parameter times the squared speed; Bailey et al., Nature 268, 301 (1977), from its abstract. The bounds on the spacing of quantum cellular automata of Mlodinow and Brun (Phys. Rev. D 112, 074513, 2025) concern a three-dimensional walk for massless particles and a correction of first order in the spacing, from the arrival times of photons and from the isotropy of the speed of light; in the part read they use no test of time dilation and no massive carrier, so they are not bounds on these two laws."
+evidence = ["tests/test_dispersion.py::test_published_tests_of_time_dilation_read_through_both_laws"]
