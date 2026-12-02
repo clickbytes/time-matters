@@ -7,7 +7,14 @@ and have no tags.
 
 ## Unreleased
 
-Nothing yet.
+D1-095 records the author's question of 2026-12-02 whether there is a second
+time and a five-dimensional description. In the walk the time carried by
+matter is conjugate to the rest phase, as position is to momentum (D1-065).
+The idea has precedents: Greenberger's proper time conjugate to mass,
+Wesson's fifth coordinate as rest mass, Bars' two-time physics. Open is
+whether the fifth coordinate gives an observable that the four-dimensional
+description lacks. Not scheduled on its own; the calculation for D3-014
+touches it.
 
 ## 0.10.46 — 2026-12-02
 

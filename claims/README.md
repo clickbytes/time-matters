@@ -5,11 +5,11 @@ Generated from the [claim registry](../registry). Use the permanent ID to link t
 | direction | assumed | derived | checked | reproduced | computed | reported | open | answered | refuted | withdrawn | total |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | core |  | 1 |  | 13 |  | 3 | 33 | 2 |  |  | 52 |
-| d1 | 5 | 37 | 1 | 2 | 36 | 2 | 6 | 12 |  |  | 101 |
+| d1 | 5 | 37 | 1 | 2 | 36 | 2 | 7 | 12 |  |  | 102 |
 | d3 | 1 | 11 | 1 | 2 | 3 | 2 | 1 | 1 | 1 | 1 | 24 |
 | d4 | 2 | 5 |  | 5 |  | 3 | 1 |  |  |  | 16 |
 | d5 | 2 | 12 |  | 2 | 2 |  | 1 | 3 |  |  | 22 |
-| all | 10 | 66 | 2 | 24 | 41 | 10 | 42 | 18 | 1 | 1 | 215 |
+| all | 10 | 66 | 2 | 24 | 41 | 10 | 43 | 18 | 1 | 1 | 216 |
 
 ## CORE
 
@@ -1810,6 +1810,20 @@ At U/J=2 and common speed 0.107933 the absolute difference between the normalize
 Four of nine strength–speed combinations resolve an increase from three particles to four. The other five leave the trend unresolved. Screened in 0.10.45 (directions/d1-duration/literature-common-time/screen.md): exact bands, effective masses and largest group velocities of bound states of n quanta on such lattices are known (Scott, Eilbeck and Gilhøj, Physica D, 1994, arXiv:hep-th/9406147). The comparison of two hopping probes at matched speed was not identified in the abstract. Novelty stays unknown.
 
 [Record](../registry/d1.toml) · [test_three_to_four_increases_exceed_size_sensitivity](../tests/test_boson_decision.py) · [Study](../directions/d1-duration/boson-probes/README.md)
+
+### D1-095
+
+**Is the time of matter a second time, and is the description five-dimensional?** · question · open · novelty unknown · since 0.10.47
+
+The author's question of 2026-12-02: there may be a second time, and the description may then need five dimensions. Read through the walk: the eigenphase of a carrier is omega(k, m), its group velocity is the derivative in the momentum k and the rate of a carried process is the derivative in the rest phase m (D1-065). The time carried by matter therefore stands to the rest phase as position stands to momentum. Is this carried time an independent coordinate, conjugate to mass, beside the time of the description, and does treating it as a fifth dimension predict anything that the four-dimensional description does not: for a carrier in a superposition of rest phases, which is what a clock is (D3-014), and for the criterion of a common time (D1-074), a condition on the surface omega over k and m?
+
+The idea has precedents, read as abstracts. Greenberger, J. Math. Phys. 11, 2329 (1970), makes proper time an extra degree of freedom with mass as its conjugate, starting from the gravitational red shift. Wesson's space-time-matter theory relates a fifth coordinate to the rest mass of a particle (arXiv:gr-qc/0302092). Bars' two-time physics has two times in 4+2 dimensions, removed from observation by a gauge symmetry (arXiv:hep-th/0606045). Apadula, Bisio, D'Ariano and Perinotti treat the gap of the D1-007 walk as conjugate to proper time (D1-081). In standard quantum mechanics a fixed mass cannot be superposed, which freezes the fifth direction; internal energy unfreezes it for clocks. First calculation: for a carrier in a superposition of two rest phases, the packet in the variable conjugate to m, whether its centre is the carried time of D1-065 and whether its width limits the resolution of the clock. The question changes the hypothesis only if the fifth coordinate gives an observable that the four-dimensional description lacks.
+
+Assumes [D1-065](#d1-065), [D1-074](#d1-074)
+
+Source · Author, session of 2026-12-02
+
+[Record](../registry/d1.toml)
 
 ## D3
 

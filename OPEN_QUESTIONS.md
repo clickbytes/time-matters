@@ -240,6 +240,12 @@ The author's position of 2026-12-02: relativity assumes a spacetime and speaks t
 
 [D1-078 and dependencies](claims/README.md#d1-078)
 
+### Is the time of matter a second time, and is the description five-dimensional?
+
+The author's question of 2026-12-02: there may be a second time, and the description may then need five dimensions. Read through the walk: the eigenphase of a carrier is omega(k, m), its group velocity is the derivative in the momentum k and the rate of a carried process is the derivative in the rest phase m (D1-065). The time carried by matter therefore stands to the rest phase as position stands to momentum. Is this carried time an independent coordinate, conjugate to mass, beside the time of the description, and does treating it as a fifth dimension predict anything that the four-dimensional description does not: for a carrier in a superposition of rest phases, which is what a clock is (D3-014), and for the criterion of a common time (D1-074), a condition on the surface omega over k and m?
+
+[D1-095 and dependencies](claims/README.md#d1-095)
+
 ## D3
 
 ### Does the change of units stay a convention for quantum matter?

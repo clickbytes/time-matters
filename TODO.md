@@ -22,6 +22,8 @@
 | 4 | When good clocks agree (D1 task 5, D5) | ARC-047, ARC-065, principle 4 | Three clocks satisfying D1-004: pairwise agreement within the sum of their bounds, and the rank test of ARC-058 on the n + 1 readings of D5-004. |
 | 5 | Writing | none | Bring the [draft](paper/draft.md) from 0.9.7 to the common-time results D1-068 to D1-084. |
 
+D1-095, the author's question of a second time conjugate to mass and a five-dimensional description, is recorded and not scheduled on its own. Iteration 2 touches it: a clock in two paths is a carrier in a superposition of rest phases.
+
 No marker experiment is queued: D3-013 gives the outcome of the cubic-bank test, readings of 32 and 36. The follow-ups of D1-093 (ramp shape) and D1-094 (larger rings) are parked.
 
 The [simulation audit through 0.10.39](analysis/simulation-audit.md) records the historical replay separately from the three studies.
