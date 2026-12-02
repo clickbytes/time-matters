@@ -1,6 +1,6 @@
 # HRCM — current formulation
 
-**Version:** 0.10.50 · **Date:** 2026-12-02 · **Status:** research programme, not a confirmed theory
+**Version:** 0.10.51 · **Date:** 2026-12-02 · **Status:** research programme, not a confirmed theory
 
 This file is the versioned text of the hypothesis. It changes only on `main`,
 and every change bumps the version (see [WORKFLOW.md](WORKFLOW.md)). The
@@ -222,7 +222,12 @@ Their common-time comparison needs an independent second condition and
   red shift universal for bound matter. It leaves a smaller first-order
   deviation of the fall, in the inertia of the binding (D1-102). Free fall
   of bound matter thus favours a field acting on motion, the geometric
-  reading, over one acting on the rest phase alone.
+  reading, over one acting on the rest phase alone. This lesson is known
+  in general (Schiff's conjecture, Nordtvedt, Haugan). The walk is a
+  lattice instance of it. Read as a fundamental lattice, the walk faces
+  two threats that are not computed here. One is radiative Lorentz
+  violation with interactions (Collins et al. 2004). The other is
+  anisotropy in three dimensions (Mlodinow and Brun 2025).
 - **Calibration under acceleration and binding (D1).** A phase clock
   calibrated at rest predicts the survival of a sample carried with it
   after smooth changes of speed, within 0.14 percentage points for ramps of

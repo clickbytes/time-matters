@@ -9,6 +9,20 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.51 — 2026-12-02
+
+[Screen for refuting work](directions/d1-duration/literature-common-time/screen.md#screen-for-refuting-work-01051).
+At the author's request a delegated reader looked for work that refutes the
+programme. None negates it as a whole. The lessons of D1-100 and D1-101 are
+the known link between the equivalence principle, energy conservation and
+the red shift (Schiff, Nordtvedt, Haugan), and their novelty is changed from
+unknown to reformulation. Notes on D1-071 and D1-098 record the two serious
+threats to the walk as a fundamental lattice. Collins et al. find radiative
+Lorentz violation with a preferred frame unless fine-tuned. Mlodinow and
+Brun bound a three-dimensional automaton through a first-order anisotropy.
+Their gamma-ray bound does not apply to this one-dimensional walk, whose
+gapless excitation has no dispersion.
+
 ## 0.10.50 — 2026-12-02
 
 [D1-102 — A field that scales the whole step makes the red shift universal and leaves free fall to the inertia of the binding](directions/d1-duration/weak-pair/README.md). Read off the saved table of D1-101 in the ray limit, without a
