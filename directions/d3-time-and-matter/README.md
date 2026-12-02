@@ -87,3 +87,5 @@ physics; it does not propose new dynamics.
 - V. Faraoni, E. Gunzig, P. Nardone, *Conformal transformations in classical gravitational theories and in cosmology* (1999).
 - B. Bertotti, L. Iess, P. Tortora, Cassini test of GR, Nature (2003).
 - C. Wetterich, *A Universe without expansion*, [arXiv:1303.6878](https://arxiv.org/abs/1303.6878) (2013).
+
+[D3-010 — Two calibrated marker populations identify active duration](../../directions/d3-time-and-matter/trace-clocks/README.md). Two persistent records resolve order in 399,506 of 400,000 histories. Their hazards identify duration across switches between the two calibrated activities. A silent interval has unbounded length.

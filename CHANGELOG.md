@@ -9,6 +9,10 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.42 — 2026-12-02
+
+[D3-010 — Two calibrated marker populations identify active duration](directions/d3-time-and-matter/trace-clocks/README.md). A one-channel endpoint has identical laws at activity 1 for 16 units and activity 2 for eight units. For activity restricted to 1 and 2, the integrated hazards give duration as 32 times the difference between three times the first hazard and the second. Inserting a silent interval leaves both records invariant.
+
 ## 0.10.41 — 2026-12-02
 
 [D1-094 — A fourth bound boson can increase the disagreement between two probes](directions/d1-duration/boson-probes/README.md). At U/J=2 and common speed 0.107933 the absolute difference between the normalized one-site and two-site hopping probes grows from 0.01308 for three bosons to 0.06488 for four. The increase exceeds the sum of the two ring-size uncertainty estimates.

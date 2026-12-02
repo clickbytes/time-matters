@@ -2,6 +2,7 @@
 
 | Entity | Operational meaning | Where it enters the argument |
 |---|---|---|
+| Persistent marker hazard | Integrated rate of first activation, inferred from the fraction of previously blank markers still unmarked. | [D3-010 — Two calibrated marker populations identify active duration](../directions/d3-time-and-matter/trace-clocks/README.md) |
 | Hopping probe response | Ground-band energy derivative for a weak one- or two-site hopping perturbation per constituent, divided by its value at rest. | [D1-094 — A fourth bound boson can increase the disagreement between two probes](../directions/d1-duration/boson-probes/README.md) |
 | Coherence age along a journey | Accumulated phase of two rest-calibrated internal levels, counted continuously wherever the contrast stays above the readout floor. | [D1-093 — A matched journey clock can miss the rest survival prediction](../directions/d1-duration/matched-journeys/README.md) |
 | Earth-source composition contrast | Difference of hydrogen and signed binding mass shares across one passive free-fall test pair. | [ARC-105](../directions/d3-time-and-matter/fall-composition.md) |

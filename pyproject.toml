@@ -1,6 +1,6 @@
 [project]
 name = "hrcm"
-version = "0.10.41"
+version = "0.10.42"
 description = "HRCM research programme: computational backend, registry of claims and regression tests."
 readme = "README.md"
 license = "MIT"

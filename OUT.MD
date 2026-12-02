@@ -2,11 +2,15 @@
 
 ## Current handover
 
+[Three studies of common time and the next experiment](reviews/0.10.42.md).
+
+[D3-010 — Two calibrated marker populations identify active duration](directions/d3-time-and-matter/trace-clocks/README.md). Challenge the two-channel duration calibration with an independently prepared third activity and predict the resulting bias before collecting records.
+
 [D1-094 — A fourth bound boson can increase the disagreement between two probes](directions/d1-duration/boson-probes/README.md). Refine the momentum sampling at fixed speed and test the trimer-to-tetramer increase on larger rings.
 
 [D1-093 — A matched journey clock can miss the rest survival prediction](directions/d1-duration/matched-journeys/README.md). Repeat the matched-clock test with a different ramp shape at fixed endpoints and check whether the sharp-switching residual persists.
 
-[Series synthesis and next recommendation](reviews/0.10.39.md).
+[Earlier synthesis through 0.10.39](reviews/0.10.39.md).
 
 [ARC-105](directions/d3-time-and-matter/fall-composition.md). ARC-105 answers ARC-059 within the two-parameter passive model and explicit composition envelope. Complete sample assays were not available.
 

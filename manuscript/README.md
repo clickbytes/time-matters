@@ -21,6 +21,10 @@ is treated in D1-087 below. [ARC-016](../claims/README.md#arc-016) ·
 
 ## Current research results
 
+[Three studies of common time and the next experiment](../reviews/0.10.42.md).
+
+- [D3-010 — Two calibrated marker populations identify active duration](../directions/d3-time-and-matter/trace-clocks/README.md). Two persistent records resolve order in 399,506 of 400,000 histories. Their hazards identify duration across switches between the two calibrated activities. A silent interval has unbounded length.
+
 - [D1-094 — A fourth bound boson can increase the disagreement between two probes](../directions/d1-duration/boson-probes/README.md). Four of nine strength–speed combinations resolve an increase from three particles to four. The other five leave the trend unresolved.
 
 - [D1-093 — A matched journey clock can miss the rest survival prediction](../directions/d1-duration/matched-journeys/README.md). Sharp switching gives a 9.29 percentage point rest-prediction error. All 20 eligible comparisons between moving routes lie below one point.

@@ -143,3 +143,31 @@ since = "0.9.6"
 source = "Ashby, Parker, Patla, Nature Physics 2018 (arXiv:1706.10244); Lange et al., Phys. Rev. Lett. 126, 011102 (2021) (arXiv:2010.06620)"
 note = "Quoted from abstracts and summaries, not from the full texts, and not recomputed. Only the size of the annual modulation is computed here (tests/test_conformal.py::test_size_of_the_effect_that_clock_comparisons_look_for)."
 assumes = ["D3-008"]
+
+[[claim]]
+id = "D3-010"
+title = "Two calibrated marker populations identify active duration"
+statement = "In 400,000 blinded histories both marker banks order 399,506 snapshot pairs correctly and tie on the remainder. Simultaneous duration intervals cover in 99.62 to 99.95 percent of each active setting. Paired 16- and 28-unit pause controls give identical records."
+kind = "computation"
+status = "computed"
+novelty = "unknown"
+direction = "d3"
+since = "0.10.42"
+source = "directions/d3-time-and-matter/trace-clocks/README.md"
+note = "Two persistent records resolve order in 399,506 of 400,000 histories. Their hazards identify duration across switches between the two calibrated activities. A silent interval has unbounded length."
+assumes = ["D3-011"]
+evidence = ["tests/test_trace_clock_decision.py::test_blinded_reader_reproduces_saturation_and_pause"]
+
+[[claim]]
+id = "D3-011"
+title = "Identifiability of duration from two integrated marker hazards"
+statement = "For irreversible markers with first-activation hazards a/64 and a²/64, duration is 32(3H1-H2) at any mixture of activities 1 and 2. A single bank admits an exact exposure alias, and arbitrary intervals of zero activity leave both cumulative hazards invariant."
+kind = "theorem"
+status = "derived"
+novelty = "unknown"
+direction = "d3"
+since = "0.10.42"
+proof = "proofs/D3-011.md"
+source = "directions/d3-time-and-matter/trace-clocks/protocol.md"
+assumes = []
+evidence = ["tests/test_trace_clock_verification.py::test_endpoint_alias_and_pause"]

@@ -16,6 +16,10 @@ tested form has (D1-074 to D1-076). The queue follows the
 
 [D1-094 — A fourth bound boson can increase the disagreement between two probes](directions/d1-duration/boson-probes/README.md). Refine the momentum sampling at fixed speed and test the trimer-to-tetramer increase on larger rings.
 
+[D3-010 — Two calibrated marker populations identify active duration](directions/d3-time-and-matter/trace-clocks/README.md). Challenge the two-channel duration calibration with an independently prepared third activity and predict the resulting bias before collecting records.
+
+[Three studies of common time and the next experiment](reviews/0.10.42.md). The next experiment tests a third activity against the original two-channel calibration.
+
 ## Approved series after 0.10.32
 
 | Iteration | Status or next calculation |
@@ -28,7 +32,7 @@ tested form has (D1-074 to D1-076). The queue follows the
 | 6. [D1-092](directions/d1-duration/stored-ion-rates/pion-muon.md) | This follows D1-085 and assumes the D1-080 mapping for each separate bound. A composite pion or ion needs independent effective-carrier evidence. |
 | 7. [ARC-105](directions/d3-time-and-matter/fall-composition.md) | ARC-105 answers ARC-059 within the two-parameter passive model and explicit composition envelope. Complete sample assays were not available. |
 
-**Next priority.** Specify an interacting clock and probe and test whether an exact stationary state retains the resolved resting decay. Recommend this first because the present clock requires an assigned preparation. The [series review](reviews/0.10.39.md) records the statistical, finite-range, composite, field and measurement follow-ups.
+**Priority recorded at 0.10.39.** Specify an interacting clock and probe and test whether an exact stationary state retains the resolved resting decay. Recommend this first because the present clock requires an assigned preparation. The [series review](reviews/0.10.39.md) records the statistical, finite-range, composite, field and measurement follow-ups.
 
 [Literature screen and recorded novelty decisions](directions/d1-duration/literature-common-time/screen.md).
 

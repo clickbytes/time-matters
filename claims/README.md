@@ -6,10 +6,10 @@ Generated from the [claim registry](../registry). Use the permanent ID to link t
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | core |  | 1 |  | 13 |  | 3 | 33 | 2 |  |  | 52 |
 | d1 | 5 | 37 | 1 | 2 | 36 | 2 | 6 | 12 |  |  | 101 |
-| d3 | 1 | 9 | 1 | 2 | 1 | 2 |  | 1 | 1 | 1 | 19 |
+| d3 | 1 | 10 | 1 | 2 | 2 | 2 |  | 1 | 1 | 1 | 21 |
 | d4 | 2 | 5 |  | 5 |  | 3 | 1 |  |  |  | 16 |
 | d5 | 2 | 12 |  | 2 | 2 |  | 1 | 3 |  |  | 22 |
-| all | 10 | 64 | 2 | 24 | 39 | 10 | 41 | 18 | 1 | 1 | 210 |
+| all | 10 | 65 | 2 | 24 | 40 | 10 | 41 | 18 | 1 | 1 | 212 |
 
 ## CORE
 
@@ -2060,6 +2060,26 @@ Assumes [D3-008](#d3-008)
 Source · Ashby, Parker, Patla, Nature Physics 2018 (arXiv:1706.10244); Lange et al., Phys. Rev. Lett. 126, 011102 (2021) (arXiv:2010.06620)
 
 [Record](../registry/d3.toml)
+
+### D3-010
+
+**Two calibrated marker populations identify active duration** · computation · computed · novelty unknown · since 0.10.42
+
+In 400,000 blinded histories both marker banks order 399,506 snapshot pairs correctly and tie on the remainder. Simultaneous duration intervals cover in 99.62 to 99.95 percent of each active setting. Paired 16- and 28-unit pause controls give identical records.
+
+Two persistent records resolve order in 399,506 of 400,000 histories. Their hazards identify duration across switches between the two calibrated activities. A silent interval has unbounded length.
+
+Assumes [D3-011](#d3-011)
+
+[Record](../registry/d3.toml) · [test_blinded_reader_reproduces_saturation_and_pause](../tests/test_trace_clock_decision.py) · [Study](../directions/d3-time-and-matter/trace-clocks/README.md)
+
+### D3-011
+
+**Identifiability of duration from two integrated marker hazards** · theorem · derived · novelty unknown · since 0.10.42
+
+For irreversible markers with first-activation hazards a/64 and a²/64, duration is 32(3H1-H2) at any mixture of activities 1 and 2. A single bank admits an exact exposure alias, and arbitrary intervals of zero activity leave both cumulative hazards invariant.
+
+[Record](../registry/d3.toml) · [Proof](../proofs/D3-011.md) · [test_endpoint_alias_and_pause](../tests/test_trace_clock_verification.py) · [Study](../directions/d3-time-and-matter/trace-clocks/protocol.md)
 
 ## D4
 
