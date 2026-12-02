@@ -290,10 +290,13 @@ when the second gap changes. For the fixed preparation of D1-086, detuning
 the gap by $\delta$ gives an energy spread $|\delta|/2$ and a trace distance
 $|\sin(\delta t_k/2)|$ at tick $t_k$ at the preparation epoch. Later
 interrogation adds an epoch-dependent phase. These results quantify how
-a specified reading transfers between probes. Deriving a physical pointer
-and recovering a many-frequency decay through its first half-crossing
-are further questions. [Proof](../proofs/D1-086.md) and
+a specified reading transfers between probes. Deriving a physical pointer remains open. The benchmark for
+many-frequency decay is updated below. [Proof](../proofs/D1-086.md) and
 [conditional-state calculation](../directions/d1-duration/fixed-clock/README.md).
+
+### Research update D1-087
+
+D1-057 remains open for an unprescribed, exactly stationary preparation. D1-087 answers only the finite additive ladder benchmark. [Study and reproduction](../directions/d1-duration/fixed-clock/decay.md).
 
 ## References
 

@@ -1,0 +1,350 @@
+{
+  "last_step": 192,
+  "step_size": 1,
+  "nominal_bandwidth": 6.283185307179586,
+  "spectral_root_half_width": 1e-12,
+  "spectral_weight_l1_error_bound": 7.001959413196295e-08,
+  "reference_first_tick_at_or_below_half": 139,
+  "reference_first_half_enclosure": [
+    138.16670028253756,
+    138.20319898735656
+  ],
+  "reference_interpolation": 4.900025164548306e-05,
+  "dephased_probability": 0.01443004473353362,
+  "ladders": [
+    {
+      "levels": 256,
+      "occupied_levels": 11,
+      "residual_std": 0.004666596442577791,
+      "clock_interpolation": 5.041040362209061e-05,
+      "epochs": [
+        {
+          "epoch": 0,
+          "observed_max_error": 0.36924255004578166,
+          "tick_bound": 0.8959865169749358,
+          "continuous_bound": 0.8960859276302033,
+          "survival_continuous_bound": 0.36934224216342576,
+          "first_half_reference_enclosure": [
+            138.16664827729954,
+            null
+          ],
+          "first_half_clock_enclosure": [
+            null,
+            null
+          ]
+        },
+        {
+          "epoch": 48,
+          "observed_max_error": 0.31218468359532003,
+          "tick_bound": 0.6719898877312018,
+          "continuous_bound": 0.6720892983864694,
+          "survival_continuous_bound": 0.3122843758089641,
+          "first_half_reference_enclosure": [
+            138.16664824164874,
+            null
+          ],
+          "first_half_clock_enclosure": [
+            null,
+            null
+          ]
+        },
+        {
+          "epoch": 96,
+          "observed_max_error": 0.2176535926522022,
+          "tick_bound": 0.4479932584874679,
+          "continuous_bound": 0.4480926691427355,
+          "survival_continuous_bound": 0.21775328496184626,
+          "first_half_reference_enclosure": [
+            138.166648205998,
+            null
+          ],
+          "first_half_clock_enclosure": [
+            null,
+            null
+          ]
+        },
+        {
+          "epoch": 192,
+          "observed_max_error": 0.5377202657378278,
+          "tick_bound": 0.8959865169749358,
+          "continuous_bound": 0.8960859276302033,
+          "survival_continuous_bound": 0.5378199582394719,
+          "first_half_reference_enclosure": [
+            0.0,
+            138.20325113519763
+          ],
+          "first_half_clock_enclosure": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "epoch": 384,
+          "observed_max_error": 0.9002968591744357,
+          "tick_bound": 1.0,
+          "continuous_bound": 1.0000994106552676,
+          "survival_continuous_bound": 0.9003965520600797,
+          "first_half_reference_enclosure": [
+            0.0,
+            138.20325127780063
+          ],
+          "first_half_clock_enclosure": [
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "levels": 1024,
+      "occupied_levels": 41,
+      "residual_std": 0.00169422610893305,
+      "clock_interpolation": 4.9512547582995626e-05,
+      "epochs": [
+        {
+          "epoch": 0,
+          "observed_max_error": 0.01959705882339341,
+          "tick_bound": 0.3252914129151456,
+          "continuous_bound": 0.3253899257143741,
+          "survival_continuous_bound": 0.019695853084998414,
+          "first_half_reference_enclosure": [
+            127.54303979488755,
+            138.2032509925946
+          ],
+          "first_half_clock_enclosure": [
+            132.56009046868684,
+            132.59388712651162
+          ]
+        },
+        {
+          "epoch": 48,
+          "observed_max_error": 0.0080687679603339,
+          "tick_bound": 0.2439685596863592,
+          "continuous_bound": 0.24406707248558768,
+          "survival_continuous_bound": 0.008167562317938908,
+          "first_half_reference_enclosure": [
+            134.8944274941568,
+            138.20325102824538
+          ],
+          "first_half_clock_enclosure": [
+            136.47174248054597,
+            136.50695791214395
+          ]
+        },
+        {
+          "epoch": 96,
+          "observed_max_error": 0.0261688124093572,
+          "tick_bound": 0.1626457064575728,
+          "continuous_bound": 0.16274421925680127,
+          "survival_continuous_bound": 0.026267606862962204,
+          "first_half_reference_enclosure": [
+            138.166648205998,
+            138.59336344406043
+          ],
+          "first_half_clock_enclosure": [
+            138.36299958012165,
+            138.39974598453313
+          ]
+        },
+        {
+          "epoch": 192,
+          "observed_max_error": 0.10133777725206028,
+          "tick_bound": 0.3252914129151456,
+          "continuous_bound": 0.3253899257143741,
+          "survival_continuous_bound": 0.10143657189766529,
+          "first_half_reference_enclosure": [
+            131.5056442114693,
+            138.20325113519763
+          ],
+          "first_half_clock_enclosure": [
+            135.10176525731026,
+            135.1409792946212
+          ]
+        },
+        {
+          "epoch": 384,
+          "observed_max_error": 0.356485551872202,
+          "tick_bound": 0.6505828258302911,
+          "continuous_bound": 0.6506813386295196,
+          "survival_continuous_bound": 0.356584346901807,
+          "first_half_reference_enclosure": [
+            0.0,
+            138.20325127780063
+          ],
+          "first_half_clock_enclosure": [
+            84.1192970430358,
+            84.17036129381016
+          ]
+        }
+      ]
+    },
+    {
+      "levels": 4096,
+      "occupied_levels": 157,
+      "residual_std": 0.0004426102684949065,
+      "clock_interpolation": 4.9019925281353584e-05,
+      "epochs": [
+        {
+          "epoch": 0,
+          "observed_max_error": 0.0011558015782308084,
+          "tick_bound": 0.08498117155102206,
+          "continuous_bound": 0.0850791917279489,
+          "survival_continuous_bound": 0.001254103217534173,
+          "first_half_reference_enclosure": [
+            137.45196407404217,
+            138.2032509925946
+          ],
+          "first_half_clock_enclosure": [
+            137.8075835158925,
+            137.8437403556648
+          ]
+        },
+        {
+          "epoch": 48,
+          "observed_max_error": 0.00045128092081925253,
+          "tick_bound": 0.06373587866326653,
+          "continuous_bound": 0.06383389884019337,
+          "survival_continuous_bound": 0.000549582656122617,
+          "first_half_reference_enclosure": [
+            138.0094237524551,
+            138.20325102824538
+          ],
+          "first_half_clock_enclosure": [
+            138.08790171331864,
+            138.1244599605905
+          ]
+        },
+        {
+          "epoch": 96,
+          "observed_max_error": 0.0018041466539010509,
+          "tick_bound": 0.04249058577551103,
+          "continuous_bound": 0.042588605952437866,
+          "survival_continuous_bound": 0.0019024484852044154,
+          "first_half_reference_enclosure": [
+            138.166648205998,
+            138.27676646378183
+          ],
+          "first_half_clock_enclosure": [
+            138.20338994613772,
+            138.2400117351604
+          ]
+        },
+        {
+          "epoch": 192,
+          "observed_max_error": 0.007200976787022362,
+          "tick_bound": 0.08498117155102206,
+          "continuous_bound": 0.0850791917279489,
+          "survival_continuous_bound": 0.007299278810325725,
+          "first_half_reference_enclosure": [
+            137.6943074322754,
+            138.20325113519763
+          ],
+          "first_half_clock_enclosure": [
+            137.93112215463705,
+            137.9675983955994
+          ]
+        },
+        {
+          "epoch": 384,
+          "observed_max_error": 0.028555593470827367,
+          "tick_bound": 0.1699623431020441,
+          "continuous_bound": 0.17006036327897095,
+          "survival_continuous_bound": 0.02865389587813073,
+          "first_half_reference_enclosure": [
+            132.45081889795563,
+            138.20325127780063
+          ],
+          "first_half_clock_enclosure": [
+            135.3609916348162,
+            135.3976431376617
+          ]
+        }
+      ]
+    },
+    {
+      "levels": 65536,
+      "occupied_levels": 1025,
+      "residual_std": 2.7916058204965626e-05,
+      "clock_interpolation": 4.900355970153912e-05,
+      "epochs": [
+        {
+          "epoch": 0,
+          "observed_max_error": 1.6672155383645748e-05,
+          "tick_bound": 0.0053598831753534,
+          "continuous_bound": 0.005457886986700422,
+          "survival_continuous_bound": 0.00011495742910719578,
+          "first_half_reference_enclosure": [
+            138.16393986097762,
+            138.2032509925946
+          ],
+          "first_half_clock_enclosure": [
+            138.16529274422632,
+            138.20189530767135
+          ]
+        },
+        {
+          "epoch": 48,
+          "observed_max_error": 1.0452388019943637e-05,
+          "tick_bound": 0.00401991238151505,
+          "continuous_bound": 0.004117916192862072,
+          "survival_continuous_bound": 0.00010873775774349367,
+          "first_half_reference_enclosure": [
+            138.16614135003525,
+            138.20325102824538
+          ],
+          "first_half_clock_enclosure": [
+            138.16639355564723,
+            138.2029970999415
+          ]
+        },
+        {
+          "epoch": 96,
+          "observed_max_error": 1.070175758666192e-05,
+          "tick_bound": 0.0026799415876767,
+          "continuous_bound": 0.0027779453990237225,
+          "survival_continuous_bound": 0.00010898722331021196,
+          "first_half_reference_enclosure": [
+            138.166648205998,
+            138.2036022283302
+          ],
+          "first_half_clock_enclosure": [
+            138.1668232212181,
+            138.20342787773538
+          ]
+        },
+        {
+          "epoch": 192,
+          "observed_max_error": 2.8728001803535186e-05,
+          "tick_bound": 0.0053598831753534,
+          "continuous_bound": 0.005457886986700422,
+          "survival_continuous_bound": 0.00012701365952708522,
+          "first_half_reference_enclosure": [
+            138.16469199814398,
+            138.20325113519763
+          ],
+          "first_half_clock_enclosure": [
+            138.1656688864393,
+            138.20227616157723
+          ]
+        },
+        {
+          "epoch": 384,
+          "observed_max_error": 0.00011490801473845735,
+          "tick_bound": 0.0107197663507068,
+          "continuous_bound": 0.010817770162053823,
+          "survival_continuous_bound": 0.0002131940564620074,
+          "first_half_reference_enclosure": [
+            138.143956240482,
+            138.20325127780063
+          ],
+          "first_half_clock_enclosure": [
+            138.15530347461427,
+            138.19191756415665
+          ]
+        }
+      ]
+    }
+  ],
+  "smallest_at_preparation": 4096,
+  "smallest_state_distance_certificate": 65536
+}

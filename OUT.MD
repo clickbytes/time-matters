@@ -1,12 +1,10 @@
 # Task for the next agent: can a strictly local lattice model give all kinds of matter one time?
 
-The brief began at release 0.10.26. Sections 1–10 record the walks and
-the stored-ion assessment. The current exploratory calculation is D1-057
-on a finite reference for a resting process. D1-086 settles the two-probe
-control. Next use a fixed clock on a resting decay source and report the
-error through its first half-crossing, with any dependence on preparation
-epoch explicit. [Study and proof](directions/d1-duration/fixed-clock/README.md)
-and [compilation instructions](manuscript/README.md).
+## Current handover
+
+[D1-087](directions/d1-duration/fixed-clock/decay.md). D1-057 remains open for an unprescribed, exactly stationary preparation. D1-087 answers only the finite additive ladder benchmark.
+
+The brief below is the historical handover. The [queue](TODO.md) gives the current next calculation.
 
 - the two studies that lead here: `directions/d1-duration/common-time/README.md`
   and `directions/d1-duration/all-gaps/README.md`;

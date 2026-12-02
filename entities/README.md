@@ -2,6 +2,7 @@
 
 | Entity | Operational meaning | Where it enters the argument |
 |---|---|---|
+| Conditional parent survival | Probability of returning to the prepared parent conditional on a Fourier pointer tick. | [D1-087](../directions/d1-duration/fixed-clock/decay.md) |
 | Finite phase pointer | A projection onto one of the discrete phase states of a fixed energy ladder. A tick selects a conditional probe state. Its trace distance from the ideal state bounds every binary probability error. | [D1-086](../proofs/D1-086.md) |
 | Partial electron-capture rate | Rate inferred from parent and daughter populations with positron emission and ring losses accounted for. A species ratio is measured in one condition. Comparing that ratio at two speeds tests common slowing. | [D1-085](../directions/d1-duration/stored-ion-rates/README.md) |
 | Binding | Proposed underlying structure from which admissible processes and histories might be recovered. Its mathematical form is open. | [Hypothesis](../HYPOTHESIS.md) |

@@ -9,6 +9,12 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.33 — 2026-12-02
+
+[D1-087](directions/d1-duration/fixed-clock/decay.md). A 4096-level ladder is the smallest tested that certifies survival error below 0.01 through step 192, including between ticks. At preparation its error bound is 0.001255, while the observable-independent certificate first succeeds at 65536 (0.00546). The first ideal tick at or below half is 139, with first continuous passage in [138.1667, 138.2032]. Exact energy dephasing leaves the fixed return 0.0144300.
+
+D1-057 remains open for an unprescribed, exactly stationary preparation. D1-087 answers only the finite additive ladder benchmark.
+
 ## 0.10.32 — 2026-12-02
 
 D1-086 derives the energy-difference condition for conditional probe

@@ -5,11 +5,11 @@ Generated from the [claim registry](../registry). Use the permanent ID to link t
 | direction | assumed | derived | checked | reproduced | computed | reported | open | answered | refuted | withdrawn | total |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | core |  | 1 |  | 13 |  | 3 | 34 | 1 |  |  | 52 |
-| d1 | 5 | 35 | 1 | 2 | 30 | 2 | 8 | 10 |  |  | 93 |
+| d1 | 5 | 36 | 1 | 2 | 30 | 2 | 8 | 10 |  |  | 94 |
 | d3 | 1 | 9 | 1 | 2 |  | 2 |  | 1 | 1 | 1 | 18 |
 | d4 | 2 | 5 |  | 5 |  | 3 | 1 |  |  |  | 16 |
 | d5 | 2 | 12 |  | 2 | 2 |  | 1 | 3 |  |  | 22 |
-| all | 10 | 62 | 2 | 24 | 32 | 10 | 44 | 15 | 1 | 1 | 201 |
+| all | 10 | 63 | 2 | 24 | 32 | 10 | 44 | 15 | 1 | 1 | 202 |
 
 ## CORE
 
@@ -1357,7 +1357,7 @@ Assumes [D1-045](#d1-045), [D1-054](#d1-054), [D1-055](#d1-055)
 
 In a stationary state the decay of a moving excitation is a relation between its internal state and its site, and a stationary state of an excitation at rest contains no decay (D1-054). Which second system, in one stationary state together with a resting excitation, makes the rest curve P0 appear as a relation between the two, and must it resolve durations much shorter than the lifetime, as a clock does?
 
-ARC-016 constructs an internal reference and D1-050 compares processes within a history. D1-086 treats two resting oscillations with the same finite phase pointer. Stationary coherence needs a matching clock energy difference. For resting decay it remains to bound the error in the whole survival curve with a fixed clock, including through its first half-crossing.
+D1-057 remains open for an unprescribed, exactly stationary preparation. D1-087 answers only the finite additive ladder benchmark. ARC-016 constructs an internal reference and D1-050 compares processes within a history. D1-086 treats two resting oscillations with the same finite phase pointer. Stationary coherence needs a matching clock energy difference. For resting decay it remains to bound the error in the whole survival curve with a fixed clock, including through its first half-crossing.
 
 Assumes [D1-050](#d1-050), [D1-054](#d1-054)
 
@@ -1714,6 +1714,18 @@ Partial answer to D1-057. At one clock spacing per energy unit, 32 ticks per per
 Assumes [ARC-016](#arc-016)
 
 [Record](../registry/d1.toml) · [Proof](../proofs/D1-086.md) · [test_fixed_preparation_and_epoch_dependence](../tests/test_clock_transfer.py) · [test_first_failure_is_a_resolved_tick_of_the_calibrated_clock](../tests/test_clock_transfer.py) · [test_stationary_selection_rule_by_energy_blocks](../tests/test_clock_transfer.py) · [Study](../directions/d1-duration/fixed-clock/README.md)
+
+### D1-087
+
+**A fixed Fourier clock approximates the D1-056 rest decay** · theorem · derived · novelty reformulation · since 0.10.33
+
+A 4096-level ladder is the smallest tested that certifies survival error below 0.01 through step 192, including between ticks. At preparation its error bound is 0.001255, while the observable-independent certificate first succeeds at 65536 (0.00546). The first ideal tick at or below half is 139, with first continuous passage in [138.1667, 138.2032]. Exact energy dephasing leaves the fixed return 0.0144300.
+
+D1-057 remains open for an unprescribed, exactly stationary preparation. D1-087 answers only the finite additive ladder benchmark.
+
+Assumes [D1-056](#d1-056), [D1-086](#d1-086)
+
+[Record](../registry/d1.toml) · [Proof](../proofs/D1-087.md) · [test_fixed_decay_clock_smallest_and_stationary_control](../tests/test_decay_clock.py) · [Study](../directions/d1-duration/fixed-clock/decay.md)
 
 ## D3
 

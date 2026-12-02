@@ -16,8 +16,12 @@ extends its clock discussion to two
 resting oscillations. Read ARC-016 for the matched history construction,
 D1-086 for the spectral condition and error formula, and the benchmark
 for the effect of detuning on a finite pointer. The resting decay curve
-is the open extension D1-057. [ARC-016](../claims/README.md#arc-016) ·
+is treated in D1-087 below. [ARC-016](../claims/README.md#arc-016) ·
 [Proof](../proofs/D1-086.md) · [Benchmark](../directions/d1-duration/fixed-clock/README.md).
+
+## Current research results
+
+- [D1-087 — A fixed Fourier clock approximates the D1-056 rest decay](../directions/d1-duration/fixed-clock/decay.md). D1-057 remains open for an unprescribed, exactly stationary preparation. D1-087 answers only the finite additive ladder benchmark.
 
 ## Compile the research record
 

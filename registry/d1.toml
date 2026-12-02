@@ -810,7 +810,7 @@ direction = "d1"
 since = "0.10.20"
 assumes = ["D1-050", "D1-054"]
 source = "directions/d1-duration/stationary-state/README.md"
-note = "ARC-016 constructs an internal reference and D1-050 compares processes within a history. D1-086 treats two resting oscillations with the same finite phase pointer. Stationary coherence needs a matching clock energy difference. For resting decay it remains to bound the error in the whole survival curve with a fixed clock, including through its first half-crossing."
+note = "D1-057 remains open for an unprescribed, exactly stationary preparation. D1-087 answers only the finite additive ladder benchmark. ARC-016 constructs an internal reference and D1-050 compares processes within a history. D1-086 treats two resting oscillations with the same finite phase pointer. Stationary coherence needs a matching clock energy difference. For resting decay it remains to bound the error in the whole survival curve with a fixed clock, including through its first half-crossing."
 
 [[claim]]
 id = "D1-058"
@@ -1283,3 +1283,18 @@ evidence = [
     "tests/test_clock_transfer.py::test_first_failure_is_a_resolved_tick_of_the_calibrated_clock",
     "tests/test_clock_transfer.py::test_stationary_selection_rule_by_energy_blocks",
 ]
+
+[[claim]]
+id = "D1-087"
+title = "A fixed Fourier clock approximates the D1-056 rest decay"
+statement = "A 4096-level ladder is the smallest tested that certifies survival error below 0.01 through step 192, including between ticks. At preparation its error bound is 0.001255, while the observable-independent certificate first succeeds at 65536 (0.00546). The first ideal tick at or below half is 139, with first continuous passage in [138.1667, 138.2032]. Exact energy dephasing leaves the fixed return 0.0144300."
+kind = "theorem"
+status = "derived"
+novelty = "reformulation"
+direction = "d1"
+since = "0.10.33"
+source = "directions/d1-duration/fixed-clock/decay.md"
+note = "D1-057 remains open for an unprescribed, exactly stationary preparation. D1-087 answers only the finite additive ladder benchmark."
+proof = "proofs/D1-087.md"
+assumes = ["D1-056", "D1-086"]
+evidence = ["tests/test_decay_clock.py::test_fixed_decay_clock_smallest_and_stationary_control"]

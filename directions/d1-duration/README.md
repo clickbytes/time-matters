@@ -24,6 +24,8 @@ are open now are listed in the [research queue](../../TODO.md) and in the
 
 ## Results so far
 
+[D1-087](fixed-clock/decay.md). D1-057 remains open for an unprescribed, exactly stationary preparation. D1-087 answers only the finite additive ladder benchmark.
+
 One 32-level clock reproduces the phases of two resting probes with
 matched gaps. Keeping the clock and preparation fixed while detuning one
 probe gives a calculable error in the inferred phase. Exact stationarity

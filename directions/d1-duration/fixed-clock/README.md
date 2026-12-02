@@ -1,5 +1,9 @@
 # Can one calibrated finite clock serve two resting processes?
 
+**Follow-up D1-087.** The finite Fourier clock reproduces the benchmark
+rest decay, but D1-057 remains open for an unprescribed, exactly
+stationary preparation. [Study and reproduction](decay.md).
+
 **D1-086, a partial answer to D1-057.** The same clock can reproduce two
 different resting oscillations exactly in a stationary joint state for
 matched gaps and a suitable coherent preparation. A probe gap absent from
@@ -61,7 +65,7 @@ literature check covered the two abstracts and the project's existing
 implementation. [Page and Wootters](https://doi.org/10.1103/PhysRevD.27.2885)
 and [Favalli and Smerzi](https://arxiv.org/abs/2003.09042).
 
-Keep D1-057 open. Two coherent oscillations establish the spectral test
+**Original decision at 0.10.32.** Keep D1-057 open. Two coherent oscillations establish the spectral test
 and its limitation. The resting survival curve involves many frequencies,
 and selecting a physical pointer without prescribing its readout remains
 open. Next, take the published rest spectral weights of a D1 decay source,

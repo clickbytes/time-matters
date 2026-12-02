@@ -1,6 +1,6 @@
 # HRCM — the relational time of matter
 
-**Current version:** 0.10.32 · **Status:** research programme, not a confirmed theory
+**Current version:** 0.10.33 · **Status:** research programme, not a confirmed theory
 
 HRCM began with the question of whether time is a property of matter rather
 than of spacetime. It has grown into a programme that tries to recover time,
@@ -28,7 +28,11 @@ clocks can be assigned to matter, the causal structure cannot. See
 | [Decisions](decisions/README.md) | Which studies changed the direction of the work, and why? |
 | [Workflow](WORKFLOW.md) and [changelog](CHANGELOG.md) | How does an iteration become part of the hypothesis? |
 
-## Current investigation
+## Current research results
+
+- [D1-087 — A fixed Fourier clock approximates the D1-056 rest decay](directions/d1-duration/fixed-clock/decay.md). D1-057 remains open for an unprescribed, exactly stationary preparation. D1-087 answers only the finite additive ladder benchmark.
+
+## Earlier investigations and controls
 
 Can a finite clock calibrated on one resting oscillation also track a
 second? A matched 32-level phase clock does so at all its ticks. With the
