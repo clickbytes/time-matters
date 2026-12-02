@@ -1,6 +1,6 @@
 # HRCM — current formulation
 
-**Version:** 0.10.45 · **Date:** 2026-12-02 · **Status:** research programme, not a confirmed theory
+**Version:** 0.10.46 · **Date:** 2026-12-02 · **Status:** research programme, not a confirmed theory
 
 This file is the versioned text of the hypothesis. It changes only on `main`,
 and every change bumps the version (see [WORKFLOW.md](WORKFLOW.md)). The
@@ -304,6 +304,15 @@ of different kinds of matter: the general question of strictly local walks
 (D1-077) and what the measured free fall of different materials allows in
 the field of D1-091, where the acceleration of a carrier depends on its
 gap. The [review of 0.10.45](reviews/0.10.45.md) gives the reasons.
+
+D3-014 records the author's question whether the convention of the
+founding idea survives at the quantum level. D3-001 is proved for classical
+matter. For one quantum particle with an internal clock the action is the
+same in both descriptions, which suggests that the equivalence holds and
+has to be checked on amplitudes; for quantum fields the rescaling can be
+anomalous, and the literature disagrees on whether the two descriptions
+stay equivalent. An inequivalence would give the founding idea observable
+content without different kinds of matter.
 
 The author's hand-over document of 2026-12-01 brings a new approach, the
 transfer of possibility and responsibility. It reverses twenty usual

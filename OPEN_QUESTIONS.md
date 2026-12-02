@@ -240,6 +240,14 @@ The author's position of 2026-12-02: relativity assumes a spacetime and speaks t
 
 [D1-078 and dependencies](claims/README.md#d1-078)
 
+## D3
+
+### Does the change of units stay a convention for quantum matter?
+
+The author's question of 2026-12-02: spacetime and a time of matter may be interchangeable descriptions only at some levels, and the quantum level may need a different view. By D3-001 and D3-008, assigning time dilation to geometry or to matter is a convention for classical matter that shares one scale. Is the change of units still an exact equivalence when matter is quantum? (a) For one particle with an internal clock in a superposition of paths, where no single worldline exists and so no proper time along one. (b) For quantum fields, where the rescaling of the metric and of the masses can be anomalous. If the equivalence fails at either level, the two descriptions predict different observations there.
+
+[D3-014 and dependencies](claims/README.md#d3-014)
+
 ## D4
 
 ### What selects three dimensions

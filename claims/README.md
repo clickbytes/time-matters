@@ -6,10 +6,10 @@ Generated from the [claim registry](../registry). Use the permanent ID to link t
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | core |  | 1 |  | 13 |  | 3 | 33 | 2 |  |  | 52 |
 | d1 | 5 | 37 | 1 | 2 | 36 | 2 | 6 | 12 |  |  | 101 |
-| d3 | 1 | 11 | 1 | 2 | 3 | 2 |  | 1 | 1 | 1 | 23 |
+| d3 | 1 | 11 | 1 | 2 | 3 | 2 | 1 | 1 | 1 | 1 | 24 |
 | d4 | 2 | 5 |  | 5 |  | 3 | 1 |  |  |  | 16 |
 | d5 | 2 | 12 |  | 2 | 2 |  | 1 | 3 |  |  | 22 |
-| all | 10 | 66 | 2 | 24 | 41 | 10 | 41 | 18 | 1 | 1 | 214 |
+| all | 10 | 66 | 2 | 24 | 41 | 10 | 42 | 18 | 1 | 1 | 215 |
 
 ## CORE
 
@@ -2106,6 +2106,20 @@ Decides the cubic-bank experiment queued after D3-012 without sampling: on the l
 Assumes [D3-011](#d3-011)
 
 [Record](../registry/d3.toml) · [Proof](../proofs/D3-013.md) · [test_power_banks_identify_duration_exactly_when_they_reach_the_number_of_levels](../tests/test_marker_duration.py) · [test_a_cubic_bank_separates_the_d3_012_pair](../tests/test_marker_duration.py) · [test_the_d3_012_pair_is_the_extremal_pair_of_two_banks_on_the_interval](../tests/test_marker_duration.py) · [test_chebyshev_reader_attains_the_minimax_relative_error](../tests/test_marker_duration.py) · [test_silence_is_invisible_unless_a_bank_runs_without_activity](../tests/test_marker_duration.py) · [Study](../directions/d3-time-and-matter/marker-identifiability/README.md)
+
+### D3-014
+
+**Does the change of units stay a convention for quantum matter?** · question · open · novelty unknown · since 0.10.46
+
+The author's question of 2026-12-02: spacetime and a time of matter may be interchangeable descriptions only at some levels, and the quantum level may need a different view. By D3-001 and D3-008, assigning time dilation to geometry or to matter is a convention for classical matter that shares one scale. Is the change of units still an exact equivalence when matter is quantum? (a) For one particle with an internal clock in a superposition of paths, where no single worldline exists and so no proper time along one. (b) For quantum fields, where the rescaling of the metric and of the masses can be anomalous. If the equivalence fails at either level, the two descriptions predict different observations there.
+
+Literature read as abstracts. For (a): Zych, Costa, Pikovski and Brukner, Nature Communications 2, 505 (2011), arXiv:1105.4531, a clock in a superposition of paths loses interference visibility by the which-path information in its internal state; relational time of a clock subsystem, Hoehn, Smith and Lock, arXiv:1912.00033. For (b) the published answers disagree: Kamenshchik and Steinwachs, arXiv:1408.5769, find the one-loop divergences of the two frames to differ off shell; Falls and Herrero-Valea, arXiv:1812.08187, find a different S-matrix through an anomaly; Pandey and Banerjee, arXiv:1610.00584, find equivalence in a quantised cosmological model. First calculation for (a): the action of a particle with internal energy is unchanged by the change of units, so check that every amplitude and the visibility of a clock in two paths are the same in both descriptions, with the constant of action held fixed. A failure, or a proved anomaly in (b), would add a second exception to the statement that the founding idea is a convention.
+
+Assumes [D3-001](#d3-001), [D3-008](#d3-008)
+
+Source · Author, session of 2026-12-02
+
+[Record](../registry/d3.toml)
 
 ## D4
 

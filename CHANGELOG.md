@@ -9,6 +9,18 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.46 — 2026-12-02
+
+D3-014 records the author's question of 2026-12-02: spacetime and a time of
+matter may be interchangeable only at some levels, and the quantum level may
+need a different view. Read against D3-001: is the change of units still an
+exact equivalence for quantum matter, for one particle with an internal
+clock in a superposition of paths, and for quantum fields, where the
+rescaling can be anomalous? For fields the published answers disagree
+(Kamenshchik and Steinwachs; Falls and Herrero-Valea; Pandey and Banerjee).
+Nothing is decided. The question enters the queue after the free-fall
+iteration.
+
 ## 0.10.45 — 2026-12-02
 
 A consolidating iteration. The [literature screen](directions/d1-duration/literature-common-time/screen.md#results-of-01033-to-01044)

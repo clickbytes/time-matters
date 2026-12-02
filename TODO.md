@@ -17,9 +17,10 @@
 | Order | Iteration | Core question | First calculation |
 |---:|:--|:--|:--|
 | 1 | Free fall of different carriers in the field of D1-091 | ARC-044, ARC-041, D3-008 | The acceleration is −(b′/b) θ cot θ, so two carriers differ by (θ_B² − θ_A²)/3 to leading order. Read the Earth-source contrasts of ARC-105 through it under D1-071 and compare the bound on the step with the clock bound of D1-080. |
-| 2 | Strictly local walks with a common time (D1-077) | ARC-065, ARC-046, ARC-044 | Two bands of any finite range: the straight-line condition on branch points (D1-082) with the algebraic form of det(W(k) − λ). |
-| 3 | When good clocks agree (D1 task 5, D5) | ARC-047, ARC-065, principle 4 | Three clocks satisfying D1-004: pairwise agreement within the sum of their bounds, and the rank test of ARC-058 on the n + 1 readings of D5-004. |
-| 4 | Writing | none | Bring the [draft](paper/draft.md) from 0.9.7 to the common-time results D1-068 to D1-084. |
+| 2 | Does the change of units stay a convention for quantum matter (D3-014, the author's question) | ARC-042, ARC-052, D3-007 | One particle with an internal clock in a superposition of two paths: amplitudes and visibility in the description with the dilation in the geometry and in the one with the dilation in matter. Then read the three published answers for quantum fields in full. |
+| 3 | Strictly local walks with a common time (D1-077) | ARC-065, ARC-046, ARC-044 | Two bands of any finite range: the straight-line condition on branch points (D1-082) with the algebraic form of det(W(k) − λ). |
+| 4 | When good clocks agree (D1 task 5, D5) | ARC-047, ARC-065, principle 4 | Three clocks satisfying D1-004: pairwise agreement within the sum of their bounds, and the rank test of ARC-058 on the n + 1 readings of D5-004. |
+| 5 | Writing | none | Bring the [draft](paper/draft.md) from 0.9.7 to the common-time results D1-068 to D1-084. |
 
 No marker experiment is queued: D3-013 gives the outcome of the cubic-bank test, readings of 32 and 36. The follow-ups of D1-093 (ramp shape) and D1-094 (larger rings) are parked.
 

@@ -207,3 +207,16 @@ evidence = [
     "tests/test_marker_duration.py::test_chebyshev_reader_attains_the_minimax_relative_error",
     "tests/test_marker_duration.py::test_silence_is_invisible_unless_a_bank_runs_without_activity",
 ]
+
+[[claim]]
+id = "D3-014"
+title = "Does the change of units stay a convention for quantum matter?"
+statement = '''The author's question of 2026-12-02: spacetime and a time of matter may be interchangeable descriptions only at some levels, and the quantum level may need a different view. By D3-001 and D3-008, assigning time dilation to geometry or to matter is a convention for classical matter that shares one scale. Is the change of units still an exact equivalence when matter is quantum? (a) For one particle with an internal clock in a superposition of paths, where no single worldline exists and so no proper time along one. (b) For quantum fields, where the rescaling of the metric and of the masses can be anomalous. If the equivalence fails at either level, the two descriptions predict different observations there.'''
+kind = "question"
+status = "open"
+novelty = "unknown"
+direction = "d3"
+since = "0.10.46"
+source = "Author, session of 2026-12-02"
+note = "Literature read as abstracts. For (a): Zych, Costa, Pikovski and Brukner, Nature Communications 2, 505 (2011), arXiv:1105.4531, a clock in a superposition of paths loses interference visibility by the which-path information in its internal state; relational time of a clock subsystem, Hoehn, Smith and Lock, arXiv:1912.00033. For (b) the published answers disagree: Kamenshchik and Steinwachs, arXiv:1408.5769, find the one-loop divergences of the two frames to differ off shell; Falls and Herrero-Valea, arXiv:1812.08187, find a different S-matrix through an anomaly; Pandey and Banerjee, arXiv:1610.00584, find equivalence in a quantised cosmological model. First calculation for (a): the action of a particle with internal energy is unchanged by the change of units, so check that every amplitude and the visibility of a clock in two paths are the same in both descriptions, with the constant of action held fixed. A failure, or a proved anomaly in (b), would add a second exception to the statement that the founding idea is a convention."
+assumes = ["D3-001", "D3-008"]

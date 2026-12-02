@@ -2,6 +2,8 @@
 
 ## Current handover
 
+D3-014, the author's question of 2026-12-02: does the change of units stay a convention for quantum matter? Open; second on the [queue](TODO.md).
+
 [Consolidation at 0.10.45: literature, drift and the queue](reviews/0.10.45.md). Next: free fall of different carriers in the field of D1-091, then D1-077.
 
 [D3-013 — Marker banks needed to identify a duration, and the error with too few](directions/d3-time-and-matter/marker-identifiability/README.md). The cubic-bank experiment is decided without sampling and the marker series is closed.
