@@ -1,6 +1,6 @@
 # HRCM — the relational time of matter
 
-**Current version:** 0.10.27 · **Status:** research programme, not a confirmed theory
+**Current version:** 0.10.28 · **Status:** research programme, not a confirmed theory
 
 HRCM began with the question of whether time is a property of matter rather
 than of spacetime. It has grown into a programme that tries to recover time,
@@ -159,7 +159,7 @@ uv run pytest
 | Id | Direction | State | Branch |
 |---|---|---|---|
 | D5 | [Reference clocks and subsystems](directions/d5-subsystems/README.md) | active; ARC-047 remains open beyond the clock-network model | `d5-subsystems` |
-| D1 | [Duration from change](directions/d1-duration/README.md) | active; open are survival inference with unresolved modes (D1-017), a strictly local walk with a common time for all rest phases (D1-077), comparisons between separated processes (D1-052), a resting excitation without succession (D1-057), the share of a process that runs on the step (D1-063), the tie between rate and matter in a field (D1-067) and the gap of a composite carrier (D1-073) | `d1-duration` |
+| D1 | [Duration from change](directions/d1-duration/README.md) | active; open are survival inference with unresolved modes (D1-017), a strictly local walk with a common time for all rest phases (D1-077), whether a common time is exact or only as exact as measured (D1-078), comparisons between separated processes (D1-052), a resting excitation without succession (D1-057), the share of a process that runs on the step (D1-063), the tie between rate and matter in a field (D1-067) and the gap of a composite carrier (D1-073) | `d1-duration` |
 | D3 | [What part of time can belong to matter](directions/d3-time-and-matter/README.md) | completed | `d3-time-and-matter` |
 | D4 | [When relations look like space](directions/d4-emergent-space/README.md) | parked | `d4-emergent-space` |
 | D2 | [Interacting quantum clocks](directions/d2-quantum-clocks/README.md) | closed | tag `closed/d2-quantum-clocks` |

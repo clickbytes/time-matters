@@ -5,11 +5,11 @@ Generated from the [claim registry](../registry). Use the permanent ID to link t
 | direction | assumed | derived | checked | reproduced | computed | reported | open | answered | refuted | withdrawn | total |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | core |  | 1 |  | 13 |  | 3 | 34 | 1 |  |  | 52 |
-| d1 | 5 | 30 | 1 | 2 | 27 | 2 | 7 | 10 |  |  | 84 |
+| d1 | 5 | 30 | 1 | 2 | 27 | 2 | 8 | 10 |  |  | 85 |
 | d3 | 1 | 9 | 1 | 2 |  | 2 |  | 1 | 1 | 1 | 18 |
 | d4 | 2 | 5 |  | 5 |  | 3 | 1 |  |  |  | 16 |
 | d5 | 2 | 12 |  | 2 | 2 |  | 1 | 3 |  |  | 22 |
-| all | 10 | 57 | 2 | 24 | 29 | 10 | 43 | 15 | 1 | 1 | 192 |
+| all | 10 | 57 | 2 | 24 | 29 | 10 | 44 | 15 | 1 | 1 | 193 |
 
 ## CORE
 
@@ -1604,6 +1604,20 @@ What is left of D1-047 after D1-074 to D1-076. Steps with exponentially decaying
 Assumes [D1-074](#d1-074), [D1-076](#d1-076)
 
 [Record](../registry/d1.toml) · [Study](../directions/d1-duration/all-gaps/README.md)
+
+### D1-078
+
+**Is a common time exact, or only as exact as it has been measured?** · question · open · novelty unknown · since 0.10.28
+
+The author's position of 2026-12-02: relativity assumes a spacetime and speaks through observers, every confirmation of it rests on measurements of finite precision, and observers do not occur naturally in the universe. Read for the test of ARC-058: is the common time of different kinds of matter an exact fact, which a model has to reproduce exactly (D1-074), or an agreement of the processes of matter that is known only as far as it has been measured, so that a model with a small deviation is admissible?
+
+Principles 1 and 2 of the hypothesis already exclude a privileged observer and a distinguished measurement, and the test of ARC-058 compares processes with processes and needs no observer (D1-050). What the statement adds is the second reading. Under it the walks of D1-069 and D1-075 are not refuted by the measured agreement of clocks; they are bounded, the single-step walk to a step below 5.7e-21 m under D1-071 (D1-072). Under the first reading the open question is D1-077. The readings differ in what counts as success: an exact developable dispersion, or a law of deviation with a scale that measurements bound and could one day find. Only in the second does a model of matter say something that could turn out false. The statement does not show that relativity needs human observers: its content can be put as relations between physical processes, and the precision of a measurement limits what is known, not what happens. First calculation: the laws of deviation of the two walks side by side, each as a bound on its step from the same measurements, and the kind of measurement that would tell a deviation of first order in the mass from one of second order.
+
+Assumes [D1-069](#d1-069), [D1-074](#d1-074), [D1-075](#d1-075)
+
+Source · Session of 2026-12-02
+
+[Record](../registry/d1.toml)
 
 ## D3
 

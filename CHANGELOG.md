@@ -9,6 +9,19 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.28 — 2026-12-02
+
+D1-078 records the author's position of 2026-12-02 and the question it
+raises for the test of a common time. Relativity assumes a spacetime and
+speaks through observers, every confirmation of it has finite precision,
+and observers do not occur naturally. So is the common time of different
+kinds of matter an exact fact that a model must reproduce exactly, or an
+agreement of the processes of matter known only as far as it has been
+measured? Under the second reading the walks of D1-069 and D1-075 are
+bounded by the measured agreement of clocks and not refuted by it, and a
+law of deviation with a scale is what a model of matter can be tested on.
+Nothing is decided.
+
 ## 0.10.27 — 2026-12-02
 
 A correction to the tests of 0.10.26. One comparison of a saved table with

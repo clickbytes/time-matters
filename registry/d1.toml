@@ -1135,3 +1135,16 @@ since = "0.10.26"
 assumes = ["D1-074", "D1-076"]
 source = "directions/d1-duration/all-gaps/README.md"
 note = "What is left of D1-047 after D1-074 to D1-076. Steps with exponentially decaying hopping can do it for rest phases near a given one; two-band walks of the form of D1-076 cannot. For a strictly local step exp(-i omega) is a root of a polynomial whose coefficients are Laurent polynomials in exp(i k), which is the constraint to use. First calculations: the two-band class with a momentum of rest that moves with m; then a four-component register, for which the determinant condition can be tested on the characteristic polynomial without solving for omega. The walk of Apadula, Bisio, D'Ariano and Perinotti with the mass as a degree of freedom (J. Math. Phys. 61, 082202, 2020) has to be read first. A proof that no strictly local family exists would make a deviation from a common time a property of every such model; an example would be the model to move to."
+
+[[claim]]
+id = "D1-078"
+title = "Is a common time exact, or only as exact as it has been measured?"
+statement = "The author's position of 2026-12-02: relativity assumes a spacetime and speaks through observers, every confirmation of it rests on measurements of finite precision, and observers do not occur naturally in the universe. Read for the test of ARC-058: is the common time of different kinds of matter an exact fact, which a model has to reproduce exactly (D1-074), or an agreement of the processes of matter that is known only as far as it has been measured, so that a model with a small deviation is admissible?"
+kind = "question"
+status = "open"
+novelty = "unknown"
+direction = "d1"
+since = "0.10.28"
+assumes = ["D1-069", "D1-074", "D1-075"]
+source = "Session of 2026-12-02"
+note = "Principles 1 and 2 of the hypothesis already exclude a privileged observer and a distinguished measurement, and the test of ARC-058 compares processes with processes and needs no observer (D1-050). What the statement adds is the second reading. Under it the walks of D1-069 and D1-075 are not refuted by the measured agreement of clocks; they are bounded, the single-step walk to a step below 5.7e-21 m under D1-071 (D1-072). Under the first reading the open question is D1-077. The readings differ in what counts as success: an exact developable dispersion, or a law of deviation with a scale that measurements bound and could one day find. Only in the second does a model of matter say something that could turn out false. The statement does not show that relativity needs human observers: its content can be put as relations between physical processes, and the precision of a measurement limits what is known, not what happens. First calculation: the laws of deviation of the two walks side by side, each as a bound on its step from the same measurements, and the kind of measurement that would tell a deviation of first order in the mass from one of second order."

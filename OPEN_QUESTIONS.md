@@ -252,6 +252,12 @@ Is there a family of steps of finite range with a finite register, of more than 
 
 [D1-077 and dependencies](claims/README.md#d1-077)
 
+### Is a common time exact, or only as exact as it has been measured?
+
+The author's position of 2026-12-02: relativity assumes a spacetime and speaks through observers, every confirmation of it rests on measurements of finite precision, and observers do not occur naturally in the universe. Read for the test of ARC-058: is the common time of different kinds of matter an exact fact, which a model has to reproduce exactly (D1-074), or an agreement of the processes of matter that is known only as far as it has been measured, so that a model with a small deviation is admissible?
+
+[D1-078 and dependencies](claims/README.md#d1-078)
+
 ## D4
 
 ### What selects three dimensions

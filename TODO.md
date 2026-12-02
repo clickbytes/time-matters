@@ -36,6 +36,10 @@ tested form has (D1-074 to D1-076). The queue follows the
   the strong form that D3-003 refutes. It has to explain what that proof
   leaves outside matter: the light cones, and waves and curvature in empty
   space.
+- D1-078 asks whether a common time has to be exact or only as exact as
+  it has been measured. The choice decides what the search of D1-077 is
+  for: a model with an exactly common time, or a law of deviation that
+  measurements bound. It is the author's to make, and both can be kept.
 - New data, information or approaches enter the registry first, as
   questions or assumptions with an id.
 
