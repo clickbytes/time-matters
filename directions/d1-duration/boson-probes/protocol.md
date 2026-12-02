@@ -1,0 +1,7 @@
+# Frozen protocol for attractive Bose–Hubbard rings
+
+Use J=1, attractive U=1,2,4, L=12,18,24, n=1..4. Follow lowest energy in every discrete K=2πm/L from 0 to π. Use single-particle averages of cos(p) and cos(2p) as perturbations. Normalize each energy response to its own rest response. Compare the free particle and analytic infinite-line dimer and independently check expectations against central energy differences.
+
+Use the Hellmann–Feynman group velocity for a total-momentum twist distributed uniformly across the particles. End the ascending branch at the first local sampled maximum. At each U use the minimum branch maximum across all n and L and take 25%, 50%, 75% of that speed. Interpolate normalized responses linearly in speed. The breakup threshold minimizes E_r(q)+E_(n-r)(K-q) over all splits and allowed q. Require a positive margin at both brackets at every size and a fine-grid margin exceeding its error.
+
+For each scalar (probe motion response, absolute difference between normalized probes, binding margin), use the maximum of the two consecutive size changes and 1e-8 as its uncertainty. Both absolute motion responses must exceed their uncertainties. Demand that each of the three consecutive decreases in the probe difference exceed the sum of neighboring uncertainties. An eligible increase exceeding its uncertainty sum is a counterexample. Record every loss of signal, isolation, convergence or resolution separately and give all ring sizes.

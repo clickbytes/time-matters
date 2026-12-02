@@ -1,0 +1,7 @@
+# Frozen protocol for persistent markers
+
+Generate 10,000 independent histories per cell for each M=64,256 markers per channel, T=4,8,16,32,48, and activity 1, 2, 1→2 or 2→1 switching at T/2. Use SeedSequence([20261202,M,T,schedule_index]) in that order (zero-based schedule). Independent absorbing markers have instantaneous rates a/64 and a²/64. Blind midpoint and final snapshots by shuffling. Keep the permutation and schedule outside the reader. Compare nested ID sets for correct order, wrong order and ties on the first channel and on both.
+
+For the later snapshot with s_j survivors compute H_j=-log(s_j/M) and T_hat=32(3H1−H2). Report unclipped bias, MAE and RMSE on finite estimates with counts, channel and combined saturation, and unconditional confidence coverage. Use exact 97.5% two-sided Clopper–Pearson intervals per survivor proportion and extrema of the linear combination of hazards for simultaneous coverage of at least 95%. Intersect with nonnegative time and count empty intervals as misses. At saturation retain the appropriate infinite endpoints.
+
+Prove equality of the one-channel endpoint distributions at T=16,a=1 and T=8,a=2. Compare (1,8),(0,12),(2,8) against the same active segments with pause removed at corresponding active epochs. Use paired randomness for the pause control and a separate seed from production. With silent intervals allowed report an unbounded upper duration and unknown pause length.
