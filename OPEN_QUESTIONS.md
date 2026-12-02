@@ -88,12 +88,6 @@ Is there a structure P of admissible transformations, given without a spacetime,
 
 [ARC-057 and dependencies](claims/README.md#arc-057)
 
-### Which couplings of the parts of an atom do free-fall tests bound?
-
-With the masses and compositions of the materials actually compared in free-fall experiments, and their uncertainties, which combinations of the couplings x and y of ARC-104 are bounded, how tightly, and which stay undetermined?
-
-[ARC-059 and dependencies](claims/README.md#arc-059)
-
 ### Does time enable change, or does change enable time?
 
 Question 1 of the matrix. Does time make change possible, or does change make time possible? Alternative hypothesis: the possibility of transformation is fundamental and time is its measure.

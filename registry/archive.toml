@@ -713,12 +713,12 @@ id = "ARC-059"
 title = "Which couplings of the parts of an atom do free-fall tests bound?"
 statement = '''With the masses and compositions of the materials actually compared in free-fall experiments, and their uncertainties, which combinations of the couplings x and y of ARC-104 are bounded, how tightly, and which stay undetermined?'''
 kind = "question"
-status = "open"
+status = "answered"
 novelty = "unknown"
 direction = "core"
 since = "0.10.24"
 source = "Hand-over, sections II.9 and IV.3 (archive step 0.67)"
-note = '''The step at which the archive stopped; its steps 0.68 to 0.70 were planned and not carried out. First calculation: the matrix of the differences of f_H and f_B for the pairs of materials of published tests, its rank and its null directions. The rules of the source apply: the estimate for pure isotopes (ARC-103) is not a bound for alloys, no bound is reported without the data, and nothing about the active mass follows from the passive one. Analyses of this kind exist for dilaton couplings (Damour and Donoghue, named by the source); the search belongs to this step.'''
+note = '''ARC-105 answers ARC-059 within the two-parameter passive model and explicit composition envelope. Complete sample assays were not available. The step at which the archive stopped; its steps 0.68 to 0.70 were planned and not carried out. First calculation: the matrix of the differences of f_H and f_B for the pairs of materials of published tests, its rank and its null directions. The rules of the source apply: the estimate for pure isotopes (ARC-103) is not a bound for alloys, no bound is reported without the data, and nothing about the active mass follows from the passive one. Analyses of this kind exist for dilaton couplings (Damour and Donoghue, named by the source); the search belongs to this step.'''
 
 # --- the matrix of twenty questions (Hand-over, section I.4) ------------------------------
 # Each question reverses a usual dependence and carries an alternative hypothesis. The
@@ -1290,3 +1290,17 @@ since = "0.10.24"
 source = "Archive 0.67, begun and not finished (Hand-over, sections II.3 and III.12)"
 evidence = ["tests/test_archive_checks.py::test_free_fall_of_two_atoms_bounds_one_combination_of_couplings"]
 note = '''The first-order formula is the one written down when the archive stopped; the exact identity and the two numbers are computed here, by symbolic computation and with the masses of ARC-103. Parametrisations of this kind are standard for tests of the equivalence principle (Damour and Donoghue, named by the source). One pair of materials bounds one combination of x and y, so several pairs are needed, and no comparison of free fall sees a factor common to all parts. If binding energy did not fall at all (x = 0, y = -1) the pair would differ by 8.56e-4, the order of the nucleon count of ARC-103. In the terms of D3-008 the factors are different scales for different kinds of energy. The model says nothing about the active source of gravity. What published tests bound is ARC-059.'''
+
+[[claim]]
+id = "ARC-105"
+title = "Earth-source free-fall contrasts bound both passive composition couplings"
+statement = "The MICROSCOPE TA6V/PtRh10 and Eot-Wash Be/Ti Earth-source matrix has rank two, condition number 27.84 and whitened condition number 1695. Under independent effective Gaussian errors and the baseline composition envelope, the joint 95 percent region lies inside |x| <= 3.64e-12 and |y| <= 2.44e-10. Doubling the mass-fraction allowances still bounds both parameters."
+kind = "computation"
+status = "computed"
+novelty = "reformulation"
+direction = "d3"
+since = "0.10.39"
+source = "directions/d3-time-and-matter/fall-composition.md"
+note = "ARC-105 answers ARC-059 within the two-parameter passive model and explicit composition envelope. Complete sample assays were not available."
+assumes = ["ARC-104"]
+evidence = ["tests/test_fall_composition.py::test_free_fall_rank_and_robust_joint_region"]

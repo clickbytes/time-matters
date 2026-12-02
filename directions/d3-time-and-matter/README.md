@@ -1,5 +1,7 @@
 # D3 — What part of time can belong to matter
 
+**Follow-up ARC-105.** ARC-105 answers ARC-059 within the two-parameter passive model and explicit composition envelope. Complete sample assays were not available. [Study and reproduction](../../directions/d3-time-and-matter/fall-composition.md).
+
 **Branch:** `d3-time-and-matter` · **State:** completed in 0.9.6 (exit criteria met in 0.9.0, last question answered in 0.9.6) · **Registry:** `registry/d3.toml` (ids `D3-nnn`)
 
 ## Question

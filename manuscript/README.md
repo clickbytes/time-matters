@@ -27,6 +27,7 @@ is treated in D1-087 below. [ARC-016](../claims/README.md#arc-016) ·
 - [D1-090 — A contact-bound carrier is not determined by one rest phase](../directions/d1-duration/common-time/contact-pair.md). D1-090 answers the tested D1-073 composite models, not general composition. Ion extrapolation needs a calibrated effective carrier.
 - [D1-091 — A slow coin gradient changes motion and the carried phase](../directions/d1-duration/rate-and-inertia/field.md). D1-091 answers D1-067 for the stated scalar profile: the acceleration to logarithmic clock-gradient ratio has the finite-gap factor theta cot(theta). It does not derive gravity or light bending.
 - [D1-092 — Separate time-dilation bounds from primary pion and muon data](../directions/d1-duration/stored-ion-rates/pion-muon.md). This follows D1-085 and assumes the D1-080 mapping for each separate bound. A composite pion or ion needs independent effective-carrier evidence.
+- [ARC-105 — Earth-source free-fall contrasts bound both passive composition couplings](../directions/d3-time-and-matter/fall-composition.md). ARC-105 answers ARC-059 within the two-parameter passive model and explicit composition envelope. Complete sample assays were not available.
 
 ## Compile the research record
 

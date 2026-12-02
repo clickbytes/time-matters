@@ -4,12 +4,12 @@ Generated from the [claim registry](../registry). Use the permanent ID to link t
 
 | direction | assumed | derived | checked | reproduced | computed | reported | open | answered | refuted | withdrawn | total |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| core |  | 1 |  | 13 |  | 3 | 34 | 1 |  |  | 52 |
+| core |  | 1 |  | 13 |  | 3 | 33 | 2 |  |  | 52 |
 | d1 | 5 | 37 | 1 | 2 | 34 | 2 | 6 | 12 |  |  | 99 |
-| d3 | 1 | 9 | 1 | 2 |  | 2 |  | 1 | 1 | 1 | 18 |
+| d3 | 1 | 9 | 1 | 2 | 1 | 2 |  | 1 | 1 | 1 | 19 |
 | d4 | 2 | 5 |  | 5 |  | 3 | 1 |  |  |  | 16 |
 | d5 | 2 | 12 |  | 2 | 2 |  | 1 | 3 |  |  | 22 |
-| all | 10 | 64 | 2 | 24 | 36 | 10 | 42 | 17 | 1 | 1 | 207 |
+| all | 10 | 64 | 2 | 24 | 37 | 10 | 41 | 18 | 1 | 1 | 208 |
 
 ## CORE
 
@@ -205,11 +205,11 @@ Source · Hand-over, sections I.9 and IV.3 (branch HRCM-P)
 
 ### ARC-059
 
-**Which couplings of the parts of an atom do free-fall tests bound?** · question · open · novelty unknown · since 0.10.24
+**Which couplings of the parts of an atom do free-fall tests bound?** · question · answered · novelty unknown · since 0.10.24
 
 With the masses and compositions of the materials actually compared in free-fall experiments, and their uncertainties, which combinations of the couplings x and y of ARC-104 are bounded, how tightly, and which stay undetermined?
 
-The step at which the archive stopped; its steps 0.68 to 0.70 were planned and not carried out. First calculation: the matrix of the differences of f_H and f_B for the pairs of materials of published tests, its rank and its null directions. The rules of the source apply: the estimate for pure isotopes (ARC-103) is not a bound for alloys, no bound is reported without the data, and nothing about the active mass follows from the passive one. Analyses of this kind exist for dilaton couplings (Damour and Donoghue, named by the source); the search belongs to this step.
+ARC-105 answers ARC-059 within the two-parameter passive model and explicit composition envelope. Complete sample assays were not available. The step at which the archive stopped; its steps 0.68 to 0.70 were planned and not carried out. First calculation: the matrix of the differences of f_H and f_B for the pairs of materials of published tests, its rank and its null directions. The rules of the source apply: the estimate for pure isotopes (ARC-103) is not a bound for alloys, no bound is reported without the data, and nothing about the active mass follows from the passive one. Analyses of this kind exist for dilaton couplings (Damour and Donoghue, named by the source); the search belongs to this step.
 
 Source · Hand-over, sections II.9 and IV.3 (archive step 0.67)
 
@@ -1902,6 +1902,18 @@ The first-order formula is the one written down when the archive stopped; the ex
 Source · Archive 0.67, begun and not finished (Hand-over, sections II.3 and III.12)
 
 [Record](../registry/archive.toml) · [test_free_fall_of_two_atoms_bounds_one_combination_of_couplings](../tests/test_archive_checks.py)
+
+### ARC-105
+
+**Earth-source free-fall contrasts bound both passive composition couplings** · computation · computed · novelty reformulation · since 0.10.39
+
+The MICROSCOPE TA6V/PtRh10 and Eot-Wash Be/Ti Earth-source matrix has rank two, condition number 27.84 and whitened condition number 1695. Under independent effective Gaussian errors and the baseline composition envelope, the joint 95 percent region lies inside |x| <= 3.64e-12 and |y| <= 2.44e-10. Doubling the mass-fraction allowances still bounds both parameters.
+
+ARC-105 answers ARC-059 within the two-parameter passive model and explicit composition envelope. Complete sample assays were not available.
+
+Assumes [ARC-104](#arc-104)
+
+[Record](../registry/archive.toml) · [test_free_fall_rank_and_robust_joint_region](../tests/test_fall_composition.py) · [Study](../directions/d3-time-and-matter/fall-composition.md)
 
 ### D3-001
 

@@ -1,6 +1,6 @@
 # HRCM — current formulation
 
-**Version:** 0.10.38 · **Date:** 2026-12-02 · **Status:** research programme, not a confirmed theory
+**Version:** 0.10.39 · **Date:** 2026-12-02 · **Status:** research programme, not a confirmed theory
 
 This file is the versioned text of the hypothesis. It changes only on `main`,
 and every change bumps the version (see [WORKFLOW.md](WORKFLOW.md)). The
@@ -324,6 +324,9 @@ Smaller questions inside the existing models, for when they are wanted:
 - The target is a dimensionless, representation-independent prediction that could refute a concrete realisation.
 
 ## State of evidence
+
+ARC-105 bounds both composition couplings in the passive ARC-104 model
+using two Earth-source comparisons. It does not infer a source law.
 
 The registry in `registry/` lists every claim with its status and says whether
 it is known physics. A claim is `derived` only when a written proof is in

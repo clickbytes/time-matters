@@ -318,6 +318,10 @@ D1-091 answers D1-067 for the stated scalar profile: the acceleration to logarit
 
 This follows D1-085 and assumes the D1-080 mapping for each separate bound. A composite pion or ion needs independent effective-carrier evidence. [Study and reproduction](../directions/d1-duration/stored-ion-rates/pion-muon.md).
 
+### Research update ARC-105
+
+ARC-105 answers ARC-059 within the two-parameter passive model and explicit composition envelope. Complete sample assays were not available. [Study and reproduction](../directions/d3-time-and-matter/fall-composition.md).
+
 ## References
 
 - J. Barbour, B. Bertotti, *Mach's principle and the structure of dynamical theories*, Proc. R. Soc. A 382, 295 (1982).

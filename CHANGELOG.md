@@ -9,6 +9,12 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.39 — 2026-12-02
+
+[ARC-105](directions/d3-time-and-matter/fall-composition.md). The MICROSCOPE TA6V/PtRh10 and Eot-Wash Be/Ti Earth-source matrix has rank two, condition number 27.84 and whitened condition number 1695. Under independent effective Gaussian errors and the baseline composition envelope, the joint 95 percent region lies inside |x| <= 3.64e-12 and |y| <= 2.44e-10. Doubling the mass-fraction allowances still bounds both parameters.
+
+ARC-105 answers ARC-059 within the two-parameter passive model and explicit composition envelope. Complete sample assays were not available.
+
 ## 0.10.38 — 2026-12-02
 
 [D1-092](directions/d1-duration/stored-ion-rates/pion-muon.md). The pion and muon tests have speeds 0.912774 and 0.999418 with normalized flight/rest precision 0.00246 and 0.000911. At the lithium benchmark the larger allowed signal across these speeds is only 2.48e-7. The tests give separate conditional bounds and neither match speed nor resolve a joint two-carrier fit.

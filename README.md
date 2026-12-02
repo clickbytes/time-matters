@@ -1,6 +1,6 @@
 # HRCM — the relational time of matter
 
-**Current version:** 0.10.38 · **Status:** research programme, not a confirmed theory
+**Current version:** 0.10.39 · **Status:** research programme, not a confirmed theory
 
 HRCM began with the question of whether time is a property of matter rather
 than of spacetime. It has grown into a programme that tries to recover time,
@@ -30,12 +30,15 @@ clocks can be assigned to matter, the causal structure cannot. See
 
 ## Current research results
 
+[Series synthesis and next recommendation](reviews/0.10.39.md).
+
 - [D1-087 — A fixed Fourier clock approximates the D1-056 rest decay](directions/d1-duration/fixed-clock/decay.md). D1-057 remains open for an unprescribed, exactly stationary preparation. D1-087 answers only the finite additive ladder benchmark.
 - [D1-088 — Finite-count bounds on the calibrated step share](directions/d1-duration/weighted-trigger/share.md). D1-088 answers the synthetic D1-063 design for this conservative continuous-share certificate, not the optimal attainable limit.
 - [D1-089 — Exact common time fails for selected higher-range local walks](proofs/D1-089.md). D1-089 excludes specified local families. The general existence question D1-077 remains open.
 - [D1-090 — A contact-bound carrier is not determined by one rest phase](directions/d1-duration/common-time/contact-pair.md). D1-090 answers the tested D1-073 composite models, not general composition. Ion extrapolation needs a calibrated effective carrier.
 - [D1-091 — A slow coin gradient changes motion and the carried phase](directions/d1-duration/rate-and-inertia/field.md). D1-091 answers D1-067 for the stated scalar profile: the acceleration to logarithmic clock-gradient ratio has the finite-gap factor theta cot(theta). It does not derive gravity or light bending.
 - [D1-092 — Separate time-dilation bounds from primary pion and muon data](directions/d1-duration/stored-ion-rates/pion-muon.md). This follows D1-085 and assumes the D1-080 mapping for each separate bound. A composite pion or ion needs independent effective-carrier evidence.
+- [ARC-105 — Earth-source free-fall contrasts bound both passive composition couplings](directions/d3-time-and-matter/fall-composition.md). ARC-105 answers ARC-059 within the two-parameter passive model and explicit composition envelope. Complete sample assays were not available.
 
 ## Earlier investigations and controls
 
