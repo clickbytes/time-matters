@@ -1247,3 +1247,20 @@ evidence = [
     "tests/test_dispersion.py::test_dirac_form_steps_have_a_common_time_only_for_a_linear_momentum_function",
     "tests/test_dispersion.py::test_the_linear_momentum_function_hops_to_every_distance",
 ]
+
+[[claim]]
+id = "D1-085"
+title = "Sensitivity of the stored Pr-140 and Pm-142 electron-capture pair"
+statement = "At nominal gamma 1.43 the many-ion electron-capture rates give a moving Pm/Pr ratio of 2.329 with propagated uncertainty 0.078 for independent quoted errors. At the D1-083 lithium tolerance the leading shifts of the moving-to-rest double ratio are about -2.14e-7 and +5.32e-9 in the two walks using mass-number energy ratios. Even an ideal rest calibration leaves a shortfall of about 1.6e5 or 6.3e6 in moving precision."
+kind = "computation"
+status = "computed"
+novelty = "reformulation"
+direction = "d1"
+since = "0.10.31"
+assumes = ["ARC-058", "D1-071", "D1-080", "D1-083"]
+source = "directions/d1-duration/stored-ion-rates/README.md"
+note = "The original measurements used hydrogen-like ions in separate series. The published rest-frame columns use the same nominal Lorentz conversion. The search found no independent rest or second-speed comparison in these sources. The model shifts use one carrier per ion, positive coin angles and the lithium tolerance as a benchmark."
+evidence = [
+    "tests/test_stored_ion_rates.py::test_moving_electron_capture_ratio_and_uncertainty",
+    "tests/test_stored_ion_rates.py::test_lithium_normalised_pair_shifts_against_exact_walks",
+]

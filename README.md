@@ -1,6 +1,6 @@
 # HRCM — the relational time of matter
 
-**Current version:** 0.10.30 · **Status:** research programme, not a confirmed theory
+**Current version:** 0.10.31 · **Status:** research programme, not a confirmed theory
 
 HRCM began with the question of whether time is a property of matter rather
 than of spacetime. It has grown into a programme that tries to recover time,
@@ -161,10 +161,14 @@ and does not repair it. Its formulas give the deviation in one line: a
 moving clock of the walk is slow against special relativity by
 $1-\cos(pa/\hbar)$, a function of its momentum alone. An exactly common
 time for all masses exists on a lattice if the step may hop to every
-distance, and not for the simplest local steps. Published tests of time
-dilation use one kind of clock each, so none tells the two laws of
-deviation apart.
+distance, and not for the simplest local steps. The lithium and muon tests
+reviewed in D1-083 each use one kind of clock.
 [Literature note D1-081 to D1-084](directions/d1-duration/literature-common-time/README.md).
+
+Hydrogen-like Pr-140 and Pm-142 have measured electron-capture rates at
+the same nominal speed. Their ratio has 3.4% relative uncertainty. The
+larger of the two model shifts at the lithium benchmark is about two
+parts in ten million. [Stored-ion comparison D1-085](directions/d1-duration/stored-ion-rates/README.md).
 
 ## Reproduce and inspect
 

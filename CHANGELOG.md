@@ -9,6 +9,15 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.31 — 2026-12-02
+
+The stored Pr-140 and Pm-142 electron-capture rates give a moving Pm/Pr
+ratio of 2.329 ± 0.078 under independent quoted errors (D1-085). In the
+sources examined, both ion-frame rates use the same Lorentz conversion.
+Even an ideal independent rest ratio leaves the moving precision short
+by factors of about 160,000 and 6.3 million for the two walks at the
+lithium benchmark. [Study and sources](directions/d1-duration/stored-ion-rates/README.md).
+
 ## 0.10.30 — 2026-12-02
 
 A consolidating iteration for both readings of a common time. The paper of

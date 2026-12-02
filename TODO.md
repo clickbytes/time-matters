@@ -12,6 +12,12 @@ cannot: it needs a developable dispersion, which no two-band family of the
 tested form has (D1-074 to D1-076). The queue follows the
 [all-gaps study](directions/d1-duration/all-gaps/README.md#decision-and-next-branches).
 
+For item 1, Pr-140 and Pm-142 at GSI have now been assessed (D1-085).
+Screen the next clock pair for two independently measured conditions and
+compare its fractional rate-ratio uncertainty with the lithium-scaled
+signal before pursuing a detailed fit. Wider mass separation increases
+the differential signal. [Stored-ion decision](directions/d1-duration/stored-ion-rates/README.md).
+
 | Priority | First calculation | Decision it informs |
 |---|---|---|
 | 1. Consolidate the literature: two kinds of clocks at one speed (D1-083), then D1-008 to D1-040 | A wider search for storage rings with two ion species and for lifetimes of different unstable particles at one Lorentz factor. The paper of Apadula and others is read in part and does not answer D1-077 (D1-081). Still to read: Apadula, Bisio, D'Ariano and Perinotti on the Dirac walk with the mass as a degree of freedom, the uniqueness results for Dirac automata and the work on deformed relativity of automata. Then the bibliography of archive 0.36–0.40 on the decay of moving unstable states (ARC-083), quantum clocks in motion and moment-problem bounds. Set every novelty field of D1. | Is D1-077 already answered? Which D1 results are known, reformulations or new? Thirty-three claims, D1-008 to D1-040, have no recorded search, and four later ones are marked `unknown`. Deferred since 0.10.18. |

@@ -5,11 +5,11 @@ Generated from the [claim registry](../registry). Use the permanent ID to link t
 | direction | assumed | derived | checked | reproduced | computed | reported | open | answered | refuted | withdrawn | total |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | core |  | 1 |  | 13 |  | 3 | 34 | 1 |  |  | 52 |
-| d1 | 5 | 34 | 1 | 2 | 29 | 2 | 8 | 10 |  |  | 91 |
+| d1 | 5 | 34 | 1 | 2 | 30 | 2 | 8 | 10 |  |  | 92 |
 | d3 | 1 | 9 | 1 | 2 |  | 2 |  | 1 | 1 | 1 | 18 |
 | d4 | 2 | 5 |  | 5 |  | 3 | 1 |  |  |  | 16 |
 | d5 | 2 | 12 |  | 2 | 2 |  | 1 | 3 |  |  | 22 |
-| all | 10 | 61 | 2 | 24 | 31 | 10 | 44 | 15 | 1 | 1 | 199 |
+| all | 10 | 61 | 2 | 24 | 32 | 10 | 44 | 15 | 1 | 1 | 200 |
 
 ## CORE
 
@@ -1690,6 +1690,18 @@ The exact reading of D1-078 has a lattice model, at the price of locality. The m
 Assumes [D1-074](#d1-074)
 
 [Record](../registry/d1.toml) · [Proof](../proofs/D1-084.md) · [test_dirac_form_steps_have_a_common_time_only_for_a_linear_momentum_function](../tests/test_dispersion.py) · [test_the_linear_momentum_function_hops_to_every_distance](../tests/test_dispersion.py) · [Study](../directions/d1-duration/literature-common-time/README.md)
+
+### D1-085
+
+**Sensitivity of the stored Pr-140 and Pm-142 electron-capture pair** · computation · computed · novelty reformulation · since 0.10.31
+
+At nominal gamma 1.43 the many-ion electron-capture rates give a moving Pm/Pr ratio of 2.329 with propagated uncertainty 0.078 for independent quoted errors. At the D1-083 lithium tolerance the leading shifts of the moving-to-rest double ratio are about -2.14e-7 and +5.32e-9 in the two walks using mass-number energy ratios. Even an ideal rest calibration leaves a shortfall of about 1.6e5 or 6.3e6 in moving precision.
+
+The original measurements used hydrogen-like ions in separate series. The published rest-frame columns use the same nominal Lorentz conversion. The search found no independent rest or second-speed comparison in these sources. The model shifts use one carrier per ion, positive coin angles and the lithium tolerance as a benchmark.
+
+Assumes [ARC-058](#arc-058), [D1-071](#d1-071), [D1-080](#d1-080), [D1-083](#d1-083)
+
+[Record](../registry/d1.toml) · [test_moving_electron_capture_ratio_and_uncertainty](../tests/test_stored_ion_rates.py) · [test_lithium_normalised_pair_shifts_against_exact_walks](../tests/test_stored_ion_rates.py) · [Study](../directions/d1-duration/stored-ion-rates/README.md)
 
 ## D3
 

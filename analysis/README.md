@@ -22,6 +22,7 @@ Run the commands from the repository root with the locked environment.
 
 | Question | Command | Evidence |
 |---|---|---|
+| Can the GSI electron-capture pair test a common time? | `uv run --locked pytest tests/test_stored_ion_rates.py` | [Published inputs, error propagation and lithium-scaled sensitivity](../directions/d1-duration/stored-ion-rates/README.md) |
 | What does the literature give for the two readings, and which lattice step has an exactly common time? | `uv run --locked pytest tests/test_dispersion.py` | [Literature note, proofs and the table of published tests](../directions/d1-duration/literature-common-time/README.md) |
 | What do the two readings of a common time give: exact, and as far as measured? | `uv run --locked pytest tests/test_dispersion.py` | [Proof for two bands, and the two laws of deviation](../directions/d1-duration/two-readings/README.md) |
 | Does another walk give all rest phases one limiting speed, and one time? | `uv run --locked python directions/d1-duration/all-gaps/reproduce.py` | [Proofs, the split-step table and the two-band condition](../directions/d1-duration/all-gaps/README.md) |

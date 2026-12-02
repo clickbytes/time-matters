@@ -2,6 +2,7 @@
 
 | Entity | Operational meaning | Where it enters the argument |
 |---|---|---|
+| Partial electron-capture rate | Rate inferred from parent and daughter populations with positron emission and ring losses accounted for. A species ratio is measured in one condition. Comparing that ratio at two speeds tests common slowing. | [D1-085](../directions/d1-duration/stored-ion-rates/README.md) |
 | Binding | Proposed underlying structure from which admissible processes and histories might be recovered. Its mathematical form is open. | [Hypothesis](../HYPOTHESIS.md) |
 | Possibility, responsibility, representation | Three levels at which the author's newest approach asks about a phenomenon: what makes it possible at all, which part of the organisation of reality fixes its course, and in which quantities the result is written. Moving a dependence from one side to the other changes the physics only if it limits a model, removes an assumption or has a distinguishable consequence. | [ARC-061](../claims/README.md#arc-061) to [ARC-080](../claims/README.md#arc-080) |
 | Matrix of rates and cross ratio | The rate of each of several processes under each of several conditions. The processes share a common time when the matrix is a product of one factor per process and one per condition, so that every cross ratio of four entries is one. | [ARC-058](../claims/README.md#arc-058) · [D1-068](../claims/README.md#d1-068) · [D1-069](../claims/README.md#d1-069) |
