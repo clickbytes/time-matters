@@ -119,8 +119,11 @@ A common time for all rest phases means R = F(v) with one function F.
   exp(-i omega) is a root of det(W(k) - lambda) = 0, a polynomial in lambda
   whose coefficients are Laurent polynomials in exp(i k). Use this
   algebraic constraint together with H = 0.
-- **Two bands with a moving momentum of rest**:
-  cos(omega) = A(m) cos(k - phi(m)) - B(m) is outside D1-076.
+- **Two bands of degree one are closed (D1-079, release 0.10.29, proved).**
+  For omega = alpha(m) + n k / 2 + Omega(k - q(m), m) with
+  cos(Omega) = A(m) cos(kappa) - B(m), R = F(v) only if A and B are constant
+  and alpha, q are affine; then R = alpha' - q' (v - n / 2), an absolute
+  time. Verify it. Open: two bands with higher powers of exp(i k).
 - **Four components and longer range.** H = 0 can be tested on the
   characteristic polynomial by implicit differentiation, without solving
   for omega.
@@ -199,8 +202,26 @@ A common time for all rest phases means R = F(v) with one function F.
    decide it.
 7. One recommended next step, and why it comes first.
 
-## 8. Status
+## 8. Two readings (D1-078, added at release 0.10.29)
 
-Written on 2026-12-02 at release 0.10.26. Sections 3 and 4 are the state of
-the repository at that release. Before you start, check the changelog for a
+The author holds that relativity is confirmed only to finite precision and
+through observation, which light and perception limit. Both readings are
+kept and you should serve both:
+
+- *exact*: a common time is an exact fact. Part A is this reading.
+- *as measured*: a common time holds as far as it has been measured. Then
+  the walks are admissible and the task is their laws of deviation
+  (D1-080): the single-step walk runs slow against special relativity by
+  theta^2 g / 2, the split-step walk fast by m tan(phi) g, with
+  g = beta^2 / (1 - beta^2). Add to Part B: which published experiments
+  compare the time dilation of **two different kinds of clocks at the same
+  speed**, and what does each bound for a deviation that grows with the
+  first or the second power of the rest energy?
+
+The cross ratio of the test needs no observer and no signal: it is built
+from comparisons of two clocks at one place.
+
+## 9. Status
+
+Written on 2026-12-02 and brought up to date at release 0.10.29. Before you start, check the changelog for a
 later release that mentions D1-077.

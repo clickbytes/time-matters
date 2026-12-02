@@ -9,6 +9,25 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.29 — 2026-12-02
+
+Both readings of D1-078 are analysed. The author added that what can be
+observed is limited by light and by perception; the cross ratio of the
+test of a common time depends on neither, because it is built from
+comparisons of two clocks at one place. For the reading in which a common
+time is exact, D1-079 proves that every two-band walk of degree one, with
+any coins, any dependence of its parameters on the rest phase, a moving
+momentum of rest and an added phase, allows no common time except an
+absolute one that motion does not change. For the reading in which it is
+only as exact as measured, D1-080 puts the two walks side by side: the
+single-step walk runs slow against special relativity by the second power
+of the rest energy, the split-step walk runs fast by the first power, the
+same ion clock bounds the step of each, and the muon lifetime may then
+deviate by at most 4.0e-9 in one and 2.5e-7 in the other. Two kinds of
+matter at one speed could tell the laws apart; one kind at several speeds
+cannot. D1-078 stays open.
+[Study and proof](directions/d1-duration/two-readings/README.md).
+
 ## 0.10.28 — 2026-12-02
 
 D1-078 records the author's position of 2026-12-02 and the question it

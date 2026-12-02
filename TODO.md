@@ -14,8 +14,8 @@ tested form has (D1-074 to D1-076). The queue follows the
 
 | Priority | First calculation | Decision it informs |
 |---|---|---|
-| 1. Consolidate the literature, beginning with D1-077 | Read Apadula, Bisio, D'Ariano and Perinotti on the Dirac walk with the mass as a degree of freedom, the uniqueness results for Dirac automata and the work on deformed relativity of automata. Then the bibliography of archive 0.36–0.40 on the decay of moving unstable states (ARC-083), quantum clocks in motion and moment-problem bounds. Set every novelty field of D1. | Is D1-077 already answered? Which D1 results are known, reformulations or new? Thirty-three claims, D1-008 to D1-040, have no recorded search, and four later ones are marked `unknown`. Deferred since 0.10.18. |
-| 2. A strictly local walk with a developable dispersion (D1-077) | Extend D1-076 to a momentum of rest that moves with the rest phase. Test the determinant condition on the characteristic polynomial of a four-component walk, without solving for the eigenphase. | An example is the model to move to. A proof of impossibility makes a deviation from a common time a property of every strictly local model. |
+| 1. Consolidate the literature, beginning with D1-077 and with comparisons of two kinds of clocks at one speed (D1-080) | Read Apadula, Bisio, D'Ariano and Perinotti on the Dirac walk with the mass as a degree of freedom, the uniqueness results for Dirac automata and the work on deformed relativity of automata. Then the bibliography of archive 0.36–0.40 on the decay of moving unstable states (ARC-083), quantum clocks in motion and moment-problem bounds. Set every novelty field of D1. | Is D1-077 already answered? Which D1 results are known, reformulations or new? Thirty-three claims, D1-008 to D1-040, have no recorded search, and four later ones are marked `unknown`. Deferred since 0.10.18. |
+| 2. A strictly local walk with a developable dispersion (D1-077) | Two bands of degree one are closed by D1-079. Next two bands with higher powers of $e^{ik}$. Test the determinant condition on the characteristic polynomial of a four-component walk, without solving for the eigenphase. | An example is the model to move to. A proof of impossibility makes a deviation from a common time a property of every strictly local model. |
 | 3. The gap of a composite (D1-073) | Two excitations of the walk bound by an interaction: the dispersion of their centre of mass and its limiting speed against the cosine of the summed gaps. | Is a composite one excitation with the gap of its total rest energy (D1-071)? This decides which masses enter D1-072 and whether heavy bodies are inside the model. |
 | 4. Bound the share with the calibrated records (D1-063) | Carry members of the line $a+b=1$ through the delay-weighted rule of D1-039 on the 56 held-out records. | How well do finite counts establish the equal shares that a common time needs (D1-068)? The ideal figure is 0.0096 at 26,249 moving trials (D1-062). |
 | 5. The tie in a field (D1-067) | Reproduce archive 0.35: the acceleration $-b'/b$ with its correction, and the ratio 0.28125 of the deviations of acceleration and phase at speed 0.6. Then release packets of two internal energies from rest in a gap that rises slowly, time a carried process at two places, and send a packet without a gap. | Does the change of the rate with position equal the weight per unit of rest energy, and is an excitation without a gap unaffected? Then the walk reproduces D3-002 and the limit D3-003 for one excitation. |
@@ -37,9 +37,8 @@ tested form has (D1-074 to D1-076). The queue follows the
   leaves outside matter: the light cones, and waves and curvature in empty
   space.
 - D1-078 asks whether a common time has to be exact or only as exact as
-  it has been measured. The choice decides what the search of D1-077 is
-  for: a model with an exactly common time, or a law of deviation that
-  measurements bound. It is the author's to make, and both can be kept.
+  it has been measured. The author asked for both readings, and both are
+  kept: D1-079 for the first, D1-080 for the second.
 - New data, information or approaches enter the registry first, as
   questions or assumptions with an id.
 

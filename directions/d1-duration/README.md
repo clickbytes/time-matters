@@ -24,6 +24,15 @@ are open now are listed in the [research queue](../../TODO.md) and in the
 
 ## Results so far
 
+The [two-readings study](two-readings/README.md) takes up the author's
+objection that every confirmation of relativity has finite precision and
+that observation is limited by light and perception (D1-078). The test of a
+common time needs neither: it compares two clocks at one place. If a common
+time is exact, two-band walks of degree one allow only an absolute one,
+untouched by motion (D1-079). If it is only as exact as measured, both
+walks pass, with deviations of opposite sign and different growth with the
+rest energy (D1-080).
+
 The [all-gaps study](all-gaps/README.md) asks whether another walk gives
 all rest phases one time (D1-047). A common time for all rest phases is the
 condition that the dispersion, over momentum and rest phase, is a

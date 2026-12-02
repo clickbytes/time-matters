@@ -5,11 +5,11 @@ Generated from the [claim registry](../registry). Use the permanent ID to link t
 | direction | assumed | derived | checked | reproduced | computed | reported | open | answered | refuted | withdrawn | total |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | core |  | 1 |  | 13 |  | 3 | 34 | 1 |  |  | 52 |
-| d1 | 5 | 30 | 1 | 2 | 27 | 2 | 8 | 10 |  |  | 85 |
+| d1 | 5 | 31 | 1 | 2 | 28 | 2 | 8 | 10 |  |  | 87 |
 | d3 | 1 | 9 | 1 | 2 |  | 2 |  | 1 | 1 | 1 | 18 |
 | d4 | 2 | 5 |  | 5 |  | 3 | 1 |  |  |  | 16 |
 | d5 | 2 | 12 |  | 2 | 2 |  | 1 | 3 |  |  | 22 |
-| all | 10 | 57 | 2 | 24 | 29 | 10 | 44 | 15 | 1 | 1 | 193 |
+| all | 10 | 58 | 2 | 24 | 30 | 10 | 44 | 15 | 1 | 1 | 195 |
 
 ## CORE
 
@@ -1587,7 +1587,7 @@ Assumes [D1-007](#d1-007), [D1-059](#d1-059)
 
 For a family of dispersions cos(omega) = A(m) cos(k) - B(m) with twice differentiable A and B, the rate R = d omega / d m is a function of the group velocity alone on an open set of (k, m) only if A and B are constant there. The class contains the D1-007 walk and the split-step walk with any dependence of its two coins on m.
 
-Exact symbolic computation, with the case analysis in the study note; there is no separate written proof. The Jacobian of (v^2, R^2) in (cos k, m) has the numerator 4 A (A' c - B')(1 - (A c - B)^2) P(c) with a cubic P in c = cos(k). Its four coefficients must vanish. The leading one, A B (A A'' - A'^2), gives B = 0 or A an exponential. For B = 0 the constant coefficient is A'^2. For A an exponential the quadratic coefficient makes B an exponential as well, and the constant and linear coefficients then leave only constant A and B. A walk whose momentum of rest moves with m, cos(omega) = A cos(k - phi(m)) - B, is outside the class and was not examined.
+Exact symbolic computation, with the case analysis in the study note; there is no separate written proof. The Jacobian of (v^2, R^2) in (cos k, m) has the numerator 4 A (A' c - B')(1 - (A c - B)^2) P(c) with a cubic P in c = cos(k). Its four coefficients must vanish. The leading one, A B (A A'' - A'^2), gives B = 0 or A an exponential. For B = 0 the constant coefficient is A'^2. For A an exponential the quadratic coefficient makes B an exponential as well, and the constant and linear coefficients then leave only constant A and B. D1-079 extends the statement to a momentum of rest that moves with m and to an added phase, and gives a written proof.
 
 Assumes [D1-074](#d1-074)
 
@@ -1599,7 +1599,7 @@ Assumes [D1-074](#d1-074)
 
 Is there a family of steps of finite range with a finite register, of more than two components or of range beyond one site, whose eigenphase omega(k, m) satisfies omega_kk omega_mm = omega_km^2 on an interval of rest phases, so that carriers of all those rest phases are slowed alike at equal speed?
 
-What is left of D1-047 after D1-074 to D1-076. Steps with exponentially decaying hopping can do it for rest phases near a given one; two-band walks of the form of D1-076 cannot. For a strictly local step exp(-i omega) is a root of a polynomial whose coefficients are Laurent polynomials in exp(i k), which is the constraint to use. First calculations: the two-band class with a momentum of rest that moves with m; then a four-component register, for which the determinant condition can be tested on the characteristic polynomial without solving for omega. The walk of Apadula, Bisio, D'Ariano and Perinotti with the mass as a degree of freedom (J. Math. Phys. 61, 082202, 2020) has to be read first. A proof that no strictly local family exists would make a deviation from a common time a property of every such model; an example would be the model to move to.
+What is left of D1-047 after D1-074 to D1-076. Steps with exponentially decaying hopping can do it for rest phases near a given one; two-band walks of the form of D1-076 cannot. For a strictly local step exp(-i omega) is a root of a polynomial whose coefficients are Laurent polynomials in exp(i k), which is the constraint to use. D1-079 closes the two-band case of degree one, including a momentum of rest that moves with m. First calculations now: two bands with higher powers of exp(i k), as in a product of several steps; then a four-component register, for which the determinant condition can be tested on the characteristic polynomial without solving for omega. The walk of Apadula, Bisio, D'Ariano and Perinotti with the mass as a degree of freedom (J. Math. Phys. 61, 082202, 2020) has to be read first. A proof that no strictly local family exists would make a deviation from a common time a property of every such model; an example would be the model to move to.
 
 Assumes [D1-074](#d1-074), [D1-076](#d1-076)
 
@@ -1611,13 +1611,37 @@ Assumes [D1-074](#d1-074), [D1-076](#d1-076)
 
 The author's position of 2026-12-02: relativity assumes a spacetime and speaks through observers, every confirmation of it rests on measurements of finite precision, and observers do not occur naturally in the universe. Read for the test of ARC-058: is the common time of different kinds of matter an exact fact, which a model has to reproduce exactly (D1-074), or an agreement of the processes of matter that is known only as far as it has been measured, so that a model with a small deviation is admissible?
 
-Principles 1 and 2 of the hypothesis already exclude a privileged observer and a distinguished measurement, and the test of ARC-058 compares processes with processes and needs no observer (D1-050). What the statement adds is the second reading. Under it the walks of D1-069 and D1-075 are not refuted by the measured agreement of clocks; they are bounded, the single-step walk to a step below 5.7e-21 m under D1-071 (D1-072). Under the first reading the open question is D1-077. The readings differ in what counts as success: an exact developable dispersion, or a law of deviation with a scale that measurements bound and could one day find. Only in the second does a model of matter say something that could turn out false. The statement does not show that relativity needs human observers: its content can be put as relations between physical processes, and the precision of a measurement limits what is known, not what happens. First calculation: the laws of deviation of the two walks side by side, each as a bound on its step from the same measurements, and the kind of measurement that would tell a deviation of first order in the mass from one of second order.
+Principles 1 and 2 of the hypothesis already exclude a privileged observer and a distinguished measurement, and the test of ARC-058 compares processes with processes and needs no observer (D1-050). What the statement adds is the second reading. Under it the walks of D1-069 and D1-075 are not refuted by the measured agreement of clocks; they are bounded, the single-step walk to a step below 5.7e-21 m under D1-071 (D1-072). Under the first reading the open question is D1-077. The readings differ in what counts as success: an exact developable dispersion, or a law of deviation with a scale that measurements bound and could one day find. Only in the second does a model of matter say something that could turn out false. The statement does not show that relativity needs human observers: its content can be put as relations between physical processes, and the precision of a measurement limits what is known, not what happens. Both readings are pursued. For the first, D1-079 shows that two-band walks of degree one allow no common time except an absolute one. For the second, D1-080 puts the laws of deviation of the two walks side by side and reads the same measurements through both. On 2026-12-02 the author added that what can be observed is limited by light and by perception. The cross ratio of ARC-058 does not depend on either: it is built from comparisons of two clocks at one place, made under two conditions, and needs no signal and no observer at a distance. Light enters only when the conditions are given a number, a speed (D1-071).
 
 Assumes [D1-069](#d1-069), [D1-074](#d1-074), [D1-075](#d1-075)
 
 Source · Session of 2026-12-02
 
 [Record](../registry/d1.toml)
+
+### D1-079
+
+**In two-band walks of degree one the only common time is an absolute one** · theorem · derived · novelty unknown · since 0.10.29
+
+Every step whose matrix is 2 x 2 unitary with only the powers exp(-i k), 1 and exp(i k) has the dispersion omega = alpha(m) + n k / 2 + Omega(k - q(m), m) with cos(Omega) = A(m) cos(kappa) - B(m). In such a family the rate R = d omega / d m is a function of the group velocity alone only if A and B are constant and alpha and q are affine in m. Then R = alpha' - q' (v - n / 2): the rate is affine in the speed, and for q' = 0 it does not depend on the motion. No family of the class slows carriers of all rest phases alike by a law that is even in the speed.
+
+The first reading of D1-078, a common time that is exact, decided for two bands of degree one: the single-step walk with any coin, the split-step walk, and every way in which an internal energy can enter their parameters. What survives is the independent coupling of D1-044, energy without inertia, whose time motion does not change (D1-065): in this class a time shared by all kinds of matter can only be a Newtonian one. The proof uses the parity of the dispersion, the irrationality of sin(Omega)^3 in cos(kappa), and a polynomial expansion verified by exact symbolic computation. Steps with higher powers of exp(i k) and registers of more than two components are not covered (D1-077). No literature search was made.
+
+Assumes [D1-074](#d1-074), [D1-076](#d1-076)
+
+[Record](../registry/d1.toml) · [Proof](../proofs/D1-079.md) · [test_the_two_band_condition_factorises_as_stated](../tests/test_dispersion.py) · [test_the_two_band_condition_has_only_trivial_solutions](../tests/test_dispersion.py) · [test_the_two_band_determinant_is_the_cubic](../tests/test_dispersion.py) · [test_absolute_time_is_the_only_common_time_of_two_bands](../tests/test_dispersion.py) · [Study](../directions/d1-duration/two-readings/README.md)
+
+### D1-080
+
+**Two walks, two laws of deviation, read through the same measurements** · computation · computed · novelty reformulation · since 0.10.29
+
+Under D1-071, with speeds in units of the speed of gapless excitations, the single-step walk runs slow against special relativity by theta^2 g / 2 and the split-step walk with fixed coin phi runs fast by m tan(phi) g, with g = beta^2 / (1 - beta^2) and theta, m the rest phases. Agreement of a clock on lithium-7 ions at speed 0.338 within 2.3e-9 bounds the step at 1.90e-29 s for the first walk and the product of the step and tan(phi) at 1.80e-33 s for the second: 5.8e-33, 2.6e-33 and 1.2e-33 s for phi = 0.3, 0.6 and 1.0. A muon lifetime at Lorentz factor 29.33 may then deviate by at most 4.0e-9 in the first walk and 2.5e-7 in the second, for every phi, the ratio of the two being the ratio of the rest energies of ion and muon. The cross ratio of ARC-058 that carries these deviations is made of comparisons of two clocks at one place.
+
+The second reading of D1-078, a common time that is only as exact as it has been measured. Both walks pass every measurement if the step is short enough, and they differ in the sign of the deviation, in its growth with the rest energy, first power against second, and in a free angle. One kind of matter at several speeds cannot tell them apart, because both laws have the same dependence on speed; two kinds at one speed can, by the sign and by the ratio of their deviations. Neither deviation has been seen. Conditional on the walks, on gap coupling and on D1-071, with measured values quoted from abstracts as in D1-072; not a prediction of the hypothesis. Published bounds on the spacing of quantum cellular automata are stronger and were not applied.
+
+Assumes [D1-069](#d1-069), [D1-071](#d1-071), [D1-072](#d1-072), [D1-075](#d1-075)
+
+[Record](../registry/d1.toml) · [test_two_walks_two_laws_of_deviation](../tests/test_dispersion.py) · [Study](../directions/d1-duration/two-readings/README.md)
 
 ## D3
 

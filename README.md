@@ -1,6 +1,6 @@
 # HRCM — the relational time of matter
 
-**Current version:** 0.10.28 · **Status:** research programme, not a confirmed theory
+**Current version:** 0.10.29 · **Status:** research programme, not a confirmed theory
 
 HRCM began with the question of whether time is a property of matter rather
 than of spacetime. It has grown into a programme that tries to recover time,
@@ -144,6 +144,16 @@ the whole dispersion, that it is a developable surface over momentum and
 rest phase, and no two-band walk of the tested form meets it. Whether a
 strictly local walk with a larger register can is open.
 [Study D1-074 to D1-077](directions/d1-duration/all-gaps/README.md).
+
+Is a common time exact, or only as exact as it has been measured? The
+author objects that relativity is confirmed to finite precision and through
+observation, which light and perception limit. The test compares two clocks
+at one place and needs neither. If a common time is exact, the two-band
+walks allow only an absolute one that motion does not change. If it is only
+as exact as measured, both walks pass: one runs slow against special
+relativity by the square of the mass, the other fast in proportion to it,
+and two kinds of matter at one speed could tell them apart.
+[Study D1-078 to D1-080](directions/d1-duration/two-readings/README.md).
 
 ## Reproduce and inspect
 

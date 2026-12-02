@@ -1,6 +1,6 @@
 # HRCM — current formulation
 
-**Version:** 0.10.28 · **Date:** 2026-12-02 · **Status:** research programme, not a confirmed theory
+**Version:** 0.10.29 · **Date:** 2026-12-02 · **Status:** research programme, not a confirmed theory
 
 This file is the versioned text of the hypothesis. It changes only on `main`,
 and every change bumps the version (see [WORKFLOW.md](WORKFLOW.md)). The
@@ -175,6 +175,14 @@ models, and the directions exist to produce them.
   speed and still no common time (D1-075), and no two-band family of the
   form $\cos\omega=A(m)\cos k-B(m)$ has one (D1-076). How the deviation
   grows with mass differs from walk to walk.
+- **Two readings of a common time (D1).** The test of a common time is made
+  of comparisons of two clocks at one place and needs neither an observer
+  nor a signal. If a common time is exact, every two-band walk of degree
+  one allows only an absolute one, which motion does not change (D1-079).
+  If it holds only as far as it has been measured, the single-step and the
+  split-step walk both pass, with deviations of opposite sign that grow
+  with the second and the first power of the rest energy (D1-080). Which
+  reading holds is not decided (D1-078).
 
 ### What remains
 

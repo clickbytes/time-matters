@@ -22,6 +22,7 @@ Run the commands from the repository root with the locked environment.
 
 | Question | Command | Evidence |
 |---|---|---|
+| What do the two readings of a common time give: exact, and as far as measured? | `uv run --locked pytest tests/test_dispersion.py` | [Proof for two bands, and the two laws of deviation](../directions/d1-duration/two-readings/README.md) |
 | Does another walk give all rest phases one limiting speed, and one time? | `uv run --locked python directions/d1-duration/all-gaps/reproduce.py` | [Proofs, the split-step table and the two-band condition](../directions/d1-duration/all-gaps/README.md) |
 | Do the processes of the walk share a common time, and what do two measurements say when read through one step? | `uv run --locked python directions/d1-duration/common-time/reproduce.py` | [Proofs, matrices of rates, rates read from returns and the two measurements](../directions/d1-duration/common-time/README.md) |
 | Do the exact results reported in archive 0.36–0.67 hold when recomputed from their definitions? | `uv run --locked pytest tests/test_archive_checks.py tests/test_sources.py` | [Intake note with the seventeen recomputed results](../reviews/0.10.24.md) and the [guide to the sources](../docs/README.md) |
