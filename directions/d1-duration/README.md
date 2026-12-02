@@ -24,6 +24,8 @@ are open now are listed in the [research queue](../../TODO.md) and in the
 
 ## Results so far
 
+[D1-097 — In a field that scales the gap, the red shift is universal and free fall is not](free-fall/README.md). Resting clocks of all carriers are slowed alike, and a carrier falls with the general-relativistic acceleration times θ cot θ. If each atom is one carrier, the measured fall of titanium and platinum alloys bounds the step at 5.6e-34 s, 34,000 times below the clock bound. With separate constituents the bound is 4.0e-29 s.
+
 [D1-092](stored-ion-rates/pion-muon.md). This follows D1-085 and assumes the D1-080 mapping for each separate bound. A composite pion or ion needs independent effective-carrier evidence.
 
 [D1-091](rate-and-inertia/field.md). D1-091 answers D1-067 for the stated scalar profile: the acceleration to logarithmic clock-gradient ratio has the finite-gap factor theta cot(theta). It does not derive gravity or light bending.

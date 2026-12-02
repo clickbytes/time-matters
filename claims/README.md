@@ -5,11 +5,11 @@ Generated from the [claim registry](../registry). Use the permanent ID to link t
 | direction | assumed | derived | checked | reproduced | computed | reported | open | answered | refuted | withdrawn | total |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | core |  | 1 |  | 13 |  | 3 | 33 | 2 |  |  | 52 |
-| d1 | 5 | 37 | 1 | 2 | 36 | 2 | 7 | 12 |  |  | 102 |
+| d1 | 6 | 38 | 1 | 2 | 37 | 2 | 7 | 12 |  |  | 105 |
 | d3 | 1 | 11 | 1 | 2 | 3 | 2 | 1 | 1 | 1 | 1 | 24 |
 | d4 | 2 | 5 |  | 5 |  | 3 | 1 |  |  |  | 16 |
 | d5 | 2 | 12 |  | 2 | 2 |  | 1 | 3 |  |  | 22 |
-| all | 10 | 66 | 2 | 24 | 41 | 10 | 43 | 18 | 1 | 1 | 216 |
+| all | 11 | 67 | 2 | 24 | 42 | 10 | 43 | 18 | 1 | 1 | 219 |
 
 ## CORE
 
@@ -1824,6 +1824,42 @@ Assumes [D1-065](#d1-065), [D1-074](#d1-074)
 Source · Author, session of 2026-12-02
 
 [Record](../registry/d1.toml)
+
+### D1-096
+
+**A static field acts on a carrier by scaling its gap** · assumption · assumed · novelty known · since 0.10.47
+
+In a static gravitational field the gap of every carrier of the walk at the position x is theta(x) = q b(x), with one positive function b for all carriers and q the label of the carrier. The field enters the step in no other way.
+
+The profile used in D1-091, read as a model of the red shift and of free fall. It is the scale of matter of D3-002 placed on the lattice (Dicke's change of units). It is not derived from a source, and it does not deflect a gapless excitation, so by D3-004 it is no model of all of gravity.
+
+Assumes [D1-007](#d1-007), [D3-002](#d3-002)
+
+[Record](../registry/d1.toml) · [Study](../directions/d1-duration/free-fall/README.md)
+
+### D1-097
+
+**In a field that scales the gap, the red shift is universal and free fall is not** · theorem · derived · novelty reformulation · since 0.10.47
+
+Under D1-096, in the ray limit of the walk cos(omega) = cos(k) cos(theta): the rate of a resting clock is proportional to b(x) for every carrier; a carrier at rest has the weight theta (ln b)' and the inertia tan(theta), and accelerates by -(ln b)' theta cot(theta), which is the general-relativistic acceleration for that clock gradient times theta cot(theta) = 1 - theta^2/3 - ...; two carriers fall with the relative difference 2 (f_A - f_B) / (f_A + f_B), f = theta cot(theta), equal to (theta_B^2 - theta_A^2) / 3 to leading order.
+
+The acceleration is the one D1-091 computed. New here are the separation into weight and inertia, the exact universality of the red shift and the contrast between carriers. For rest phases 0.2 and 0.4 the contrast is 0.04195; packets of the full walk give 0.002, 0.034 and 0.038 for fields of scale 128, 256 and 512. That a modified dispersion makes free fall depend on the mass is known (arXiv:2404.18811, arXiv:1303.1256, read as abstracts). The field is an input and the ray limit is assumed.
+
+Assumes [D1-007](#d1-007), [D1-059](#d1-059), [D1-096](#d1-096), [D1-091](#d1-091)
+
+[Record](../registry/d1.toml) · [Proof](../proofs/D1-097.md) · [test_ray_equations_give_universal_red_shift_and_gap_dependent_fall](../tests/test_walk_fall.py) · [test_leading_contrast_is_a_third_of_the_difference_of_squares](../tests/test_walk_fall.py) · [test_full_walk_packets_of_two_gaps_fall_differently](../tests/test_walk_fall.py) · [Study](../directions/d1-duration/free-fall/README.md)
+
+### D1-098
+
+**Measured free fall bounds the step of the single-step walk, by an amount set by what one carrier is** · computation · computed · novelty reformulation · since 0.10.47
+
+Under D1-096, D1-071 and the leading term of D1-097. If each atom is one carrier, the MICROSCOPE contrast of TA6V and PtRh10, within 6.88e-15 at the two-sided 95 percent level with its errors added in quadrature, bounds the step at 5.58e-34 s (1.67e-25 m), and the Eot-Wash contrast of Be and Ti, within 3.83e-13, at 1.61e-32 s. The step allowed by the lithium-7 clock of D1-080 in the same reading is 1.90e-29 s, larger by a factor of 34,000; at the free-fall bound that clock may deviate by at most 2.0e-18 and the muon lifetime of D1-080 by 3.4e-18. If protons, electrons and neutrons keep gaps of their own, with weights and inertias added and any coupling of the binding energy, the bound on x of ARC-105 gives 4.03e-29 s, and 5.67e-29 s for hydrogen atoms and neutrons. A body of one kilogram taken as one carrier has no rest phase below pi/2 unless the step is below 1.84e-51 s. With the measured fall of 9.80665 m/s^2, two resting clocks one millimetre apart differ in rate by 1.091e-19.
+
+Answers the first iteration of the queue of 0.10.45. In the reading in which the clock bound was obtained, free fall and not clock comparison tests the single-step walk. The bound moves by five orders of magnitude with the answer to D1-073. Nominal alloy recipes; resolving the platinum isotopes changes the mean squared mass by less than 0.1 percent. The clock bound has not been computed for separate constituents. The method, a mass-dependent fall from a modified dispersion bounded by MICROSCOPE, is known (arXiv:2404.18811, abstract). The split-step walk and a source for the field are not treated.
+
+Assumes [D1-097](#d1-097), [D1-071](#d1-071), [D1-080](#d1-080), [ARC-105](#arc-105)
+
+[Record](../registry/d1.toml) · [test_step_bounds_from_the_earth_source_contrasts](../tests/test_walk_fall.py) · [test_free_fall_against_the_clock_bound_in_the_same_reading](../tests/test_walk_fall.py) · [test_constituent_reading_is_weaker_than_the_clock_bound](../tests/test_walk_fall.py) · [test_a_kilogram_as_one_carrier_and_the_red_shift_of_a_millimetre](../tests/test_walk_fall.py) · [Study](../directions/d1-duration/free-fall/README.md)
 
 ## D3
 

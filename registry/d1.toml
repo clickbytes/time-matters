@@ -1410,3 +1410,54 @@ since = "0.10.47"
 source = "Author, session of 2026-12-02"
 note = "The idea has precedents, read as abstracts. Greenberger, J. Math. Phys. 11, 2329 (1970), makes proper time an extra degree of freedom with mass as its conjugate, starting from the gravitational red shift. Wesson's space-time-matter theory relates a fifth coordinate to the rest mass of a particle (arXiv:gr-qc/0302092). Bars' two-time physics has two times in 4+2 dimensions, removed from observation by a gauge symmetry (arXiv:hep-th/0606045). Apadula, Bisio, D'Ariano and Perinotti treat the gap of the D1-007 walk as conjugate to proper time (D1-081). In standard quantum mechanics a fixed mass cannot be superposed, which freezes the fifth direction; internal energy unfreezes it for clocks. First calculation: for a carrier in a superposition of two rest phases, the packet in the variable conjugate to m, whether its centre is the carried time of D1-065 and whether its width limits the resolution of the clock. The question changes the hypothesis only if the fifth coordinate gives an observable that the four-dimensional description lacks."
 assumes = ["D1-065", "D1-074"]
+
+[[claim]]
+id = "D1-096"
+title = "A static field acts on a carrier by scaling its gap"
+statement = "In a static gravitational field the gap of every carrier of the walk at the position x is theta(x) = q b(x), with one positive function b for all carriers and q the label of the carrier. The field enters the step in no other way."
+kind = "assumption"
+status = "assumed"
+novelty = "known"
+direction = "d1"
+since = "0.10.47"
+source = "directions/d1-duration/free-fall/README.md"
+note = "The profile used in D1-091, read as a model of the red shift and of free fall. It is the scale of matter of D3-002 placed on the lattice (Dicke's change of units). It is not derived from a source, and it does not deflect a gapless excitation, so by D3-004 it is no model of all of gravity."
+assumes = ["D1-007", "D3-002"]
+
+[[claim]]
+id = "D1-097"
+title = "In a field that scales the gap, the red shift is universal and free fall is not"
+statement = "Under D1-096, in the ray limit of the walk cos(omega) = cos(k) cos(theta): the rate of a resting clock is proportional to b(x) for every carrier; a carrier at rest has the weight theta (ln b)' and the inertia tan(theta), and accelerates by -(ln b)' theta cot(theta), which is the general-relativistic acceleration for that clock gradient times theta cot(theta) = 1 - theta^2/3 - ...; two carriers fall with the relative difference 2 (f_A - f_B) / (f_A + f_B), f = theta cot(theta), equal to (theta_B^2 - theta_A^2) / 3 to leading order."
+kind = "theorem"
+status = "derived"
+novelty = "reformulation"
+direction = "d1"
+since = "0.10.47"
+proof = "proofs/D1-097.md"
+source = "directions/d1-duration/free-fall/README.md"
+note = "The acceleration is the one D1-091 computed. New here are the separation into weight and inertia, the exact universality of the red shift and the contrast between carriers. For rest phases 0.2 and 0.4 the contrast is 0.04195; packets of the full walk give 0.002, 0.034 and 0.038 for fields of scale 128, 256 and 512. That a modified dispersion makes free fall depend on the mass is known (arXiv:2404.18811, arXiv:1303.1256, read as abstracts). The field is an input and the ray limit is assumed."
+assumes = ["D1-007", "D1-059", "D1-096", "D1-091"]
+evidence = [
+    "tests/test_walk_fall.py::test_ray_equations_give_universal_red_shift_and_gap_dependent_fall",
+    "tests/test_walk_fall.py::test_leading_contrast_is_a_third_of_the_difference_of_squares",
+    "tests/test_walk_fall.py::test_full_walk_packets_of_two_gaps_fall_differently",
+]
+
+[[claim]]
+id = "D1-098"
+title = "Measured free fall bounds the step of the single-step walk, by an amount set by what one carrier is"
+statement = "Under D1-096, D1-071 and the leading term of D1-097. If each atom is one carrier, the MICROSCOPE contrast of TA6V and PtRh10, within 6.88e-15 at the two-sided 95 percent level with its errors added in quadrature, bounds the step at 5.58e-34 s (1.67e-25 m), and the Eot-Wash contrast of Be and Ti, within 3.83e-13, at 1.61e-32 s. The step allowed by the lithium-7 clock of D1-080 in the same reading is 1.90e-29 s, larger by a factor of 34,000; at the free-fall bound that clock may deviate by at most 2.0e-18 and the muon lifetime of D1-080 by 3.4e-18. If protons, electrons and neutrons keep gaps of their own, with weights and inertias added and any coupling of the binding energy, the bound on x of ARC-105 gives 4.03e-29 s, and 5.67e-29 s for hydrogen atoms and neutrons. A body of one kilogram taken as one carrier has no rest phase below pi/2 unless the step is below 1.84e-51 s. With the measured fall of 9.80665 m/s^2, two resting clocks one millimetre apart differ in rate by 1.091e-19."
+kind = "computation"
+status = "computed"
+novelty = "reformulation"
+direction = "d1"
+since = "0.10.47"
+source = "directions/d1-duration/free-fall/README.md"
+note = "Answers the first iteration of the queue of 0.10.45. In the reading in which the clock bound was obtained, free fall and not clock comparison tests the single-step walk. The bound moves by five orders of magnitude with the answer to D1-073. Nominal alloy recipes; resolving the platinum isotopes changes the mean squared mass by less than 0.1 percent. The clock bound has not been computed for separate constituents. The method, a mass-dependent fall from a modified dispersion bounded by MICROSCOPE, is known (arXiv:2404.18811, abstract). The split-step walk and a source for the field are not treated."
+assumes = ["D1-097", "D1-071", "D1-080", "ARC-105"]
+evidence = [
+    "tests/test_walk_fall.py::test_step_bounds_from_the_earth_source_contrasts",
+    "tests/test_walk_fall.py::test_free_fall_against_the_clock_bound_in_the_same_reading",
+    "tests/test_walk_fall.py::test_constituent_reading_is_weaker_than_the_clock_bound",
+    "tests/test_walk_fall.py::test_a_kilogram_as_one_carrier_and_the_red_shift_of_a_millimetre",
+]

@@ -9,6 +9,7 @@
 | [0.10.42 · D3-010 and D3-011](directions/d3-time-and-matter/trace-clocks/README.md) | Both marker banks ordered 399,506 of 400,000 pairs, with 494 ties. Two calibrated hazards identify active duration. A silent interval can last arbitrarily long. | Third activity tested in D3-012. |
 | [0.10.43 · D3-012](directions/d3-time-and-matter/third-activity/README.md) | At activity 1.5, 32 elapsed units gave a reading of 36.045 [35.300, 36.790]. Both controls passed. | Decided by D3-013. |
 | [0.10.44 · D3-013](directions/d3-time-and-matter/marker-identifiability/README.md) | Power-law banks identify a duration exactly when there are as many banks as activity levels. On [1, 2] the smallest worst-case error is 1/17 for two banks and 1/99 for three. | None inside the marker model. The series is closed. |
+| [0.10.47 · D1-096 to D1-098](directions/d1-duration/free-fall/README.md) | In a field that scales the gap the red shift is universal and carriers fall differently by θ²/3. Free fall bounds the step at 5.6e-34 s for atoms as carriers and 4.0e-29 s for separate constituents. | What a composite carrier is (D1-073). |
 
 ## Next iterations
 
@@ -16,8 +17,8 @@
 
 | Order | Iteration | Core question | First calculation |
 |---:|:--|:--|:--|
-| 1 | Free fall of different carriers in the field of D1-091 | ARC-044, ARC-041, D3-008 | The acceleration is −(b′/b) θ cot θ, so two carriers differ by (θ_B² − θ_A²)/3 to leading order. Read the Earth-source contrasts of ARC-105 through it under D1-071 and compare the bound on the step with the clock bound of D1-080. |
-| 2 | Does the change of units stay a convention for quantum matter (D3-014, the author's question) | ARC-042, ARC-052, D3-007 | One particle with an internal clock in a superposition of two paths: amplitudes and visibility in the description with the dilation in the geometry and in the one with the dilation in matter. Then read the three published answers for quantum fields in full. |
+| 1 | Does the change of units stay a convention for quantum matter (D3-014, the author's question) | ARC-042, ARC-052, D3-007 | One particle with an internal clock in a superposition of two paths: amplitudes and visibility in the description with the dilation in the geometry and in the one with the dilation in matter. Then read the three published answers for quantum fields in full. |
+| 2 | What a composite carrier is (D1-073) | ARC-041, ARC-044 | The bound pair of D1-090 in the field of D1-091: its weight and inertia against the two readings of D1-098, one carrier or separate constituents. |
 | 3 | Strictly local walks with a common time (D1-077) | ARC-065, ARC-046, ARC-044 | Two bands of any finite range: the straight-line condition on branch points (D1-082) with the algebraic form of det(W(k) − λ). |
 | 4 | When good clocks agree (D1 task 5, D5) | ARC-047, ARC-065, principle 4 | Three clocks satisfying D1-004: pairwise agreement within the sum of their bounds, and the rank test of ARC-058 on the n + 1 readings of D5-004. |
 | 5 | Writing | none | Bring the [draft](paper/draft.md) from 0.9.7 to the common-time results D1-068 to D1-084. |

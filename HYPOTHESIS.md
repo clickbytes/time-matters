@@ -1,6 +1,6 @@
 # HRCM — current formulation
 
-**Version:** 0.10.46 · **Date:** 2026-12-02 · **Status:** research programme, not a confirmed theory
+**Version:** 0.10.47 · **Date:** 2026-12-02 · **Status:** research programme, not a confirmed theory
 
 This file is the versioned text of the hypothesis. It changes only on `main`,
 and every change bumps the version (see [WORKFLOW.md](WORKFLOW.md)). The
@@ -196,6 +196,18 @@ four-component family. The general finite-range question (D1-077) is open. The t
 The stored ions need an independently calibrated effective carrier.
 Their common-time comparison needs an independent second condition and
   much better moving precision at the lithium benchmark.
+- **Free fall in a field that scales the gap (D1).** If a static field
+  multiplies the gap of every carrier by one function, an assumption
+  (D1-096), every resting clock is slowed alike and carriers fall
+  differently: the acceleration is the general-relativistic one times
+  $\theta\cot\theta$, so the heavier carrier falls more slowly by
+  $\theta^2/3$ (D1-097). This is a difference between kinds of matter of
+  the sort that D3-008 requires, obtained in a model and not put in. The
+  measured fall of titanium and platinum alloys bounds the step at
+  5.6e-34 s if an atom is one carrier, 34,000 times below the clock bound,
+  and at 4.0e-29 s if its constituents keep gaps of their own (D1-098).
+  The field is an input, light is not deflected by it, and the mechanism
+  is known for modified dispersions.
 - **Calibration under acceleration and binding (D1).** A phase clock
   calibrated at rest predicts the survival of a sample carried with it
   after smooth changes of speed, within 0.14 percentage points for ramps of
@@ -304,6 +316,10 @@ of different kinds of matter: the general question of strictly local walks
 (D1-077) and what the measured free fall of different materials allows in
 the field of D1-091, where the acceleration of a carrier depends on its
 gap. The [review of 0.10.45](reviews/0.10.45.md) gives the reasons.
+
+D1-097 and D1-098 carry out the free-fall iteration. The size of every
+deviation of the walk now depends on what a composite carrier is (D1-073).
+D1-095 records the author's question of a second time conjugate to mass.
 
 D3-014 records the author's question whether the convention of the
 founding idea survives at the quantum level. D3-001 is proved for classical

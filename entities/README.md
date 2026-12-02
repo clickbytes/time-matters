@@ -2,6 +2,7 @@
 
 | Entity | Operational meaning | Where it enters the argument |
 |---|---|---|
+| Fall factor of a carrier | Passive weight over inertia of a carrier at rest in a field that scales its gap, θ cot θ for the rest phase θ. | [D1-097 — In a field that scales the gap, the red shift is universal and free fall is not](../directions/d1-duration/free-fall/README.md) |
 | Identifiable duration | A duration that is a function of the cumulative hazards of the available marker banks for every admissible history. | [D3-013 — Marker banks needed to identify a duration, and the error with too few](../directions/d3-time-and-matter/marker-identifiability/README.md) |
 | Out-of-calibration marker reading | Mean of the original two-bank duration estimates at an activity outside its two calibration levels. | [D3-012 — A third activity shifts the two-bank duration reading from 32 to 36](../directions/d3-time-and-matter/third-activity/README.md) |
 | Persistent marker hazard | Integrated rate of first activation, inferred from the fraction of previously blank markers still unmarked. | [D3-010 — Two calibrated marker populations identify active duration](../directions/d3-time-and-matter/trace-clocks/README.md) |

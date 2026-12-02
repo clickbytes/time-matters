@@ -1,6 +1,6 @@
 # HRCM — the relational time of matter
 
-**Current version:** 0.10.46 · **Status:** research programme, not a confirmed theory
+**Current version:** 0.10.47 · **Status:** research programme, not a confirmed theory
 
 HRCM began with the question of whether time is a property of matter rather
 than of spacetime. It has grown into a programme that tries to recover time,
@@ -31,6 +31,8 @@ clocks can be assigned to matter, the causal structure cannot. See
 ## Current research results
 
 [Consolidation at 0.10.45: literature, drift and the queue](reviews/0.10.45.md).
+
+- [D1-097 — In a field that scales the gap, the red shift is universal and free fall is not](directions/d1-duration/free-fall/README.md). Resting clocks of all carriers are slowed alike, and a carrier falls with the general-relativistic acceleration times θ cot θ. If each atom is one carrier, the measured fall of titanium and platinum alloys bounds the step at 5.6e-34 s, 34,000 times below the clock bound. With separate constituents the bound is 4.0e-29 s.
 
 - [D3-013 — Marker banks needed to identify a duration, and the error with too few](directions/d3-time-and-matter/marker-identifiability/README.md). A duration is identifiable exactly when a combination of the marker responses is constant on the admissible activities: for power-law banks, as many banks as levels. On a range of activities the smallest worst-case error is 1/T_J(κ). A silent interval needs a process that runs without activity.
 

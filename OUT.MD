@@ -2,6 +2,8 @@
 
 ## Current handover
 
+[D1-097 — In a field that scales the gap, the red shift is universal and free fall is not](directions/d1-duration/free-fall/README.md). What a composite carrier is (D1-073) moves the bound by five orders of magnitude. Next: the quantum question D3-014, then the bound pair of D1-090 in the field.
+
 D3-014, the author's question of 2026-12-02: does the change of units stay a convention for quantum matter? Open; second on the [queue](TODO.md).
 
 [Consolidation at 0.10.45: literature, drift and the queue](reviews/0.10.45.md). Next: free fall of different carriers in the field of D1-091, then D1-077.

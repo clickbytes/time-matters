@@ -7,6 +7,23 @@ and have no tags.
 
 ## Unreleased
 
+Nothing yet.
+
+## 0.10.47 — 2026-12-02
+
+[D1-097 — In a field that scales the gap, the red shift is universal and free fall is not](directions/d1-duration/free-fall/README.md). The first iteration of the queue of 0.10.45. D1-096
+records as an assumption that a static field multiplies the gap of every
+carrier by one function b(x). D1-097 then proves that the rate of a resting
+clock is proportional to b for every carrier, that a carrier weighs θ and
+has the inertia tan θ, and that it falls with the general-relativistic
+acceleration times θ cot θ. Two carriers differ by (θ_B² − θ_A²)/3. D1-098
+reads the Earth-source contrasts through it: 5.58e-34 s for the step if each
+atom is one carrier, against 1.90e-29 s from the lithium clock of D1-080,
+and 4.03e-29 s if protons, electrons and neutrons keep their own gaps. The
+relation between red shift and fall is derived; the field is not. The
+mechanism is known for modified dispersions, and the claims are recorded as
+reformulations.
+
 D1-095 records the author's question of 2026-12-02 whether there is a second
 time and a five-dimensional description. In the walk the time carried by
 matter is conjugate to the rest phase, as position is to momentum (D1-065).
