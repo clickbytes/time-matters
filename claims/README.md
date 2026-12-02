@@ -5,11 +5,11 @@ Generated from the [claim registry](../registry). Use the permanent ID to link t
 | direction | assumed | derived | checked | reproduced | computed | reported | open | answered | refuted | withdrawn | total |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | core |  | 1 |  | 13 |  | 3 | 33 | 2 |  |  | 52 |
-| d1 | 6 | 39 | 1 | 2 | 39 | 2 | 7 | 12 |  |  | 108 |
+| d1 | 6 | 39 | 1 | 2 | 40 | 2 | 7 | 12 |  |  | 109 |
 | d3 | 1 | 12 | 1 | 2 | 3 | 2 | 1 | 1 | 1 | 1 | 25 |
 | d4 | 2 | 5 |  | 5 |  | 3 | 1 |  |  |  | 16 |
 | d5 | 2 | 12 |  | 2 | 2 |  | 1 | 3 |  |  | 22 |
-| all | 11 | 69 | 2 | 24 | 44 | 10 | 43 | 18 | 1 | 1 | 223 |
+| all | 11 | 69 | 2 | 24 | 45 | 10 | 43 | 18 | 1 | 1 | 224 |
 
 ## CORE
 
@@ -1891,11 +1891,23 @@ Assumes [D1-090](#d1-090), [D1-096](#d1-096), [D1-097](#d1-097), [D1-073](#d1-07
 
 For the weakly bound state of the contact pair of D1-090, with gaps lambda (0.2, 0.4) for lambda = 1 to 1/8 and an attractive contact phase of size 0.1 to 0.8 (binding 0.2 to 13 percent of the summed gap), in variant A (the field of D1-096 scales the gaps and not the contact phase) and with the ray limit for the centre assumed: 1 - F_A is of first order in lambda (order 1.00 to 1.10 between lambda = 1/4 and 1/8). Its excess over the second-order value of separate constituents is 0.26 |phi| lambda to within 5 percent, so separate constituents are not the weak-binding limit at any phase computed. The red-shift deviation 1 - E_A does not shrink with lambda; it is 0.3 to 0.6 of the binding fraction.
 
-Answers the first branch of D1-100: the first-order deviation is not confined to deep binding. The protocol was committed before any number of this study was computed (01a4f9b). Its deviations are listed in the note, among them a corrected tracking rule after a first run followed a continuum level. Equal gaps and variant B were not run, nor were an interaction with a range of its own or a contact phase shrinking with the step. The positive contact phase also binds, with anomalous numbers that are not interpreted. Binding fractions are far above those of atoms. The red-shift deviation of zero order is what variant A puts in, a binding that the field does not slow. The conjecture that only a field acting on the whole step makes bound matter obey the equivalence principle is recorded in the note, not tested. No literature search was made.
+Answers the first branch of D1-100: the first-order deviation is not confined to deep binding. The protocol was committed before any number of this study was computed (01a4f9b). Its deviations are listed in the note, among them a corrected tracking rule after a first run followed a continuum level. Equal gaps and variant B were not run, nor were an interaction with a range of its own or a contact phase shrinking with the step. The positive contact phase also binds, with anomalous numbers that are not interpreted. Binding fractions are far above those of atoms. The red-shift deviation of zero order is what variant A puts in, a binding that the field does not slow. The conjecture that only a field acting on the whole step makes bound matter obey the equivalence principle is recorded in the note, not tested. No literature search was made. 0.10.50: D1-102 tests the conjecture of the note in the ray limit. A field that scales the whole step makes the red shift universal, and a smaller first-order deviation of the fall remains in the inertia of the binding.
 
 Assumes [D1-090](#d1-090), [D1-096](#d1-096), [D1-097](#d1-097), [D1-100](#d1-100)
 
 [Record](../registry/d1.toml) · [test_sparse_path_reproduces_the_dense_derivatives_of_a_deeply_bound_state](../tests/test_weak_pair.py) · [test_free_pair_control_gives_summed_weight_and_inverse_inertia](../tests/test_weak_pair.py) · [test_weak_state_lies_just_below_the_threshold_and_is_localized_on_a_converged_ring](../tests/test_weak_pair.py) · [test_a_cheap_point_is_reproduced_from_the_saved_table](../tests/test_weak_pair.py) · [test_order_in_lambda_of_the_fall_deviation_is_first_order_at_every_phi](../tests/test_weak_pair.py) · [test_first_order_coefficient_vanishes_like_the_contact_phase_and_not_like_the_binding_fraction](../tests/test_weak_pair.py) · [test_reading_ii_is_not_the_weak_binding_limit_at_phi_02](../tests/test_weak_pair.py) · [test_red_shift_deviation_follows_the_binding_fraction_and_not_the_step](../tests/test_weak_pair.py) · [test_state_is_connected_to_the_threshold](../tests/test_weak_pair.py) · [Study](../directions/d1-duration/weak-pair/README.md)
+
+### D1-102
+
+**A field that scales the whole step makes the red shift universal and leaves free fall to the inertia of the binding** · computation · computed · novelty reformulation · since 0.10.50
+
+Let a static field multiply every phase of the step by b(x), so that in the ray limit a state of eigenphase w(K) has the Hamiltonian b(x) w(K). Then the rate of every carried process is b times its rate without the field, for any bound state; a gapless excitation moves at the speed b; and a state at rest accelerates by -b b' w0 J, which is the general-relativistic acceleration of the metric b^2 dt^2 - dx^2 times w0 J, the rest phase times the inverse inertia. For the weakly bound contact pair of D1-101 at lambda = 1/8, 1 - w0 J exceeds the one-carrier value 1 - w0 cot(w0) by 0.0012, 0.0032, 0.0066 and 0.0129 for |phi| = 0.1, 0.2, 0.4, 0.8; for |phi| = 0.4 and 0.8 the excess halves with lambda (orders 0.93 and 0.99).
+
+Tests the coordinator's conjecture of D1-101 in the ray limit, from the saved table and without a new simulation. A field acting on the whole step removes the non-universal red shift of bound matter. A first-order deviation of the fall remains, in the inertia of the binding, smaller than in variant A. For |phi| = 0.1 and 0.2 the excess is not yet in its asymptotic regime. That the rest and kinetic masses of a bound state differ on a lattice is known from lattice QCD (El-Khadra, Kronfeld and Mackenzie, Phys. Rev. D 55, 3933 (1997); recalled, not checked). The step U^b(x) is not constructed as a walk here, and the ray limit is assumed. Such a field acts on motion, as a lapse does, and is no longer a field acting on matter alone.
+
+Assumes [D1-101](#d1-101), [D1-097](#d1-097)
+
+[Record](../registry/d1.toml) · [test_a_field_that_scales_the_whole_step_gives_a_universal_red_shift_and_the_fall_factor_w0_j](../tests/test_weak_pair.py) · [test_inertia_of_the_weakly_bound_pair_differs_from_its_rest_phase_at_first_order](../tests/test_weak_pair.py) · [Study](../directions/d1-duration/weak-pair/README.md)
 
 ## D3
 

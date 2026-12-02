@@ -2,6 +2,8 @@
 
 ## Current handover
 
+[D1-102 — A field that scales the whole step makes the red shift universal and leaves free fall to the inertia of the binding](directions/d1-duration/weak-pair/README.md). The inertia of a large bound pair with an interaction of its own range; then the paper.
+
 [D1-101 — A weakly bound pair also falls with a deviation of first order in the step, proportional to the contact phase](directions/d1-duration/weak-pair/README.md). A field that acts on the whole step, motion included: does a bound pair then fall and tick as one carrier? Then the paper.
 
 [D1-100 — A contact-bound pair falls by none of the readings of a composite carrier, with a deviation of first order in the step](directions/d1-duration/composite-fall/README.md). A weakly bound pair, or an interaction with a range of its own, in the field of D1-096: does the first-order term of D1-100 stay? Then the paper.

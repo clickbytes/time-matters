@@ -13,6 +13,7 @@
 | [0.10.48 · D3-015, D1-099](directions/d3-time-and-matter/quantum-units/README.md) | For one quantum particle the change of units stays exact; a second time conjugate to mass predicts nothing new. | Quantum fields (D3-014 part b), by reading and not by a calculation of ours. |
 | [0.10.48 · D1-100](directions/d1-duration/composite-fall/README.md) | A contact-bound pair follows no reading of D1-073 and deviates from the general-relativistic fall at first order in the step. | A weakly bound pair. |
 | [0.10.49 · D1-101](directions/d1-duration/weak-pair/README.md) | A weakly bound pair deviates at first order too; the red shift misses the binding. | A field that acts on the whole step. |
+| [0.10.50 · D1-102](directions/d1-duration/weak-pair/README.md) | A field that scales the whole step makes the red shift universal; the fall then depends on the inertia of the binding, first order where resolved. | The inertia of a large bound pair. |
 
 ## Next iterations
 
@@ -20,7 +21,7 @@
 
 | Order | Iteration | Core question | First calculation |
 |---:|:--|:--|:--|
-| 1 | A field that acts on the whole step (after D1-101) | ARC-041, ARC-044, D3-004 | The contact pair with the step replaced locally by U^b(x): fall factor and red-shift exponent of the pair against the step, and the path of a gapless excitation. Outcome that changes the text: whether the equivalence principle for bound matter forces the field to act on motion. |
+| 1 | The inertia of a bound pair (after D1-102) | ARC-041, ARC-044 | Rest phase times inverse inertia, w0 J, of a pair many sites in size with an interaction of a range of its own, against the step. Outcome that changes the text: whether the step must be bounded through bound matter (first order) or the bounds of D1-098 return for a field acting on motion (second order). |
 | 2 | Writing, with a reader from outside | none | A short paper: what is true, what is convention, what is refuted, and the free-fall results D1-097 to D1-100. Proposed to come before D1-077; the author decides. |
 | 3 | Strictly local walks with a common time (D1-077) | ARC-065, ARC-046, ARC-044 | Two bands of any finite range: the straight-line condition on branch points (D1-082) with the algebraic form of det(W(k) − λ). |
 | 4 | When good clocks agree (D1 task 5, D5) | ARC-047, ARC-065, principle 4 | Three clocks satisfying D1-004: pairwise agreement within the sum of their bounds, and the rank test of ARC-058 on the n + 1 readings of D5-004. |

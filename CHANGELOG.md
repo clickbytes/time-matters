@@ -9,6 +9,17 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.50 — 2026-12-02
+
+[D1-102 — A field that scales the whole step makes the red shift universal and leaves free fall to the inertia of the binding](directions/d1-duration/weak-pair/README.md). Read off the saved table of D1-101 in the ray limit, without a
+new simulation. A field that multiplies every phase of the step by b(x)
+gives every bound state the universal red shift. It moves a gapless
+excitation at the speed b. It makes a state at rest fall with the
+general-relativistic acceleration times w0 J. For the weakly bound pair the
+shortfall of w0 J beyond one carrier is 0.0012 to 0.0129 at the smallest
+step, and of first order where it is resolved. On a lattice the rest and
+kinetic masses of a bound state are known to differ (lattice QCD).
+
 ## 0.10.49 — 2026-12-02
 
 [D1-101 — A weakly bound pair also falls with a deviation of first order in the step, proportional to the contact phase](directions/d1-duration/weak-pair/README.md). The first branch of D1-100, computed by a delegated agent under

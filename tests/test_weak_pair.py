@@ -148,3 +148,44 @@ def test_state_is_connected_to_the_threshold(saved):
     assert verdict["passed"] and verdict["all_same"] and verdict["monotone"]
     eps = [float(r["eps"]) for r in rows_of(saved, "connect")]
     assert eps == sorted(eps) and eps[0] < 1e-3
+
+
+# --------------------------------------------- a field that scales the whole step (D1-102)
+def test_a_field_that_scales_the_whole_step_gives_a_universal_red_shift_and_the_fall_factor_w0_j():
+    import sympy as sp
+    x, k = sp.symbols("x k", real=True)
+    b, w = sp.Function("b")(x), sp.Function("w")(k)
+    hamiltonian = b*w  # ray limit of the step U^b(x): every phase of the pair is multiplied by b
+    velocity = sp.diff(hamiltonian, k)
+    force = -sp.diff(hamiltonian, x)
+    acceleration = sp.diff(velocity, k)*force  # from rest, d/dt of dH/dk
+    at_rest = {sp.Derivative(w, k).subs(k, 0): 0}
+    general_relativity = -b*sp.diff(b, x)  # static metric N^2 dt^2 - dx^2, body at rest, N = b
+    ratio = sp.simplify((acceleration/general_relativity).subs(k, 0))
+    w0, j = w.subs(k, 0), sp.diff(w, k, 2).subs(k, 0)
+    assert sp.simplify(ratio - w0*j) == 0
+    # The rate of a carried process is b times its rate without the field, for every state.
+    assert sp.simplify(sp.diff(hamiltonian, w) - b) == 0
+    # A gapless excitation w = |k| moves at the speed b, the coordinate speed of light of that metric.
+    assert sp.simplify(sp.diff(b*k, k) - b) == 0
+
+
+def test_inertia_of_the_weakly_bound_pair_differs_from_its_rest_phase_at_first_order(saved):
+    rows = [r for r in saved if r["row"] == "ring_2N1" and r["primary"] == "True"]
+    table = {(int(r["inverse_lambda"]), float(r["phi"])): r for r in rows}
+
+    def excess(inverse_lambda, phi):
+        r = table[inverse_lambda, phi]
+        w0 = float(r["w0"])
+        return (1 - float(r["J_w0"])) - (1 - w0/math.tan(w0))  # beyond one carrier of the same rest phase
+
+    # At lambda = 1/8 the product of rest phase and inverse inertia falls short of one carrier at every phase.
+    values = [excess(8, phi) for phi in (-0.1, -0.2, -0.4, -0.8)]
+    assert all(v > 0 for v in values) and values == sorted(values)
+    assert values[0] == pytest.approx(0.0012, abs=1e-4) and values[3] == pytest.approx(0.0129, abs=2e-4)
+    # For the two stronger bindings the excess halves with the step: first order.
+    for phi in (-0.4, -0.8):
+        assert 0.85 < math.log2(excess(4, phi)/excess(8, phi)) < 1.1
+    # For the weaker ones the excess still rises before it falls: the asymptotic regime is not reached.
+    assert excess(4, -0.1) < excess(8, -0.1)
+    assert math.log2(excess(4, -0.2)/excess(8, -0.2)) < 0.8

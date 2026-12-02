@@ -1,6 +1,6 @@
 # HRCM — current formulation
 
-**Version:** 0.10.49 · **Date:** 2026-12-02 · **Status:** research programme, not a confirmed theory
+**Version:** 0.10.50 · **Date:** 2026-12-02 · **Status:** research programme, not a confirmed theory
 
 This file is the versioned text of the hypothesis. It changes only on `main`,
 and every change bumps the version (see [WORKFLOW.md](WORKFLOW.md)). The
@@ -218,6 +218,11 @@ Their common-time comparison needs an independent second condition and
   its rest phase does not treat bound matter as the equivalence principle
   requires. Whether a field acting on the whole step does is the next
   question, and such a field would act on motion, as geometry does.
+  Read in the ray limit, a field that scales the whole step does make the
+  red shift universal for bound matter. It leaves a smaller first-order
+  deviation of the fall, in the inertia of the binding (D1-102). Free fall
+  of bound matter thus favours a field acting on motion, the geometric
+  reading, over one acting on the rest phase alone.
 - **Calibration under acceleration and binding (D1).** A phase clock
   calibrated at rest predicts the survival of a sample carried with it
   after smooth changes of speed, within 0.14 percentage points for ramps of
