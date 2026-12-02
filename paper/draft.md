@@ -298,6 +298,10 @@ many-frequency decay is updated below. [Proof](../proofs/D1-086.md) and
 
 D1-057 remains open for an unprescribed, exactly stationary preparation. D1-087 answers only the finite additive ladder benchmark. [Study and reproduction](../directions/d1-duration/fixed-clock/decay.md).
 
+### Research update D1-088
+
+D1-088 answers the synthetic D1-063 design for this conservative continuous-share certificate, not the optimal attainable limit. [Study and reproduction](../directions/d1-duration/weighted-trigger/share.md).
+
 ## References
 
 - J. Barbour, B. Bertotti, *Mach's principle and the structure of dynamical theories*, Proc. R. Soc. A 382, 295 (1982).

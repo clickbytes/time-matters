@@ -1,0 +1,101 @@
+# Literature screen for D1 decay, calibration and exact common time
+
+The starting bibliography is the [archive 0.36–0.40 record](../../../docs/HRCM_0_36-0_65_pelne_archiwum_prac.md).
+The screen asks whether a cited primary work contains the claim as
+posed, including the preparation, observable and admissible set.
+A shared method or theme does not establish priority or novelty.
+The claim-by-claim decisions below cover D1-008–040 and the later
+classification and branch-point checks.
+
+| Key | Primary source and portion examined | Relevance and limit |
+|:--|:--|:--|
+| G | [Giacosa, decay at nonzero momentum](https://arxiv.org/html/1804.02728), spectral survival derivation and moving comparison; [Khalfin](https://jetp.ras.ru/cgi-bin/e/index/e/6/6/p1053?a=list), original abstract and bibliographic record; [short- and long-time decay study](https://doi.org/10.1103/PhysRevA.60.41), abstract | Spectral survival and non-exponential limits are established. Fixed-momentum QFT is not a coin-specific comparison of local extensions. |
+| C | [Smith and Ahmadi](https://doi.org/10.1038/s41467-020-18264-4), theory of relative readings and moving wave packets; [Favalli and Smerzi](https://arxiv.org/abs/2003.09042), abstract and finite clock construction | Context for moving and finite quantum clocks. Different clock readout and no D1 trigger-calibration design. |
+| P | [Patterson](https://doi.org/10.1103/PhysRev.65.195), abstract and homometric examples | The difference distribution and nonuniqueness behind squared Fourier magnitudes are known. Not a complete classification of finite spectral weights in the walk. |
+| M | [Bertsimas and Popescu](https://web.mit.edu/~dbertsim/www/papers/ioana/Optimal-inequalities-in-probability-theory-A-convex-optimization-approach-SIAM15.pdf), abstract and moment-duality formulation | Generalized moment bounds are established. The D1 lifting to a pair kernel with specific trigonometric observations and radial constraints is not that paper's model. |
+| B | [Clopper and Pearson](https://doi.org/10.1093/biomet/26.4.404), abstract and binomial inversion; [Ayres et al.](https://escholarship.org/content/qt8ct8s1sp/qt8ct8s1sp.pdf), TOF and attenuation fit | The acceptance-band construction and independent motion calibration are established ideas. Neither is the synthetic finite-budget D1 protocol. |
+
+| Claim | Sources | Decision on novelty of the full statement |
+|:--|:--|:--|
+| D1-008 | G, C | Unknown. Known moving-decay discrepancies do not decide when this walk's phase derivative predicts its parent return. |
+| D1-009 | G, C | Unknown. The exact two coin extensions and two-step witness were not identified in these readings. |
+| D1-010 | G | Unknown. A walk norm bound rather than the nonexponential decay result. |
+| D1-011 | G | Unknown. Similar short-width reasoning, but different walk and uniform half-window statement. |
+| D1-012 | G | Unknown. Same broad comparison, without these finite-width star computations. |
+| D1-013 | G, C | Unknown. The source models choose couplings and do not supply this missing criterion. |
+| D1-014 | G, C | Unknown. The spectral resolution of the chosen couplings was not found there. |
+| D1-015 | P | The autocorrelation mechanism is a reformulation of the Patterson construction. Novelty of the whole statement remains unknown because it also gives a walk-specific witness and exact sample count. |
+| D1-016 | G, C | Unknown. The finite synthetic training and holdout are specific to this benchmark. |
+| D1-017 | M | Unknown. The general moment problem does not resolve the stated unresolved-mode inference. |
+| D1-018 | G, M | Unknown. The direct coarse envelope uses the D1 return, not a polynomial moment target. |
+| D1-019 | M | Unknown. General bounds do not give this single-bin half-crossing. |
+| D1-020 | M | Unknown. Same tail-bound idea, not the stated walk certificate. |
+| D1-021 | G, M | Unknown. The flat-star calibration and crossing numbers are benchmark-specific. |
+| D1-022 | P, M | Unknown. Translation invariance of the autocorrelation is known, but these calibrated moving witnesses were not identified. |
+| D1-023 | G, M | Unknown. The shell enclosure and centered phase remainder require the particular dispersion. |
+| D1-024 | B, M | Unknown. Known counts and bounds do not select the 266-step design in the literature read. |
+| D1-025 | P, M | Unknown. Known ambiguity at rest does not establish the seven-band witness. |
+| D1-026 | M | Unknown. Dual majorants are known. Neither the continuous cosine-pair error nor the shell-cap correction is identified there. |
+| D1-027 | B, M | Unknown. The tightening is for this calibration. |
+| D1-028 | P, M | Unknown. The alternating-error witness is not supplied by homometry alone. |
+| D1-029 | B, P, M | Unknown. The particular count-compatible spectra are not in the readings. |
+| D1-030 | B, C | Unknown. This finite readout comparison uses a different outcome design. |
+| D1-031 | B, C | Unknown. No transfer check across these calibration records was found. |
+| D1-032 | B, M | Unknown. The two-label versus selected-one comparison is specific to the candidate family. |
+| D1-033 | M | Unknown. Standard continuity does not imply the particular crossing coverage. |
+| D1-034 | M | Unknown. The deformation-cell enclosure is not a moment-program optimum. |
+| D1-035 | M | Unknown. The attained bounds are for a specific synthetic record. |
+| D1-036 | G, M | Unknown. The rival couplings share the same unresolved calibration, not Giacosa's preparation. |
+| D1-037 | B, C | Unknown. Known finite clock and count concepts, different joint protocol. |
+| D1-038 | B, C | Unknown. Independent TOF precedent does not give the synthetic trigger-error budgets. |
+| D1-039 | B, C, M | Unknown. Weighted delay kernels and holdouts are not reproduced by the source studies. |
+| D1-040 | M, B | Unknown. General response-weight bounds are familiar, but the stated joint spectral and trigger bound was not identified. |
+
+## Local walks and later checks
+
+- [Apadula et al.](https://arxiv.org/html/1806.03940), mass extension,
+  frame transformations, symmetry group and conclusion. Treating mass
+  as a conjugate variable is construction-specific. The nonlinear group
+  acts on the mass label as well as momentum and leaves a transformed
+  mass shell invariant. This is different from $\omega_m=F(\omega_k)$
+  across rest phases in a fixed lattice chart.
+- [Bisio, D'Ariano and Perinotti](https://pmc.ncbi.nlm.nih.gov/articles/PMC4843635/),
+  §§2–4, construct nonlinear symmetries of a Weyl walk and their
+  Hopf-algebra phase-space descriptions. Their choice of momentum
+  variables is not a proof of a carrier-independent gap-coupled rate.
+- [Raynal](https://arxiv.org/html/1703.05890), assumptions, Weyl and
+  Dirac derivations, uses a homogeneous isotropic body-centred cubic
+  lattice. That uniqueness class does not cover the mixed one- and
+  two-site one-dimensional shifts here.
+- [Mallick and Chandrashekar](https://arxiv.org/html/1509.08851), split
+  shift and automaton construction. This establishes prior use of
+  split steps, not the higher-range branch-point and fixed-chart tests.
+
+| Later result | Screen and assessment |
+|:--|:--|
+| D1-074 | [Fairlie and Leznov](https://arxiv.org/abs/hep-th/9403134), homogeneous Monge–Ampère characteristics. Reformulation remains appropriate for the fixed-chart common-rate reading of a known vanishing-Hessian equation. |
+| D1-076 | Apadula mass-shell and Mallick split-step sections supply examples. A proof for arbitrary coefficient functions $A(m), B(m)$ was not identified. Unknown. |
+| D1-079 | Raynal assumptions and the Bisio deformed-symmetry result concern other classes or observables, rather than a classification of all degree-one two-band unitary families. Unknown. |
+| D1-082 | [Fairlie and Leznov](https://arxiv.org/abs/hep-th/9403134), abstract and characteristic reduction, establish the homogeneous Monge–Ampère setting of D1-074. The analytic continuation of the level-set condition to simple complex branch points is not identified there. Unknown. |
+| D1-084 | [Drell, Weinstein and Yankielowicz](https://doi.org/10.1103/PhysRevD.14.1627), lattice fermion kinetic term, confirms the established long-range momentum construction. Known for the linear dispersion device. The common-rate reading is a use of that device. |
+| D1-089 | Same Dirac-walk reading, plus the test against D1-082. The exact exclusions are specific to the tested matrices. Leave novelty unknown. |
+
+The original handover also flags ARC-098 and the six ARC hypotheses.
+Known examples motivate these broad questions without deriving the
+particular HRCM proposals.
+
+| Archive item | Primary reading and judgment |
+|:--|:--|
+| ARC-098 | [Ambjørn et al., scalar matter in triangulated gravity](https://doi.org/10.1016/S0370-2693(00)00411-1), Gaussian graph integral and spanning-tree representation. The determinant weighting is prior work. The eight-vertex cubic-graph enumeration and cube shares were not identified there. Whole benchmark remains unknown. |
+| ARC-051 (H1) | [Skyrme](https://doi.org/10.1098/rspa.1961.0018), abstract and field/particle proposal. Persistent field configurations are known examples. They do not specify the deeper structure of H1. Unknown. |
+| ARC-052 (H2) | [Smith and Ahmadi](https://doi.org/10.1038/s41467-020-18264-4), conditional clock readings. They demonstrate a particular relational time description, not emergence of temporal properties for general matter. Unknown. |
+| ARC-053 (H3) | [Feynman](https://doi.org/10.1103/RevModPhys.20.367), spacetime formulation, introductory path-amplitude construction. The role of histories is established, but the history measures in H3 are not specified by that precedent. Unknown. |
+| ARC-054 (H4) | [Bombelli et al.](https://doi.org/10.1103/PhysRevLett.59.521), causal order and continuum motivation, and [Konopka et al.](https://arxiv.org/abs/0801.0861), high/low-energy graphity distinction. Concrete relational geometry precedents, not a reconstruction from the propagation rules proposed here. Unknown. |
+| ARC-055 (H5) | Konopka et al., graphity matter and geometry discussion, jointly model aspects of matter and space. Not a deduction of a common origin including time and histories. Unknown. |
+| ARC-056 (H6) | [Brans and Dicke](https://doi.org/10.1103/PhysRev.124.925), Machian motivation and scalar/metric field equations, and [Dicke](https://doi.org/10.1103/PhysRev.125.2163), change of units. These are comparison models for inertia, matter and gravity, not the simultaneous mechanism sought in H6. Unknown. |
+
+This is a scoped screen, not proof of absence. For items remaining
+unknown, a useful next pass would search specifically for inverse
+Fourier calibration of finite spectra with certified motion-dependent
+transfer, and for analytic complex characteristic loci in unitary
+band classification.

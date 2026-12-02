@@ -896,13 +896,13 @@ id = "D1-063"
 title = "How tightly do calibrated count records bound the share on the step?"
 statement = "On the line a + b = 1 of D1-061 the share b of a carried process that advances with the steps is one number, and D1-059 says it is zero. With the calibration, the finite counts and the clock errors of D1-039, how tightly do the 56 held-out records bound b at 26,249 and at 1,000 moving trials?"
 kind = "question"
-status = "open"
+status = "answered"
 novelty = "unknown"
 direction = "d1"
 since = "0.10.21"
 assumes = ["D1-039", "D1-061"]
 source = "directions/d1-duration/binding-rate/README.md"
-note = "D1-062 gives the ideal figure 0.0096 at 26,249 trials, with the spectrum and the step known. First calculation: carry members of the line through the delay-weighted rule of D1-039 and find the interval of b whose count bands contain the observed moving count. If every record bounds abs(b) below 0.05 at the larger budget, the comparison of two couplings becomes an estimate of one number; if not, the separation of D1-039 is specific to the two end points. ARC-058 asks for the same number as a test of a common time: on the line the minors of the matrix of rates are proportional to differences of the share."
+note = "D1-088 answers the synthetic D1-063 design for this conservative continuous-share certificate, not the optimal attainable limit. D1-062 gives the ideal figure 0.0096 at 26,249 trials, with the spectrum and the step known. First calculation: carry members of the line through the delay-weighted rule of D1-039 and find the interval of b whose count bands contain the observed moving count. If every record bounds abs(b) below 0.05 at the larger budget, the comparison of two couplings becomes an estimate of one number; if not, the separation of D1-039 is specific to the two end points. ARC-058 asks for the same number as a test of a common time: on the line the minors of the matrix of rates are proportional to differences of the share."
 
 [[claim]]
 id = "D1-064"
@@ -1298,3 +1298,17 @@ note = "D1-057 remains open for an unprescribed, exactly stationary preparation.
 proof = "proofs/D1-087.md"
 assumes = ["D1-056", "D1-086"]
 evidence = ["tests/test_decay_clock.py::test_fixed_decay_clock_smallest_and_stationary_control"]
+
+[[claim]]
+id = "D1-088"
+title = "Finite-count bounds on the calibrated step share"
+statement = "Across 56 frozen D1-039 holdouts the median upper bound on the share spans 0.65 to 0.80 at 1000 trials and 0.55 to 0.70 at 26249 trials when the nominal share is zero. The uniform-record probability of a nonempty bound below 0.05 is about 1.52e-48 and 10^-898.43 respectively."
+kind = "computation"
+status = "computed"
+novelty = "unknown"
+direction = "d1"
+since = "0.10.34"
+source = "directions/d1-duration/weighted-trigger/share.md"
+note = "D1-088 answers the synthetic D1-063 design for this conservative continuous-share certificate, not the optimal attainable limit."
+assumes = ["D1-039", "D1-061", "D1-063"]
+evidence = ["tests/test_share_inversion.py::test_saved_share_inversion_and_frozen_endpoints"]

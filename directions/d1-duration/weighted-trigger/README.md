@@ -1,5 +1,7 @@
 # Does the measured distribution of trigger delays resolve the earlier overlaps?
 
+**Follow-up D1-088.** D1-088 answers the synthetic D1-063 design for this conservative continuous-share certificate, not the optimal attainable limit. [Study and reproduction](../../../directions/d1-duration/weighted-trigger/share.md).
+
 **D1-039.** At label 265 and 26,249 moving trials, accounting for the
 frequency of each trigger delay separates the two model predictions on
 all 56 D1-038 records. This resolves all 17 previous overlaps and retains

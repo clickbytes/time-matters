@@ -2,6 +2,8 @@
 
 ## Current handover
 
+[D1-088](directions/d1-duration/weighted-trigger/share.md). D1-088 answers the synthetic D1-063 design for this conservative continuous-share certificate, not the optimal attainable limit.
+
 [D1-087](directions/d1-duration/fixed-clock/decay.md). D1-057 remains open for an unprescribed, exactly stationary preparation. D1-087 answers only the finite additive ladder benchmark.
 
 The brief below is the historical handover. The [queue](TODO.md) gives the current next calculation.

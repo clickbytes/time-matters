@@ -9,11 +9,12 @@ from dataclasses import dataclass
 import numpy as np
 from scipy.optimize import linprog
 
+from .dilation import PAULI, branch_spinors
 from .survival import phase_rate
 
 
 class _PairGrid:
-    def __init__(self, edges, cells, k, theta):
+    def __init__(self, edges, cells, k, theta, share=0.):
         inner = np.r_[0., edges[:-1]]
         positive = np.linspace(inner, edges, cells+1).T
         x = np.concatenate((-positive, positive), axis=1).ravel()
@@ -23,15 +24,24 @@ class _PairGrid:
         self.shell_i, self.shell_j = shell[self.i], shell[self.j]
         gaps = (edges-inner)/cells
         self.interpolation = (gaps[self.shell_i]**2 + gaps[self.shell_j]**2)/8
-        u = theta+x
+        u = theta+(1-share)*x
         axis = np.stack((np.cos(k)*np.sin(u), np.sin(k)*np.sin(u), np.sin(k)*np.cos(u)), axis=1)
         length = np.linalg.norm(axis, axis=1)
         self.phase = np.arctan2(length, np.cos(k)*np.cos(u))
         unit = axis/length[:, None]
         self.dot = np.sum(unit[self.i]*unit[self.j], axis=1)
+        self.share = share
+        if share:
+            self.spinor = branch_spinors(k, theta)[0]
+            self.rotated = (unit @ PAULI.reshape(3, 4)).reshape(-1, 2, 2) @ self.spinor
+            self.shift = share*x
 
     def kernel(self, n):
         c, s = np.cos(n*self.phase), np.sin(n*self.phase)
+        if self.share:
+            state = np.exp(-1j*n*self.shift)[:, None] * (
+                c[:, None]*self.spinor - 1j*s[:, None]*self.rotated)
+            return np.real(np.einsum("ij,ij->i", state[self.i], state[self.j].conj()))
         return c[self.i]*c[self.j] + s[self.i]*s[self.j]*self.dot
 
     def observation_kernels(self, moving_steps, rest_steps, weights):
@@ -63,7 +73,7 @@ class _Majorant:
 class PairCertificate:
     """Finite-support calibration in radial shells, with known fixed coupling A."""
 
-    def __init__(self, edges, caps, k, theta, *, training_cells=2, verification_cells=24):
+    def __init__(self, edges, caps, k, theta, *, training_cells=2, verification_cells=24, share=0.):
         edges = np.asarray(edges, dtype=float)
         self.caps = np.asarray(caps, dtype=float)
         if (edges.ndim != 1 or not edges.size or not 0 < edges[0] or not np.all(np.isfinite(edges))
@@ -75,9 +85,11 @@ class PairCertificate:
         for count in (training_cells, verification_cells):
             if not isinstance(count, (int, np.integer)) or count < 1:
                 raise ValueError("positive integer cell counts required")
-        self.rate = phase_rate(k, theta)
-        self.train = _PairGrid(edges, training_cells, k, theta)
-        self.verify = _PairGrid(edges, verification_cells, k, theta)
+        if not 0 <= share <= 1:
+            raise ValueError("use a share in [0, 1]")
+        self.rate = share + (1-share)*phase_rate(k, theta)
+        self.train = _PairGrid(edges, training_cells, k, theta, share)
+        self.verify = _PairGrid(edges, verification_cells, k, theta, share)
         thresholds = np.arange(len(self.caps))
         self.indicators = ((self.train.shell_i[:, None] > thresholds).astype(float)
                            + (self.train.shell_j[:, None] > thresholds))/2

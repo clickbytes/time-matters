@@ -87,7 +87,7 @@ bound both laws most tightly.
   with a developable walk, or an experiment with two kinds of clocks at
   one speed, may exist and was not found.
 - **Nothing about larger registers.** D1-082 is for two bands.
-- **The literature for D1-008 to D1-040 is still not searched.**
+- **Later follow-up.** The [claim-by-claim screen](screen.md) covers D1-008 to D1-040 and the later handover items.
 - **Second-hand numbers.** The bound of 2007 and everything from the unread
   parts of the two papers.
 

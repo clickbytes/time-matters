@@ -9,6 +9,12 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.34 — 2026-12-02
+
+[D1-088](directions/d1-duration/weighted-trigger/share.md). Across 56 frozen D1-039 holdouts the median upper bound on the share spans 0.65 to 0.80 at 1000 trials and 0.55 to 0.70 at 26249 trials when the nominal share is zero. The uniform-record probability of a nonempty bound below 0.05 is about 1.52e-48 and 10^-898.43 respectively.
+
+D1-088 answers the synthetic D1-063 design for this conservative continuous-share certificate, not the optimal attainable limit.
+
 ## 0.10.33 — 2026-12-02
 
 [D1-087](directions/d1-duration/fixed-clock/decay.md). A 4096-level ladder is the smallest tested that certifies survival error below 0.01 through step 192, including between ticks. At preparation its error bound is 0.001255, while the observable-independent certificate first succeeds at 65536 (0.00546). The first ideal tick at or below half is 139, with first continuous passage in [138.1667, 138.2032]. Exact energy dephasing leaves the fixed return 0.0144300.

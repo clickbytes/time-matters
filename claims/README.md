@@ -5,11 +5,11 @@ Generated from the [claim registry](../registry). Use the permanent ID to link t
 | direction | assumed | derived | checked | reproduced | computed | reported | open | answered | refuted | withdrawn | total |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | core |  | 1 |  | 13 |  | 3 | 34 | 1 |  |  | 52 |
-| d1 | 5 | 36 | 1 | 2 | 30 | 2 | 8 | 10 |  |  | 94 |
+| d1 | 5 | 36 | 1 | 2 | 31 | 2 | 7 | 11 |  |  | 95 |
 | d3 | 1 | 9 | 1 | 2 |  | 2 |  | 1 | 1 | 1 | 18 |
 | d4 | 2 | 5 |  | 5 |  | 3 | 1 |  |  |  | 16 |
 | d5 | 2 | 12 |  | 2 | 2 |  | 1 | 3 |  |  | 22 |
-| all | 10 | 63 | 2 | 24 | 32 | 10 | 44 | 15 | 1 | 1 | 202 |
+| all | 10 | 63 | 2 | 24 | 33 | 10 | 43 | 16 | 1 | 1 | 203 |
 
 ## CORE
 
@@ -1427,11 +1427,11 @@ Assumes [D1-046](#d1-046), [D1-060](#d1-060), [D1-061](#d1-061)
 
 ### D1-063
 
-**How tightly do calibrated count records bound the share on the step?** · question · open · novelty unknown · since 0.10.21
+**How tightly do calibrated count records bound the share on the step?** · question · answered · novelty unknown · since 0.10.21
 
 On the line a + b = 1 of D1-061 the share b of a carried process that advances with the steps is one number, and D1-059 says it is zero. With the calibration, the finite counts and the clock errors of D1-039, how tightly do the 56 held-out records bound b at 26,249 and at 1,000 moving trials?
 
-D1-062 gives the ideal figure 0.0096 at 26,249 trials, with the spectrum and the step known. First calculation: carry members of the line through the delay-weighted rule of D1-039 and find the interval of b whose count bands contain the observed moving count. If every record bounds abs(b) below 0.05 at the larger budget, the comparison of two couplings becomes an estimate of one number; if not, the separation of D1-039 is specific to the two end points. ARC-058 asks for the same number as a test of a common time: on the line the minors of the matrix of rates are proportional to differences of the share.
+D1-088 answers the synthetic D1-063 design for this conservative continuous-share certificate, not the optimal attainable limit. D1-062 gives the ideal figure 0.0096 at 26,249 trials, with the spectrum and the step known. First calculation: carry members of the line through the delay-weighted rule of D1-039 and find the interval of b whose count bands contain the observed moving count. If every record bounds abs(b) below 0.05 at the larger budget, the comparison of two couplings becomes an estimate of one number; if not, the separation of D1-039 is specific to the two end points. ARC-058 asks for the same number as a test of a common time: on the line the minors of the matrix of rates are proportional to differences of the share.
 
 Assumes [D1-039](#d1-039), [D1-061](#d1-061)
 
@@ -1726,6 +1726,18 @@ D1-057 remains open for an unprescribed, exactly stationary preparation. D1-087 
 Assumes [D1-056](#d1-056), [D1-086](#d1-086)
 
 [Record](../registry/d1.toml) · [Proof](../proofs/D1-087.md) · [test_fixed_decay_clock_smallest_and_stationary_control](../tests/test_decay_clock.py) · [Study](../directions/d1-duration/fixed-clock/decay.md)
+
+### D1-088
+
+**Finite-count bounds on the calibrated step share** · computation · computed · novelty unknown · since 0.10.34
+
+Across 56 frozen D1-039 holdouts the median upper bound on the share spans 0.65 to 0.80 at 1000 trials and 0.55 to 0.70 at 26249 trials when the nominal share is zero. The uniform-record probability of a nonempty bound below 0.05 is about 1.52e-48 and 10^-898.43 respectively.
+
+D1-088 answers the synthetic D1-063 design for this conservative continuous-share certificate, not the optimal attainable limit.
+
+Assumes [D1-039](#d1-039), [D1-061](#d1-061), [D1-063](#d1-063)
+
+[Record](../registry/d1.toml) · [test_saved_share_inversion_and_frozen_endpoints](../tests/test_share_inversion.py) · [Study](../directions/d1-duration/weighted-trigger/share.md)
 
 ## D3
 

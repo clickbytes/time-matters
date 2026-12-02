@@ -22,6 +22,7 @@ Run the commands from the repository root with the locked environment.
 
 | Question | Command | Evidence |
 |---|---|---|
+| Finite-count bounds on the calibrated step share | `uv run --locked python directions/d1-duration/weighted-trigger/estimate_share.py` | [D1-088](../directions/d1-duration/weighted-trigger/share.md) |
 | A fixed Fourier clock approximates the D1-056 rest decay | `uv run --locked python -m hrcm.decay_clock` | [D1-087](../directions/d1-duration/fixed-clock/decay.md) |
 | Does one finite clock serve both resting probes? | `uv run --locked python -m hrcm.clock_transfer` | [Parameters, exact-stationarity control and tick errors](../directions/d1-duration/fixed-clock/README.md) |
 | Can the GSI electron-capture pair test a common time? | `uv run --locked pytest tests/test_stored_ion_rates.py` | [Published inputs, error propagation and lithium-scaled sensitivity](../directions/d1-duration/stored-ion-rates/README.md) |

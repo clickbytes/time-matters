@@ -2,6 +2,7 @@
 
 | Evidence | Decision | Consequence |
 |---|---|---|
+| [D1-088 — Finite-count bounds on the calibrated step share](../directions/d1-duration/weighted-trigger/share.md) | D1-088 answers the synthetic D1-063 design for this conservative continuous-share certificate, not the optimal attainable limit. | Test a competing near-zero-share spectrum or design a second moving label. |
 | [D1-087 — A fixed Fourier clock approximates the D1-056 rest decay](../directions/d1-duration/fixed-clock/decay.md) | D1-057 remains open for an unprescribed, exactly stationary preparation. D1-087 answers only the finite additive ladder benchmark. | Test interaction-supported stationary coherence without prescribing the history. |
 | [One finite clock, D1-086](../directions/d1-duration/fixed-clock/README.md) | Reopen the resting-process calculation under D1-057. Compare a fixed clock with a full decay spectrum next. | Matching the clock gaps can give exact oscillations. In the detuned preparation the error depends on both the tick and the external epoch. |
 | [Stored Pr/Pm ions, D1-085](../directions/d1-duration/stored-ion-rates/README.md) | Close the sensitivity assessment for this pair and screen other pairs for two independent conditions and sufficient precision. | The moving ratio alone has 3.4% uncertainty. Even with an ideal rest calibration the larger model shift at the lithium benchmark is about 160,000 times smaller. |

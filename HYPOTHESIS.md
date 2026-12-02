@@ -1,6 +1,6 @@
 # HRCM — current formulation
 
-**Version:** 0.10.33 · **Date:** 2026-12-02 · **Status:** research programme, not a confirmed theory
+**Version:** 0.10.34 · **Date:** 2026-12-02 · **Status:** research programme, not a confirmed theory
 
 This file is the versioned text of the hypothesis. It changes only on `main`,
 and every change bumps the version (see [WORKFLOW.md](WORKFLOW.md)). The
@@ -263,7 +263,8 @@ D1-060 and D1-061 answer D1-058 for the walk: the rate of a carried
 process is the binding of the two directions of motion, under the
 assumption D1-059. For a preparation on one branch the two couplings of
 D1-041 become one number, the share of a process that runs on the step,
-and D1-063 asks how tightly the calibrated records bound it.
+and D1-088 answers D1-063 for the frozen synthetic calibration. The
+endpoint test does not provide a useful 0.05 upper bound on that share.
 The author has set aside the position that time does not exist, and
 D1-048 is closed; the walk does not refute that position. D1-065 answers
 D1-064 for the rate of time. D1-067 asks whether the tie between rate and

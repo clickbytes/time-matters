@@ -17,14 +17,16 @@ tested form has (D1-074 to D1-076). The queue follows the
 | Iteration | Status or next calculation |
 |:--|:--|
 | 1. [D1-087](directions/d1-duration/fixed-clock/decay.md) | D1-057 remains open for an unprescribed, exactly stationary preparation. D1-087 answers only the finite additive ladder benchmark. |
-| 2. D1-063 | Finite-count bounds on the calibrated step share. |
+| 2. [D1-088](directions/d1-duration/weighted-trigger/share.md) | D1-088 answers the synthetic D1-063 design for this conservative continuous-share certificate, not the optimal attainable limit. |
 | 3. D1-077 | Exact common time fails for selected higher-range local walks. |
 | 4. D1-073 | A contact-bound carrier is not determined by one rest phase. |
 | 5. D1-067 | A slow coin gradient changes motion and the carried phase. |
 | 6. D1-085 | Separate time-dilation bounds from primary pion and muon data. |
 | 7. ARC-059 | Earth-source free-fall contrasts bound both passive composition couplings. |
 
-**Next.** Finite-count bounds on the calibrated step share.
+**Next.** Exact common time fails for selected higher-range local walks.
+
+[Literature screen and recorded novelty decisions](directions/d1-duration/literature-common-time/screen.md).
 
 **For the author.**
 
@@ -70,8 +72,7 @@ measured, and on a programmable walk it is chosen. D1-054 adds a variant
 without a clock, and D1-066 a variant that weighs: the two couplings differ
 in how the decay length depends on momentum, and in whether the internal
 energy slows the carrier. The design resumes when a platform is named on
-which the coupling is not known in advance. Item 5 above reuses its records
-and needs no new design.
+which the coupling is not known in advance. D1-088 reused the frozen records.
 
 The [open questions](OPEN_QUESTIONS.md) cover the full programme. Each
 completed iteration records the decision, evidence and next branches in its

@@ -24,6 +24,10 @@ are open now are listed in the [research queue](../../TODO.md) and in the
 
 ## Results so far
 
+[Claim-by-claim literature screen](literature-common-time/screen.md). Novelty stays unknown where the readings do not decide the full claim.
+
+[D1-088](weighted-trigger/share.md). D1-088 answers the synthetic D1-063 design for this conservative continuous-share certificate, not the optimal attainable limit.
+
 [D1-087](fixed-clock/decay.md). D1-057 remains open for an unprescribed, exactly stationary preparation. D1-087 answers only the finite additive ladder benchmark.
 
 One 32-level clock reproduces the phases of two resting probes with

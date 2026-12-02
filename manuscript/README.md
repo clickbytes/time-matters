@@ -22,6 +22,7 @@ is treated in D1-087 below. [ARC-016](../claims/README.md#arc-016) ·
 ## Current research results
 
 - [D1-087 — A fixed Fourier clock approximates the D1-056 rest decay](../directions/d1-duration/fixed-clock/decay.md). D1-057 remains open for an unprescribed, exactly stationary preparation. D1-087 answers only the finite additive ladder benchmark.
+- [D1-088 — Finite-count bounds on the calibrated step share](../directions/d1-duration/weighted-trigger/share.md). D1-088 answers the synthetic D1-063 design for this conservative continuous-share certificate, not the optimal attainable limit.
 
 ## Compile the research record
 
