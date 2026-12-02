@@ -65,7 +65,7 @@ Wyniki liczbowe pochodzą z wcześniejszych odpowiedzi w tej rozmowie. Nie wszys
 ## Spis treści
 
 1. [Początek: czas jako właściwość materii](#początek-czas-jako-właściwość-materii)
-2. [HRCM 0.1–0.2: sześć iteracji modelu](#hrcm-01–02-sześć-iteracji-modelu)
+2. [HRCM 0.1–0.2: sześć iteracji modelu](#hrcm-0102-sześć-iteracji-modelu)
 3. [HRCM 0.3: sieć zegarów kwantowych](#hrcm-03-sieć-zegarów-kwantowych)
 4. [HRCM 0.4: reset założeń](#hrcm-04-reset-założeń)
 5. [HRCM 0.5: program rekonstrukcji fizyki](#hrcm-05-program-rekonstrukcji-fizyki-od-podstaw)

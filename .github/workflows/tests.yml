@@ -15,3 +15,10 @@ jobs:
       - run: uv run python -m hrcm.registry --check
       - run: uv run python build.py --check
         if: github.ref == 'refs/heads/main' || github.base_ref == 'main'
+      - run: uv run --locked --group book python tools/compile_book.py
+        if: github.ref == 'refs/heads/main' || github.base_ref == 'main'
+      - uses: actions/upload-artifact@v4
+        if: github.ref == 'refs/heads/main' || github.base_ref == 'main'
+        with:
+          name: hrcm-book
+          path: build/hrcm-book.zip

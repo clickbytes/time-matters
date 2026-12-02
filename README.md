@@ -172,6 +172,10 @@ parts in ten million. [Stored-ion comparison D1-085](directions/d1-duration/stor
 
 ## Reproduce and inspect
 
+Compile all versioned Markdown, equations and supporting data with
+`uv run --locked --group book python tools/compile_book.py`. Extract
+`build/hrcm-book.zip` and open `index.html`. [Manuscript guide](manuscript/README.md).
+
 ~~~sh
 uv sync --locked
 uv run python build.py --check

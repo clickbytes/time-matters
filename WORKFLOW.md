@@ -194,6 +194,13 @@ and [research queue](TODO.md) when a result changes the next test. Add new
 observables to [entities](entities/README.md) and reproduction commands to
 the [analysis guide](analysis/README.md) when they first enter a study.
 
+Maintain the Markdown as a single mathematical record in every iteration.
+Update the direction note, written proof, registry, manuscript reading guide,
+decision, research queue and handover where the result changes their content.
+Preserve dated source material and link it to subsequent results. Stage new
+pages, regenerate the indexes, and compile the complete offline edition
+before release. [Book build and reading order](manuscript/README.md).
+
 - `uv.lock` pins the computational environment. Use `uv sync --locked`.
 - Every random computation takes an explicit seed.
 - Each hypothesis release can later be archived with a DOI (a GitHub release

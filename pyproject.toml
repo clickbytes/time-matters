@@ -13,6 +13,9 @@ dependencies = [
 ]
 
 [dependency-groups]
+book = [
+    "pypandoc-binary>=1.17",
+]
 dev = ["pytest>=8"]
 plot = ["matplotlib>=3.9"]
 
