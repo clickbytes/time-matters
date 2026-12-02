@@ -29,6 +29,6 @@ preparation = "Independent blank markers, persistent IDs and calibrated rates a/
 module = "src/hrcm/trace_clocks.py"
 tests = ["tests/test_third_activity.py", "tests/test_trace_clocks.py"]
 tables = ["results.csv", "counts.csv"]
-next = "Test a calibrated cubic-response bank on the 32- and 36-unit histories with identical two-bank exposure."
+next = "Decided by D3-013: a cubic bank on the levels 1, 1.5 and 2 reads 32 and 36. No further marker experiment is queued."
 limit = "Simulation with known power-law hazards. The interval covers a population reading under the frozen design."
 preparation = "Three constant-activity arms, 32 units, 256 markers per bank and 4096 independent histories per arm."

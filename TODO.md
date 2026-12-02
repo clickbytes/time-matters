@@ -7,9 +7,10 @@
 | [0.10.40 · D1-093](directions/d1-duration/matched-journeys/README.md) | Sharp switching produced a 9.29 percentage point survival error against the rest clock. All 20 eligible moving-route comparisons stayed below one point. | No sharp-ramp pair qualified. Change the ramp shape at fixed endpoints. |
 | [0.10.41 · D1-094](directions/d1-duration/boson-probes/README.md) | A fourth boson increased probe disagreement in four of nine strength–speed combinations. Five remained unresolved. | Refine the momentum grid on larger rings at matched speeds. |
 | [0.10.42 · D3-010 and D3-011](directions/d3-time-and-matter/trace-clocks/README.md) | Both marker banks ordered 399,506 of 400,000 pairs, with 494 ties. Two calibrated hazards identify active duration. A silent interval can last arbitrarily long. | Third activity tested in D3-012. |
-| [0.10.43 · D3-012](directions/d3-time-and-matter/third-activity/README.md) | At activity 1.5, 32 elapsed units gave a reading of 36.045 [35.300, 36.790]. Both controls passed. | Test a cubic-response bank on a matched pair of histories. |
+| [0.10.43 · D3-012](directions/d3-time-and-matter/third-activity/README.md) | At activity 1.5, 32 elapsed units gave a reading of 36.045 [35.300, 36.790]. Both controls passed. | Decided by D3-013. |
+| [0.10.44 · D3-013](directions/d3-time-and-matter/marker-identifiability/README.md) | Power-law banks identify a duration exactly when there are as many banks as activity levels. On [1, 2] the smallest worst-case error is 1/17 for two banks and 1/99 for three. | None inside the marker model. The series is closed. |
 
-**Next experiment.** Test an independently calibrated third bank with rate a³/64. A 32-unit constant exposure at 1.5 and a 36-unit mixed exposure can have identical two-bank records, while their integrated cubic activities are 108 and 120. Freeze the precision required to resolve the difference. Start with `uv run --locked context D3-012`. [Study and design target](directions/d3-time-and-matter/third-activity/README.md)
+**Next iteration.** Consolidating: record a literature screen for the results since 0.10.33 and bring [HYPOTHESIS.md](HYPOTHESIS.md) up to date with the last five releases. No marker experiment is queued: D3-013 gives the outcome of the cubic-bank test, readings of 32 and 36.
 
 The [simulation audit through 0.10.39](analysis/simulation-audit.md) records the historical replay separately from the three studies.
 

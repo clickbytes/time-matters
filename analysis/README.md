@@ -26,6 +26,7 @@ Run the commands from the repository root with the locked environment.
 
 | Question | Command | Evidence |
 |---|---|---|
+| [D3-013 — Marker banks needed to identify a duration, and the error with too few](../directions/d3-time-and-matter/marker-identifiability/README.md) | `uv run --locked check D3-013` | [Proof](../proofs/D3-013.md) |
 | [D3-012 — A third activity shifts the two-bank duration reading from 32 to 36](../directions/d3-time-and-matter/third-activity/README.md) | `uv run --locked check D3-012 --release` | [Counts and intervals](../directions/d3-time-and-matter/third-activity/results.csv) |
 | [D3-010 — Two calibrated marker populations identify active duration](../directions/d3-time-and-matter/trace-clocks/README.md) | `uv run --locked python directions/d3-time-and-matter/trace-clocks/reproduce.py` | [History statistics](../directions/d3-time-and-matter/trace-clocks/results.csv) |
 | [D1-094 — A fourth bound boson can increase the disagreement between two probes](../directions/d1-duration/boson-probes/README.md) | `uv run --locked python directions/d1-duration/boson-probes/reproduce.py` | [Speed decisions](../directions/d1-duration/boson-probes/decisions.csv) |

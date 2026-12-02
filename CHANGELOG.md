@@ -9,6 +9,10 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.44 — 2026-12-02
+
+[D3-013 — Marker banks needed to identify a duration, and the error with too few](directions/d3-time-and-matter/marker-identifiability/README.md). For the responses a/64, a²/64, …, a^J/64 and K positive activity levels the duration is a function of the hazards exactly when J ≥ K. On the range [1, 2] the smallest worst-case relative error of any reading is 1/3, 1/17, 1/99 and 1/577 for one to four banks, and the two extremal histories for two banks are the pair of D3-012. With a cubic bank the reader (13/6)S₁ − (3/2)S₂ + (1/3)S₃ returns 32 and 36 for that pair, which decides the queued experiment without sampling. The mathematics is known (Chebyshev, Markov, Krein); the claim is recorded as a reformulation.
+
 ## 0.10.43 — 2026-12-02
 
 [D3-012 — A third activity shifts the two-bank duration reading from 32 to 36](directions/d3-time-and-matter/third-activity/README.md). With 256 markers per bank and 4096 independent histories per activity, the old reader reports a mean of 36.0449 at constant activity 1.5 for 32 units. Its design-based interval is [35.2998,36.7900]. The controls at activities 1 and 2 give means of 32.0386 and 31.8390.

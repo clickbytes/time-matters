@@ -185,3 +185,24 @@ source = "directions/d3-time-and-matter/third-activity/README.md"
 note = "At activity 1.5 the mean reading is 36.045 for 32 elapsed units. The precommitted interval excludes 32 and includes 36. Both calibrated controls include 32."
 assumes = ["D3-011"]
 evidence = ["tests/test_third_activity.py::test_midlevel_challenge"]
+
+[[claim]]
+id = "D3-013"
+title = "Marker banks needed to identify a duration, and the error with too few"
+statement = '''For independent irreversible marker banks with responses f_j(a), the duration of a history with activities in a set A is a function of the cumulative hazards exactly when some combination sum_j c_j f_j equals one on A; otherwise two histories with levels in A have equal hazards and different durations. If every response vanishes at zero activity, a silent interval is invisible. For the responses a^j/64, j = 1..J, and K distinct positive levels the duration is identifiable exactly when J >= K. On an interval [alpha, beta] with 0 < alpha < beta it is identifiable for no J; the smallest worst-case relative error of any reading is 1/T_J((beta+alpha)/(beta-alpha)), T_J the Chebyshev polynomial, attained by a linear reader, and two histories on J+1 levels with equal hazards have durations in the ratio (1+eps)/(1-eps).'''
+kind = "theorem"
+status = "derived"
+novelty = "reformulation"
+direction = "d3"
+since = "0.10.44"
+proof = "proofs/D3-013.md"
+source = "directions/d3-time-and-matter/marker-identifiability/README.md"
+note = "Decides the cubic-bank experiment queued after D3-012 without sampling: on the levels 1, 1.5 and 2 the three-bank reader returns 32 and 36 for the two histories that two banks confuse. On [1, 2] the errors are 1/3, 1/17, 1/99 and 1/577 for one to four banks, and the extremal pair for two banks is the pair of D3-012. The mathematics is Chebyshev's extremal polynomial and the Chebyshev-Markov moment problem (Krein and Nudelman); several integrating records with different responses are established in time-temperature integrators (Stoforos and Taoukis 1998) and two-nuclide burial dating (Granger and Muzikar 2001). The responses are prescribed, and the statement concerns the laws of the records, the limit of many markers."
+assumes = ["D3-011"]
+evidence = [
+    "tests/test_marker_duration.py::test_power_banks_identify_duration_exactly_when_they_reach_the_number_of_levels",
+    "tests/test_marker_duration.py::test_a_cubic_bank_separates_the_d3_012_pair",
+    "tests/test_marker_duration.py::test_the_d3_012_pair_is_the_extremal_pair_of_two_banks_on_the_interval",
+    "tests/test_marker_duration.py::test_chebyshev_reader_attains_the_minimax_relative_error",
+    "tests/test_marker_duration.py::test_silence_is_invisible_unless_a_bank_runs_without_activity",
+]
