@@ -132,3 +132,34 @@ def split_mass_bound(beta, tolerance, phi):
     if cosine_squared >= 1:
         return phi
     return phi - np.arccos(np.sqrt(cosine_squared))
+
+
+def relativistic_vector(k, theta):
+    """(E, P, M) = (sin omega, cos theta sin k, sin theta) of the D1-007 walk, with E^2 = P^2 + M^2.
+
+    The vector of Apadula, Bisio, D'Ariano and Perinotti (2020). The group
+    velocity is P / E and the gap-coupled rate is (M / E) cos k (D1-081).
+    """
+    omega = np.arccos(np.cos(k) * np.cos(theta))
+    return np.sin(omega), np.cos(theta) * np.sin(k), np.sin(theta) + 0 * np.asarray(k)
+
+
+def level_curvature(u, k, m):
+    """Q = u_kk u_m^2 - 2 u_km u_k u_m + u_mm u_k^2 for a sympy expression u(k, m)."""
+    return (
+        sp.diff(u, k, 2) * sp.diff(u, m) ** 2
+        - 2 * sp.diff(u, k, m) * sp.diff(u, k) * sp.diff(u, m)
+        + sp.diff(u, m, 2) * sp.diff(u, k) ** 2
+    )
+
+
+def momentum_deficit(momentum_phase):
+    """1 - cos(p a / hbar): how slow a gap-coupled process of the single-step walk runs against special relativity."""
+    return 1 - np.cos(momentum_phase)
+
+
+def spacing_bound(momentum, tolerance):
+    """Largest lattice spacing in metres for which a carrier of the given momentum (kg m / s) stays within the tolerance."""
+    from scipy import constants
+
+    return np.arccos(1 - tolerance) * constants.hbar / momentum
