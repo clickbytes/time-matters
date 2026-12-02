@@ -1,5 +1,9 @@
 # Reproducing the analyses
 
+The [simulation audit from the first studies through 0.10.39](simulation-audit.md)
+lists which historical programs survive, which outputs agree on replay and
+where an original study can only be reconstructed from its description.
+
 The [finite-count study](../directions/d1-duration/finite-counts/README.md)
 tests how sharply calibration data constrain a moving half-survival time.
 The [pair-kernel study](../directions/d1-duration/pair-certificate/README.md)
@@ -54,6 +58,7 @@ Run the commands from the repository root with the locked environment.
 | Can two spectra fit the same counts and cross at different steps? | `uv run --locked python directions/d1-duration/spectral-witnesses/reproduce.py` | [Witnesses and residuals](../directions/d1-duration/spectral-witnesses/README.md) |
 | What crossing interval follows from seven bands? | `uv run --locked python directions/d1-duration/pair-certificate/reproduce.py` | [Continuum enclosure](../proofs/D1-026.md) |
 | How many preparations suffice for a finite-count interval? | `uv run --locked python directions/d1-duration/finite-counts/reproduce.py` | [Study and saved counts](../directions/d1-duration/finite-counts/README.md) |
+| Can a narrow resonance certify survival with a broad product band? | `uv run --locked python directions/d1-duration/tail_experiment.py` | [Calibration, tail-weight assumptions and D1-021 results](../directions/d1-duration/spectral-tails.md) |
 | Which coupling fits resolved modes? | `uv run --locked python directions/d1-duration/mode-spectroscopy/reproduce.py` | [Mode spectroscopy](../directions/d1-duration/mode-spectroscopy/README.md) |
 
 ### Computational modules
@@ -95,9 +100,11 @@ The archive did not record some details. These were recovered while reproducing 
 
 Random rewired graphs agree with the archive only statistically, because the seed is unknown.
 
-For archive 0.36–0.67 the scripts are embedded in the
+For archive 0.36–0.65 the scripts are embedded in the
 [continuation of the archive](../docs/HRCM_0_36-0_65_pelne_archiwum_prac.md).
-They were read for their conventions and not run:
+The 0.10.24 intake used the following conventions for its independent
+checks through archive 0.67. The later [simulation audit](simulation-audit.md)
+also ran the embedded scripts.
 
 - processes of 0.42 and 0.47: a two-bit value is `2 * first + second`, and the joint operations are the 24 permutations of the four values at each party;
 - cubic graphs of 0.57: a graph weighs `trees ** (-n / 2)`, and the cubes are the connected bipartite graphs;

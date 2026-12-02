@@ -1,0 +1,64 @@
+# Simulation coverage from the first HRCM studies to release 0.10.39
+
+The research has a continuous written chronology through archive 0.67. There are gaps in the original programs, inputs and outputs. All 21 Python scripts embedded in the two historical annexes ran on a fresh replay. Of 97 archived CSV and JSON tables or summaries, 94 matched the regenerated contents within the comparison tolerance. Two contained differences and one historical table had no generator. These counts cover the material preserved in the annexes. The number of runs that were never preserved is unknown. [Per-script and per-file results](simulation-audit-0.10.39.json) · [Source provenance](../docs/README.md)
+
+## What survives from each period
+
+Archive numbers below refer to consecutive stages of the conversation. Repository releases form a separate timeline. In the last column, a match covers the headers or keys, rows, text and numerical values of a whole embedded data block. A script can implement several studies.
+
+| Archive | Studies and surviving material | Replay of preserved data |
+|---|---|---|
+| 0.1–0.8 | Clock networks, gravity controls, duration from a path, lattice fields and graph geometry. The three embedded programs for 0.3, 0.5 and 0.7 are later reconstructions. The package also implements checks from the equations. Some initial conditions, boundaries and sampling choices were recovered later. | 3 scripts ran. 9 of 10 data blocks matched. The tenth is the historical graph table discussed below. |
+| 0.9–0.11 | Objects as patterns, locality and consistency. The account reconstructed from conversation includes equations and worked examples. | No separate replay script in the annex. A reader can check individual equations. |
+| 0.12–0.14 | Hidden structure in a spectrum, causal controls, bounds on correlations and internal oscillations of a field pattern. Two scripts preserve parameters, noise trials and numerical examples. | 2 ran. 5 of 6 blocks matched in full. One fit returned alternative coefficients. |
+| 0.15–0.17 | Propagation in coupled fields, agreement of speeds and two internal clocks in one object. Equations and reported numbers survive. The source identifies a missing 24-file package. | The original numerical runs cannot be replayed from the annex. Especially relevant to the hypothesis that different clocks share a rate. |
+| 0.18–0.21 | Candidate parameters of the universe, coupling unification and consequences of varying a parameter. The catalogue of 91 entries includes editorial reconstruction. | The original catalogue CSV and separate code for these calculations are unavailable here. |
+| 0.22–0.25 | Hidden variables, different dynamics with the same equilibrium, direction of change and long-lived collective states. | 1 script ran. All 5 blocks matched. |
+| 0.26–0.29 | Memory, ordered histories, causal chains, boundary conditions and interference. | 1 script ran. All 6 blocks matched. |
+| 0.30–0.35 | Quantum walks, interference, phase and survival, bound states and motion in an imposed field. D1 subsequently developed the walk in the repository. | 1 script ran. All 13 blocks matched. |
+| 0.36–0.40 | Self-bound fields, orders of operations, decay, probe propagation and a spin-2 coupling check. | 3 scripts ran. 8 of 9 blocks matched in full. The field minimisation reached the same final energies with different optimisation diagnostics. |
+| 0.41–0.45 | Formation and collisions of field configurations, causal processes, shared propagation cones, tensors and records of histories. | 2 scripts ran. All 8 blocks matched. |
+| 0.46–0.50 | Stability and radiation, composition of histories, dimension from partial order, tensor symmetry and positivity. | 3 scripts ran. All 7 blocks matched. |
+| 0.51–0.55 | Locality of channels, graph geometry, decay and stable states, energy constraints and memory. | 1 script ran. All 11 blocks matched. |
+| 0.56–0.60 | Field range, graph selection, stability in two channels, square ice and excitations from a changing scale. | 1 script ran. All 13 blocks matched. |
+| 0.61–0.65 | Matter and its own gauge field, constraints, phase and duration from a path through configurations. | 3 scripts ran. All 9 blocks matched, including the three step sizes used for duration. |
+| 0.66–0.67 | Counting atoms or nucleons as gravitational sources, then testing passive gravitational coupling to composition. The conversation stopped partway through 0.67. | The repository separately checks the 0.66 estimate and 0.67 identity (ARC-103 and ARC-104). Release 0.10.39 adds the conditional two-parameter calculation (ARC-105). The handover describes 0.68–0.70 as plans. |
+
+The first annex identifies reconstructions in its opening section and lists code and short data tables in annexes B and C. The continuation groups code and data by study. The handover records fourteen historical ZIP packages and an earlier synthesis absent from this release. Their contents overlap. Missing originals include some trajectories, plots and logs, so regenerating a trajectory today does not establish that it is identical to the original. [First annex](../docs/HRCM_0_1-0_35_pelne_archiwum_prac.md) · [Continuation](../docs/HRCM_0_36-0_65_pelne_archiwum_prac.md) · [Handover, sections II.3 and IV.8](../docs/HRCM_0_1-0_67_kompletny_kontekst_badawczy.md)
+
+## Where replay and record differ
+
+| Record | Observation | Consequence |
+|---|---|---|
+| 0.7, `07_geometria_historyczna.csv` | The reconstructed script writes a new sample. For a random graph of 64 vertices the historical mean distance was 2.4611 and the replayed sample gave 2.48115. The deterministic controls agree to the printed precision. | The original random graph cannot be identified from the recorded mean. Separately, ARC-032 describes nine optimisations of 60,000 proposals each whose objective and proposal rule are missing. Those runs cannot be recovered by choosing a new seed. |
+| 0.12–0.14, `results.json` | Fifteen entries in three coefficient vectors differed. The reconstructed spectra of the two sets agreed to within 3.2 × 10⁻¹⁵. The fit scores and the numbers of exact labellings agreed, including 128 for the chain. | The spectral ambiguity survives the replay. A particular coefficient vector has no unique claim to be the solution. |
+| 0.36, `qball_minimum.csv` | All six minimisations reported convergence. Their final energies differed from the archive by at most 2.5 × 10⁻¹³. Iteration counts, profile errors and final gradient norms varied. | The stated energy minimum is numerically stable in this replay. The archived optimiser trace cannot be recovered from its final value. |
+
+One formatting error affects automated extraction. In the continuation, the closing Markdown fence of `jacobi_quotient.json` touches the closing JSON brace. Reading the JSON object through that brace recovers all four numbers. The 0.65 run recovers 11.999978817 from a path generated for 12 model units at the finest step. This answers how well the path encodes a known duration. The model still uses an energy, a metric and time evolution to generate the path. [Archival code and data](../docs/HRCM_0_36-0_65_pelne_archiwum_prac.md) · [ARC-102](../claims/README.md#arc-102)
+
+## Independent checks and the repository studies
+
+All 30 repository research programs identified in the reproduction guide and the D1 study notes completed. These comprise 21 `reproduce.py` scripts, two other D1 scripts and seven package entry points. The regenerated outputs agreed with all 25 tracked CSV, JSON and JSONL files under `directions/` and all five result JSON files under `output/`. Nineteen of those 30 files also had identical text after newline normalisation. The other eleven passed the numerical comparison. Several commands normally print their results or require an output switch to save them. The file-level record includes the arguments used to write fresh outputs. The repository's 358 tests also passed. [Commands and file outcomes](simulation-audit-0.10.39.json) · [Study instructions](README.md)
+
+The intake of archive 0.36–0.67 assigned 24 result records (ARC-081 through ARC-104). Sixteen carry `reproduced` and one carries `checked` on the strength of independent implementations of specified results. Seven carry `reported`. The latter cover self-bound fields, decay from one spectrum, propagation and fall on a common background, a spin-2 coupling example, random graphs and the range of a field, matter with its own gauge field, and duration on a gauge-reduced path. Replaying all the surviving scripts adds evidence about the archived computations. Independent implementations and convergence checks for the full statements remain separate work. The intake also names subresults that were quoted within otherwise verified records. [Intake and claim-by-claim table](../reviews/0.10.24.md) · [Independent checks](../tests/test_archive_checks.py)
+
+| Repository studies | What can be checked and what it establishes |
+|---|---|
+| Early clocks, D2 and D5 | The tests reproduce results for a specified network and show what changes when it is divided into clocks in different ways. D2 was closed and its model continued in D5. [D2](../directions/d2-quantum-clocks/README.md) · [D5](../directions/d5-subsystems/README.md) |
+| Gravity and space, D3 and D4 | D3 checks which clock and light observations survive a change of units. The strong claim that all gravity can be shifted into matter fails. D4 is parked. The graph controls remain available through archive claims. [D3](../directions/d3-time-and-matter/README.md) · [D4](../directions/d4-emergent-space/README.md) |
+| Duration, decay and calibration, D1 | The repository records models, proofs, numerical controls, synthetic counts and cases where the same calibration allows different lifetimes. D1-021 has a separate command in its study note. [D1](../directions/d1-duration/README.md) · [Spectral-tail study](../directions/d1-duration/spectral-tails.md) · [Reproduction commands](README.md) |
+| Releases 0.10.33–0.10.39 | A prepared clock with 4,096 levels reads the chosen decay curve to better than 0.01. Removing coherence washes out that curve. The selected bound pair defeats both single-particle recipes tested. The pion and muon data lack a matched-speed comparison, while two free-fall measurements constrain two passive couplings under the stated assumptions. [Series review](../reviews/0.10.39.md) |
+
+## Which gaps matter to the research
+
+The largest gap for the common-time question is 0.15–0.17. In particular, 0.17 compares two internal rhythms in one moving object. The reconstruction supplies a starting point for a new independent calculation. Matching that calculation to the old run would require its original inputs and outputs. The missing parameter catalogue matters primarily to the separate cosmology branch. [Early archive, parts IV and V](../docs/HRCM_0_1-0_35_pelne_archiwum_prac.md)
+
+The most direct existing example for time reconstructed from matter is 0.65. Its numerical result survives replay. The remaining question is whether an interacting clock and probe can supply a readable decay curve in an exactly stationary state when the history of the clock has not been chosen in advance. Repeating the old trajectory, or collecting more copies of its plots, cannot settle that question. [ARC-102](../claims/README.md#arc-102) · [D1-087 and the next physical test](../reviews/0.10.39.md)
+
+## How to repeat the comparison
+
+Use the source tree at `hrcm-0.10.39` (commit `92ac2f6`). For the historical replay, copy each Python block verbatim to its named script in a fresh directory for its archive package. Keep the early `kod/` subdirectories and create `dane/` and `wykresy/` in each package. The unnamed 0.56–0.60 block is `obliczenia.py` in its reproduction instructions. The three 0.61–0.65 files share a directory so the two supplementary scripts can import the main module. Use the script names and outputs in the [audit record](simulation-audit-0.10.39.json).
+
+The historical replay used Windows, CPython 3.14.0, NumPy 2.3.5, SciPy 1.17.0, NetworkX 3.6.1, Matplotlib 3.10.8 and SymPy 1.14.0. BLAS and OpenMP used one thread. Use the project's locked environment for the repository studies. Run generators into fresh output paths to keep their saved inputs and the comparison files independent.
+
+For each retained CSV compare the header, row order and cell values, ignoring empty lines. For JSON compare keys, list order and leaf values. Text and integer counts must agree. For floating-point comparisons accept an absolute difference up to the larger of 10⁻⁹ and 10⁻⁶ times the larger absolute value. Two recorded NaNs agree. This tolerance screens a collection of outputs with different scales. Individual studies have their own physical bounds, exact identities and numerical assertions. Plots and unpreserved raw trajectories fall outside this numerical comparison.

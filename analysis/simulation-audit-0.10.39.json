@@ -1,0 +1,1273 @@
+{
+  "release": "hrcm-0.10.39",
+  "commit": "92ac2f657f08adb1b31d5d7be3b8e04c1908e54b",
+  "relative_tolerance": 1e-06,
+  "absolute_tolerance": 1e-09,
+  "archive_environment": {
+    "python": "3.14.0",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "networkx": "3.6.1",
+    "matplotlib": "3.10.8",
+    "sympy": "1.14.0"
+  },
+  "repository_environment": {
+    "python": "3.14.0",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "sympy": "1.14.0",
+    "pytest": "9.2.0"
+  },
+  "archived_packages": [
+    {
+      "period": "0.1–0.8",
+      "source": "docs/HRCM_0_1-0_35_pelne_archiwum_prac.md",
+      "programs": [
+        {
+          "file": "kod/hrcm03_zegary.py",
+          "source_line": 3529,
+          "exit_code": 0
+        },
+        {
+          "file": "kod/hrcm05_laplasjan.py",
+          "source_line": 3599,
+          "exit_code": 0
+        },
+        {
+          "file": "kod/hrcm07_binding.py",
+          "source_line": 3628,
+          "exit_code": 0
+        }
+      ],
+      "archived_outputs": [
+        {
+          "name": "03_granica_klasyczna.csv",
+          "source_line": 4381,
+          "comparison": "match"
+        },
+        {
+          "name": "03_historia.csv",
+          "source_line": 4394,
+          "comparison": "match"
+        },
+        {
+          "name": "03_kula_zbieznosc.csv",
+          "source_line": 4656,
+          "comparison": "match"
+        },
+        {
+          "name": "03_podsumowanie.json",
+          "source_line": 4665,
+          "comparison": "match"
+        },
+        {
+          "name": "05_laplasjan.csv",
+          "source_line": 4696,
+          "comparison": "match"
+        },
+        {
+          "name": "05_wykladniki.csv",
+          "source_line": 4731,
+          "comparison": "match"
+        },
+        {
+          "name": "07_binding_podsumowanie.json",
+          "source_line": 4740,
+          "comparison": "match"
+        },
+        {
+          "name": "07_cykle_kontrprzyklady.csv",
+          "source_line": 4761,
+          "comparison": "match"
+        },
+        {
+          "name": "07_geometria_historyczna.csv",
+          "source_line": 4769,
+          "comparison": "no_generator"
+        },
+        {
+          "name": "07_geometria_nowe_proby.csv",
+          "source_line": 4778,
+          "comparison": "match"
+        }
+      ]
+    },
+    {
+      "period": "0.12–0.14",
+      "source": "docs/HRCM_0_1-0_35_pelne_archiwum_prac.md",
+      "programs": [
+        {
+          "file": "experiments.py",
+          "source_line": 3719,
+          "exit_code": 0
+        },
+        {
+          "file": "extended.py",
+          "source_line": 3816,
+          "exit_code": 0
+        }
+      ],
+      "archived_outputs": [
+        {
+          "name": "extended_results.json",
+          "source_line": 4796,
+          "comparison": "match"
+        },
+        {
+          "name": "field_patterns.csv",
+          "source_line": 4905,
+          "comparison": "match"
+        },
+        {
+          "name": "information_causality.csv",
+          "source_line": 4915,
+          "comparison": "match"
+        },
+        {
+          "name": "internal_clock_modes.csv",
+          "source_line": 4929,
+          "comparison": "match"
+        },
+        {
+          "name": "noise_trials.csv",
+          "source_line": 4939,
+          "comparison": "match"
+        },
+        {
+          "name": "results.json",
+          "source_line": 5245,
+          "comparison": "differences",
+          "differing_fields": [
+            {
+              "field": "json/hidden_chain_example/fits/chain/1/1",
+              "archived": -1.5100000000000002,
+              "replayed": 0.32000000000000006
+            },
+            {
+              "field": "json/hidden_chain_example/fits/chain/1/3",
+              "archived": 0.23000000000000018,
+              "replayed": -1.42
+            },
+            {
+              "field": "json/hidden_chain_example/fits/chain/1/4",
+              "archived": -0.37000000000000066,
+              "replayed": -0.4599999999999998
+            },
+            {
+              "field": "json/hidden_chain_example/fits/chain/1/6",
+              "archived": -0.7299999999999994,
+              "replayed": -0.8200000000000001
+            },
+            {
+              "field": "json/hidden_chain_example/fits/independent/1/2",
+              "archived": -1.1650000000000003,
+              "replayed": 0.73
+            },
+            {
+              "field": "json/hidden_chain_example/fits/independent/1/3",
+              "archived": 0.23000000000000015,
+              "replayed": 0.025000000000000022
+            },
+            {
+              "field": "json/hidden_chain_example/fits/independent/1/4",
+              "archived": -0.7299999999999993,
+              "replayed": -1.1650000000000003
+            },
+            {
+              "field": "json/hidden_chain_example/fits/independent/1/5",
+              "archived": -0.025000000000000466,
+              "replayed": 0.23000000000000004
+            },
+            {
+              "field": "json/hidden_chain_example/fits/independent/1/6",
+              "archived": -0.3450000000000004,
+              "replayed": 0.3449999999999998
+            },
+            {
+              "field": "json/hidden_chain_example/fits/pairwise/1/1",
+              "archived": -0.23000000000000007,
+              "replayed": 0.5249999999999999
+            },
+            {
+              "field": "json/hidden_chain_example/fits/pairwise/1/2",
+              "archived": 5.551115123125783e-16,
+              "replayed": -1.51
+            },
+            {
+              "field": "json/hidden_chain_example/fits/pairwise/1/3",
+              "archived": 0.7299999999999992,
+              "replayed": -0.895
+            },
+            {
+              "field": "json/hidden_chain_example/fits/pairwise/1/4",
+              "archived": -1.5100000000000002,
+              "replayed": -0.2950000000000002
+            },
+            {
+              "field": "json/hidden_chain_example/fits/pairwise/1/5",
+              "archived": 1.1900000000000004,
+              "replayed": -0.73
+            },
+            {
+              "field": "json/hidden_chain_example/fits/pairwise/1/6",
+              "archived": -0.3700000000000008,
+              "replayed": -0.6649999999999998
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "period": "0.22–0.25",
+      "source": "docs/HRCM_0_1-0_35_pelne_archiwum_prac.md",
+      "programs": [
+        {
+          "file": "kod/run.py",
+          "source_line": 3875,
+          "exit_code": 0
+        }
+      ],
+      "archived_outputs": [
+        {
+          "name": "czasy_autokorelacji.csv",
+          "source_line": 5593,
+          "comparison": "match"
+        },
+        {
+          "name": "kowariancja_pelna.csv",
+          "source_line": 5607,
+          "comparison": "match"
+        },
+        {
+          "name": "precision_pelna.csv",
+          "source_line": 5617,
+          "comparison": "match"
+        },
+        {
+          "name": "precision_po_pominieciu_B.csv",
+          "source_line": 5627,
+          "comparison": "match"
+        },
+        {
+          "name": "wyniki.json",
+          "source_line": 5636,
+          "comparison": "match"
+        }
+      ]
+    },
+    {
+      "period": "0.26–0.29",
+      "source": "docs/HRCM_0_1-0_35_pelne_archiwum_prac.md",
+      "programs": [
+        {
+          "file": "obliczenia.py",
+          "source_line": 4022,
+          "exit_code": 0
+        }
+      ],
+      "archived_outputs": [
+        {
+          "name": "historia_pamiec.csv",
+          "source_line": 5813,
+          "comparison": "match"
+        },
+        {
+          "name": "historie_kwantowe.csv",
+          "source_line": 5821,
+          "comparison": "match"
+        },
+        {
+          "name": "korelacje.csv",
+          "source_line": 5842,
+          "comparison": "match"
+        },
+        {
+          "name": "lancuchy_podsumowanie.csv",
+          "source_line": 5852,
+          "comparison": "match"
+        },
+        {
+          "name": "warunek_brzegowy.csv",
+          "source_line": 5864,
+          "comparison": "match"
+        },
+        {
+          "name": "wyniki.json",
+          "source_line": 5901,
+          "comparison": "match"
+        }
+      ]
+    },
+    {
+      "period": "0.30–0.35",
+      "source": "docs/HRCM_0_1-0_35_pelne_archiwum_prac.md",
+      "programs": [
+        {
+          "file": "obliczenia.py",
+          "source_line": 4151,
+          "exit_code": 0
+        }
+      ],
+      "archived_outputs": [
+        {
+          "name": "dynamiczna_relacja.csv",
+          "source_line": 6092,
+          "comparison": "match"
+        },
+        {
+          "name": "dyspersja_i_faza.csv",
+          "source_line": 6180,
+          "comparison": "match"
+        },
+        {
+          "name": "granica_ciagla.csv",
+          "source_line": 6225,
+          "comparison": "match"
+        },
+        {
+          "name": "historie_n4.csv",
+          "source_line": 6249,
+          "comparison": "match"
+        },
+        {
+          "name": "porownanie_faz.csv",
+          "source_line": 6258,
+          "comparison": "match"
+        },
+        {
+          "name": "relacje_wspolne.csv",
+          "source_line": 6289,
+          "comparison": "match"
+        },
+        {
+          "name": "rozpad_kontrola.csv",
+          "source_line": 6309,
+          "comparison": "match"
+        },
+        {
+          "name": "stan_zwiazany.csv",
+          "source_line": 6321,
+          "comparison": "match"
+        },
+        {
+          "name": "sumowanie_historii.csv",
+          "source_line": 6335,
+          "comparison": "match"
+        },
+        {
+          "name": "wspolny_spadek.csv",
+          "source_line": 6353,
+          "comparison": "match"
+        },
+        {
+          "name": "zapisy_i_propagacja.csv",
+          "source_line": 6366,
+          "comparison": "match"
+        },
+        {
+          "name": "zwiazek_fazy_i_spadku.csv",
+          "source_line": 6390,
+          "comparison": "match"
+        },
+        {
+          "name": "podsumowanie.json",
+          "source_line": 6403,
+          "comparison": "match"
+        }
+      ]
+    },
+    {
+      "period": "0.36–0.40",
+      "source": "docs/HRCM_0_36-0_65_pelne_archiwum_prac.md",
+      "programs": [
+        {
+          "file": "obliczenia.py",
+          "source_line": 366,
+          "exit_code": 0
+        },
+        {
+          "file": "minimum_energii.py",
+          "source_line": 334,
+          "exit_code": 0
+        },
+        {
+          "file": "rozpad_sprzezenie.py",
+          "source_line": 554,
+          "exit_code": 0
+        }
+      ],
+      "archived_outputs": [
+        {
+          "name": "porzadki_historii.csv",
+          "source_line": 601,
+          "comparison": "match"
+        },
+        {
+          "name": "propagacja_sondy.csv",
+          "source_line": 625,
+          "comparison": "match"
+        },
+        {
+          "name": "qball_dynamika_podsumowanie.csv",
+          "source_line": 644,
+          "comparison": "match"
+        },
+        {
+          "name": "qball_energia.csv",
+          "source_line": 657,
+          "comparison": "match"
+        },
+        {
+          "name": "qball_minimum.csv",
+          "source_line": 673,
+          "comparison": "differences",
+          "differing_fields": [
+            {
+              "field": "1/gradient_norm",
+              "archived": "1.3024403559273585e-06",
+              "replayed": "5.054023011477941e-07"
+            },
+            {
+              "field": "1/iterations",
+              "archived": "269",
+              "replayed": "270"
+            },
+            {
+              "field": "1/relative_profile_error",
+              "archived": "0.0002364288217211773",
+              "replayed": "0.0002364277797121723"
+            },
+            {
+              "field": "2/gradient_norm",
+              "archived": "3.8827942152125063e-07",
+              "replayed": "4.814002994115244e-07"
+            },
+            {
+              "field": "2/iterations",
+              "archived": "202",
+              "replayed": "197"
+            },
+            {
+              "field": "2/relative_profile_error",
+              "archived": "0.00023602390367123262",
+              "replayed": "0.00023639930249933717"
+            },
+            {
+              "field": "3/gradient_norm",
+              "archived": "3.6582691067838996e-07",
+              "replayed": "7.863441125678919e-07"
+            },
+            {
+              "field": "3/relative_profile_error",
+              "archived": "0.00023638711259033946",
+              "replayed": "0.0002363750822719799"
+            },
+            {
+              "field": "4/gradient_norm",
+              "archived": "2.1604508733888088e-06",
+              "replayed": "5.440666846784237e-07"
+            },
+            {
+              "field": "4/iterations",
+              "archived": "515",
+              "replayed": "519"
+            },
+            {
+              "field": "4/relative_profile_error",
+              "archived": "5.9295835072809676e-05",
+              "replayed": "5.876088676098564e-05"
+            },
+            {
+              "field": "5/gradient_norm",
+              "archived": "9.385229408510176e-07",
+              "replayed": "2.6715983179930107e-06"
+            },
+            {
+              "field": "5/iterations",
+              "archived": "411",
+              "replayed": "373"
+            },
+            {
+              "field": "5/relative_profile_error",
+              "archived": "5.932536103078452e-05",
+              "replayed": "5.870666562991338e-05"
+            },
+            {
+              "field": "6/gradient_norm",
+              "archived": "7.05873265866398e-07",
+              "replayed": "1.9410709662820707e-06"
+            },
+            {
+              "field": "6/iterations",
+              "archived": "444",
+              "replayed": "443"
+            },
+            {
+              "field": "6/relative_profile_error",
+              "archived": "5.9216002246476405e-05",
+              "replayed": "5.932048917277724e-05"
+            }
+          ]
+        },
+        {
+          "name": "rozpad_biegun.csv",
+          "source_line": 686,
+          "comparison": "match"
+        },
+        {
+          "name": "rozpad_lancuch_podsumowanie.csv",
+          "source_line": 697,
+          "comparison": "match"
+        },
+        {
+          "name": "rozpad_widmo.csv",
+          "source_line": 712,
+          "comparison": "match"
+        },
+        {
+          "name": "sprzezenie_spin2.csv",
+          "source_line": 747,
+          "comparison": "match"
+        }
+      ]
+    },
+    {
+      "period": "0.41–0.45",
+      "source": "docs/HRCM_0_36-0_65_pelne_archiwum_prac.md",
+      "programs": [
+        {
+          "file": "pole.py",
+          "source_line": 1097,
+          "exit_code": 0
+        },
+        {
+          "file": "historie_i_geometria.py",
+          "source_line": 1178,
+          "exit_code": 0
+        }
+      ],
+      "archived_outputs": [
+        {
+          "name": "formowanie_i_zderzenia_podsumowanie.csv",
+          "source_line": 1296,
+          "comparison": "match"
+        },
+        {
+          "name": "procesy_2_rozklad.csv",
+          "source_line": 1314,
+          "comparison": "match"
+        },
+        {
+          "name": "proces_3_strony.csv",
+          "source_line": 1326,
+          "comparison": "match"
+        },
+        {
+          "name": "wspolny_stozek.csv",
+          "source_line": 1342,
+          "comparison": "match"
+        },
+        {
+          "name": "tensor_kompozyt.csv",
+          "source_line": 1370,
+          "comparison": "match"
+        },
+        {
+          "name": "miara_historii.csv",
+          "source_line": 1399,
+          "comparison": "match"
+        },
+        {
+          "name": "kwantowa_kolejnosc.csv",
+          "source_line": 1412,
+          "comparison": "match"
+        },
+        {
+          "name": "wyniki.json",
+          "source_line": 1447,
+          "comparison": "match"
+        }
+      ]
+    },
+    {
+      "period": "0.46–0.50",
+      "source": "docs/HRCM_0_36-0_65_pelne_archiwum_prac.md",
+      "programs": [
+        {
+          "file": "materia.py",
+          "source_line": 2331,
+          "exit_code": 0
+        },
+        {
+          "file": "historie_geometria.py",
+          "source_line": 2197,
+          "exit_code": 0
+        },
+        {
+          "file": "symetria_i_miara.py",
+          "source_line": 2401,
+          "exit_code": 0
+        }
+      ],
+      "archived_outputs": [
+        {
+          "name": "materia_podsumowanie.csv",
+          "source_line": 2480,
+          "comparison": "match"
+        },
+        {
+          "name": "spojnosc_skladania.json",
+          "source_line": 2496,
+          "comparison": "match"
+        },
+        {
+          "name": "porzadki_podsumowanie.csv",
+          "source_line": 2699,
+          "comparison": "match"
+        },
+        {
+          "name": "skalowanie_lancuchow.csv",
+          "source_line": 2721,
+          "comparison": "match"
+        },
+        {
+          "name": "tensor_rangi.csv",
+          "source_line": 2736,
+          "comparison": "match"
+        },
+        {
+          "name": "symetria_i_miara.json",
+          "source_line": 2749,
+          "comparison": "match"
+        },
+        {
+          "name": "miara_zdarzen.csv",
+          "source_line": 3017,
+          "comparison": "match"
+        }
+      ]
+    },
+    {
+      "period": "0.51–0.55",
+      "source": "docs/HRCM_0_36-0_65_pelne_archiwum_prac.md",
+      "programs": [
+        {
+          "file": "obliczenia.py",
+          "source_line": 3309,
+          "exit_code": 0
+        }
+      ],
+      "archived_outputs": [
+        {
+          "name": "bieguny.csv",
+          "source_line": 3521,
+          "comparison": "match"
+        },
+        {
+          "name": "cechowanie.csv",
+          "source_line": 3532,
+          "comparison": "match"
+        },
+        {
+          "name": "geometria_podsumowanie.csv",
+          "source_line": 3549,
+          "comparison": "match"
+        },
+        {
+          "name": "kanaly.csv",
+          "source_line": 3577,
+          "comparison": "match"
+        },
+        {
+          "name": "liczebnosc_grafow.csv",
+          "source_line": 3590,
+          "comparison": "match"
+        },
+        {
+          "name": "masa_i_stabilnosc.csv",
+          "source_line": 3600,
+          "comparison": "match"
+        },
+        {
+          "name": "odwrocenie_pamieci.csv",
+          "source_line": 3611,
+          "comparison": "match"
+        },
+        {
+          "name": "sterowane_odwrocenie.csv",
+          "source_line": 3622,
+          "comparison": "match"
+        },
+        {
+          "name": "summary.json",
+          "source_line": 3632,
+          "comparison": "match"
+        },
+        {
+          "name": "wplyw.csv",
+          "source_line": 3645,
+          "comparison": "match"
+        },
+        {
+          "name": "zapisy.csv",
+          "source_line": 3655,
+          "comparison": "match"
+        }
+      ]
+    },
+    {
+      "period": "0.56–0.60",
+      "source": "docs/HRCM_0_36-0_65_pelne_archiwum_prac.md",
+      "programs": [
+        {
+          "file": "obliczenia.py",
+          "source_line": 3844,
+          "exit_code": 0
+        }
+      ],
+      "archived_outputs": [
+        {
+          "name": "01_pole.csv",
+          "source_line": 4098,
+          "comparison": "match"
+        },
+        {
+          "name": "02_grafy_dokladne.csv",
+          "source_line": 4136,
+          "comparison": "match"
+        },
+        {
+          "name": "03_wagi_grafow.csv",
+          "source_line": 4149,
+          "comparison": "match"
+        },
+        {
+          "name": "04_grafy_wieksze.csv",
+          "source_line": 4165,
+          "comparison": "match"
+        },
+        {
+          "name": "05_dwa_kanaly.csv",
+          "source_line": 4189,
+          "comparison": "match"
+        },
+        {
+          "name": "07_dyspersja_stanu.csv",
+          "source_line": 4203,
+          "comparison": "match"
+        },
+        {
+          "name": "08_lod_stany.csv",
+          "source_line": 4214,
+          "comparison": "match"
+        },
+        {
+          "name": "09_lod_termika.csv",
+          "source_line": 4242,
+          "comparison": "match"
+        },
+        {
+          "name": "10_lod_licznosci.csv",
+          "source_line": 4262,
+          "comparison": "match"
+        },
+        {
+          "name": "11_defekty.csv",
+          "source_line": 4275,
+          "comparison": "match"
+        },
+        {
+          "name": "12_tensor.csv",
+          "source_line": 4296,
+          "comparison": "match"
+        },
+        {
+          "name": "13_kosmologia.csv",
+          "source_line": 4334,
+          "comparison": "match"
+        },
+        {
+          "name": "14_cykl_kosmologiczny.csv",
+          "source_line": 4366,
+          "comparison": "match"
+        }
+      ]
+    },
+    {
+      "period": "0.61–0.65",
+      "source": "docs/HRCM_0_36-0_65_pelne_archiwum_prac.md",
+      "programs": [
+        {
+          "file": "obliczenia.py",
+          "source_line": 4736,
+          "exit_code": 0
+        },
+        {
+          "file": "analiza_dodatkowa.py",
+          "source_line": 4918,
+          "exit_code": 0
+        },
+        {
+          "file": "historia_jacobiego.py",
+          "source_line": 4957,
+          "exit_code": 0
+        }
+      ],
+      "archived_outputs": [
+        {
+          "name": "qball_branch.csv",
+          "source_line": 4617,
+          "comparison": "match"
+        },
+        {
+          "name": "qball_convergence.csv",
+          "source_line": 4644,
+          "comparison": "match"
+        },
+        {
+          "name": "qball_derivative.csv",
+          "source_line": 4654,
+          "comparison": "match"
+        },
+        {
+          "name": "qball_energy_response.csv",
+          "source_line": 4663,
+          "comparison": "match"
+        },
+        {
+          "name": "cube_faces.csv",
+          "source_line": 4671,
+          "comparison": "match"
+        },
+        {
+          "name": "geometry_faces.csv",
+          "source_line": 4681,
+          "comparison": "match"
+        },
+        {
+          "name": "vacuum_modes.csv",
+          "source_line": 4693,
+          "comparison": "match"
+        },
+        {
+          "name": "jacobi_history.csv",
+          "source_line": 4705,
+          "comparison": "match"
+        },
+        {
+          "name": "jacobi_quotient.json",
+          "source_line": 4714,
+          "comparison": "match"
+        }
+      ]
+    }
+  ],
+  "repository_commands": [
+    {
+      "arguments": [
+        "python",
+        "directions/d1-duration/all-gaps/reproduce.py",
+        "--output",
+        "REPLAY_OUTPUT/all-gaps"
+      ],
+      "exit_code": 0
+    },
+    {
+      "arguments": [
+        "python",
+        "directions/d1-duration/binding-rate/reproduce.py",
+        "--output",
+        "REPLAY_OUTPUT/binding-rate"
+      ],
+      "exit_code": 0
+    },
+    {
+      "arguments": [
+        "python",
+        "directions/d1-duration/calibration-transfer/reproduce.py",
+        "--output",
+        "REPLAY_OUTPUT/calibration-transfer/results.json"
+      ],
+      "exit_code": 0
+    },
+    {
+      "arguments": [
+        "python",
+        "directions/d1-duration/clock-window/reproduce.py",
+        "--output",
+        "REPLAY_OUTPUT/clock-window/results.jsonl"
+      ],
+      "exit_code": 0
+    },
+    {
+      "arguments": [
+        "python",
+        "-m",
+        "hrcm.clock_transfer"
+      ],
+      "exit_code": 0
+    },
+    {
+      "arguments": [
+        "python",
+        "directions/d1-duration/common-time/reproduce.py",
+        "--output",
+        "REPLAY_OUTPUT/common-time"
+      ],
+      "exit_code": 0
+    },
+    {
+      "arguments": [
+        "python",
+        "-m",
+        "hrcm.contact_pair"
+      ],
+      "exit_code": 0
+    },
+    {
+      "arguments": [
+        "python",
+        "directions/d1-duration/continuous-cells/reproduce.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "arguments": [
+        "python",
+        "directions/d1-duration/coupling-review/reproduce.py",
+        "--broad"
+      ],
+      "exit_code": 0
+    },
+    {
+      "arguments": [
+        "python",
+        "directions/d1-duration/coupling-selection/reproduce.py",
+        "--output",
+        "REPLAY_OUTPUT/coupling-selection"
+      ],
+      "exit_code": 0
+    },
+    {
+      "arguments": [
+        "python",
+        "directions/d1-duration/tail_experiment.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "arguments": [
+        "python",
+        "-m",
+        "hrcm.decay_clock"
+      ],
+      "exit_code": 0
+    },
+    {
+      "arguments": [
+        "python",
+        "-m",
+        "hrcm.fall_composition"
+      ],
+      "exit_code": 0
+    },
+    {
+      "arguments": [
+        "python",
+        "directions/d1-duration/finite-counts/reproduce.py",
+        "--save-counts",
+        "REPLAY_OUTPUT/finite-counts/counts.csv"
+      ],
+      "exit_code": 0
+    },
+    {
+      "arguments": [
+        "python",
+        "-m",
+        "hrcm.flight_dilation"
+      ],
+      "exit_code": 0
+    },
+    {
+      "arguments": [
+        "python",
+        "-m",
+        "hrcm.gradient_walk"
+      ],
+      "exit_code": 0
+    },
+    {
+      "arguments": [
+        "python",
+        "-m",
+        "hrcm.local_common_time"
+      ],
+      "exit_code": 0
+    },
+    {
+      "arguments": [
+        "python",
+        "directions/d1-duration/mode-spectroscopy/reproduce.py",
+        "--output",
+        "REPLAY_OUTPUT/mode-spectroscopy/results.csv"
+      ],
+      "exit_code": 0
+    },
+    {
+      "arguments": [
+        "python",
+        "directions/d1-duration/moving-readout/reproduce.py",
+        "--output",
+        "REPLAY_OUTPUT/moving-readout/results.json"
+      ],
+      "exit_code": 0
+    },
+    {
+      "arguments": [
+        "python",
+        "directions/d1-duration/off-grid/reproduce.py",
+        "--output",
+        "REPLAY_OUTPUT/off-grid/results.json"
+      ],
+      "exit_code": 0
+    },
+    {
+      "arguments": [
+        "python",
+        "directions/d1-duration/oscillator-clock/reproduce.py",
+        "--output",
+        "REPLAY_OUTPUT/oscillator-clock/results.json"
+      ],
+      "exit_code": 0
+    },
+    {
+      "arguments": [
+        "python",
+        "directions/d1-duration/pair-certificate/reproduce.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "arguments": [
+        "python",
+        "directions/d1-duration/phase-survival/reproduce.py",
+        "--output",
+        "REPLAY_OUTPUT/phase-survival/results.csv"
+      ],
+      "exit_code": 0
+    },
+    {
+      "arguments": [
+        "python",
+        "directions/d1-duration/rate-and-inertia/reproduce.py",
+        "--output",
+        "REPLAY_OUTPUT/rate-and-inertia"
+      ],
+      "exit_code": 0
+    },
+    {
+      "arguments": [
+        "python",
+        "directions/d1-duration/spectral-witnesses/reproduce.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "arguments": [
+        "python",
+        "directions/d1-duration/split-readout/reproduce.py",
+        "--output",
+        "REPLAY_OUTPUT/split-readout/results.json"
+      ],
+      "exit_code": 0
+    },
+    {
+      "arguments": [
+        "python",
+        "directions/d1-duration/stationary-state/reproduce.py",
+        "--output",
+        "REPLAY_OUTPUT/stationary-state"
+      ],
+      "exit_code": 0
+    },
+    {
+      "arguments": [
+        "python",
+        "directions/d1-duration/unlabelled-history/reproduce.py",
+        "--output",
+        "REPLAY_OUTPUT/unlabelled-history"
+      ],
+      "exit_code": 0
+    },
+    {
+      "arguments": [
+        "python",
+        "directions/d1-duration/weighted-trigger/estimate_share.py",
+        "--output",
+        "REPLAY_OUTPUT/weighted-trigger/share-results.jsonl"
+      ],
+      "exit_code": 0
+    },
+    {
+      "arguments": [
+        "python",
+        "directions/d1-duration/weighted-trigger/reproduce.py",
+        "--output",
+        "REPLAY_OUTPUT/weighted-trigger/results.jsonl"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "repository_outputs": [
+    {
+      "file": "directions/d1-duration/all-gaps/results.json",
+      "comparison": "match",
+      "identical_text_after_newline_normalization": true
+    },
+    {
+      "file": "directions/d1-duration/all-gaps/split_step.csv",
+      "comparison": "match",
+      "identical_text_after_newline_normalization": true
+    },
+    {
+      "file": "directions/d1-duration/binding-rate/results.json",
+      "comparison": "match",
+      "identical_text_after_newline_normalization": false
+    },
+    {
+      "file": "directions/d1-duration/binding-rate/vectors.csv",
+      "comparison": "match",
+      "identical_text_after_newline_normalization": true
+    },
+    {
+      "file": "directions/d1-duration/calibration-transfer/results.json",
+      "comparison": "match",
+      "identical_text_after_newline_normalization": false
+    },
+    {
+      "file": "directions/d1-duration/clock-window/results.jsonl",
+      "comparison": "match",
+      "identical_text_after_newline_normalization": true
+    },
+    {
+      "file": "directions/d1-duration/common-time/rates.csv",
+      "comparison": "match",
+      "identical_text_after_newline_normalization": true
+    },
+    {
+      "file": "directions/d1-duration/common-time/results.json",
+      "comparison": "match",
+      "identical_text_after_newline_normalization": true
+    },
+    {
+      "file": "directions/d1-duration/coupling-selection/family.csv",
+      "comparison": "match",
+      "identical_text_after_newline_normalization": false
+    },
+    {
+      "file": "directions/d1-duration/coupling-selection/momenta.csv",
+      "comparison": "match",
+      "identical_text_after_newline_normalization": true
+    },
+    {
+      "file": "directions/d1-duration/finite-counts/counts.csv",
+      "comparison": "match",
+      "identical_text_after_newline_normalization": true
+    },
+    {
+      "file": "directions/d1-duration/mode-spectroscopy/results.csv",
+      "comparison": "match",
+      "identical_text_after_newline_normalization": true
+    },
+    {
+      "file": "directions/d1-duration/moving-readout/results.json",
+      "comparison": "match",
+      "identical_text_after_newline_normalization": false
+    },
+    {
+      "file": "directions/d1-duration/off-grid/results.json",
+      "comparison": "match",
+      "identical_text_after_newline_normalization": false
+    },
+    {
+      "file": "directions/d1-duration/oscillator-clock/results.json",
+      "comparison": "match",
+      "identical_text_after_newline_normalization": false
+    },
+    {
+      "file": "directions/d1-duration/phase-survival/results.csv",
+      "comparison": "match",
+      "identical_text_after_newline_normalization": true
+    },
+    {
+      "file": "directions/d1-duration/rate-and-inertia/response.csv",
+      "comparison": "match",
+      "identical_text_after_newline_normalization": true
+    },
+    {
+      "file": "directions/d1-duration/rate-and-inertia/results.json",
+      "comparison": "match",
+      "identical_text_after_newline_normalization": true
+    },
+    {
+      "file": "directions/d1-duration/split-readout/results.json",
+      "comparison": "match",
+      "identical_text_after_newline_normalization": false
+    },
+    {
+      "file": "directions/d1-duration/stationary-state/beams.csv",
+      "comparison": "match",
+      "identical_text_after_newline_normalization": false
+    },
+    {
+      "file": "directions/d1-duration/stationary-state/results.json",
+      "comparison": "match",
+      "identical_text_after_newline_normalization": false
+    },
+    {
+      "file": "directions/d1-duration/unlabelled-history/relation.csv",
+      "comparison": "match",
+      "identical_text_after_newline_normalization": true
+    },
+    {
+      "file": "directions/d1-duration/unlabelled-history/results.json",
+      "comparison": "match",
+      "identical_text_after_newline_normalization": false
+    },
+    {
+      "file": "directions/d1-duration/weighted-trigger/results.jsonl",
+      "comparison": "match",
+      "identical_text_after_newline_normalization": false
+    },
+    {
+      "file": "directions/d1-duration/weighted-trigger/share-results.jsonl",
+      "comparison": "match",
+      "identical_text_after_newline_normalization": true
+    },
+    {
+      "file": "output/contact-pair.json",
+      "comparison": "match",
+      "identical_text_after_newline_normalization": true
+    },
+    {
+      "file": "output/decay-clock.json",
+      "comparison": "match",
+      "identical_text_after_newline_normalization": true
+    },
+    {
+      "file": "output/fall-composition.json",
+      "comparison": "match",
+      "identical_text_after_newline_normalization": true
+    },
+    {
+      "file": "output/flight-dilation.json",
+      "comparison": "match",
+      "identical_text_after_newline_normalization": true
+    },
+    {
+      "file": "output/gradient-walk.json",
+      "comparison": "match",
+      "identical_text_after_newline_normalization": true
+    }
+  ]
+}
