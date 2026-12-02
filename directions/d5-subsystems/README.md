@@ -19,6 +19,8 @@ the interaction between two clocks properties of the network, or of the reading?
   GHZ counterexample, dephasing versus entanglement. ARC-016 is reproduced;
   ARC-017 through ARC-020 have written proofs.
 - ARC-047 (open): subsystems without a privileged split.
+- D1-086 applies the matched ARC-016 reference to two probes and tests
+  transfer at detuning. [Fixed phase clock](../d1-duration/fixed-clock/README.md).
 - ARC-048 (answered by D5-012): the coupling condition for universal dilation.
 
 ## Results so far

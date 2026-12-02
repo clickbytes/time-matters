@@ -14,14 +14,15 @@ tested form has (D1-074 to D1-076). The queue follows the
 
 | Priority | First calculation | Decision it informs |
 |---|---|---|
-| 1. Screen the next clock pair after [the Pr/Pm assessment (D1-085)](directions/d1-duration/stored-ion-rates/README.md) | Find two species measured under two independent speed conditions, including rest if available. Check the internal states and speed match, then compare the fractional uncertainty of the double ratio with the shift each model allows at the lithium benchmark. Give priority to precise data on species further apart in mass. | Does a published pair have the sensitivity to distinguish the two laws? |
-| 2. A strictly local walk with a developable dispersion (D1-077) | Two bands of degree one are closed by D1-079, and steps of unlimited range have an exact common time (D1-084). Next two bands with higher powers of $e^{ik}$, filtered by the branch points of D1-082. Test the determinant condition on the characteristic polynomial of a four-component walk, without solving for the eigenphase. | An example is the model to move to. A proof of impossibility makes a deviation from a common time a property of every strictly local model. |
-| 3. The gap of a composite (D1-073) | Two excitations of the walk bound by an interaction: the dispersion of their centre of mass and its limiting speed against the cosine of the summed gaps. | Is a composite one excitation with the gap of its total rest energy (D1-071)? This decides which masses enter D1-072 and whether heavy bodies are inside the model. |
-| 4. Bound the share with the calibrated records (D1-063) | Carry members of the line $a+b=1$ through the delay-weighted rule of D1-039 on the 56 held-out records. | How well do finite counts establish the equal shares that a common time needs (D1-068)? The ideal figure is 0.0096 at 26,249 moving trials (D1-062). |
-| 5. The tie in a field (D1-067) | Reproduce archive 0.35: the acceleration $-b'/b$ with its correction, and the ratio 0.28125 of the deviations of acceleration and phase at speed 0.6. Then release packets of two internal energies from rest in a gap that rises slowly, time a carried process at two places, and send a packet without a gap. | Does the change of the rate with position equal the weight per unit of rest energy, and is an excitation without a gap unaffected? Then the walk reproduces D3-002 and the limit D3-003 for one excitation. |
-| 6. Which couplings free-fall tests bound (ARC-059) | The matrix of the differences of the hydrogen share and the binding share for published pairs of materials; its rank and its null directions. | Do two pairs bound the two couplings of ARC-104 separately? This finishes step 0.67 of the archive. |
+| 1. Reconstruct a resting decay with one fixed clock (D1-057) | Use [D1-086](directions/d1-duration/fixed-clock/README.md) as the exact oscillation control. Fix clock bandwidth, spacing and pointer, then bound the survival probability error through the first half-crossing of a D1 source with known spectral weights. | How fine must this clock be for this source, and does the bound require an external preparation epoch? |
+| 2. Screen the next clock pair after [the Pr/Pm assessment (D1-085)](directions/d1-duration/stored-ion-rates/README.md) | Find two species measured under two independent speed conditions, including rest if available. Check the internal states and speed match, then compare the fractional uncertainty of the double ratio with the shift each model allows at the lithium benchmark. Give priority to precise data on species further apart in mass. | Does a published pair have the sensitivity to distinguish the two laws? |
+| 3. A strictly local walk with a developable dispersion (D1-077) | Two bands of degree one are closed by D1-079, and steps of unlimited range have an exact common time (D1-084). Next two bands with higher powers of $e^{ik}$, filtered by the branch points of D1-082. Test the determinant condition on the characteristic polynomial of a four-component walk, without solving for the eigenphase. | An example is the model to move to. A proof of impossibility makes a deviation from a common time a property of every strictly local model. |
+| 4. The gap of a composite (D1-073) | Two excitations of the walk bound by an interaction: the dispersion of their centre of mass and its limiting speed against the cosine of the summed gaps. | Is a composite one excitation with the gap of its total rest energy (D1-071)? This decides which masses enter D1-072 and whether heavy bodies are inside the model. |
+| 5. Bound the share with the calibrated records (D1-063) | Carry members of the line $a+b=1$ through the delay-weighted rule of D1-039 on the 56 held-out records. | How well do finite counts establish the equal shares that a common time needs (D1-068)? The ideal figure is 0.0096 at 26,249 moving trials (D1-062). |
+| 6. The tie in a field (D1-067) | Reproduce archive 0.35: the acceleration $-b'/b$ with its correction, and the ratio 0.28125 of the deviations of acceleration and phase at speed 0.6. Then release packets of two internal energies from rest in a gap that rises slowly, time a carried process at two places, and send a packet without a gap. | Does the change of the rate with position equal the weight per unit of rest energy, and is an excitation without a gap unaffected? Then the walk reproduces D3-002 and the limit D3-003 for one excitation. |
+| 7. Which couplings free-fall tests bound (ARC-059) | The matrix of the differences of the hydrogen share and the binding share for published pairs of materials; its rank and its null directions. | Do two pairs bound the two couplings of ARC-104 separately? This finishes step 0.67 of the archive. |
 
-The literature work from item 1 also remains open. Finish the partial
+The literature work from item 2 also remains open. Finish the partial
 reading of Apadula and colleagues on mass as a degree of freedom, then
 check the uniqueness results for Dirac automata and the work on their
 deformed relativity against D1-077. For D1-008 through D1-040, start with
@@ -62,10 +63,9 @@ update only the questions that the result constrains. The results of
 archive 0.9–0.35 are registered only where D1 took them up; they are
 imported when a claim needs them.
 
-**Set aside with the position that time does not exist.** The questions
-stay in the registry and are not scheduled: what a resting excitation is
-compared with when no succession is given (D1-057), and which comparisons
-between separated processes survive a change of description (D1-052).
+The interpretation of time as a relation is exploratory. D1-057 has
+resumed as a finite-clock calculation. Comparisons between separated
+processes under changes of description (D1-052) remain unscheduled.
 
 **Parked.** The moving-readout design, which carries the open question of
 inference with unresolved modes (D1-017): clock transfer to motion, a lower
@@ -76,7 +76,7 @@ measured, and on a programmable walk it is chosen. D1-054 adds a variant
 without a clock, and D1-066 a variant that weighs: the two couplings differ
 in how the decay length depends on momentum, and in whether the internal
 energy slows the carrier. The design resumes when a platform is named on
-which the coupling is not known in advance. Item 4 above reuses its records
+which the coupling is not known in advance. Item 5 above reuses its records
 and needs no new design.
 
 The [open questions](OPEN_QUESTIONS.md) cover the full programme. Each

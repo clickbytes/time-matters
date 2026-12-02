@@ -1,6 +1,6 @@
 # HRCM — the relational time of matter
 
-**Current version:** 0.10.31 · **Status:** research programme, not a confirmed theory
+**Current version:** 0.10.32 · **Status:** research programme, not a confirmed theory
 
 HRCM began with the question of whether time is a property of matter rather
 than of spacetime. It has grown into a programme that tries to recover time,
@@ -29,6 +29,13 @@ clocks can be assigned to matter, the causal structure cannot. See
 | [Workflow](WORKFLOW.md) and [changelog](CHANGELOG.md) | How does an iteration become part of the hypothesis? |
 
 ## Current investigation
+
+Can a finite clock calibrated on one resting oscillation also track a
+second? A matched 32-level phase clock does so at all its ticks. With the
+same preparation and a second gap of 3.1 instead of 3, the error in a
+binary readout can first exceed 0.1 at tick 11 at the preparation epoch.
+Exact stationarity imposes a separate spectral condition.
+[Fixed-clock study D1-086](directions/d1-duration/fixed-clock/README.md).
 
 Can two spectra agree with the same rest measurements and still yield different
 lifetimes in motion? In the current synthetic count record two compatible

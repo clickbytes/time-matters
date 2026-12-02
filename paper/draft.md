@@ -275,6 +275,26 @@ the full dynamics of general relativity, the equivalence principle, the quantum
 rules, the arrow of time, the dimension of space, a common limiting speed, and
 a prediction that is not put in by hand.
 
+## Addendum to the clock discussion (HRCM 0.10.32)
+
+A reference can distinguish phases only when its physical spectrum permits
+the corresponding correlations. For a clock and two resting probes with
+additive Hamiltonians, stationarity requires every matrix element between
+unequal total energies to vanish. Tracing out the first probe leaves a
+conditional coherence on the second only if the clock contains its energy
+difference. A matched phase clock and a coherent preparation realise this
+condition for two different oscillations.
+
+The distinction between exact stationarity and approximate readings matters
+when the second gap changes. For the fixed preparation of D1-086, detuning
+the gap by $\delta$ gives an energy spread $|\delta|/2$ and a trace distance
+$|\sin(\delta t_k/2)|$ at tick $t_k$ at the preparation epoch. Later
+interrogation adds an epoch-dependent phase. These results quantify how
+a specified reading transfers between probes. Deriving a physical pointer
+and recovering a many-frequency decay through its first half-crossing
+are further questions. [Proof](../proofs/D1-086.md) and
+[conditional-state calculation](../directions/d1-duration/fixed-clock/README.md).
+
 ## References
 
 - J. Barbour, B. Bertotti, *Mach's principle and the structure of dynamical theories*, Proc. R. Soc. A 382, 295 (1982).

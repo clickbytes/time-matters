@@ -1,5 +1,10 @@
 # What if time does not exist?
 
+D1-057 is now being studied as a question about a clock for a process at
+rest. D1-086 settles the two-level spectral condition for an additive
+Hamiltonian. Reconstructing the decay curve with a finite reference
+remains open. [Fixed-clock study](../fixed-clock/README.md).
+
 **D1-053 to D1-057.** The author asked on 2026-12-01 what follows if time
 does not exist (D1-053). This study removes the succession of states from
 the walk altogether and keeps one stationary state. In that state the decay

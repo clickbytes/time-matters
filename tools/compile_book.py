@@ -85,7 +85,7 @@ def compile_book():
                         "--lua-filter=tools/book-links.lua", str(path),
                     ], cwd=ROOT)
                     book.writestr(path.with_suffix(".html").as_posix(), html)
-                elif not path.parts[0].startswith("."):
+                if path.suffix.lower() == ".md" or not path.parts[0].startswith("."):
                     book.write(ROOT / path, path.as_posix())
         verify_links(archive)
         archive.replace(target)

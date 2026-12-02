@@ -9,11 +9,21 @@ moving excitations. The [D1 studies](../directions/d1-duration/README.md)
 contain those derivations and computations. Use the [claims index](../claims/README.md)
 to follow a permanent ID from either text to its assumptions and evidence.
 
+## Finite clocks at rest
+
+The [addendum to the draft](../paper/draft.md#addendum-to-the-clock-discussion-hrcm-01032)
+extends its clock discussion to two
+resting oscillations. Read ARC-016 for the matched history construction,
+D1-086 for the spectral condition and error formula, and the benchmark
+for the effect of detuning on a finite pointer. The resting decay curve
+is the open extension D1-057. [ARC-016](../claims/README.md#arc-016) ·
+[Proof](../proofs/D1-086.md) · [Benchmark](../directions/d1-duration/fixed-clock/README.md).
+
 ## Compile the research record
 
 From a Git checkout run `uv run --locked --group book python tools/compile_book.py`.
 Extract `build/hrcm-book.zip` and open `index.html`. The edition includes
-every tracked Markdown page in working-tree form, with local HTML links,
+every tracked Markdown source alongside its compiled page, with local HTML links,
 MathML equations and the accompanying proofs, data and executable sources.
 Add a new page to Git before compiling. The compiler checks the generated
 indexes first and replaces the previous archive only after a successful build.

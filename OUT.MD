@@ -1,8 +1,12 @@
 # Task for the next agent: can a strictly local lattice model give all kinds of matter one time?
 
-The brief began at release 0.10.26. The latest result is the sensitivity
-assessment for the stored Pr/Pm ions in section 10. The research record
-through D1-085 is available at [release 0.10.31](https://github.com/clickbytes/time-matters/tree/hrcm-0.10.31).
+The brief began at release 0.10.26. Sections 1–10 record the walks and
+the stored-ion assessment. The current exploratory calculation is D1-057
+on a finite reference for a resting process. D1-086 settles the two-probe
+control. Next use a fixed clock on a resting decay source and report the
+error through its first half-crossing, with any dependence on preparation
+epoch explicit. [Study and proof](directions/d1-duration/fixed-clock/README.md)
+and [compilation instructions](manuscript/README.md).
 
 - the two studies that lead here: `directions/d1-duration/common-time/README.md`
   and `directions/d1-duration/all-gaps/README.md`;

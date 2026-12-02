@@ -810,7 +810,7 @@ direction = "d1"
 since = "0.10.20"
 assumes = ["D1-050", "D1-054"]
 source = "directions/d1-duration/stationary-state/README.md"
-note = "In the mechanism of Page and Wootters the second system is a reference clock (ARC-016), and D1-050 relates two processes inside a history. First calculation: the stationary states of a resting excitation together with a second resting excitation, with a moving one, and with the reference clock of hrcm.clocks. If only a system whose spectrum is much wider than the line reproduces P0, the author's remark that time is not about a clock (D1-048) holds for moving excitations only."
+note = "ARC-016 constructs an internal reference and D1-050 compares processes within a history. D1-086 treats two resting oscillations with the same finite phase pointer. Stationary coherence needs a matching clock energy difference. For resting decay it remains to bound the error in the whole survival curve with a fixed clock, including through its first half-crossing."
 
 [[claim]]
 id = "D1-058"
@@ -1263,4 +1263,23 @@ note = "The original measurements used hydrogen-like ions in separate series. Th
 evidence = [
     "tests/test_stored_ion_rates.py::test_moving_electron_capture_ratio_and_uncertainty",
     "tests/test_stored_ion_rates.py::test_lithium_normalised_pair_shifts_against_exact_walks",
+]
+
+[[claim]]
+id = "D1-086"
+title = "Transfer of one finite phase clock between two resting oscillations"
+statement = "In a stationary state of an additive clock and probes, clock conditioning can leave coherence between two levels of a marginal probe only if their energy difference occurs in the clock spectrum of differences. A phase pointer on a finite ladder exactly serves probes with gaps omega and q omega in the specified matched history. For the same preparation with second gap q omega + delta, the total energy spread is |delta|/2 and the conditional second-probe trace distance at tick t and external epoch s is |sin(delta (t-s)/2)|. The first probe remains exact."
+kind = "theorem"
+status = "derived"
+novelty = "reformulation"
+direction = "d1"
+since = "0.10.32"
+assumes = ["ARC-016"]
+source = "directions/d1-duration/fixed-clock/README.md"
+proof = "proofs/D1-086.md"
+note = "Partial answer to D1-057. At one clock spacing per energy unit, 32 ticks per period, q=3, delta=0.1 and s=0, trace distance first exceeds 0.1 at tick 11. The detuned preparation requires an epoch for comparison. An exactly stationary state at this detuning cannot carry the marginal probe phase. Standard quantum mechanics, a chosen coherent preparation and an assigned pointer are inputs."
+evidence = [
+    "tests/test_clock_transfer.py::test_fixed_preparation_and_epoch_dependence",
+    "tests/test_clock_transfer.py::test_first_failure_is_a_resolved_tick_of_the_calibrated_clock",
+    "tests/test_clock_transfer.py::test_stationary_selection_rule_by_energy_blocks",
 ]

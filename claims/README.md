@@ -5,11 +5,11 @@ Generated from the [claim registry](../registry). Use the permanent ID to link t
 | direction | assumed | derived | checked | reproduced | computed | reported | open | answered | refuted | withdrawn | total |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | core |  | 1 |  | 13 |  | 3 | 34 | 1 |  |  | 52 |
-| d1 | 5 | 34 | 1 | 2 | 30 | 2 | 8 | 10 |  |  | 92 |
+| d1 | 5 | 35 | 1 | 2 | 30 | 2 | 8 | 10 |  |  | 93 |
 | d3 | 1 | 9 | 1 | 2 |  | 2 |  | 1 | 1 | 1 | 18 |
 | d4 | 2 | 5 |  | 5 |  | 3 | 1 |  |  |  | 16 |
 | d5 | 2 | 12 |  | 2 | 2 |  | 1 | 3 |  |  | 22 |
-| all | 10 | 61 | 2 | 24 | 32 | 10 | 44 | 15 | 1 | 1 | 200 |
+| all | 10 | 62 | 2 | 24 | 32 | 10 | 44 | 15 | 1 | 1 | 201 |
 
 ## CORE
 
@@ -1357,7 +1357,7 @@ Assumes [D1-045](#d1-045), [D1-054](#d1-054), [D1-055](#d1-055)
 
 In a stationary state the decay of a moving excitation is a relation between its internal state and its site, and a stationary state of an excitation at rest contains no decay (D1-054). Which second system, in one stationary state together with a resting excitation, makes the rest curve P0 appear as a relation between the two, and must it resolve durations much shorter than the lifetime, as a clock does?
 
-In the mechanism of Page and Wootters the second system is a reference clock (ARC-016), and D1-050 relates two processes inside a history. First calculation: the stationary states of a resting excitation together with a second resting excitation, with a moving one, and with the reference clock of hrcm.clocks. If only a system whose spectrum is much wider than the line reproduces P0, the author's remark that time is not about a clock (D1-048) holds for moving excitations only.
+ARC-016 constructs an internal reference and D1-050 compares processes within a history. D1-086 treats two resting oscillations with the same finite phase pointer. Stationary coherence needs a matching clock energy difference. For resting decay it remains to bound the error in the whole survival curve with a fixed clock, including through its first half-crossing.
 
 Assumes [D1-050](#d1-050), [D1-054](#d1-054)
 
@@ -1702,6 +1702,18 @@ The original measurements used hydrogen-like ions in separate series. The publis
 Assumes [ARC-058](#arc-058), [D1-071](#d1-071), [D1-080](#d1-080), [D1-083](#d1-083)
 
 [Record](../registry/d1.toml) · [test_moving_electron_capture_ratio_and_uncertainty](../tests/test_stored_ion_rates.py) · [test_lithium_normalised_pair_shifts_against_exact_walks](../tests/test_stored_ion_rates.py) · [Study](../directions/d1-duration/stored-ion-rates/README.md)
+
+### D1-086
+
+**Transfer of one finite phase clock between two resting oscillations** · theorem · derived · novelty reformulation · since 0.10.32
+
+In a stationary state of an additive clock and probes, clock conditioning can leave coherence between two levels of a marginal probe only if their energy difference occurs in the clock spectrum of differences. A phase pointer on a finite ladder exactly serves probes with gaps omega and q omega in the specified matched history. For the same preparation with second gap q omega + delta, the total energy spread is |delta|/2 and the conditional second-probe trace distance at tick t and external epoch s is |sin(delta (t-s)/2)|. The first probe remains exact.
+
+Partial answer to D1-057. At one clock spacing per energy unit, 32 ticks per period, q=3, delta=0.1 and s=0, trace distance first exceeds 0.1 at tick 11. The detuned preparation requires an epoch for comparison. An exactly stationary state at this detuning cannot carry the marginal probe phase. Standard quantum mechanics, a chosen coherent preparation and an assigned pointer are inputs.
+
+Assumes [ARC-016](#arc-016)
+
+[Record](../registry/d1.toml) · [Proof](../proofs/D1-086.md) · [test_fixed_preparation_and_epoch_dependence](../tests/test_clock_transfer.py) · [test_first_failure_is_a_resolved_tick_of_the_calibrated_clock](../tests/test_clock_transfer.py) · [test_stationary_selection_rule_by_energy_blocks](../tests/test_clock_transfer.py) · [Study](../directions/d1-duration/fixed-clock/README.md)
 
 ## D3
 

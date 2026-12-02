@@ -24,6 +24,12 @@ are open now are listed in the [research queue](../../TODO.md) and in the
 
 ## Results so far
 
+One 32-level clock reproduces the phases of two resting probes with
+matched gaps. Keeping the clock and preparation fixed while detuning one
+probe gives a calculable error in the inferred phase. Exact stationarity
+requires an available clock energy difference for each marginal probe
+coherence. [Fixed-clock study D1-086](fixed-clock/README.md).
+
 The [literature note on a common time](literature-common-time/README.md)
 reads what is published for both readings. The paper that treats the mass
 of a Dirac walk as a variable uses the walk of this direction and does not

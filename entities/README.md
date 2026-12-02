@@ -2,6 +2,7 @@
 
 | Entity | Operational meaning | Where it enters the argument |
 |---|---|---|
+| Finite phase pointer | A projection onto one of the discrete phase states of a fixed energy ladder. A tick selects a conditional probe state. Its trace distance from the ideal state bounds every binary probability error. | [D1-086](../proofs/D1-086.md) |
 | Partial electron-capture rate | Rate inferred from parent and daughter populations with positron emission and ring losses accounted for. A species ratio is measured in one condition. Comparing that ratio at two speeds tests common slowing. | [D1-085](../directions/d1-duration/stored-ion-rates/README.md) |
 | Binding | Proposed underlying structure from which admissible processes and histories might be recovered. Its mathematical form is open. | [Hypothesis](../HYPOTHESIS.md) |
 | Possibility, responsibility, representation | Three levels at which the author's newest approach asks about a phenomenon: what makes it possible at all, which part of the organisation of reality fixes its course, and in which quantities the result is written. Moving a dependence from one side to the other changes the physics only if it limits a model, removes an assumption or has a distinguishable consequence. | [ARC-061](../claims/README.md#arc-061) to [ARC-080](../claims/README.md#arc-080) |

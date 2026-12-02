@@ -1,6 +1,6 @@
 # HRCM — current formulation
 
-**Version:** 0.10.31 · **Date:** 2026-12-02 · **Status:** research programme, not a confirmed theory
+**Version:** 0.10.32 · **Date:** 2026-12-02 · **Status:** research programme, not a confirmed theory
 
 This file is the versioned text of the hypothesis. It changes only on `main`,
 and every change bumps the version (see [WORKFLOW.md](WORKFLOW.md)). The
@@ -252,6 +252,11 @@ answer D1-053: the succession of states can be left out for a moving
 excitation, with the order of sites in its place, and it is not derived.
 Open are the pairing of separated processes (D1-052), the direction
 (ARC-043) and what a resting excitation is compared with (D1-057).
+D1-086 establishes a partial answer within ordinary quantum mechanics.
+A stationary finite clock with additive dynamics needs a matching energy
+difference to carry a resting probe's conditional phase. A fixed matched
+preparation gives an explicit transfer error after detuning. Reconstructing
+a full resting decay curve with a clock of specified resolution remains open.
 D1-060 and D1-061 answer D1-058 for the walk: the rate of a carried
 process is the binding of the two directions of motion, under the
 assumption D1-059. For a preparation on one branch the two couplings of

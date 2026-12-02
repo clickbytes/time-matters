@@ -9,6 +9,15 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.32 — 2026-12-02
+
+D1-086 derives the energy-difference condition for conditional probe
+coherence and the trace-distance error after transferring a finite phase
+clock between two resting oscillations. D1-057 remains open for decay.
+The optional book build now compiles all versioned Markdown to offline
+HTML, checks local links, and packages the supporting files for download.
+[Study](directions/d1-duration/fixed-clock/README.md) · [Build guide](manuscript/README.md).
+
 ## 0.10.31 — 2026-12-02
 
 The stored Pr-140 and Pm-142 electron-capture rates give a moving Pm/Pr
