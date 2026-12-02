@@ -1,10 +1,10 @@
 # What the literature says for the two readings of a common time
 
-**D1-081 to D1-083.** A consolidating iteration for D1-077 and D1-080.
+**D1-081 to D1-084.** A consolidating iteration for D1-077 and D1-080.
 Two papers were read in part, two more were located, and a search was made
 for measurements. The reading produced one exact formula and one new
 necessary condition. [Proofs: D1-081](../../../proofs/D1-081.md),
-[D1-082](../../../proofs/D1-082.md).
+[D1-082](../../../proofs/D1-082.md), [D1-084](../../../proofs/D1-084.md).
 
 ## Question and decision
 
@@ -54,6 +54,14 @@ If the dispersion is developable, the complex momenta at which $u=\pm1$
 move along straight lines as the rest phase changes. The Dirac cone has
 $k=\pm im$. The walk has $k=\pm i\operatorname{arcosh}(1/\cos m)$ and fails.
 
+**An exact common time with hops of unlimited range (D1-084).** The step
+$\exp(-i(P(k)Z+mX))$ has $\omega=\sqrt{m^2+P^2}$ and
+$R^2+v^2/P'(k)^2=1$. All rest phases are slowed alike exactly when $P$ is
+linear in $k$. On a lattice that is $P=ck$ on the zone: Lorentz's law for
+every rest phase, with a step that hops to every distance $n$ with the
+amplitude $c/n$. A local step of this family has a periodic differentiable
+$P$ and no common time.
+
 ## Computed (D1-083)
 
 | Test | Agreement of the rate | Spacing of the single-step walk | Step times $\tan\varphi$ of the split-step walk |
@@ -87,12 +95,12 @@ uv run --locked pytest tests/test_dispersion.py
 | Question | First calculation | What would decide it |
 |---|---|---|
 | Exact reading: a strictly local walk with a developable dispersion (D1-077) | Use D1-082 as a filter: for a candidate with higher powers of $e^{ik}$, follow the roots of $u=\pm1$ in the rest phase. Then a four-component register. | A candidate that passes the filter and the full condition, or a proof that none does. |
-| Exact reading: what would have to change in the walk? | D1-081 names two things: phases advance by $\omega$ and not by $E$, and energy is added to $\theta$ at fixed $k$. Find the step whose phase is $E$, and see whether it is local. | Whether exact relativity in $(E,P,M)$ can be had with a local step. |
 | Measured reading: two kinds of clocks at one speed | A wider search: storage rings with two ion species, lifetimes of different unstable particles at one Lorentz factor. | An existing datum that separates the first power of the rest energy from the second. |
 | The literature for D1-008 to D1-040 | The bibliography of archive 0.36–0.40 on decay in flight. | Every novelty field of D1 set. |
 
-**Recommendation.** Take the second row. D1-081 says exactly what
-separates the walk from special relativity, and the step whose phase is
-$E=\sin\omega$ is a definite object: its dispersion is the Dirac cone in
-the variables $(P,M)$. Whether such a step is local decides, for this
-family, whether an exactly common time and a lattice are compatible.
+**Recommendation.** Take the measured reading next, with a wider search
+for two kinds of clocks at one speed. The exact reading now has its two
+ends: no common time but an absolute one for the simplest local steps
+(D1-079), and an exact one for steps of unlimited range (D1-084). What
+lies between is a longer piece of mathematics (D1-077), while the measured
+reading lacks only data that may already exist.

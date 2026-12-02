@@ -1229,3 +1229,21 @@ assumes = ["D1-071", "D1-080", "D1-081"]
 source = "directions/d1-duration/literature-common-time/README.md"
 note = "Each test uses one kind of clock. One search found no published comparison of the time dilation of two different kinds of clocks at one speed, so no existing datum tells a deviation of first order in the rest energy from one of second order; the search was a single query and is not exhaustive. Measured values are quoted and not recomputed: Botermann et al., Phys. Rev. Lett. 113, 120405 (2014), from its abstract; the bound 8.4e-8 of Reinhardt et al., Nature Physics 3, 861 (2007), second-hand, as cited in the 2014 paper, and read here as a relative deviation of the rate of that parameter times the squared speed; Bailey et al., Nature 268, 301 (1977), from its abstract. The bounds on the spacing of quantum cellular automata of Mlodinow and Brun (Phys. Rev. D 112, 074513, 2025) concern a three-dimensional walk for massless particles and a correction of first order in the spacing, from the arrival times of photons and from the isotropy of the speed of light; in the part read they use no test of time dilation and no massive carrier, so they are not bounds on these two laws."
 evidence = ["tests/test_dispersion.py::test_published_tests_of_time_dilation_read_through_both_laws"]
+
+[[claim]]
+id = "D1-084"
+title = "An exactly common time on a lattice with hops of unlimited range"
+statement = "For any real function P(k) the step exp(-i (P(k) Z + m X)) is unitary and commutes with translations, with the eigenphase omega = sqrt(m^2 + P(k)^2). Its rate and group velocity satisfy R^2 + v^2 / P'(k)^2 = 1, and the determinant of D1-074 is P^3 P'' / omega^4. Carriers of all rest phases are therefore slowed alike at equal speed exactly when P is linear in k. On a lattice P(k) = c k on (-pi, pi) is such a step, with Lorentz's law for every rest phase and the limiting speed c; its hopping amplitude at distance n is c / n in modulus, so it reaches every distance. No P that is periodic and differentiable is linear."
+kind = "theorem"
+status = "derived"
+novelty = "known"
+direction = "d1"
+since = "0.10.30"
+assumes = ["D1-074"]
+proof = "proofs/D1-084.md"
+source = "directions/d1-duration/literature-common-time/README.md"
+note = "The exact reading of D1-078 has a lattice model, at the price of locality. The momentum function c k on the zone is the derivative used for lattice fermions by Drell, Weinstein and Yankielowicz (1976), recalled and not checked here; that a local lattice dispersion cannot be exactly relativistic is a commonplace of lattice field theory. With D1-079, two-band steps of degree one allow no common time but an absolute one and steps of unlimited range allow an exact one; finite range beyond degree one and larger registers are D1-077. Within this family an analytic P gives hopping that decays exponentially and no common time."
+evidence = [
+    "tests/test_dispersion.py::test_dirac_form_steps_have_a_common_time_only_for_a_linear_momentum_function",
+    "tests/test_dispersion.py::test_the_linear_momentum_function_hops_to_every_distance",
+]

@@ -163,3 +163,15 @@ def spacing_bound(momentum, tolerance):
     from scipy import constants
 
     return np.arccos(1 - tolerance) * constants.hbar / momentum
+
+
+def dirac_form_step(momentum_function, mass):
+    """The step exp(-i (P Z + m X)) for a value P of a momentum function; its eigenphase is sqrt(m^2 + P^2)."""
+    phase = np.hypot(momentum_function, mass)
+    generator = np.array([[momentum_function, mass], [mass, -momentum_function]], dtype=complex)
+    return np.cos(phase) * np.eye(2) - 1j * np.sinc(phase / np.pi) * generator
+
+
+def sawtooth_hopping(distance, speed=1.0):
+    """Amplitude at the given distance of the momentum function P(k) = speed * k on (-pi, pi)."""
+    return 0.0 if distance == 0 else 1j * speed * (-1) ** distance / distance

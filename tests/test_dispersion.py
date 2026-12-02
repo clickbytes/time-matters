@@ -265,6 +265,33 @@ def test_published_tests_of_time_dilation_read_through_both_laws():
     assert min(spacings, key=spacings.get) == min(products, key=products.get) == "lithium ions, 0.338"
 
 
+# --- D1-084: an exactly common time on a lattice needs hops of unlimited range ---------------
+
+
+def test_dirac_form_steps_have_a_common_time_only_for_a_linear_momentum_function():
+    momentum = sp.Function("P")(k)
+    omega = sp.sqrt(m**2 + momentum**2)
+    determinant = sp.simplify(ds.hessian_determinant(omega, k, m) - momentum**3 * sp.diff(momentum, k, 2) / omega**4)
+    assert determinant == 0
+    speed, rate = sp.diff(omega, k), sp.diff(omega, m)
+    assert sp.simplify(rate**2 + speed**2 / sp.diff(momentum, k) ** 2 - 1) == 0
+    for value, mass in ((0.7, 0.4), (-1.9, 1.1), (3.0, 0.2)):
+        step = ds.dirac_form_step(value, mass)
+        assert step @ step.conj().T == pytest.approx(np.eye(2), abs=1e-12)
+        phases = np.angle(np.linalg.eigvals(step))
+        folded = np.hypot(value, mass)
+        assert np.abs(phases).max() == pytest.approx(min(folded % (2 * np.pi), 2 * np.pi - folded % (2 * np.pi)), abs=1e-12)
+
+
+def test_the_linear_momentum_function_hops_to_every_distance():
+    grid = (np.arange(4096) + 0.5) / 4096 * 2 * np.pi - np.pi
+    for distance in (1, 2, 5, 40):
+        numeric = np.mean(0.5 * grid * np.exp(-1j * distance * grid))
+        assert numeric == pytest.approx(ds.sawtooth_hopping(distance, 0.5), abs=1e-4)
+        assert abs(ds.sawtooth_hopping(distance, 0.5)) == pytest.approx(0.5 / distance)
+    assert ds.sawtooth_hopping(0) == 0
+
+
 def test_saved_tables_are_reproduced():
     saved = json.loads((STUDY / "results.json").read_text(encoding="utf-8"))
     for row in saved["split_step"]:
