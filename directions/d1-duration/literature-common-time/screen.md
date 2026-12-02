@@ -94,6 +94,28 @@ particular HRCM proposals.
 | ARC-055 (H5) | Konopka et al., graphity matter and geometry discussion, jointly model aspects of matter and space. Not a deduction of a common origin including time and histories. Unknown. |
 | ARC-056 (H6) | [Brans and Dicke](https://doi.org/10.1103/PhysRev.124.925), Machian motivation and scalar/metric field equations, and [Dicke](https://doi.org/10.1103/PhysRev.125.2163), change of units. These are comparison models for inertia, matter and gravity, not the simultaneous mechanism sought in H6. Unknown. |
 
+## Results of 0.10.33 to 0.10.44
+
+Screened at 0.10.45. Each source was read as an abstract or index
+record only, through a web search. The criterion is unchanged: does the
+source contain the claim as posed?
+
+| Key | Source and portion examined | Relevance and limit |
+|:--|:--|:--|
+| A | [Ahlbrecht, Alberti, Meschede, Scholz, Werner and Werner, molecular binding in interacting quantum walks](https://arxiv.org/abs/1105.1051), New J. Phys. 14, 073050 (2012), abstract | Two walkers with a contact interaction form a stable molecule, analysed as a point defect in the difference variable. Establishes the bound carrier of D1-090, not its clock response. |
+| D | [Di Molfetta, Brachet and Debbasch, quantum walks as massless Dirac fermions in curved space-time](https://arxiv.org/abs/1212.5821), Phys. Rev. A 88, 042301 (2013), abstract | Coins that depend on time and position give a massless Dirac fermion in a curved space-time in the continuous limit. Massless and continuous, where D1-091 measures a finite-gap correction on the lattice. |
+| L | [Lorek, Louko and Dragan, ideal clocks, a convenient fiction](https://arxiv.org/abs/1503.01025), Class. Quantum Grav. 32, 175003 (2015), abstract | A decaying particle in an accelerated cavity departs from the ideal-clock formula through the Unruh effect. A published comment (arXiv:2607.00059) corrects one of its equations. Same question as D1-093, different model and mechanism. |
+| S | [Scott, Eilbeck and Gilhøj, quantum lattice solitons](https://arxiv.org/abs/hep-th/9406147), Physica D (1994), abstract | Exact bound states of n quanta, with binding energy, effective mass and largest group velocity of the band. Establishes the cluster bands of D1-094, not the comparison of two probes. |
+
+| Claim | Sources | Decision on novelty of the full statement |
+|:--|:--|:--|
+| D1-088 | B, M | Unknown. No separate search. Known tools applied to frozen synthetic records. |
+| D1-090 | A | Unknown. The bound pair is known. The statement that one rest phase does not fix both speed and internal response was not identified. |
+| D1-091 | D | Unknown. The idea of a field as a varying coin is known. The factor $\theta\cot\theta$ between acceleration and clock gradient was not identified. |
+| D1-093 | L | Unknown. A departure of accelerated decay from the ideal clock is argued elsewhere on other grounds. The switching residual of this walk is model-specific. |
+| D1-094 | S | Unknown. The bands are known. The growth of probe disagreement from three to four particles was not identified. |
+| D3-010 to D3-013 | [D3 study note](../../d3-time-and-matter/marker-identifiability/README.md#literature) | Reformulation. Known mathematics and a known measurement idea. |
+
 This is a scoped screen, not proof of absence. For items remaining
 unknown, a useful next pass would search specifically for inverse
 Fourier calibration of finite spectra with certified motion-dependent

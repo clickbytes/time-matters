@@ -1,6 +1,6 @@
 # HRCM — current formulation
 
-**Version:** 0.10.44 · **Date:** 2026-12-02 · **Status:** research programme, not a confirmed theory
+**Version:** 0.10.45 · **Date:** 2026-12-02 · **Status:** research programme, not a confirmed theory
 
 This file is the versioned text of the hypothesis. It changes only on `main`,
 and every change bumps the version (see [WORKFLOW.md](WORKFLOW.md)). The
@@ -196,6 +196,25 @@ four-component family. The general finite-range question (D1-077) is open. The t
 The stored ions need an independently calibrated effective carrier.
 Their common-time comparison needs an independent second condition and
   much better moving precision at the lithium benchmark.
+- **Calibration under acceleration and binding (D1).** A phase clock
+  calibrated at rest predicts the survival of a sample carried with it
+  after smooth changes of speed, within 0.14 percentage points for ramps of
+  32 steps, and misses it by 9.29 points after a ramp of one step (D1-093).
+  In bound clusters of bosons two probes of the rate disagree more for four
+  particles than for three in four of nine tested cases; five are
+  unresolved (D1-094). Both are computations in prescribed models, and
+  they show that a rest calibration has to be checked on the actual motion
+  and on the actual probe.
+- **Duration from records (D3).** Irreversible records order two snapshots
+  of one history. A duration is a function of the records exactly when a
+  combination of the responses of the markers is constant over the
+  admissible activities; for power-law responses this needs as many kinds
+  of marker as there are levels of activity (D3-011, D3-013). With fewer,
+  histories of different length leave records with the same law (D3-012),
+  and on a range of activities the smallest worst-case relative error of
+  any reading is $1/T_J(\kappa)$. An interval without activity leaves no
+  record unless some process runs unconditionally. The responses are
+  inputs and the mathematics is known.
 
 ### What remains
 
@@ -274,6 +293,17 @@ D1-064 for the rate of time. In the slow prescribed scalar field of D1-091,
 the carried phase and motion converge to their ray laws, with a finite-gap
 acceleration correction. Gapless transport is unchanged. This does not
 derive the field or the light cones.
+
+D3-013 decides the experiment queued after D3-012 and closes the marker
+series. Within its prescribed model it bears on questions 1 and 4 of the
+matrix (ARC-061, ARC-064): records made by change measure change, and the
+time of an interval in which nothing changes is not in them. It does not
+answer either question. The follow-ups of D1-093 (the shape of the ramp)
+and D1-094 (larger rings) are parked. The queue returns to the common time
+of different kinds of matter: the general question of strictly local walks
+(D1-077) and what the measured free fall of different materials allows in
+the field of D1-091, where the acceleration of a carrier depends on its
+gap. The [review of 0.10.45](reviews/0.10.45.md) gives the reasons.
 
 The author's hand-over document of 2026-12-01 brings a new approach, the
 transfer of possibility and responsibility. It reverses twenty usual
@@ -358,13 +388,18 @@ In short:
 
 **Novelty.** Almost all of the results that have been checked against the
 literature are known physics or reformulations of it, and the registry
-marks them so. Thirty results, D1-009 to D1-040, have no recorded search
-yet and are marked `unknown`. Three elementary results were not found in a
+marks them so. Forty results are marked `unknown`: ARC-098 and thirty-nine
+results of D1 between D1-009 and D1-094. Each has a recorded
+[screen](directions/d1-duration/literature-common-time/screen.md) that found
+related work and not the statement as posed. Most are numbers or bounds
+specific to the models of this repository, and `unknown` is not a claim of
+novelty. Three elementary results were not found in a
 literature search: D5-009, D1-002 and D1-004. The other claims marked `new`
 are numerical values computed for the models of this repository, and the
 withdrawn ARC-014. The results taken from archive 0.36–0.67 are known
-physics used as controls; one of them, ARC-098, has no recorded search, and
-neither have the six working hypotheses ARC-051 to ARC-056. No
+physics used as controls. The six working hypotheses ARC-051 to ARC-056
+were screened against named precedents and stay `unknown`. The marker
+results D3-010 to D3-013 are reformulations of known mathematics. No
 result predicts anything that standard physics does not. The dependence of the limiting speed on the
 gap (D1-043) is a known property of the assumed walk, not a prediction of
 the hypothesis.
@@ -375,6 +410,6 @@ the hypothesis.
 |---|---|---|---|
 | D5 | [Reference clocks and subsystems](directions/d5-subsystems/README.md) | active; ARC-047 remains open beyond the clock-network model | Does the dynamics fix which degrees of freedom are the clocks? |
 | D1 | [Duration from change](directions/d1-duration/README.md) | active | When do different processes measure the same duration, and what fixes their coupling to motion? |
-| D3 | [What part of time can belong to matter](directions/d3-time-and-matter/README.md) | completed | Which part of dilation can be moved into matter? |
+| D3 | [What part of time can belong to matter](directions/d3-time-and-matter/README.md) | completed; follow-up records D3-010 to D3-013 closed in 0.10.44 | Which part of dilation can be moved into matter? |
 | D4 | [When relations look like space](directions/d4-emergent-space/README.md) | parked | When do different probes agree on one geometry? |
 | D2 | [Interacting quantum clocks](directions/d2-quantum-clocks/README.md) | closed | Its results are known; continued in D5. |

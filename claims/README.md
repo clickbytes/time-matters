@@ -1733,7 +1733,7 @@ Assumes [D1-056](#d1-056), [D1-086](#d1-086)
 
 Across 56 frozen D1-039 holdouts the median upper bound on the share spans 0.65 to 0.80 at 1000 trials and 0.55 to 0.70 at 26249 trials when the nominal share is zero. The uniform-record probability of a nonempty bound below 0.05 is about 1.52e-48 and 10^-898.43 respectively.
 
-D1-088 answers the synthetic D1-063 design for this conservative continuous-share certificate, not the optimal attainable limit.
+D1-088 answers the synthetic D1-063 design for this conservative continuous-share certificate, not the optimal attainable limit. Screened in 0.10.45 (directions/d1-duration/literature-common-time/screen.md): no separate search; the binomial inversion and moment bounds are the established tools of sources B and M, and the bounds are specific to the frozen synthetic records. Novelty stays unknown.
 
 Assumes [D1-039](#d1-039), [D1-061](#d1-061), [D1-063](#d1-063)
 
@@ -1759,7 +1759,7 @@ Source · proofs/D1-089.md
 
 For distinguishable walkers with phases (0.2,0.2) or (0.2,0.4) and contact phases plus or minus pi/3 or pi/2, isolated spectrum is certified near selected bands through |K|=0.60, except for the unequal pi/3 case where the connected enclosure reaches 0.4822. Neither the summed rest phase nor the measured rest phase determines both group velocity and response to a symmetric internal phase shift.
 
-D1-090 answers the tested D1-073 composite models, not general composition. Ion extrapolation needs a calibrated effective carrier.
+D1-090 answers the tested D1-073 composite models, not general composition. Ion extrapolation needs a calibrated effective carrier. Screened in 0.10.45 (directions/d1-duration/literature-common-time/screen.md): bound pairs of walkers with a contact phase and their bands are known (Ahlbrecht et al., New J. Phys. 14, 073050, 2012). The comparison of group velocity with the response to an internal phase shift was not identified in the abstract. Novelty stays unknown.
 
 Assumes [D1-007](#d1-007), [D1-071](#d1-071)
 
@@ -1771,7 +1771,7 @@ Assumes [D1-007](#d1-007), [D1-071](#d1-071)
 
 The archive phase-to-acceleration correction ratio tends to 0.28125 at speed 0.6. For gaps 0.2 and 0.4 and gradient scales 128, 256, 512 the full walk approaches both ray predictions. At scale 512 the early acceleration discrepancies are below 1 percent and the phase envelope errors per step are below 0.00261. A gapless sector translates by one site per step, independently of the field.
 
-D1-091 answers D1-067 for the stated scalar profile: the acceleration to logarithmic clock-gradient ratio has the finite-gap factor theta cot(theta). It does not derive gravity or light bending.
+D1-091 answers D1-067 for the stated scalar profile: the acceleration to logarithmic clock-gradient ratio has the finite-gap factor theta cot(theta). It does not derive gravity or light bending. Screened in 0.10.45 (directions/d1-duration/literature-common-time/screen.md): walks with coins that depend on position are known to give Dirac fermions in curved space-time in the continuous limit (Di Molfetta, Brachet and Debbasch, Phys. Rev. A 88, 042301, 2013). The finite-gap factor theta cot(theta) was not identified in the abstract. Novelty stays unknown.
 
 Assumes [D1-007](#d1-007), [D1-065](#d1-065)
 
@@ -1795,7 +1795,7 @@ Assumes [D1-080](#d1-080), [D1-085](#d1-085), [D1-090](#d1-090)
 
 At g=0.022 the single-plateau journey with a one-step ramp reads 64.126 rest steps. Its parent survival is 0.374885 against a rest prediction of 0.467793. The largest actual-age residual falls below 0.00770 and 0.00140 for eight- and 32-step ramps.
 
-Sharp switching gives a 9.29 percentage point rest-prediction error. All 20 eligible comparisons between moving routes lie below one point.
+Sharp switching gives a 9.29 percentage point rest-prediction error. All 20 eligible comparisons between moving routes lie below one point. Screened in 0.10.45 (directions/d1-duration/literature-common-time/screen.md): that an accelerated decaying system departs from the ideal-clock formula is argued in quantum field theory by Lorek, Louko and Dragan (Class. Quantum Grav. 32, 175003, 2015) through the Unruh effect, a different mechanism from the switching of this walk. Novelty stays unknown.
 
 Assumes [D1-007](#d1-007), [D1-012](#d1-012)
 
@@ -1807,7 +1807,7 @@ Assumes [D1-007](#d1-007), [D1-012](#d1-012)
 
 At U/J=2 and common speed 0.107933 the absolute difference between the normalized one-site and two-site hopping probes grows from 0.01308 for three bosons to 0.06488 for four. The increase exceeds the sum of the two ring-size uncertainty estimates.
 
-Four of nine strength–speed combinations resolve an increase from three particles to four. The other five leave the trend unresolved.
+Four of nine strength–speed combinations resolve an increase from three particles to four. The other five leave the trend unresolved. Screened in 0.10.45 (directions/d1-duration/literature-common-time/screen.md): exact bands, effective masses and largest group velocities of bound states of n quanta on such lattices are known (Scott, Eilbeck and Gilhøj, Physica D, 1994, arXiv:hep-th/9406147). The comparison of two hopping probes at matched speed was not identified in the abstract. Novelty stays unknown.
 
 [Record](../registry/d1.toml) · [test_three_to_four_increases_exceed_size_sensitivity](../tests/test_boson_decision.py) · [Study](../directions/d1-duration/boson-probes/README.md)
 
@@ -2063,11 +2063,11 @@ Source · Ashby, Parker, Patla, Nature Physics 2018 (arXiv:1706.10244); Lange et
 
 ### D3-010
 
-**Two calibrated marker populations identify active duration** · computation · computed · novelty unknown · since 0.10.42
+**Two calibrated marker populations identify active duration** · computation · computed · novelty reformulation · since 0.10.42
 
 In 400,000 blinded histories both marker banks order 399,506 snapshot pairs correctly and tie on the remainder. Simultaneous duration intervals cover in 99.62 to 99.95 percent of each active setting. Paired 16- and 28-unit pause controls give identical records.
 
-Two persistent records resolve order in 399,506 of 400,000 histories. Their hazards identify duration across switches between the two calibrated activities. A silent interval has unbounded length.
+Two persistent records resolve order in 399,506 of 400,000 histories. Their hazards identify duration across switches between the two calibrated activities. A silent interval has unbounded length. Novelty screened in 0.10.45: the counts are specific to this model; the mechanism is that of D3-011 and D3-013, which is known.
 
 Assumes [D3-011](#d3-011)
 
@@ -2075,19 +2075,21 @@ Assumes [D3-011](#d3-011)
 
 ### D3-011
 
-**Identifiability of duration from two integrated marker hazards** · theorem · derived · novelty unknown · since 0.10.42
+**Identifiability of duration from two integrated marker hazards** · theorem · derived · novelty reformulation · since 0.10.42
 
 For irreversible markers with first-activation hazards a/64 and a²/64, duration is 32(3H1-H2) at any mixture of activities 1 and 2. A single bank admits an exact exposure alias, and arbitrary intervals of zero activity leave both cumulative hazards invariant.
+
+Screened in 0.10.45. The single-bank alias is the reciprocity of intensity and time in an integrated exposure. Separating them with a second record of different response is established for time-temperature integrators (Stoforos and Taoukis 1998) and for two-nuclide burial dating (Granger and Muzikar 2001). D3-013 gives the general criterion. Sources were read as abstracts and index records.
 
 [Record](../registry/d3.toml) · [Proof](../proofs/D3-011.md) · [test_endpoint_alias_and_pause](../tests/test_trace_clock_verification.py) · [Study](../directions/d3-time-and-matter/trace-clocks/protocol.md)
 
 ### D3-012
 
-**A third activity shifts the two-bank duration reading from 32 to 36** · computation · computed · novelty unknown · since 0.10.43
+**A third activity shifts the two-bank duration reading from 32 to 36** · computation · computed · novelty reformulation · since 0.10.43
 
 With 256 markers per bank and 4096 independent histories per activity, the old reader reports a mean of 36.0449 at constant activity 1.5 for 32 units. Its design-based interval is [35.2998,36.7900]. The controls at activities 1 and 2 give means of 32.0386 and 31.8390.
 
-At activity 1.5 the mean reading is 36.045 for 32 elapsed units. The precommitted interval excludes 32 and includes 36. Both calibrated controls include 32.
+At activity 1.5 the mean reading is 36.045 for 32 elapsed units. The precommitted interval excludes 32 and includes 36. Both calibrated controls include 32. Novelty screened in 0.10.45: the reading of 36 is the population value of a known formula, and the two histories are the extremal pair of D3-013 for two banks.
 
 Assumes [D3-011](#d3-011)
 

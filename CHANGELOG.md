@@ -9,6 +9,21 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.45 — 2026-12-02
+
+A consolidating iteration. The [literature screen](directions/d1-duration/literature-common-time/screen.md#results-of-01033-to-01044)
+now covers the eight results that had no recorded search. D3-010 to D3-012
+become reformulations, with D3-013: known mathematics and a known
+measurement idea. D1-088, D1-090, D1-091, D1-093 and D1-094 have named
+precedents and stay `unknown`, because the statements as posed were not
+found. HYPOTHESIS.md gains the results of 0.10.40 to 0.10.44 under
+"Decided so far" and a corrected count of unscreened results: forty stay
+`unknown`, each with a recorded screen. The [review](reviews/0.10.45.md)
+sorts the lines of work by their relation to the statement, sets a rule
+for starting a study, and orders the queue: free fall of different
+carriers in the field of D1-091, then the general question of strictly
+local walks (D1-077). The formulation is unchanged.
+
 ## 0.10.44 — 2026-12-02
 
 [D3-013 — Marker banks needed to identify a duration, and the error with too few](directions/d3-time-and-matter/marker-identifiability/README.md). For the responses a/64, a²/64, …, a^J/64 and K positive activity levels the duration is a function of the hazards exactly when J ≥ K. On the range [1, 2] the smallest worst-case relative error of any reading is 1/3, 1/17, 1/99 and 1/577 for one to four banks, and the two extremal histories for two banks are the pair of D3-012. With a cubic bank the reader (13/6)S₁ − (3/2)S₂ + (1/3)S₃ returns 32 and 36 for that pair, which decides the queued experiment without sampling. The mathematics is known (Chebyshev, Markov, Krein); the claim is recorded as a reformulation.

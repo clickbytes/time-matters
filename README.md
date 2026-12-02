@@ -1,6 +1,6 @@
 # HRCM — the relational time of matter
 
-**Current version:** 0.10.44 · **Status:** research programme, not a confirmed theory
+**Current version:** 0.10.45 · **Status:** research programme, not a confirmed theory
 
 HRCM began with the question of whether time is a property of matter rather
 than of spacetime. It has grown into a programme that tries to recover time,
@@ -29,6 +29,8 @@ clocks can be assigned to matter, the causal structure cannot. See
 | [Workflow](WORKFLOW.md) and [changelog](CHANGELOG.md) | How does an iteration become part of the hypothesis? |
 
 ## Current research results
+
+[Consolidation at 0.10.45: literature, drift and the queue](reviews/0.10.45.md).
 
 - [D3-013 — Marker banks needed to identify a duration, and the error with too few](directions/d3-time-and-matter/marker-identifiability/README.md). A duration is identifiable exactly when a combination of the marker responses is constant on the admissible activities: for power-law banks, as many banks as levels. On a range of activities the smallest worst-case error is 1/T_J(κ). A silent interval needs a process that runs without activity.
 

@@ -10,7 +10,18 @@
 | [0.10.43 · D3-012](directions/d3-time-and-matter/third-activity/README.md) | At activity 1.5, 32 elapsed units gave a reading of 36.045 [35.300, 36.790]. Both controls passed. | Decided by D3-013. |
 | [0.10.44 · D3-013](directions/d3-time-and-matter/marker-identifiability/README.md) | Power-law banks identify a duration exactly when there are as many banks as activity levels. On [1, 2] the smallest worst-case error is 1/17 for two banks and 1/99 for three. | None inside the marker model. The series is closed. |
 
-**Next iteration.** Consolidating: record a literature screen for the results since 0.10.33 and bring [HYPOTHESIS.md](HYPOTHESIS.md) up to date with the last five releases. No marker experiment is queued: D3-013 gives the outcome of the cubic-bank test, readings of 32 and 36.
+## Next iterations
+
+**Rule from 0.10.45.** Before a study starts, its note names the open core question it constrains (ARC-040 to ARC-047, ARC-050 to ARC-080, or a principle of [HYPOTHESIS.md](HYPOTHESIS.md)) and the outcome that would change the text of the hypothesis or the status of that question. A study that can name neither is parked. [Reasons and literature screen](reviews/0.10.45.md)
+
+| Order | Iteration | Core question | First calculation |
+|---:|:--|:--|:--|
+| 1 | Free fall of different carriers in the field of D1-091 | ARC-044, ARC-041, D3-008 | The acceleration is −(b′/b) θ cot θ, so two carriers differ by (θ_B² − θ_A²)/3 to leading order. Read the Earth-source contrasts of ARC-105 through it under D1-071 and compare the bound on the step with the clock bound of D1-080. |
+| 2 | Strictly local walks with a common time (D1-077) | ARC-065, ARC-046, ARC-044 | Two bands of any finite range: the straight-line condition on branch points (D1-082) with the algebraic form of det(W(k) − λ). |
+| 3 | When good clocks agree (D1 task 5, D5) | ARC-047, ARC-065, principle 4 | Three clocks satisfying D1-004: pairwise agreement within the sum of their bounds, and the rank test of ARC-058 on the n + 1 readings of D5-004. |
+| 4 | Writing | none | Bring the [draft](paper/draft.md) from 0.9.7 to the common-time results D1-068 to D1-084. |
+
+No marker experiment is queued: D3-013 gives the outcome of the cubic-bank test, readings of 32 and 36. The follow-ups of D1-093 (ramp shape) and D1-094 (larger rings) are parked.
 
 The [simulation audit through 0.10.39](analysis/simulation-audit.md) records the historical replay separately from the three studies.
 
@@ -43,7 +54,7 @@ tested form has (D1-074 to D1-076). The queue follows the
 | 6. [D1-092](directions/d1-duration/stored-ion-rates/pion-muon.md) | This follows D1-085 and assumes the D1-080 mapping for each separate bound. A composite pion or ion needs independent effective-carrier evidence. |
 | 7. [ARC-105](directions/d3-time-and-matter/fall-composition.md) | ARC-105 answers ARC-059 within the two-parameter passive model and explicit composition envelope. Complete sample assays were not available. |
 
-**Priority recorded at 0.10.39.** Specify an interacting clock and probe and test whether an exact stationary state retains the resolved resting decay. Recommend this first because the present clock requires an assigned preparation. The [series review](reviews/0.10.39.md) records the statistical, finite-range, composite, field and measurement follow-ups.
+**Priority recorded at 0.10.39, parked at 0.10.45.** Specify an interacting clock and probe and test whether an exact stationary state retains the resolved resting decay. Recommend this first because the present clock requires an assigned preparation. The [series review](reviews/0.10.39.md) records the statistical, finite-range, composite, field and measurement follow-ups.
 
 [Literature screen and recorded novelty decisions](directions/d1-duration/literature-common-time/screen.md).
 

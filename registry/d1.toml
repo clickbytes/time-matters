@@ -1309,7 +1309,7 @@ novelty = "unknown"
 direction = "d1"
 since = "0.10.34"
 source = "directions/d1-duration/weighted-trigger/share.md"
-note = "D1-088 answers the synthetic D1-063 design for this conservative continuous-share certificate, not the optimal attainable limit."
+note = "D1-088 answers the synthetic D1-063 design for this conservative continuous-share certificate, not the optimal attainable limit. Screened in 0.10.45 (directions/d1-duration/literature-common-time/screen.md): no separate search; the binomial inversion and moment bounds are the established tools of sources B and M, and the bounds are specific to the frozen synthetic records. Novelty stays unknown."
 assumes = ["D1-039", "D1-061", "D1-063"]
 evidence = ["tests/test_share_inversion.py::test_saved_share_inversion_and_frozen_endpoints"]
 
@@ -1338,7 +1338,7 @@ novelty = "unknown"
 direction = "d1"
 since = "0.10.36"
 source = "directions/d1-duration/common-time/contact-pair.md"
-note = "D1-090 answers the tested D1-073 composite models, not general composition. Ion extrapolation needs a calibrated effective carrier."
+note = "D1-090 answers the tested D1-073 composite models, not general composition. Ion extrapolation needs a calibrated effective carrier. Screened in 0.10.45 (directions/d1-duration/literature-common-time/screen.md): bound pairs of walkers with a contact phase and their bands are known (Ahlbrecht et al., New J. Phys. 14, 073050, 2012). The comparison of group velocity with the response to an internal phase shift was not identified in the abstract. Novelty stays unknown."
 assumes = ["D1-007", "D1-071"]
 evidence = ["tests/test_contact_pair.py::test_saved_isolation_scan_and_cut_enclosures"]
 
@@ -1352,7 +1352,7 @@ novelty = "unknown"
 direction = "d1"
 since = "0.10.37"
 source = "directions/d1-duration/rate-and-inertia/field.md"
-note = "D1-091 answers D1-067 for the stated scalar profile: the acceleration to logarithmic clock-gradient ratio has the finite-gap factor theta cot(theta). It does not derive gravity or light bending."
+note = "D1-091 answers D1-067 for the stated scalar profile: the acceleration to logarithmic clock-gradient ratio has the finite-gap factor theta cot(theta). It does not derive gravity or light bending. Screened in 0.10.45 (directions/d1-duration/literature-common-time/screen.md): walks with coins that depend on position are known to give Dirac fermions in curved space-time in the continuous limit (Di Molfetta, Brachet and Debbasch, Phys. Rev. A 88, 042301, 2013). The finite-gap factor theta cot(theta) was not identified in the abstract. Novelty stays unknown."
 assumes = ["D1-007", "D1-065"]
 evidence = ["tests/test_gradient_walk.py::test_field_response_converges_towards_the_ray"]
 
@@ -1380,7 +1380,7 @@ novelty = "unknown"
 direction = "d1"
 since = "0.10.40"
 source = "directions/d1-duration/matched-journeys/README.md"
-note = "Sharp switching gives a 9.29 percentage point rest-prediction error. All 20 eligible comparisons between moving routes lie below one point."
+note = "Sharp switching gives a 9.29 percentage point rest-prediction error. All 20 eligible comparisons between moving routes lie below one point. Screened in 0.10.45 (directions/d1-duration/literature-common-time/screen.md): that an accelerated decaying system departs from the ideal-clock formula is argued in quantum field theory by Lorek, Louko and Dragan (Class. Quantum Grav. 32, 175003, 2015) through the Unruh effect, a different mechanism from the switching of this walk. Novelty stays unknown."
 assumes = ["D1-007", "D1-012"]
 evidence = ["tests/test_journey_decision.py::test_abrupt_switch_misses_rest_and_smooth_pairs_stay_below_threshold"]
 
@@ -1394,6 +1394,6 @@ novelty = "unknown"
 direction = "d1"
 since = "0.10.41"
 source = "directions/d1-duration/boson-probes/README.md"
-note = "Four of nine strength–speed combinations resolve an increase from three particles to four. The other five leave the trend unresolved."
+note = "Four of nine strength–speed combinations resolve an increase from three particles to four. The other five leave the trend unresolved. Screened in 0.10.45 (directions/d1-duration/literature-common-time/screen.md): exact bands, effective masses and largest group velocities of bound states of n quanta on such lattices are known (Scott, Eilbeck and Gilhøj, Physica D, 1994, arXiv:hep-th/9406147). The comparison of two hopping probes at matched speed was not identified in the abstract. Novelty stays unknown."
 assumes = []
 evidence = ["tests/test_boson_decision.py::test_three_to_four_increases_exceed_size_sensitivity"]
