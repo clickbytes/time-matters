@@ -1,8 +1,8 @@
 # Task for the next agent: can a strictly local lattice model give all kinds of matter one time?
 
-This is a self-contained brief. You can start from it alone. Every statement
-in it can be checked in the public repository
-https://github.com/clickbytes/time-matters at release `hrcm-0.10.26`:
+The brief began at release 0.10.26. The latest result is the sensitivity
+assessment for the stored Pr/Pm ions in section 10. The research record
+through D1-085 is available at [release 0.10.31](https://github.com/clickbytes/time-matters/tree/hrcm-0.10.31).
 
 - the two studies that lead here: `directions/d1-duration/common-time/README.md`
   and `directions/d1-duration/all-gaps/README.md`;
@@ -186,7 +186,7 @@ A common time for all rest phases means R = F(v) with one function F.
   the assumptions above. So far nothing does.
 - If you work in the repository: read `WORKFLOW.md` and `CLAUDE.md` first;
   repository text is English; new claims go into `registry/d1.toml` with ids
-  from D1-078 on; `uv run pytest` must pass before every commit.
+  following the last assigned id; `uv run pytest` must pass before every commit.
 
 ## 7. What to hand back
 
@@ -254,7 +254,21 @@ from comparisons of two clocks at one place.
   correction of first order in the spacing. They do not bound the two laws
   here. Their numerical bound was not verified.
 
-## 10. Status
+## 10. Stored-ion comparison and the next search (D1-085)
 
-Written on 2026-12-02 and brought up to date at release 0.10.30. Before you start, check the changelog for a
-later release that mentions D1-077.
+Hydrogen-like Pm-142 and Pr-140 have measured electron-capture rates at
+the same nominal speed. Their ratio in motion is 2.329 ± 0.078 under
+independent quoted errors. The published ion-frame rates use the same
+Lorentz conversion, so they cannot supply the independent rest ratio.
+Even an exact rest ratio would leave the moving precision short by
+factors of 160,000 and 6.3 million at the lithium benchmark, assuming
+each ion acts as one carrier. [Calculation, sources and reproduction command](directions/d1-duration/stored-ion-rates/README.md).
+
+For the next pair, look for a rate for each species under each of two
+independently measured speed conditions, one of which may be rest. Record
+the charge and internal states, the speed in each run, and the published
+uncertainties and any shared calibration. Compare the uncertainty of the
+double ratio with the shift for each walk before fitting either model.
+A ratio uncertainty comparable to the shift would justify a closer look.
+The exact common-time question for finite-range walks remains open under
+D1-077. [Research queue](TODO.md).

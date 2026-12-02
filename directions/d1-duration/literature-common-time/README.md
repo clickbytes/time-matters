@@ -6,6 +6,13 @@ for measurements. The reading produced one exact formula and one new
 necessary condition. [Proofs: D1-081](../../../proofs/D1-081.md),
 [D1-082](../../../proofs/D1-082.md), [D1-084](../../../proofs/D1-084.md).
 
+**Follow-up in 0.10.31.** GSI measured electron-capture rates for two
+species at one nominal speed. The later assessment found 3.4% relative
+uncertainty on their moving ratio and no independent second condition
+in the publications examined. The search now targets pairs with both
+conditions and enough precision to resolve a model shift.
+[Stored-ion assessment D1-085](../stored-ion-rates/README.md).
+
 ## Question and decision
 
 Does the literature already contain a walk with a common time for all rest
@@ -98,7 +105,7 @@ uv run --locked pytest tests/test_dispersion.py
 | Measured reading: two kinds of clocks at one speed | A wider search: storage rings with two ion species, lifetimes of different unstable particles at one Lorentz factor. | An existing datum that separates the first power of the rest energy from the second. |
 | The literature for D1-008 to D1-040 | The bibliography of archive 0.36–0.40 on decay in flight. | Every novelty field of D1 set. |
 
-**Recommendation.** Take the measured reading next, with a wider search
+**Recommendation at release 0.10.30.** Take the measured reading next, with a wider search
 for two kinds of clocks at one speed. The exact reading now has its two
 ends: no common time but an absolute one for the simplest local steps
 (D1-079), and an exact one for steps of unlimited range (D1-084). What

@@ -30,8 +30,8 @@ of a Dirac walk as a variable uses the walk of this direction and does not
 repair it; from its null vector the rate of the walk is the
 special-relativistic one times the cosine of the momentum (D1-081). A
 developable dispersion must have branch points that move in straight lines
-(D1-082). Published tests of time dilation use one kind of clock each
-(D1-083). A step that hops to every distance has an exactly common time
+(D1-082). Each of the three measurements reviewed in D1-083 uses one
+kind of clock. A step that hops to every distance has an exactly common time
 for all rest phases (D1-084). Electron capture by stored Pr-140 and Pm-142
 gives a moving rate ratio to 3.4% at one nominal speed. Even an ideal rest
 comparison would need far better moving precision to distinguish the walks.

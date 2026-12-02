@@ -91,7 +91,9 @@ rest energies in one walk and its square in the other.
   bands of degree one. Larger registers and longer steps are D1-077.
 - **The deviations are not predictions of the hypothesis.** The walks, gap
   coupling and the common step are assumed, and the measured values are
-  quoted from abstracts. Published bounds on such lattices are stronger.
+  quoted from abstracts. The later literature review found that the cited
+  photon bounds apply to a different walk for massless particles.
+  [Literature review D1-083](../literature-common-time/README.md).
 - **Composite carriers.** The ion is treated as one excitation (D1-073).
 - **Relativity does not need human observers.** Its content can be put as
   relations between processes. The author's objection bears on what is
@@ -119,6 +121,8 @@ uv run --locked pytest tests/test_dispersion.py
 | Measured reading: which published comparisons of two kinds of clocks at one speed exist, and what do they bound? | A search for tests of time dilation with two species, and the bound each gives on the two laws. | Whether any existing data separate a first power from a second. |
 | Is the composite one carrier? (D1-073) | A bound pair and its limiting speed. | Which rest energy enters both laws. |
 
-**Recommendation.** The literature search is next, for both readings at
-once: the paper that may settle the exact reading and the measurements
-that the second reading needs are both unread.
+The [subsequent literature review](../literature-common-time/README.md)
+examined the Dirac walk and left D1-077 open. For the measured reading,
+the next search should focus on a pair with independent rate measurements
+in two speed conditions and sufficient moving precision.
+[Assessment of the GSI pair](../stored-ion-rates/README.md).
