@@ -160,6 +160,8 @@ uv run --locked pytest tests/test_common_time.py
 
 ## Decision and next branches
 
+Historical recommendations follow. D1-088, D1-090 and D1-091 address the count, pair and field tests below.
+
 A common time is not explained by the walk. It is equivalent to an
 assumption inside one carrier and false between carriers. What the test
 adds is the exact form of the failure, and with it a way to state the

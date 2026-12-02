@@ -228,12 +228,6 @@ In a stationary state the decay of a moving excitation is a relation between its
 
 [D1-057 and dependencies](claims/README.md#d1-057)
 
-### Does the tie between rate and matter hold in a field, and does it stop at the light cones?
-
-In a D1-007 walk whose gap rises slowly along the line, is the change of the rate of a carried process with position equal to the weight of its internal energy per unit of rest energy, do carriers of different internal energy fall alike, and is an excitation without a gap unaffected?
-
-[D1-067 and dependencies](claims/README.md#d1-067)
-
 ### What is the gap of a composite carrier?
 
 Gap coupling adds every internal energy to the gap, so the limiting speed cos(theta) of a carrier falls as its rest energy grows, and no excitation has a rest phase above pi/2 per step. Is a composite body one excitation with the gap of its total rest energy, as D1-071 takes it, or do its constituents keep gaps of their own, and which of the two do the deviations of D1-069 follow?

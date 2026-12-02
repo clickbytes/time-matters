@@ -1,5 +1,7 @@
 # Is time strictly tied to matter?
 
+**Follow-up D1-091.** D1-091 answers D1-067 for the stated scalar profile: the acceleration to logarithmic clock-gradient ratio has the finite-gap factor theta cot(theta). It does not derive gravity or light bending. [Study and reproduction](../../../directions/d1-duration/rate-and-inertia/field.md).
+
 **D1-064 to D1-067.** On 2026-12-01 the author set aside the position that
 time does not exist and asked for a proof that time is strictly tied to
 matter (D1-064). The statement has several senses, and they have different

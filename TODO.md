@@ -20,11 +20,11 @@ tested form has (D1-074 to D1-076). The queue follows the
 | 2. [D1-088](directions/d1-duration/weighted-trigger/share.md) | D1-088 answers the synthetic D1-063 design for this conservative continuous-share certificate, not the optimal attainable limit. |
 | 3. [D1-089](proofs/D1-089.md) | D1-089 excludes specified local families. The general existence question D1-077 remains open. |
 | 4. [D1-090](directions/d1-duration/common-time/contact-pair.md) | D1-090 answers the tested D1-073 composite models, not general composition. Ion extrapolation needs a calibrated effective carrier. |
-| 5. D1-067 | A slow coin gradient changes motion and the carried phase. |
+| 5. [D1-091](directions/d1-duration/rate-and-inertia/field.md) | D1-091 answers D1-067 for the stated scalar profile: the acceleration to logarithmic clock-gradient ratio has the finite-gap factor theta cot(theta). It does not derive gravity or light bending. |
 | 6. D1-085 | Separate time-dilation bounds from primary pion and muon data. |
 | 7. ARC-059 | Earth-source free-fall contrasts bound both passive composition couplings. |
 
-**Next.** A slow coin gradient changes motion and the carried phase.
+**Next.** Separate time-dilation bounds from primary pion and muon data.
 
 [Literature screen and recorded novelty decisions](directions/d1-duration/literature-common-time/screen.md).
 

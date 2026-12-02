@@ -310,6 +310,10 @@ D1-089 excludes specified local families. The general existence question D1-077 
 
 D1-090 answers the tested D1-073 composite models, not general composition. Ion extrapolation needs a calibrated effective carrier. [Study and reproduction](../directions/d1-duration/common-time/contact-pair.md).
 
+### Research update D1-091
+
+D1-091 answers D1-067 for the stated scalar profile: the acceleration to logarithmic clock-gradient ratio has the finite-gap factor theta cot(theta). It does not derive gravity or light bending. [Study and reproduction](../directions/d1-duration/rate-and-inertia/field.md).
+
 ## References
 
 - J. Barbour, B. Bertotti, *Mach's principle and the structure of dynamical theories*, Proc. R. Soc. A 382, 295 (1982).

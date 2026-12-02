@@ -24,6 +24,8 @@ are open now are listed in the [research queue](../../TODO.md) and in the
 
 ## Results so far
 
+[D1-091](rate-and-inertia/field.md). D1-091 answers D1-067 for the stated scalar profile: the acceleration to logarithmic clock-gradient ratio has the finite-gap factor theta cot(theta). It does not derive gravity or light bending.
+
 [D1-090](common-time/contact-pair.md). D1-090 answers the tested D1-073 composite models, not general composition. Ion extrapolation needs a calibrated effective carrier.
 
 [D1-089](../../proofs/D1-089.md). D1-089 excludes specified local families. The general existence question D1-077 remains open.

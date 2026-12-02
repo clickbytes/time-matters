@@ -5,11 +5,11 @@ Generated from the [claim registry](../registry). Use the permanent ID to link t
 | direction | assumed | derived | checked | reproduced | computed | reported | open | answered | refuted | withdrawn | total |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | core |  | 1 |  | 13 |  | 3 | 34 | 1 |  |  | 52 |
-| d1 | 5 | 37 | 1 | 2 | 32 | 2 | 7 | 11 |  |  | 97 |
+| d1 | 5 | 37 | 1 | 2 | 33 | 2 | 6 | 12 |  |  | 98 |
 | d3 | 1 | 9 | 1 | 2 |  | 2 |  | 1 | 1 | 1 | 18 |
 | d4 | 2 | 5 |  | 5 |  | 3 | 1 |  |  |  | 16 |
 | d5 | 2 | 12 |  | 2 | 2 |  | 1 | 3 |  |  | 22 |
-| all | 10 | 64 | 2 | 24 | 34 | 10 | 43 | 16 | 1 | 1 | 205 |
+| all | 10 | 64 | 2 | 24 | 35 | 10 | 42 | 17 | 1 | 1 | 206 |
 
 ## CORE
 
@@ -1477,11 +1477,11 @@ Assumes [D1-062](#d1-062), [D1-065](#d1-065)
 
 ### D1-067
 
-**Does the tie between rate and matter hold in a field, and does it stop at the light cones?** · question · open · novelty unknown · since 0.10.22
+**Does the tie between rate and matter hold in a field, and does it stop at the light cones?** · question · answered · novelty unknown · since 0.10.22
 
 In a D1-007 walk whose gap rises slowly along the line, is the change of the rate of a carried process with position equal to the weight of its internal energy per unit of rest energy, do carriers of different internal energy fall alike, and is an excitation without a gap unaffected?
 
-D1-065 holds for any parameter in place of the momentum, and D3-002 states the tie in general relativity: the redshift and the free fall are carried by one scale of matter, while the light cones are not (D3-003). First calculation: packets of two internal energies released from rest in a gap that rises linearly, a carried process timed at two places, and a packet without a gap. If the three answers are yes, the walk reproduces for one excitation that matter carries the rate of time and not the causal structure. If carriers of different internal energy fall differently, the walk form of the equivalence principle fails and ARC-041 gains a counterexample inside the model. Archive 0.35 reports a first version, not recomputed here and the first thing to reproduce: with the gap q_i b(x) the semiclassical acceleration is -b'/b up to a relative correction of about -theta^2/3, and the deviations of acceleration and of phase are in the ratio v^2 / (2 (1 - v^2)), 0.28125 at v = 0.6.
+D1-091 answers D1-067 for the stated scalar profile: the acceleration to logarithmic clock-gradient ratio has the finite-gap factor theta cot(theta). It does not derive gravity or light bending. D1-065 holds for any parameter in place of the momentum, and D3-002 states the tie in general relativity: the redshift and the free fall are carried by one scale of matter, while the light cones are not (D3-003). First calculation: packets of two internal energies released from rest in a gap that rises linearly, a carried process timed at two places, and a packet without a gap. If the three answers are yes, the walk reproduces for one excitation that matter carries the rate of time and not the causal structure. If carriers of different internal energy fall differently, the walk form of the equivalence principle fails and ARC-041 gains a counterexample inside the model. Archive 0.35 reports a first version, not recomputed here and the first thing to reproduce: with the gap q_i b(x) the semiclassical acceleration is -b'/b up to a relative correction of about -theta^2/3, and the deviations of acceleration and of phase are in the ratio v^2 / (2 (1 - v^2)), 0.28125 at v = 0.6.
 
 Assumes [D1-065](#d1-065), [D3-002](#d3-002), [D3-003](#d3-003)
 
@@ -1764,6 +1764,18 @@ D1-090 answers the tested D1-073 composite models, not general composition. Ion 
 Assumes [D1-007](#d1-007), [D1-071](#d1-071)
 
 [Record](../registry/d1.toml) · [test_saved_isolation_scan_and_cut_enclosures](../tests/test_contact_pair.py) · [Study](../directions/d1-duration/common-time/contact-pair.md)
+
+### D1-091
+
+**A slow coin gradient changes motion and the carried phase** · computation · computed · novelty unknown · since 0.10.37
+
+The archive phase-to-acceleration correction ratio tends to 0.28125 at speed 0.6. For gaps 0.2 and 0.4 and gradient scales 128, 256, 512 the full walk approaches both ray predictions. At scale 512 the early acceleration discrepancies are below 1 percent and the phase envelope errors per step are below 0.00261. A gapless sector translates by one site per step, independently of the field.
+
+D1-091 answers D1-067 for the stated scalar profile: the acceleration to logarithmic clock-gradient ratio has the finite-gap factor theta cot(theta). It does not derive gravity or light bending.
+
+Assumes [D1-007](#d1-007), [D1-065](#d1-065)
+
+[Record](../registry/d1.toml) · [test_field_response_converges_towards_the_ray](../tests/test_gradient_walk.py) · [Study](../directions/d1-duration/rate-and-inertia/field.md)
 
 ## D3
 

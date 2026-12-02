@@ -9,6 +9,12 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.37 — 2026-12-02
+
+[D1-091](directions/d1-duration/rate-and-inertia/field.md). The archive phase-to-acceleration correction ratio tends to 0.28125 at speed 0.6. For gaps 0.2 and 0.4 and gradient scales 128, 256, 512 the full walk approaches both ray predictions. At scale 512 the early acceleration discrepancies are below 1 percent and the phase envelope errors per step are below 0.00261. A gapless sector translates by one site per step, independently of the field.
+
+D1-091 answers D1-067 for the stated scalar profile: the acceleration to logarithmic clock-gradient ratio has the finite-gap factor theta cot(theta). It does not derive gravity or light bending.
+
 ## 0.10.36 — 2026-12-02
 
 [D1-090](directions/d1-duration/common-time/contact-pair.md). For distinguishable walkers with phases (0.2,0.2) or (0.2,0.4) and contact phases plus or minus pi/3 or pi/2, isolated spectrum is certified near selected bands through |K|=0.60, except for the unequal pi/3 case where the connected enclosure reaches 0.4822. Neither the summed rest phase nor the measured rest phase determines both group velocity and response to a symmetric internal phase shift.

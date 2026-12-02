@@ -22,6 +22,7 @@ Run the commands from the repository root with the locked environment.
 
 | Question | Command | Evidence |
 |---|---|---|
+| A slow coin gradient changes motion and the carried phase | `uv run --locked python -m hrcm.gradient_walk` | [D1-091](../directions/d1-duration/rate-and-inertia/field.md) |
 | A contact-bound carrier is not determined by one rest phase | `uv run --locked python -m hrcm.contact_pair` | [D1-090](../directions/d1-duration/common-time/contact-pair.md) |
 | Exact common time fails for selected higher-range local walks | `uv run --locked python -m hrcm.local_common_time` | [D1-089](../proofs/D1-089.md) |
 | Finite-count bounds on the calibrated step share | `uv run --locked python directions/d1-duration/weighted-trigger/estimate_share.py` | [D1-088](../directions/d1-duration/weighted-trigger/share.md) |

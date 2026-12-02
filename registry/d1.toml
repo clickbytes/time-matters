@@ -960,13 +960,13 @@ id = "D1-067"
 title = "Does the tie between rate and matter hold in a field, and does it stop at the light cones?"
 statement = "In a D1-007 walk whose gap rises slowly along the line, is the change of the rate of a carried process with position equal to the weight of its internal energy per unit of rest energy, do carriers of different internal energy fall alike, and is an excitation without a gap unaffected?"
 kind = "question"
-status = "open"
+status = "answered"
 novelty = "unknown"
 direction = "d1"
 since = "0.10.22"
 assumes = ["D1-065", "D3-002", "D3-003"]
 source = "directions/d1-duration/rate-and-inertia/README.md"
-note = "D1-065 holds for any parameter in place of the momentum, and D3-002 states the tie in general relativity: the redshift and the free fall are carried by one scale of matter, while the light cones are not (D3-003). First calculation: packets of two internal energies released from rest in a gap that rises linearly, a carried process timed at two places, and a packet without a gap. If the three answers are yes, the walk reproduces for one excitation that matter carries the rate of time and not the causal structure. If carriers of different internal energy fall differently, the walk form of the equivalence principle fails and ARC-041 gains a counterexample inside the model. Archive 0.35 reports a first version, not recomputed here and the first thing to reproduce: with the gap q_i b(x) the semiclassical acceleration is -b'/b up to a relative correction of about -theta^2/3, and the deviations of acceleration and of phase are in the ratio v^2 / (2 (1 - v^2)), 0.28125 at v = 0.6."
+note = "D1-091 answers D1-067 for the stated scalar profile: the acceleration to logarithmic clock-gradient ratio has the finite-gap factor theta cot(theta). It does not derive gravity or light bending. D1-065 holds for any parameter in place of the momentum, and D3-002 states the tie in general relativity: the redshift and the free fall are carried by one scale of matter, while the light cones are not (D3-003). First calculation: packets of two internal energies released from rest in a gap that rises linearly, a carried process timed at two places, and a packet without a gap. If the three answers are yes, the walk reproduces for one excitation that matter carries the rate of time and not the causal structure. If carriers of different internal energy fall differently, the walk form of the equivalence principle fails and ARC-041 gains a counterexample inside the model. Archive 0.35 reports a first version, not recomputed here and the first thing to reproduce: with the gap q_i b(x) the semiclassical acceleration is -b'/b up to a relative correction of about -theta^2/3, and the deviations of acceleration and of phase are in the ratio v^2 / (2 (1 - v^2)), 0.28125 at v = 0.6."
 
 [[claim]]
 id = "D1-068"
@@ -1341,3 +1341,17 @@ source = "directions/d1-duration/common-time/contact-pair.md"
 note = "D1-090 answers the tested D1-073 composite models, not general composition. Ion extrapolation needs a calibrated effective carrier."
 assumes = ["D1-007", "D1-071"]
 evidence = ["tests/test_contact_pair.py::test_saved_isolation_scan_and_cut_enclosures"]
+
+[[claim]]
+id = "D1-091"
+title = "A slow coin gradient changes motion and the carried phase"
+statement = "The archive phase-to-acceleration correction ratio tends to 0.28125 at speed 0.6. For gaps 0.2 and 0.4 and gradient scales 128, 256, 512 the full walk approaches both ray predictions. At scale 512 the early acceleration discrepancies are below 1 percent and the phase envelope errors per step are below 0.00261. A gapless sector translates by one site per step, independently of the field."
+kind = "computation"
+status = "computed"
+novelty = "unknown"
+direction = "d1"
+since = "0.10.37"
+source = "directions/d1-duration/rate-and-inertia/field.md"
+note = "D1-091 answers D1-067 for the stated scalar profile: the acceleration to logarithmic clock-gradient ratio has the finite-gap factor theta cot(theta). It does not derive gravity or light bending."
+assumes = ["D1-007", "D1-065"]
+evidence = ["tests/test_gradient_walk.py::test_field_response_converges_towards_the_ray"]

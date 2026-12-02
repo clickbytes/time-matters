@@ -1,6 +1,6 @@
 # HRCM — current formulation
 
-**Version:** 0.10.36 · **Date:** 2026-12-02 · **Status:** research programme, not a confirmed theory
+**Version:** 0.10.37 · **Date:** 2026-12-02 · **Status:** research programme, not a confirmed theory
 
 This file is the versioned text of the hypothesis. It changes only on `main`,
 and every change bumps the version (see [WORKFLOW.md](WORKFLOW.md)). The
@@ -268,9 +268,10 @@ and D1-088 answers D1-063 for the frozen synthetic calibration. The
 endpoint test does not provide a useful 0.05 upper bound on that share.
 The author has set aside the position that time does not exist, and
 D1-048 is closed; the walk does not refute that position. D1-065 answers
-D1-064 for the rate of time. D1-067 asks whether the tie between rate and
-matter holds in a field and stops at the light cones, as D3-002 and D3-003
-state for general relativity.
+D1-064 for the rate of time. In the slow prescribed scalar field of D1-091,
+the carried phase and motion converge to their ray laws, with a finite-gap
+acceleration correction. Gapless transport is unchanged. This does not
+derive the field or the light cones.
 
 The author's hand-over document of 2026-12-01 brings a new approach, the
 transfer of possibility and responsibility. It reverses twenty usual
