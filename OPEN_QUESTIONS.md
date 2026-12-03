@@ -270,6 +270,12 @@ For theta = 0 the step of the D1-007 walk is a shift: the position along the mot
 
 [D1-112 and dependencies](claims/README.md#d1-112)
 
+### Is time only motion, and may the core of the hypothesis be looser?
+
+The author's intuition of 2026-12-03: the way forward is to try things and see what comes out; the hypothesis may be a looser one that we bend a little; and it may be only about motion, kinetic and potential energy. Read through the walk: the rate of a carried clock and the forward motion of its carrier share one budget, D^2 + v^2 / cos(theta)^2 = 1 (D1-060), and at rest the carrier still turns, the gap being the rate of turning (D1-109). Potential energy enters through the field b of D1-096. Is there a reading in which the rate of a clock of matter comes from motion alone and rest has no rate of its own, and does it differ from what the walk already says? Whether the core of the hypothesis should be looser, with named variants, is a question of formulation for the author (issue #18).
+
+[D1-118 and dependencies](claims/README.md#d1-118)
+
 ## D3
 
 ### Does the change of units stay a convention for quantum matter?

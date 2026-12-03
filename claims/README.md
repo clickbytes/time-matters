@@ -5,11 +5,11 @@ Generated from the [claim registry](../registry). Use the permanent ID to link t
 | direction | assumed | derived | checked | reproduced | computed | reported | open | answered | refuted | withdrawn | total |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | core |  | 1 |  | 13 |  | 3 | 33 | 2 |  |  | 52 |
-| d1 | 8 | 40 | 2 | 2 | 47 | 2 | 11 | 12 |  |  | 124 |
+| d1 | 8 | 40 | 2 | 2 | 47 | 2 | 12 | 12 |  |  | 125 |
 | d3 | 1 | 12 | 1 | 2 | 3 | 2 | 1 | 1 | 1 | 1 | 25 |
 | d4 | 2 | 5 |  | 5 |  | 3 | 1 |  |  |  | 16 |
 | d5 | 2 | 12 |  | 2 | 2 |  | 1 | 3 |  |  | 22 |
-| all | 13 | 70 | 3 | 24 | 52 | 10 | 47 | 18 | 1 | 1 | 239 |
+| all | 13 | 70 | 3 | 24 | 52 | 10 | 48 | 18 | 1 | 1 | 240 |
 
 ## CORE
 
@@ -2096,6 +2096,20 @@ Issue #4. Inputs were entered and committed before the table was computed (adden
 Assumes [D1-113](#d1-113), [D1-114](#d1-114), [D1-115](#d1-115)
 
 [Record](../registry/d1.toml) · [test_the_inputs_follow_the_conventions_of_addendum_1](../tests/test_uneven_field_bounds.py) · [test_the_stored_table_of_bounds_is_reproduced_and_the_rule_gives_its_verdict](../tests/test_uneven_field_bounds.py) · [test_where_heating_sets_the_bound_the_one_second_mass_is_hbar_over_l_root_h](../tests/test_uneven_field_bounds.py) · [test_the_heating_row_agrees_in_order_with_the_published_cold_atom_bound_on_collapse_models](../tests/test_uneven_field_bounds.py) · [test_the_molecules_of_the_interferometer_survive_at_the_bound_set_by_heating](../tests/test_uneven_field_bounds.py) · [test_the_allowed_unevenness_against_the_tilt_of_the_earths_field_over_the_same_length](../tests/test_uneven_field_bounds.py) · [test_b1_bound_makes_the_variance_equal_to_two_ln_one_over_f](../tests/test_uneven_field.py) · [test_b2_bound_and_m_1s](../tests/test_uneven_field.py) · [test_event_rule_and_experiments_file](../tests/test_uneven_field.py) · [Study](../directions/d1-duration/uneven-field/README.md)
+
+### D1-118
+
+**Is time only motion, and may the core of the hypothesis be looser?** · question · open · novelty unknown · since 0.10.58
+
+The author's intuition of 2026-12-03: the way forward is to try things and see what comes out; the hypothesis may be a looser one that we bend a little; and it may be only about motion, kinetic and potential energy. Read through the walk: the rate of a carried clock and the forward motion of its carrier share one budget, D^2 + v^2 / cos(theta)^2 = 1 (D1-060), and at rest the carrier still turns, the gap being the rate of turning (D1-109). Potential energy enters through the field b of D1-096. Is there a reading in which the rate of a clock of matter comes from motion alone and rest has no rate of its own, and does it differ from what the walk already says? Whether the core of the hypothesis should be looser, with named variants, is a question of formulation for the author (issue #18).
+
+Issue #25, scheduled as WP18 of issue #24. Related: ARC-061 (which of time and change comes first). The Feynman checkerboard, the zig-zag picture of the electron and zitterbewegung were named from memory and are not verified here; the work package reads them.
+
+Assumes [D1-060](#d1-060), [D1-064](#d1-064), [D1-096](#d1-096), [D1-109](#d1-109)
+
+Source · The author, session of 2026-12-03
+
+[Record](../registry/d1.toml)
 
 ## D3
 

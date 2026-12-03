@@ -9,6 +9,14 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.58 — 2026-12-03
+
+The first work package of the plan for smaller agents ([#24](https://github.com/clickbytes/time-matters/issues/24)) and one new question of the author. No result of the hypothesis changes.
+
+- **Second literature search for the direction dependence (WP1, [#21](https://github.com/clickbytes/time-matters/issues/21)).** Citations of Adler (2018), of Riedel and Yavin (2017) and of Bilardello et al. (2016), phrase searches of abstracts and the text of three papers: no calculation of how a decoherence or heating rate depends on the direction of the laboratory's velocity through a noise field frozen in the cosmic frame. The novelty of D1-115 stays `reformulation`; the limits of the search are in Section G of the [literature note](directions/d1-duration/uneven-field/literature.md).
+- **Question D1-118 ([#25](https://github.com/clickbytes/time-matters/issues/25)).** The author's intuition that time may be only motion, kinetic and potential energy, and that the core of the hypothesis may be looser. Recorded as an open question and scheduled as WP18.
+- **Plan for smaller agents.** Work packages WP0 to WP18 in [#24](https://github.com/clickbytes/time-matters/issues/24) and in [TODO.md](TODO.md), with sizes, dependencies and decision rules fixed in advance.
+
 ## 0.10.57 — 2026-12-03
 
 The release workflow of 0.10.56 stopped at the offline book: a formula in the literature note of the uneven-field study was read by Markdown as a link with no target. The formula is now a code span, and [WORKFLOW.md](WORKFLOW.md) asks for the book check before a tag ([#23](https://github.com/clickbytes/time-matters/issues/23)). The tag `hrcm-0.10.56` has no release files; this release carries them. Nothing else changes: the results are those of 0.10.56.

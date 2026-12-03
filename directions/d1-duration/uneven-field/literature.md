@@ -199,6 +199,40 @@ Note for the study: in the mapping of E the study's disorder is neither purely s
 
 ---
 
+## G. Second search (2026-12-03, work package WP1 of issue #24, issue #21 item 3)
+
+Question: does any paper calculate how a decoherence rate or a heating rate depends on the direction of the laboratory's velocity through a noise field at rest in the cosmic frame? The method differs from the first search (C2): citations of the three nearest sources, then phrase searches of the abstract field, then the full text of the nearest papers. Tools: the INSPIRE-HEP literature database (public interface, only the query was sent), Semantic Scholar (citations of Adler 2018) and the arXiv HTML text. How much was read is marked per paper: **title** = title only; **abstract** = abstract read (the first 900 characters in some cases); **text** = HTML text fetched and every sentence that mentions a frame, the CMB, a sidereal period, anisotropy, a direction dependence, a transverse part or a boost was read.
+
+### G1. Papers that cite Adler (2018)
+
+INSPIRE lists 8 and Semantic Scholar 9.
+
+| Paper | Read | Verdict |
+|---|---|---|
+| Jones, Guaita, Bassi et al. (2021), impossibility of extending GRW to relativistic particles, arXiv 1907.02370 | text | states that a preferred frame is selected, the one where the collapse is instantaneous; no rate that depends on a direction |
+| Singh (2026), candidate collapse-noise correlators from Generalized Trace Dynamics, arXiv 2605.29374 | abstract | a spectral line at the Hubble scale; no direction |
+| Maithresh (2019), arXiv 1908.04309, and arXiv 1909.02434; Singh (2020), arXiv 1909.06340; Adler (2023), arXiv 2307.14524 | title | trace dynamics, quantum gravity and entropy; nothing in the titles about a velocity through a noise field |
+| Brody (2022), Levy models for collapse, arXiv 2207.12241; Quandt-Wiese (2017), arXiv 1701.01765 | title | not about a direction by the title |
+| "Quantum theory is incompatible with relativity: a new proof beyond Bell's theorem and a test of unitary quantum theories" (2019; found only by Semantic Scholar) | title | not examined further |
+
+### G2. Papers that cite Riedel and Yavin (2017), arXiv 1609.04145 (INSPIRE record 1486500, 55 papers)
+
+The 12 that mention a direction or a sidereal period are about dark matter: Kilian et al. (2023), arXiv 2307.15186, and (2024), arXiv 2401.17990, and Cheng et al. (2019), arXiv 1906.07356 (**abstract**: scattering of a directional flux of particles on a superposition or a free mass; direction of the incident particles). Tseng et al. (2025), Afek et al. (2021), Lee et al. (2022) and the others are searches for dark matter with levitated or optical sensors (**title**). Same geometry as the claim, a direction against the lab's motion through a medium, but the cause is scattering of particles and not a frozen random potential, and none states a transverse-only law. This confirms Finding 5.
+
+### G3. Papers that cite Bilardello et al. (2016), arXiv 1605.01891 (INSPIRE record 3030763, 60 papers)
+
+Gundhi et al. (2025), toward relativistic collapse models, arXiv 2507.06954 (**text**: no sentence mentions a frame, a direction or a boost; the noise correlation is Lorentz invariant, so by construction it has no preferred frame). Carlesso, Bassi et al. (2018), colored collapse models, arXiv 1805.10100 (**text**: one sentence, which takes the CMB as a source for an estimate of a cut-off frequency; no direction dependence). Carlesso (2025), a review, arXiv 2508.18822, Ferialdi and Bassi (2020), rigid bodies, arXiv 2006.09013, Donadi et al. (2022), arXiv 2209.09697 (**abstract**: none mentions a velocity, a frame or a direction). The remaining 50 or so are tests of collapse models with mechanical, atomic or radiation experiments (**title**).
+
+### G4. Phrase searches of the abstract field (INSPIRE, all run on 2026-12-03)
+
+Zero hits: "collapse model" and "preferred frame"; "wave function collapse" and "preferred frame"; "decoherence" and "sidereal" and (matter-wave or interferometer); "spontaneous collapse" and ("Lorentz violat" or "preferred frame"); "matter-wave" and "preferred frame"; decoherence and "velocity relative to" and cosmic and interference. One hit each, none relevant: "collapse models" and "cosmic microwave background" (a paper on primordial black holes); "spontaneous localization" and "frame" (Bedingham 2013, energy diffusion from relativistic spontaneous localization, **title**); "decoherence" and "sidereal" (Riedel and Yavin 2017, known, and a neutrino paper, **title**). A broader query of "collapse" with "sidereal" or "preferred frame" returned only gravitational-collapse papers.
+
+### G5. Result and limits
+
+No paper was found that calculates a decoherence rate or a heating rate of a laboratory moving through a noise field frozen in the cosmic frame, as a function of the direction of the path separation or of the motion. This agrees with the first search (C3, Finding 4).
+
+Limits, stated so that the result is not read as stronger than it is. (1) INSPIRE covers high-energy physics and its neighbours best; quantum-optics and atom-interferometry journals may be covered less. (2) Google Scholar was not reachable. (3) Most papers were read at the level of title or abstract, and a calculation inside a paper does not have to appear in its abstract; the full text was read for three papers only. (4) Phrase searches of the abstract field miss papers that use other words. The result is therefore "none found in two searches", not "none exists".
+
 ## Findings for the novelty decision
 
 1. **Mass-proportional noise, known.** A static or dynamic random potential coupled to the mass density, whose averaged effect is the CSL master equation, is textbook (Bassi 2013 footnote 5; Bassi, Grossardt, Ulbricht 2017 Eq. 98-99; Carlesso, Ferialdi, Bassi 2018 Eq. 1-2; Karolyhazy 1966 as V = m c^2 h00 / 2). Coloured noise with a cut-off frequency is studied (Adler and Bassi 2007, 2008; Carlesso et al. 2018), always with the laboratory at rest with respect to the noise. Existing bounds are on white or colored but frame-trivial noise.
@@ -207,6 +241,7 @@ Note for the study: in the mapping of E the study's disorder is neither purely s
 4. **Not found.** A frozen random potential swept through the laboratory with: transverse-only loss of interference between paths, transverse-only momentum diffusion, 1/w scaling of the rate, sidereal modulation of interferometer contrast or heating as a signature of CSL or gravitational noise in the CMB frame, Taylor's frozen-flow hypothesis for space-time or potential fluctuations. These are my results of the searches listed in C2, with the caveat that part of the arXiv-API queries returned empty (the service may have been throttled), and that I could not search the full text of the literature, only titles and abstracts through search engines; the verdict "not found" is therefore weaker than "not in the literature".
 5. **Closest analogy in kind.** Riedel (2013) and Riedel and Yavin (2017): decoherence of matter-wave superpositions whose rate depends on the orientation of the separation relative to a wind from the lab's motion through an external medium, with a sidereal-day modulation (dark matter scattering). Same geometry of the claim; different cause; it is a precedent for how such a modulation is searched for.
 6. **Suggested label for the novelty decision (the coordinator decides).** "known" for the mass-proportional noise and for the preferred frame; "partly known (stated, not calculated)" for the direction dependence at the level of the boosted correlator; the specific transverse-only structure and the study's quantitative predictions for a frozen potential: not found.
+7. **Second search (Section G, 2026-12-03).** Citations of Adler 2018, of Riedel and Yavin 2017 and of Bilardello et al. 2016, phrase searches and the text of three papers: no calculation of the direction dependence found. By the rule fixed in issue #24 the novelty of D1-115 stays `reformulation`; whether it may be called `new` is the author's decision.
 
 ## Corrections
 

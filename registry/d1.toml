@@ -1813,3 +1813,16 @@ evidence = [
     "tests/test_uneven_field.py::test_event_rule_and_experiments_file",
 ]
 note = "Issue #4. Inputs were entered and committed before the table was computed (addendum 1 of the protocol), which also restricted the verdict to lengths of at most 266 nm before any bound existed. The heating row agrees within a factor of two with the bound on the CSL model that Bilardello et al., Physica A 462, 764 (2016), draw from the same cloud. Limits of the verdict: bulk bodies are not used, and the published bounds on collapse models from cantilevers, LISA Pathfinder and cold crystals are 10 to 1,000 times tighter in the collapse rate at r_C = 1e-7 m; if they carried over unchanged the one-second mass at 100 nm would rise to between 1.6e4 and 1.7e5 atomic mass units, an estimate and not a result (issue #19). Above 266 nm the table rests on one interferometer with a separation of 266 nm and is far weaker than atom interferometers with large separations would make it; the half-metre interferometer was left out because only its abstract could be read (issue #21). The interferometer bound is an estimate of the order of magnitude: a grating interferometer does not hold two paths at a fixed separation, and the separation and the size of the molecule are conventions. For scale, sigma at 100 nm is about fifteen times g l/c^2. The noise removes interference and selects no outcome."
+
+[[claim]]
+id = "D1-118"
+title = "Is time only motion, and may the core of the hypothesis be looser?"
+statement = '''The author's intuition of 2026-12-03: the way forward is to try things and see what comes out; the hypothesis may be a looser one that we bend a little; and it may be only about motion, kinetic and potential energy. Read through the walk: the rate of a carried clock and the forward motion of its carrier share one budget, D^2 + v^2 / cos(theta)^2 = 1 (D1-060), and at rest the carrier still turns, the gap being the rate of turning (D1-109). Potential energy enters through the field b of D1-096. Is there a reading in which the rate of a clock of matter comes from motion alone and rest has no rate of its own, and does it differ from what the walk already says? Whether the core of the hypothesis should be looser, with named variants, is a question of formulation for the author (issue #18).'''
+kind = "question"
+status = "open"
+novelty = "unknown"
+direction = "d1"
+since = "0.10.58"
+assumes = ["D1-060", "D1-064", "D1-096", "D1-109"]
+source = "The author, session of 2026-12-03"
+note = "Issue #25, scheduled as WP18 of issue #24. Related: ARC-061 (which of time and change comes first). The Feynman checkerboard, the zig-zag picture of the electron and zitterbewegung were named from memory and are not verified here; the work package reads them."
