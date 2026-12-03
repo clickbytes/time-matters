@@ -14,7 +14,7 @@ Does the uneven field of [#4](https://github.com/clickbytes/time-matters/issues/
    - [derivation-a.md](derivation-a.md): Fourier route. `S_ij(omega) = (c^4/v) integral d^2k_perp k_i k_j |rho~(k)|^2 P(k)` at `k_par = omega/v`, with `P(k) = sigma^2 (2 pi)^(3/2) l^3 exp(-k^2 l^2/2)`. Point mass: `S_ij(0) = M^2 c^4 sigma^2 sqrt(2 pi)/(l v) (delta_ij - v_i v_j/v^2)`, which equals the momentum diffusion of D1-115 part 6 (residual 1e-16). Sphere: closed form in terms of the Dawson function and one quadrature; cuboid: one-dimensional closed forms for motion along an axis.
    - [derivation-b.md](derivation-b.md): real-space route, the same spectrum. Its sphere closed form is the same function as in A; both agree with direct quadrature to nine digits at R/l = 0.1, 1, 10.
 
-3. **Checks of the closed forms** (scratch scripts, 2026-12-03): the sphere closed form matches 2-D quadrature; the cuboid factors `fx(a) = 2(1 - exp(-a^2/2l^2)) l^2/a^2` and `fy(b)` match the direct integrals to 1e-14, and the diagonal cuboid form matches a 2-D integral to 1e-14. For a sphere with `l << R` the constant of the logarithmic asymptote is `(gamma + 3 ln 2)/2 - 1 = 0.328329` (derivation A), confirmed by quadrature at R/l = 100 to 1000. A check in derivation B used a different constant (0.635) and is wrong; its first printout also had a factor `1/sqrt(2 pi)` error in the closed cuboid values, not in the formulas.
+3. **Checks of the closed forms** (scratch scripts, 2026-12-03): the sphere closed form matches 2-D quadrature; the cuboid factors `fx(a) = 2(1 - exp(-a^2/2l^2)) l^2/a^2` and `fy(b)` match the direct integrals to 1e-14, and the diagonal cuboid form matches a 2-D integral to 1e-14. For a sphere with `l << R` the constant of the logarithmic asymptote is `(gamma + 3 ln 2)/2 - 1 = 0.328329` (derivation A), confirmed by quadrature at R/l = 100 to 1000. Derivation B's sphere asymptote used a wrong constant (`ln(sqrt2 rho) + gamma/2 = ln rho + 0.635`); it is corrected in `derivation-b.md` to `ln rho + 0.328329`, which quadrature confirms. Its first cuboid printout lacked a factor `sqrt(2 pi)` in the printed closed values; the rerun agrees with quadrature to 7e-16 (aligned) and 8e-15 (diagonal).
 
 ## Where it stops
 
@@ -22,5 +22,5 @@ Step 4 of the plan (protocol) needs one decision the study cannot make: which me
 
 ## Limits
 
-- The sphere at non-zero frequency and a cuboid with motion along a face diagonal in closed form are not derived.
+- The sphere at non-zero frequency is not derived. For a cuboid moving along a face diagonal, the closed form is given for the in-plane component perpendicular to the motion (S_uu); the component along z is only a one-dimensional integral (S_vv).
 - The yearly change of the velocity and the bulk heating of crystals (phonon frequencies) are not included; heating is reported only.

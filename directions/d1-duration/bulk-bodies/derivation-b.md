@@ -66,8 +66,9 @@ B_derivation: force spectrum on a rigid body in a swept random field (real-space
 
 6. Power laws at om = 0
  l >> R (rho -> 0): r = 1 - c1 rho^2, coherent; point-mass value, independent of R.
- l << R (rho -> inf): Lam(s) ~ ln(s/sqrt2) + gamma/2 dominates, I ~ s^2 Lam/8:
-   r(rho) ~ (9/(4 rho^4)) [ ln(sqrt2 rho) + gamma/2 ] : exponent -4 with a logarithm, i.e. r ~ (R/l)^-4 ln(R/l).
+ l << R (rho -> inf): Lam(s) ~ ln s + const dominates, I ~ s^2 Lam/8 (the constant is fixed by quadrature below):
+   r(rho) ~ (9/(4 rho^4)) [ ln rho + (gamma + 3 ln 2)/2 - 1 ] = (9/(4 rho^4)) [ln rho + 0.328329]: exponent -4 with a logarithm, i.e. r ~ (R/l)^-4 ln(R/l).
+  CORRECTED 2026-12-03: the earlier constant ln(sqrt2 rho) + gamma/2 = ln rho + 0.635 was wrong. 1-D quadrature of the spectrum agrees with the closed form to 9 digits at rho = 0.1, 1, 10, and gives the constant 0.326118 at rho = 30, 0.328069 at 100, 0.328294 at 300, 0.328325 at 1000; derivation A gives the same closed constant. Exact/asymptote ratio at rho = 30, 100, 300: 0.999407, 0.999947, 0.999994. The earlier 'slow approach' (0.923, 0.941, 0.952) came from the wrong constant and is withdrawn.
    Origin: |rho~|^2 ~ 9 M^2/(2 (kR)^4) averaged (surface term of the sharp edge), int dk k^3 k^-4 cut at k ~ 1/R and 1/l gives ln(R/l).
  Cuboid for comparison (l << sides): fx ~ 2 (l/a)^2, fy ~ sqrt(2pi) l/b: aligned S_xx/P0 ~ 2 sqrt(2pi) l^3/(a^2 b): exponent -3 in size
  (flat faces perpendicular to the transverse axes lose less than the sphere's smooth surface).  (cuboid numbers are analytic only.)
