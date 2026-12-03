@@ -188,6 +188,13 @@ Link the relevant claim IDs so the reasoning behind that choice is traceable.
 `uv run python tools/release.py X.Y.Z` bumps the version in every file that
 states it and closes the "Unreleased" section of the changelog.
 
+Before the tag is pushed, run `uv run --group book python tools/compile_book.py`.
+It builds the offline book and checks every link of every page. The tests
+and `build.py --check` do not: a formula such as a bracket followed by a
+parenthesis is a link in Markdown, and release 0.10.56 failed on one
+([#23](https://github.com/clickbytes/time-matters/issues/23)). Write such
+formulas as code spans.
+
 The paper [paper/paper.md](paper/paper.md) is part of every release. The
 release tool stamps its version line, and a paper that does not reflect a
 result changing the hypothesis is updated in the same release. Pushing the

@@ -9,6 +9,10 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.57 — 2026-12-03
+
+The release workflow of 0.10.56 stopped at the offline book: a formula in the literature note of the uneven-field study was read by Markdown as a link with no target. The formula is now a code span, and [WORKFLOW.md](WORKFLOW.md) asks for the book check before a tag ([#23](https://github.com/clickbytes/time-matters/issues/23)). The tag `hrcm-0.10.56` has no release files; this release carries them. Nothing else changes: the results are those of 0.10.56.
+
 ## 0.10.56 — 2026-12-03
 
 Work is now kept in [GitHub issues](https://github.com/clickbytes/time-matters/issues): every idea, piece of knowledge, study and follow-up has one, and [AGENTS.md](AGENTS.md) says how they are used and how worker agents are coordinated from them. The first study run this way is [issue #4](https://github.com/clickbytes/time-matters/issues/4), on a question of the author. Nothing changes the hypothesis.
