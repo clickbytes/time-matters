@@ -7,11 +7,11 @@ and have no tags.
 
 ## Unreleased
 
-Nothing yet.
+The [supplement on open paradoxes](paradoxes/README.md) moves from `paper/supplement/` to a top-level `paradoxes/` tree with one folder per paradox (`paradoxes/<id>/`). Each folder holds its own catalogue entry (`entry.toml`) and, when it has results, its own number definitions (`numbers.toml`), chapter and bibliography; `build.py` assembles the catalogue, the chapters, the numbers and the bibliography from them. A fourteenth paradox, the quantum twin paradox (proper time in superposition), is added to the catalogue. The LaTeX supplement now supports pgfplots figures and a BibTeX bibliography.
 
 ## 0.10.53 — 2026-12-03
 
-A [supplement on open paradoxes](paper/supplement/README.md) starts, written in LaTeX with every number generated from Python. Its catalogue lists thirteen paradoxes: four get a chapter with a calculation or a reading (tunnelling time, time of arrival, the problem of time in quantum gravity, the arrow of time), seven are out of reach of the lattice model, two are solved. Each chapter names the question of the hypothesis it bears on and ends with a verdict: new, known or out of reach. No calculation has run yet. Releases now attach the paper as PDF and the supplement as PDF, and a workflow compiles both on every push that touches `paper/`.
+A [supplement on open paradoxes](paradoxes/README.md) starts, written in LaTeX with every number generated from Python. Its catalogue lists thirteen paradoxes: four get a chapter with a calculation or a reading (tunnelling time, time of arrival, the problem of time in quantum gravity, the arrow of time), seven are out of reach of the lattice model, two are solved. Each chapter names the question of the hypothesis it bears on and ends with a verdict: new, known or out of reach. No calculation has run yet. Releases now attach the paper as PDF and the supplement as PDF, and a workflow compiles both on every push that touches `paper/`.
 
 ## 0.10.52 — 2026-12-02
 

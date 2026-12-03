@@ -1,0 +1,9 @@
+id = "P08"
+name = "Measurement problem"
+literature = "open"
+problem = "Why a measurement yields one outcome (Schroedinger's cat, Wigner's friend, Frauchiger-Renner)."
+model = "The walk is ordinary unitary quantum mechanics and adds no rule for outcomes."
+question = ""
+verdict = "out-of-reach"
+order = 9
+claims = []

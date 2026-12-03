@@ -1,0 +1,9 @@
+id = "P13"
+name = "Olbers' paradox, Maxwell's demon, Gibbs paradox"
+literature = "solved"
+problem = "Dark night sky; a demon sorting molecules; entropy of mixing identical gases."
+model = "Not tested."
+question = ""
+verdict = "solved"
+order = 14
+claims = []

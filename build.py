@@ -74,7 +74,7 @@ def pages(records):
             for entry in c.evidence:
                 path, _, name = entry.partition("::")
                 links.append(f"[{name}](../{path})")
-            if c.source.startswith("directions/"):
+            if c.source.startswith(("directions/", "paradoxes/")):
                 links.append(f"[Study](../{c.source})")
             elif c.source:
                 claims.append(f"Source · {c.source}")

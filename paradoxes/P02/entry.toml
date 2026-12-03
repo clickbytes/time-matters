@@ -1,0 +1,9 @@
+id = "P02"
+name = "Time of arrival"
+literature = "open"
+problem = "Quantum mechanics has no time operator (Pauli), so the distribution of the instant a particle reaches a detector has no standard rule. Flux, Kijowski and other proposals differ."
+model = "Time on the lattice is a discrete count of steps carried by the particle, so a first-arrival distribution follows from counting steps."
+question = "Whether time carried by matter fixes an arrival distribution without an added rule, with the detector as a physical interaction (D1-064, principle 2)."
+verdict = "planned"
+order = 2
+claims = []

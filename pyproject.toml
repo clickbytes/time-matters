@@ -31,5 +31,6 @@ build-backend = "hatchling.build"
 packages = ["src/hrcm"]
 
 [tool.pytest.ini_options]
-testpaths = ["tests"]
+testpaths = ["tests", "paradoxes"]
+pythonpath = ["."]
 addopts = "-q"

@@ -1,0 +1,9 @@
+id = "P01"
+name = "Tunnelling time"
+literature = "open"
+problem = "How long does a particle spend inside a barrier it crosses by tunnelling? Dwell, phase and Larmor times disagree, and the phase time saturates with barrier length (Hartman effect). Measured with a Larmor clock in rubidium atoms in 2020; the meaning of the number is disputed."
+model = "Every carrier holds its own clock, the rest phase. A barrier on the lattice and the phase the carrier gathers inside it give a carried time to compare with the other clocks, under the strict light cone of the walk."
+question = "Whether the clock a carrier holds stays an ordinary count of ticks where matter has no classical path: non-negative inside the barrier, never faster than coordinate time, and with no reading that implies a signal outside the light cone (D1-064)."
+verdict = "planned"
+order = 1
+claims = []

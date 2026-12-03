@@ -1,0 +1,9 @@
+id = "P10"
+name = "Neutron lifetime"
+literature = "open"
+problem = "Beam and bottle measurements of the neutron lifetime differ by about 10 s in about 880 s (887.7 s beam, 877.8 s bottle)."
+model = "The model describes no weak decay."
+question = ""
+verdict = "out-of-reach"
+order = 11
+claims = []

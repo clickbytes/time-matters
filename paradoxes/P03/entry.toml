@@ -1,0 +1,9 @@
+id = "P03"
+name = "Problem of time in quantum gravity"
+literature = "open"
+problem = "The Wheeler-DeWitt equation contains no time. Page and Wootters (1983) read time as a correlation between a clock and the rest of the matter."
+model = "The relational reading is the thesis of the programme and is not new. The fifth-coordinate study (D1-099) is to be set against the Page-Wootters construction."
+question = "Whether D1-099 is the Page-Wootters construction for one carrier (D1-095)."
+verdict = "planned"
+order = 3
+claims = []

@@ -1,0 +1,9 @@
+id = "P05"
+name = "Charge in free fall"
+literature = "largely resolved, debated"
+problem = "An accelerated charge radiates, a freely falling one does not accelerate in the sense of Einstein. Whether it radiates, and for whom."
+model = "Free fall is studied in D1-096 to D1-102, but the model has no electromagnetic field."
+question = ""
+verdict = "out-of-reach"
+order = 6
+claims = []

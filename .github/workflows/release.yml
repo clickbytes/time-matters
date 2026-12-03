@@ -24,14 +24,16 @@ jobs:
           version="${GITHUB_REF_NAME#hrcm-}"
           grep -q "^version = \"$version\"" pyproject.toml
           grep -q "^\*\*Version:\*\* $version " paper/paper.md
-          grep -q "^\\\\newcommand{\\\\hrcmversion}{$version}" paper/supplement/paradoxes.tex
+          grep -q "^\\\\newcommand{\\\\hrcmversion}{$version}" paradoxes/supplement.tex
           uv run --locked python build.py --check
       - run: uv run --locked --group book python tools/compile_book.py
       - name: Install pandoc and LaTeX
+        timeout-minutes: 20
         run: |
+          sudo rm -f /var/lib/man-db/auto-update
           sudo apt-get update -q
           sudo apt-get install -y -q --no-install-recommends pandoc latexmk lmodern \
-            texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended
+            texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended texlive-pictures
       - run: uv run --locked python tools/render_papers.py
       - run: uv run --locked python tools/release_notes.py "${GITHUB_REF_NAME#hrcm-}" build/release-notes.md
       - name: Create or update the release

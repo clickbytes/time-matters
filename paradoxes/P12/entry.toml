@@ -1,0 +1,9 @@
+id = "P12"
+name = "Twin paradox"
+literature = "solved"
+problem = "Two twins age differently after one travels."
+model = "Reproduced by the carried rest phase (D1-071) as in special relativity."
+question = ""
+verdict = "solved"
+order = 13
+claims = []

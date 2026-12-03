@@ -1,0 +1,9 @@
+id = "P11"
+name = "Dark matter and the lithium problem"
+literature = "open"
+problem = "Galaxies move as if unseen mass were present; primordial nucleosynthesis predicts about three times the observed lithium-7."
+model = "The model has no cosmology."
+question = ""
+verdict = "out-of-reach"
+order = 12
+claims = []

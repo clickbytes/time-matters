@@ -1,0 +1,9 @@
+id = "P06"
+name = "Hubble tension"
+literature = "open"
+problem = "Early- and late-universe measurements of the expansion rate differ (about 67 and 73 km/s/Mpc) beyond their errors."
+model = "A change of units (D3-015) can read expansion as growing masses (Wetterich), but it changes no dimensionless observable and so cannot remove a tension between observations."
+question = ""
+verdict = "out-of-reach"
+order = 7
+claims = []

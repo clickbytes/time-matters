@@ -1,0 +1,9 @@
+id = "P09"
+name = "Cosmological constant"
+literature = "open"
+problem = "Estimates of the vacuum energy exceed the observed value by many orders of magnitude."
+model = "The model has no quantum fields and no gravity of its own."
+question = ""
+verdict = "out-of-reach"
+order = 10
+claims = []

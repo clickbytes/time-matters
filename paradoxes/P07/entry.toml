@@ -1,0 +1,9 @@
+id = "P07"
+name = "Black hole information"
+literature = "open, with recent progress"
+problem = "Whether information that falls into a black hole returns in its radiation. Island computations since 2019 reproduce the Page curve."
+model = "The model has no horizon and no gravity beyond a fixed field."
+question = ""
+verdict = "out-of-reach"
+order = 8
+claims = []

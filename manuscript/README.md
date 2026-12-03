@@ -2,7 +2,7 @@
 
 The [paper](../paper/paper.md) states the programme as it stands at each release: what is true, what is a
 convention, what is refuted and what is known. It is attached to every GitHub release as PDF, Markdown and HTML, together with the
-[supplement on open paradoxes](../paper/supplement/README.md), written in LaTeX with every number
+[supplement on open paradoxes](../paradoxes/README.md), written in LaTeX with every number
 generated from the Python studies. The earlier
 [draft paper](../paper/draft.md) develops the results on changes of
 units and reference clocks through HRCM 0.9.7. Its abstract introduces the

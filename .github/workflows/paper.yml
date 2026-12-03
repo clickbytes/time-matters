@@ -7,11 +7,14 @@ on:
   push:
     paths:
       - "paper/**"
+      - "paradoxes/**"
+      - "src/hrcm/supplement.py"
       - "tools/render_papers.py"
       - ".github/workflows/paper.yml"
   pull_request:
     paths:
       - "paper/**"
+      - "paradoxes/**"
 
 permissions:
   contents: read
@@ -25,10 +28,12 @@ jobs:
       - run: uv sync --locked
       - run: uv run --locked python build.py --check
       - name: Install pandoc and LaTeX
+        timeout-minutes: 20
         run: |
+          sudo rm -f /var/lib/man-db/auto-update
           sudo apt-get update -q
           sudo apt-get install -y -q --no-install-recommends pandoc latexmk lmodern \
-            texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended
+            texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended texlive-pictures
       - run: uv run --locked python tools/render_papers.py
       - uses: actions/upload-artifact@v4
         with:

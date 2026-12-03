@@ -53,8 +53,8 @@ def main(argv):
     )
     if (ROOT / "paper/paper.md").exists():
         substitute("paper/paper.md", r"^\*\*Version:\*\* \S+", f"**Version:** {version}")
-    if (ROOT / "paper/supplement/paradoxes.tex").exists():
-        substitute("paper/supplement/paradoxes.tex", r"^\\newcommand\{\\hrcmversion\}\{[^}]*\}",
+    if (ROOT / "paradoxes/supplement.tex").exists():
+        substitute("paradoxes/supplement.tex", r"^\\newcommand\{\\hrcmversion\}\{[^}]*\}",
                    "\\\\newcommand{\\\\hrcmversion}{" + version + "}")
     print(f"version {version}, dated {today}")
 
