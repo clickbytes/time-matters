@@ -202,3 +202,16 @@ Judging from the searches above (absence of evidence only):
 - Ni and Zheng, Entropy 25, 1231 (2023), doi 10.3390/e25081231 [P01:ni2023]: first detection and tunnelling time of a continuous-time quantum walk; DOI checked on the publisher's page. Nearest prior work; no discrete-time Wigner or Larmor study found.
 - Leavens and Aers [P01:leavens1989] and Sokolovski and Baskin [P01:sokolovski1987]: Larmor-type clock for an arbitrary perturbation; the carried time is a special case. Novelty of the lattice form tan(omega)/tan(theta_b) stays unknown.
 - Not checked: whether Viana Gomes and Peres or Matulis et al. state the E/m weight of the Dirac mass barrier.
+
+## Added on 2026-12-03 (work package WP6 of issue #24, issue #11): do the Dirac mass-barrier papers state the weight E/m?
+
+Question: do Viana Gomes and Peres (2008) or Matulis, Ramezani Masir and Peeters (2012) define a time on a Dirac mass barrier, or state that the evanescent clock of D1-104 carries the weight `E/m` above the Larmor rate in the Dirac limit?
+
+Reading. Both papers were fetched as the arXiv HTML text (0805.2062 and 1208.1407; about 39 000 and 41 000 characters; formulas are not in the text that was searched). Every sentence that mentions a dwell time, a Larmor time, a clock, a phase time, a group delay, a tunnelling or traversal time, a time delay, `E/m`, a time spent, retardation, the Hartman effect or a proper time was read.
+
+- **Viana Gomes and Peres (2008), arXiv 0805.2062:** no such sentence. The paper is about stationary transmission through a gapped region and gives no time.
+- **Matulis et al. (2012), arXiv 1208.1407:** seven sentences, all about the retardation of a transmitted or reflected packet against free motion. One says that the retardation "apparently illustrates the problem of the time interval that the wave packet spends in the barrier that was intensively discussed 15-20 years ago", and another that the front moves with the group velocity, which is the reason for the retardation. It gives no definition of a time and no weight.
+
+Phrase searches of the abstract field in INSPIRE (2026-12-03): Dirac, mass barrier and time, no hit; Larmor, Dirac equation and tunnel, no hit; tunnelling time, Dirac and gap, two hits that are not about a clock on a mass barrier (a graphene magnetic barrier, arXiv 2103.16600, and pair production in an oscillating field, arXiv 2305.06100; titles read); traversal time, graphene and gap, no hit.
+
+Result. Neither paper defines a time or states the weight. The rule fixed in issue #24 covers three outcomes (stated with a definition of a time, `known`; derivable but not stated, `reformulation`; texts not readable in full, `unknown`) and not this one, in which both papers were read and say nothing about a time. A statement that the evanescent solution is derivable from what the papers give is true of any Dirac scattering problem and is not evidence of a precedent. The novelty of D1-104 therefore stays `unknown`, and a small model does not move it (rule 5 of #24). Limits: two papers and four phrase searches; the formulas of the papers were not searched; papers that treat the Dirac equation with a time on a gapped barrier under other words may exist.
