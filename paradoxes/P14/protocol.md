@@ -78,3 +78,11 @@ threshold below in the regime where the walk is close to its continuum limit.
 
 One process with OPENBLAS_NUM_THREADS=1, full run within 20 minutes, tests within
 60 s. The full run is `uv run python -m paradoxes.P14.run`.
+
+## Addendum 2026-12-03 (after review; the text above is frozen)
+
+- Frozen outcome for case V: **new** (D1 and D2 not met, controls C1 and C2 passed), by the verdict rules above. This outcome stands as recorded.
+- After review, case V is reclassified as **known by literature**: the kinematic and recoil corrections to clock interferometry are described in Roura, Phys. Rev. X 10, 021014 (2020), and Loriani et al., Sci. Adv. 5, eaax8966 (2019). They make the simple |cos| law with the carried proper time fail for moving packets.
+- The extended prediction of the review (coherent momentum average, level-dependent group velocities, spinor overlaps) is in effect the exact overlap of two Gaussian evolutions. Its 1e-12 agreement with the walk is a consistency check of the computation, not a test.
+- Case S is a weak test: at k = 0 the carried phase is the rest phase itself, and the first zero is reached by extrapolation.
+- The thresholds (D1 1e-3, D2 1 %) were not changed.

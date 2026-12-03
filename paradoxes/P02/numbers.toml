@@ -160,3 +160,339 @@ csv = "results/decisions.csv"
 where = { decision = "D1", state = "pair_t0p1_v0p3_0p6_s10", quantity = "zeno_ratio" }
 column = "value"
 format = ".2f"
+
+[[number]]
+name = "numPACStateATheta"
+csv = "results/summary.csv"
+where = { state = "single_t0p1_v0p3_s10" }
+column = "theta"
+format = ".1f"
+
+[[number]]
+name = "numPACStateAVslow"
+csv = "results/summary.csv"
+where = { state = "single_t0p1_v0p3_s10" }
+column = "v0"
+format = ".1f"
+
+[[number]]
+name = "numPACStateAVfast"
+csv = "results/summary.csv"
+where = { state = "single_t0p1_v0p3_s10" }
+column = "v0_fast"
+format = ".1f"
+
+[[number]]
+name = "numPACStateASigma"
+csv = "results/summary.csv"
+where = { state = "single_t0p1_v0p3_s10" }
+column = "sigma_x"
+format = ".0f"
+
+[[number]]
+name = "numPACStateBTheta"
+csv = "results/summary.csv"
+where = { state = "single_t0p1_v0p3_s30" }
+column = "theta"
+format = ".1f"
+
+[[number]]
+name = "numPACStateBVslow"
+csv = "results/summary.csv"
+where = { state = "single_t0p1_v0p3_s30" }
+column = "v0"
+format = ".1f"
+
+[[number]]
+name = "numPACStateBVfast"
+csv = "results/summary.csv"
+where = { state = "single_t0p1_v0p3_s30" }
+column = "v0_fast"
+format = ".1f"
+
+[[number]]
+name = "numPACStateBSigma"
+csv = "results/summary.csv"
+where = { state = "single_t0p1_v0p3_s30" }
+column = "sigma_x"
+format = ".0f"
+
+[[number]]
+name = "numPACStateCTheta"
+csv = "results/summary.csv"
+where = { state = "single_t0p1_v0p6_s10" }
+column = "theta"
+format = ".1f"
+
+[[number]]
+name = "numPACStateCVslow"
+csv = "results/summary.csv"
+where = { state = "single_t0p1_v0p6_s10" }
+column = "v0"
+format = ".1f"
+
+[[number]]
+name = "numPACStateCVfast"
+csv = "results/summary.csv"
+where = { state = "single_t0p1_v0p6_s10" }
+column = "v0_fast"
+format = ".1f"
+
+[[number]]
+name = "numPACStateCSigma"
+csv = "results/summary.csv"
+where = { state = "single_t0p1_v0p6_s10" }
+column = "sigma_x"
+format = ".0f"
+
+[[number]]
+name = "numPACStateDTheta"
+csv = "results/summary.csv"
+where = { state = "single_t0p1_v0p6_s30" }
+column = "theta"
+format = ".1f"
+
+[[number]]
+name = "numPACStateDVslow"
+csv = "results/summary.csv"
+where = { state = "single_t0p1_v0p6_s30" }
+column = "v0"
+format = ".1f"
+
+[[number]]
+name = "numPACStateDVfast"
+csv = "results/summary.csv"
+where = { state = "single_t0p1_v0p6_s30" }
+column = "v0_fast"
+format = ".1f"
+
+[[number]]
+name = "numPACStateDSigma"
+csv = "results/summary.csv"
+where = { state = "single_t0p1_v0p6_s30" }
+column = "sigma_x"
+format = ".0f"
+
+[[number]]
+name = "numPACStateETheta"
+csv = "results/summary.csv"
+where = { state = "single_t0p3_v0p3_s10" }
+column = "theta"
+format = ".1f"
+
+[[number]]
+name = "numPACStateEVslow"
+csv = "results/summary.csv"
+where = { state = "single_t0p3_v0p3_s10" }
+column = "v0"
+format = ".1f"
+
+[[number]]
+name = "numPACStateEVfast"
+csv = "results/summary.csv"
+where = { state = "single_t0p3_v0p3_s10" }
+column = "v0_fast"
+format = ".1f"
+
+[[number]]
+name = "numPACStateESigma"
+csv = "results/summary.csv"
+where = { state = "single_t0p3_v0p3_s10" }
+column = "sigma_x"
+format = ".0f"
+
+[[number]]
+name = "numPACStateFTheta"
+csv = "results/summary.csv"
+where = { state = "single_t0p3_v0p3_s30" }
+column = "theta"
+format = ".1f"
+
+[[number]]
+name = "numPACStateFVslow"
+csv = "results/summary.csv"
+where = { state = "single_t0p3_v0p3_s30" }
+column = "v0"
+format = ".1f"
+
+[[number]]
+name = "numPACStateFVfast"
+csv = "results/summary.csv"
+where = { state = "single_t0p3_v0p3_s30" }
+column = "v0_fast"
+format = ".1f"
+
+[[number]]
+name = "numPACStateFSigma"
+csv = "results/summary.csv"
+where = { state = "single_t0p3_v0p3_s30" }
+column = "sigma_x"
+format = ".0f"
+
+[[number]]
+name = "numPACStateGTheta"
+csv = "results/summary.csv"
+where = { state = "single_t0p3_v0p6_s10" }
+column = "theta"
+format = ".1f"
+
+[[number]]
+name = "numPACStateGVslow"
+csv = "results/summary.csv"
+where = { state = "single_t0p3_v0p6_s10" }
+column = "v0"
+format = ".1f"
+
+[[number]]
+name = "numPACStateGVfast"
+csv = "results/summary.csv"
+where = { state = "single_t0p3_v0p6_s10" }
+column = "v0_fast"
+format = ".1f"
+
+[[number]]
+name = "numPACStateGSigma"
+csv = "results/summary.csv"
+where = { state = "single_t0p3_v0p6_s10" }
+column = "sigma_x"
+format = ".0f"
+
+[[number]]
+name = "numPACStateHTheta"
+csv = "results/summary.csv"
+where = { state = "single_t0p3_v0p6_s30" }
+column = "theta"
+format = ".1f"
+
+[[number]]
+name = "numPACStateHVslow"
+csv = "results/summary.csv"
+where = { state = "single_t0p3_v0p6_s30" }
+column = "v0"
+format = ".1f"
+
+[[number]]
+name = "numPACStateHVfast"
+csv = "results/summary.csv"
+where = { state = "single_t0p3_v0p6_s30" }
+column = "v0_fast"
+format = ".1f"
+
+[[number]]
+name = "numPACStateHSigma"
+csv = "results/summary.csv"
+where = { state = "single_t0p3_v0p6_s30" }
+column = "sigma_x"
+format = ".0f"
+
+[[number]]
+name = "numPACStateITheta"
+csv = "results/summary.csv"
+where = { state = "pair_t0p1_v0p3_0p6_s10" }
+column = "theta"
+format = ".1f"
+
+[[number]]
+name = "numPACStateIVslow"
+csv = "results/summary.csv"
+where = { state = "pair_t0p1_v0p3_0p6_s10" }
+column = "v0"
+format = ".1f"
+
+[[number]]
+name = "numPACStateIVfast"
+csv = "results/summary.csv"
+where = { state = "pair_t0p1_v0p3_0p6_s10" }
+column = "v0_fast"
+format = ".1f"
+
+[[number]]
+name = "numPACStateISigma"
+csv = "results/summary.csv"
+where = { state = "pair_t0p1_v0p3_0p6_s10" }
+column = "sigma_x"
+format = ".0f"
+
+[[number]]
+name = "numPACStateJTheta"
+csv = "results/summary.csv"
+where = { state = "pair_t0p1_v0p3_0p6_s30" }
+column = "theta"
+format = ".1f"
+
+[[number]]
+name = "numPACStateJVslow"
+csv = "results/summary.csv"
+where = { state = "pair_t0p1_v0p3_0p6_s30" }
+column = "v0"
+format = ".1f"
+
+[[number]]
+name = "numPACStateJVfast"
+csv = "results/summary.csv"
+where = { state = "pair_t0p1_v0p3_0p6_s30" }
+column = "v0_fast"
+format = ".1f"
+
+[[number]]
+name = "numPACStateJSigma"
+csv = "results/summary.csv"
+where = { state = "pair_t0p1_v0p3_0p6_s30" }
+column = "sigma_x"
+format = ".0f"
+
+[[number]]
+name = "numPACStateKTheta"
+csv = "results/summary.csv"
+where = { state = "pair_t0p3_v0p3_0p6_s10" }
+column = "theta"
+format = ".1f"
+
+[[number]]
+name = "numPACStateKVslow"
+csv = "results/summary.csv"
+where = { state = "pair_t0p3_v0p3_0p6_s10" }
+column = "v0"
+format = ".1f"
+
+[[number]]
+name = "numPACStateKVfast"
+csv = "results/summary.csv"
+where = { state = "pair_t0p3_v0p3_0p6_s10" }
+column = "v0_fast"
+format = ".1f"
+
+[[number]]
+name = "numPACStateKSigma"
+csv = "results/summary.csv"
+where = { state = "pair_t0p3_v0p3_0p6_s10" }
+column = "sigma_x"
+format = ".0f"
+
+[[number]]
+name = "numPACStateLTheta"
+csv = "results/summary.csv"
+where = { state = "pair_t0p3_v0p3_0p6_s30" }
+column = "theta"
+format = ".1f"
+
+[[number]]
+name = "numPACStateLVslow"
+csv = "results/summary.csv"
+where = { state = "pair_t0p3_v0p3_0p6_s30" }
+column = "v0"
+format = ".1f"
+
+[[number]]
+name = "numPACStateLVfast"
+csv = "results/summary.csv"
+where = { state = "pair_t0p3_v0p3_0p6_s30" }
+column = "v0_fast"
+format = ".1f"
+
+[[number]]
+name = "numPACStateLSigma"
+csv = "results/summary.csv"
+where = { state = "pair_t0p3_v0p3_0p6_s30" }
+column = "sigma_x"
+format = ".0f"

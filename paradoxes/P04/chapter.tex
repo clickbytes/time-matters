@@ -12,7 +12,7 @@ step of the walk is unitary and reversible, so the model inherits the problem an
 the verdict is \verdict{out-of-reach}. The frozen protocol asks one question tied to
 the programme: how precisely must the clock of matter, the rest phase $\theta$, be
 reversed for the past to return? The answer is the decay of the Loschmidt echo with
-the error $\delta\theta$ \citep{P04:peres1984,P04:jalabert2001,P04:gorin2006}.
+the error $\delta\theta$ \citep{P04:peres1984,P04:gorin2006}.
 
 \paragraph{Method.} The ring has $2048$ sites and the initial state is one site, in
 the upper component. One tick is $U=SC(\theta)$, and the exact inverse is the
@@ -29,7 +29,9 @@ regime) and against $n$ (exponential regime), and the regime with the smaller
 residual is reported. For the disordered error the rate is fitted as $\delta^p$,
 and the protocol required $p$ in a window of width four tenths around two for the name of Fermi's
 golden rule. Finally the error $\delta\theta_{1/2}$ at which $M$ is one half after one
-thousand ticks is found by bisection. The protocol is
+thousand ticks is found in two steps: a scan on a logarithmic grid of errors for the
+first crossing of one half (the echo is not monotone in the error), then bisection
+inside that interval. The protocol is
 \texttt{paradoxes/P04/protocol.md} and the claim is D1-107.
 
 \paragraph{Results.} The walk is exactly reversible. After the exact inverse step
@@ -100,17 +102,31 @@ errors of one thousandth and one hundredth, and a disordered error of one tenth,
 
 \paragraph{Verdict.} \verdict{out-of-reach}. The walk is exactly reversible, so it
 has no arrow, and the objection of Loschmidt applies to it unchanged. The echo
-regimes are the lattice instance of known physics: the Gaussian decay for a uniform
-error and the golden-rule decay for a disordered one, as described for the Loschmidt
-echo in general \citep{P04:peres1984,P04:jalabert2001,P04:gorin2006}, and the
-history of quantum walks already uses them \citep{P04:lomoc2022}. The claim D1-107
+regimes are the lattice instance of known physics. A uniform error leaves the walk
+translation invariant, so it is pure dephasing of the walk's plane waves in an
+integrable system: $M(n)=\bigl|\sum_k |a(k)|^2\exp(-\mathrm i\,n\,\delta\theta\,
+\partial\omega/\partial\theta)\bigr|^2$, with $a(k)$ the momentum amplitudes. It is
+Gaussian at short times and then has a slow non-exponential tail, which is the shoulder
+of Figure~\ref{fig:p04} and the reason neither fit is good at the largest error. This is
+the regular-system behaviour described by Peres \citep{P04:peres1984} and by
+Prosen and \v{Z}nidari\v{c} \citep{P04:prosen2002}; the exponent of the golden-rule fit
+has no meaning there. Jalabert and Pastawski \citep{P04:jalabert2001} treat classically
+chaotic systems and are not the reference for this walk. For the disordered error the
+golden-rule decay applies \citep{P04:jacquod2001}, as reviewed by Gorin et al.
+\citep{P04:gorin2006}. The Loschmidt echo of quantum walks has been studied in the
+literature on quantum walks with chaotic coins \citep{P04:omanakuttan2021}, and the
+history states of walks are a separate subject \citep{P04:lomoc2022}. The claim D1-107
 records them with novelty known. No Lyapunov regime was looked for or found.
+The verdict \emph{out-of-reach} refers to the arrow of time: the model is reversible and
+cannot address why entropy grows. The computation of the reversal and of the echo is
+within reach of the model and was done; it is recorded as known (D1-107).
 
 \paragraph{Limits.} The slope requirement of the protocol failed, as stated above.
 The protocol does not say which rest phase the echo uses, and both were used; the
 fits pass through the origin and are taken over the ticks before the echo first
 falls below its lower limit, so the residuals are small in absolute terms; the
 disordered echo uses one realisation, so the rates carry a sample noise that is not
-quantified; and the error that halves the echo is the smallest crossing found on a
-logarithmic grid, since the echo is not monotone in the error. The ring wraps only
+quantified; and the error that halves the echo is the first crossing found by the
+logarithmic scan and refined by bisection (see Method), so a lower crossing between
+two grid points could be missed. The ring wraps only
 after about a thousand ticks, so nothing wraps in the run.

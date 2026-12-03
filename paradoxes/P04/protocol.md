@@ -53,3 +53,20 @@ novelty *known*.
 
 One process with OPENBLAS_NUM_THREADS=1, full run within 10 minutes, tests within
 60 s. The full run is `uv run python -m paradoxes.P04.run`.
+
+## Addendum 2026-12-03 (after the referee report, wave 6)
+
+Frozen text above is unchanged.
+
+- E5 procedure as run: a scan of the error on a logarithmic grid (121 points from
+  1e−5 to 1) for the first crossing of M(1000) = 1/2, then bisection inside that
+  interval to 1e−3 relative. The echo is not monotone in the error, so the crossing
+  is the first one found by the scan.
+- Reading of E3 and E4: the uniform error is dephasing of the walk's plane waves in a
+  translation-invariant (integrable) system, M(n) = |Σ_k |a(k)|² exp(−i n δθ ∂ω/∂θ)|²,
+  so the golden-rule exponent test applies to the disordered error only. References for
+  the regular case: Peres 1984; Prosen and Žnidarič, J. Phys. A 35, 1455 (2002). The
+  golden rule for the disordered case: Jacquod, Silvestrov and Beenakker, PRE 64,
+  055203(R) (2001). Jalabert and Pastawski concern classically chaotic systems.
+- The verdict out-of-reach refers to the arrow of time. The reversal and the echo
+  computation are within reach and are recorded as known (D1-107).

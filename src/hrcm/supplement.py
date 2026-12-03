@@ -180,8 +180,35 @@ def references_bib(entries, root=ROOT):
             if key in seen:
                 raise SystemExit(f"{p['id']}: duplicate bibliography key {key!r}")
             seen.add(key)
-        parts.append(text.rstrip() + "\n")
+        parts.append(protect_titles(text).rstrip() + "\n")
     return "\n".join(parts)
+
+
+def protect_titles(text):
+    """Brace every title field once more, so that the bibliography style keeps its capitals."""
+    out, pos = [], 0
+    for m in re.finditer(r"(?<![\w-])title\s*=\s*\{", text, re.I):
+        if m.start() < pos:
+            continue
+        depth, i = 1, m.end()
+        while depth:
+            depth += {"{": 1, "}": -1}.get(text[i], 0)
+            i += 1
+        body = text[m.end():i - 1]
+        braced = body.startswith("{") and body.endswith("}") and _balanced(body[1:-1])
+        out += [text[pos:m.end()], body if braced else "{" + body + "}", "}"]
+        pos = i
+    out.append(text[pos:])
+    return "".join(out)
+
+
+def _balanced(s):
+    depth = 0
+    for c in s:
+        depth += {"{": 1, "}": -1}.get(c, 0)
+        if depth < 0:
+            return False
+    return depth == 0
 
 
 def numbers_tex(entries, root=ROOT):

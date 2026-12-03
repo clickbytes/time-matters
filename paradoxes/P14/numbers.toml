@@ -116,3 +116,45 @@ csv = "results/cases.csv"
 where = { case = "S_eta0.01_beta0.01" }
 column = "n_max"
 format = ".0f"
+
+[[number]]
+name = "numPBEVSlowDev"
+csv = "results/cases.csv"
+where = { case = "V_eta0.01_v0.1" }
+column = "max_dev"
+format = ".2e"
+
+[[number]]
+name = "numPBEVSlowDtwo"
+csv = "results/cases.csv"
+where = { case = "V_eta0.01_v0.1" }
+column = "d2_rel_err"
+format = ".2f"
+
+[[number]]
+name = "numPBEVFastDtwo"
+csv = "results/cases.csv"
+where = { case = "V_eta0.01_v0.3" }
+column = "d2_rel_err"
+format = ".2f"
+
+[[number]]
+name = "numPBEVSlowPar"
+csv = "results/cases.csv"
+where = { case = "V_eta0.01_v0.1" }
+column = "par"
+format = ".1f"
+
+[[number]]
+name = "numPBEVFastPar"
+csv = "results/cases.csv"
+where = { case = "V_eta0.01_v0.3" }
+column = "par"
+format = ".1f"
+
+[[number]]
+name = "numPBEEtaBig"
+csv = "results/cases.csv"
+where = { case = "S_eta0.01_beta0.01" }
+column = "eta"
+format = ".2f"

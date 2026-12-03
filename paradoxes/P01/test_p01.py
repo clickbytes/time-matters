@@ -64,3 +64,10 @@ def test_saved_grid_is_reproduced():
         saved = rows[tuple(run.cell(x) for x in key)]
         for column in run.GRID_COLUMNS:
             assert float(saved[column]) == pytest.approx(float(run.cell(fresh[column])), rel=1e-9, abs=1e-9), column
+
+
+def test_review_summaries_are_reproduced(tmp_path):
+    from paradoxes.P01 import summaries
+    fresh = tmp_path / "review.csv"
+    summaries.write(fresh)
+    assert fresh.read_text(encoding="utf-8") == (RESULTS / "review.csv").read_text(encoding="utf-8")

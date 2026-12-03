@@ -31,20 +31,23 @@ detector is a physical interaction and $\gamma=1$ is stroboscopic projective
 detection. Five values of $\gamma$ run from weak to full. The detected
 probability per tick, normalised over ticks, is the first-detection distribution.
 It is compared, in total variation distance, with four references computed on the
-same lattice without a detector: the exact lattice flux, the density at the
-detector (the quantum clock of Maccone and Sacha, \citealt{P02:maccone2020}), the
+same lattice without a detector: the exact lattice flux, the density at the detector (the quantum clock of Maccone and Sacha \citep{P02:maccone2020}, taken in the limit of a point detector, which is the limit meant here; Cavendish et al.\ \citep{P02:cavendish2024} dispute its physical meaning), the
 Kijowski form with the walk dispersion \citep{P02:kijowski1974,P02:kijowski1999},
 and the local kinetic density \citep{P02:echanobe2008}. Twelve states are run:
 eight single packets (two values of $\theta$, two velocities, two widths) and four
 equal-weight superpositions of two velocities, the case where the candidates
 separate most. A distribution is said to follow a candidate only if its distance
-is small and less than half of the next one. An independent replication
-(\texttt{paradoxes/P02/replication.py}) agrees with the main computation. The full
+is below five hundredths and less than half of the next one. The states are listed
+in Table~\ref{tab:p02states}. Dependence on $\gamma$ is read from the distance
+between the distributions at the two couplings $\gamma$ equal to three hundredths
+and to one, against the same threshold of five hundredths. An independent
+implementation (a different solver and 40-digit arithmetic;
+\texttt{paradoxes/P02/replication.py}) agrees with the main computation. The full
 protocol is in \texttt{paradoxes/P02/protocol.md} and the claim is D1-105.
 
 \paragraph{Results.} The first-detection distribution depends on $\gamma$. The
-total variation distance between the distributions at two coupling strengths
-exceeds the threshold of the protocol in \numPACStatesAbove{} of the twelve states,
+total variation distance between the distributions at the two couplings
+(three hundredths and one) exceeds the threshold of five hundredths in \numPACStatesAbove{} of the twelve states,
 with a largest value of \numPACMaxTVWeakStrong. The one state below it is the
 fastest, widest packet at the larger $\theta$ (distance \numPACNarrowTVWeakStrong),
 where all candidates nearly coincide. The detected probability itself grows with
@@ -60,10 +63,19 @@ probability at full coupling to that at a tenth of it lies between
 \numPACPairZeno). The quantum Zeno effect \citep{P02:misra1977} needs the interval
 between measurements to go to zero, and a fixed tick does not do that, so there is
 no continuum Zeno limit here. What a single absorbing site does show is the lattice
-form of Zeno reflection. The independent replication solves it exactly for a plane
+form of Zeno reflection. The independent implementation solves it exactly for a plane
 wave of group velocity $v$ at $\gamma=1$: it is detected with probability
 $2v/(1+v)$, reflected with probability $(1-v)/(1+v)$, and nothing is transmitted.
-Slow carriers are therefore reflected rather than detected. Averaging the detection
+Slow carriers are therefore reflected rather than detected. This formula is
+elementary, the scattering of a plane wave off one perfectly absorbing site, and is
+likely implicit in the literature on walks with absorbing boundaries, which finds
+that an absorbing site partly reflects
+\citep{P02:bach2004,P02:konno2003,P02:kuklinski2019}; a strong absorber reflects in
+general \citep{P02:muga2004cap}, an exactly solvable continuous-time walk shows
+Zeno-like reflection at strong dissipation \citep{P02:riberi2026}, and
+velocity-dependent detection under projective lattice measurement is treated by
+Dhar et al.\ \citep{P02:dhar2015a,P02:dhar2015b}. It is not offered here as a new
+result. Averaging the detection
 probability over the momentum distribution of each packet reproduces the measured
 detected probability at full coupling, to six digits in the case of the larger
 $\theta$ and the larger velocity.
@@ -71,7 +83,7 @@ $\theta$ and the larger velocity.
 \begin{figure}[ht]
 \centering
 \begin{tikzpicture}
-\begin{axis}[width=\linewidth,height=6cm,xlabel={state (row of the table of results)},
+\begin{axis}[width=\linewidth,height=6cm,xlabel={state (row of Table~\ref{tab:p02states})},
   ylabel={detected probability},legend pos=north west,legend cell align=left,
   xtick=data,ymin=0]
 \addplot+[only marks,mark=square*] table[col sep=comma,x expr=\coordindex,y=pdet_0p01]
@@ -80,14 +92,42 @@ $\theta$ and the larger velocity.
   {P02/results/summary.csv};
 \addplot+[only marks,mark=*] table[col sep=comma,x expr=\coordindex,y=pdet_1]
   {P02/results/summary.csv};
-\legend{$\gamma$ weak,$\gamma$ one tenth,$\gamma$ full}
+\legend{$\gamma$ one hundredth,$\gamma$ one tenth,$\gamma$ one}
 \end{axis}
 \end{tikzpicture}
 \caption{Detected probability against the state, for three detector strengths.
-States are the twelve rows of \texttt{P02/results/summary.csv} in file order: eight
-single packets, then four two-packet states.}
+States are the twelve rows of Table~\ref{tab:p02states}, which are the rows of
+\texttt{P02/results/summary.csv} in file order.}
 \label{fig:p02}
 \end{figure}
+
+\begin{table}[ht]
+\centering
+\caption{The twelve states of Figure~\ref{fig:p02}: rest phase $\theta$, group
+velocity $v_0$ of the slower packet and $v_0'$ of the faster one (equal for a single
+packet), and width $\sigma_x$ in sites. Values from
+\texttt{P02/results/summary.csv}.}
+\label{tab:p02states}
+\begin{tabular}{@{}rrrrrl@{}}
+\toprule
+row & $\theta$ & $v_0$ & $v_0'$ & $\sigma_x$ & kind \
+\midrule
+1 & \numPACStateATheta{} & \numPACStateAVslow{} & \numPACStateAVfast{} & \numPACStateASigma{} & single packet \\
+2 & \numPACStateBTheta{} & \numPACStateBVslow{} & \numPACStateBVfast{} & \numPACStateBSigma{} & single packet \\
+3 & \numPACStateCTheta{} & \numPACStateCVslow{} & \numPACStateCVfast{} & \numPACStateCSigma{} & single packet \\
+4 & \numPACStateDTheta{} & \numPACStateDVslow{} & \numPACStateDVfast{} & \numPACStateDSigma{} & single packet \\
+5 & \numPACStateETheta{} & \numPACStateEVslow{} & \numPACStateEVfast{} & \numPACStateESigma{} & single packet \\
+6 & \numPACStateFTheta{} & \numPACStateFVslow{} & \numPACStateFVfast{} & \numPACStateFSigma{} & single packet \\
+7 & \numPACStateGTheta{} & \numPACStateGVslow{} & \numPACStateGVfast{} & \numPACStateGSigma{} & single packet \\
+8 & \numPACStateHTheta{} & \numPACStateHVslow{} & \numPACStateHVfast{} & \numPACStateHSigma{} & single packet \\
+9 & \numPACStateITheta{} & \numPACStateIVslow{} & \numPACStateIVfast{} & \numPACStateISigma{} & two packets \\
+10 & \numPACStateJTheta{} & \numPACStateJVslow{} & \numPACStateJVfast{} & \numPACStateJSigma{} & two packets \\
+11 & \numPACStateKTheta{} & \numPACStateKVslow{} & \numPACStateKVfast{} & \numPACStateKSigma{} & two packets \\
+12 & \numPACStateLTheta{} & \numPACStateLVslow{} & \numPACStateLVfast{} & \numPACStateLSigma{} & two packets \\
+\bottomrule
+\end{tabular}
+\end{table}
+
 
 At weak coupling the distribution follows the density at the detector. In all
 twelve states (\numPACWeakNearestRho{} of them) the density $\rho_D$ is the closest
@@ -97,7 +137,10 @@ the state with the largest $\rho_D$ distance). This is nearly a tautology: to
 first order in $\gamma$ the detected probability at a tick is $\gamma$ times the
 density on the site, by construction of the detector. The flux has a negative part
 of at most \numPACWeakJNegMass, even for the two-packet states, so there is no
-backflow to report on the lattice.
+backflow in these states. The two velocity components start far from the detector
+and no longer overlap at it, so backflow, which needs overlapping components, could
+not appear; this is a property of the chosen states and not a finding about the
+lattice.
 
 At full coupling the distribution follows none of the four candidates (\numPACStrongNone{}
 states follow none). For the first state of the table the distances are

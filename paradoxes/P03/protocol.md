@@ -66,3 +66,23 @@ places D1-099 in the literature.
 
 Ring N_s ≤ 64 and N_t ≤ 64 (dense linear algebra), full run within 5 minutes,
 tests within 60 s. The full run is `uv run python -m paradoxes.P03.run`.
+
+## Addendum 2026-12-03 (after the referee report, wave 6)
+
+Frozen text above is unchanged. This addendum records what the run did and fixes
+one sign convention.
+
+- The frozen H3 map is n ↦ τ = n·∂ω/∂θ, with equality of the conditional states to
+  1e−10. The literal map (E1, D1-099 state read at s = +nR, kernel ⟨s|θ⟩ = e^{iθs})
+  does not meet that equality at rest: it holds only up to a global phase
+  (phase-free 9.1e−16, raw 2.6). The Page–Wootters phase is e^{−iωn}, opposite in
+  sign to the kernel.
+- A matched sign, E2 (D1-099 state read at s = −nR), was added after the first
+  run. It meets the frozen equality at rest (raw 5.2e−15). E3 (read along the
+  centre of the packet at s = nR, t = n) was added as a third reading.
+- One convention is used from now on in the chapter, the README and the registry:
+  the carried time is s = nR with R = ∂ω/∂θ, the kernel is e^{iθs}, E1 reads at
+  s = +nR, E2 at s = −nR. The "−n dω/dθ" of D1-106 is the E2 reading.
+- Scope of H3 at rest: the equality follows from ω(0, θ) = θ (R = 1), so it is an
+  identity and not an independent test. Wording of the verdict: the walk is a
+  Page–Wootters history only where U^{N_t} = 1 (or with an open clock).

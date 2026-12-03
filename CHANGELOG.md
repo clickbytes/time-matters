@@ -7,7 +7,12 @@ and have no tags.
 
 ## Unreleased
 
-Nothing yet.
+An outside referee read the supplement of 0.10.54 and asked for a major revision ([reviews/0.10.55.md](reviews/0.10.55.md), 39 findings, 38 accepted). No new calculation was needed and nothing changes the hypothesis.
+
+- P01: the three questions on the carried clock (positive, below the Larmor time, no signal outside the light cone) follow from the definition of that clock and from the step; the chapter now says so and gives the two-line argument. The Larmor time is no longer called coordinate time, the out-of-plane times are reported, and the reshaping resolution is credited to Landauer and Martin and to Chiao and Steinberg.
+- P14: the law of Zych et al. holds for packets at rest, a weak test; for moving packets it fails as frozen. The frozen verdict (new) and the verdict after review (known from the literature on clock interferometry) are given side by side, with an addendum to the protocol.
+- P02: the formula 2v/(1+v) is attributed to the absorbing-walk literature as elementary. P03: the history state holds on periodic rings, and the sign convention is fixed. P04: the uniform-error echo is described as dephasing in an integrable walk.
+- The supplement gains a section on the model and notation, defines its four verdicts and lists only cited works, with titles that keep their capitals. Claims D1-104 to D1-108 have corrected notes.
 
 ## 0.10.54 — 2026-12-03
 

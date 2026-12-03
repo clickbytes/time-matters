@@ -94,3 +94,7 @@ proposed for 0.11.
 6. The test `test_the_protocol_is_committed_before_the_first_result` in `tests/test_supplement.py`
    fails while the results are uncommitted (its `min()` of an empty list); it passes once the results
    are committed after the protocol.
+
+## Addendum 2026-12-03 (referee report)
+
+The plane-wave result 2v/(1+v) (detected) and (1-v)/(1+v) (reflected) is elementary and likely implicit in the absorbing-walk literature (see literature.md); novelty is likely known, not new. The quantum clock of Maccone and Sacha is used in the point-detector limit; Cavendish et al. dispute its physical meaning. The absence of backflow holds for the chosen states only, whose components no longer overlap at the detector.

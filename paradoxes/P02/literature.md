@@ -177,3 +177,7 @@ A verdict "the lattice reproduces Kijowski" would need a Dirac Kijowski distribu
 - **Content of [leon1997], [muga1999], [kiukas2012], [lahiri2019], [muga2008pulsed], [beau2024], [naidon2026pra], [shukla2025], [kiss2009]**: only titles/abstracts or Crossref records read.
 - A claim that the Polya number of Hadamard-type coined walks is independent of coin and initial state was surfaced by a search summary; the source was not confirmed and is not used.
 - Gaussian closed forms for Pi_K and J: not found in the sources read.
+
+## Addendum 2026-12-03 (referee report)
+
+Absorbing-walk precedents for the plane-wave result 2v/(1+v) (an elementary formula, likely implicit there, not a new finding): Bach, Coppersmith, Goldschen, Joynt, Watrous, J. Comput. Syst. Sci. 69, 562 (2004), doi 10.1016/j.jcss.2004.03.005; Konno, Namiki, Soshi, Sudbury, J. Phys. A 36, 241 (2003), doi 10.1088/0305-4470/36/1/316; Kuklinski and Kon, arXiv:1905.04239 ("Absorption probabilities of quantum walks"; the reviewer called it Ambainis et al., but Ambainis et al. 2001 is the work it extends); Muga, Palao, Navarro, Egusquiza, Phys. Rep. 395, 357 (2004), doi 10.1016/j.physrep.2004.03.002; Riberi, arXiv:2605.08056 (2026), a continuous-time walk with Zeno-like reflection; Dhar et al. (dhar2015a, dhar2015b). DOIs checked against Crossref; arXiv ids checked against the arXiv listing.

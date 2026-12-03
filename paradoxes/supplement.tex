@@ -33,33 +33,52 @@
 The paper of the programme states what the lattice model of HRCM shows about
 time carried by matter. This supplement puts the model to a different test: a
 catalogue of paradoxes of physics that are open or disputed, and, for each one
-the model can reach, a calculation that ends in one of three verdicts. The model
-says something the literature does not and it can be tested (\verdict{new}); it
-reproduces an existing answer under another name (\verdict{known}); or it has no
-means to address the question (\verdict{out-of-reach}). The second and third
-verdicts are results, not failures. Five paradoxes are computed on the walk.
-Tunnelling time: the clock a carrier holds keeps running under a barrier, never
-backwards and never faster than coordinate time, at the rate
-$\tan\omega/\tan\theta_b$ in an opaque barrier, while the phase time
-saturates and the front respects the light cone. Time of arrival: the detection
-times depend on the detector, as in ordinary quantum mechanics. Problem of
-time: the walk is a Page--Wootters history. Arrow of time: the walk is
-reversible. Quantum twin paradox: the carried clock loses visibility as Zych
-et al.\ predict. Four verdicts are \verdict{known} and one \verdict{out-of-reach};
+the model can reach, a calculation that ends in a verdict (Section~\ref{sec:rules}).
+The second and third verdicts, \verdict{known} and \verdict{out-of-reach}, are
+results, not failures. Five entries are computed on the walk: four open paradoxes
+and one untested prediction. Tunnelling time: the clock a carrier holds, defined
+as the response of the transmitted phase to the rest phase, stays positive and
+below the Larmor time under a barrier, running at the rate
+$\tan\omega/\tan\theta_b$ in an opaque one; these properties follow from the
+definition of that clock and from the light cone of the step, and the
+calculation confirms them, while the phase time saturates as in the Hartman
+effect. Time of arrival: the detection times depend on the detector, as in
+ordinary quantum mechanics. Problem of time: on rings where the walk is
+periodic its evolution is a Page--Wootters history, and the fifth coordinate of
+the model is the Page--Wootters clock only for a carrier at rest. Arrow of time:
+the walk is reversible and has no arrow; the error that destroys the return is
+computed. Quantum twin paradox: for packets at rest the visibility follows the
+law of Zych et al., a weak test; for moving packets that law fails as frozen,
+and the walk follows ordinary wave-packet kinematics, which the literature
+describes. Four verdicts are \verdict{known} and one is \verdict{out-of-reach};
 nine further paradoxes are out of reach or solved. Nothing here changes the
 hypothesis, and no effect beyond standard physics is predicted.
 \end{abstract}
 
 \section{Rules}
+\label{sec:rules}
 
-\paragraph{Calculations.} Every calculation is done in Python, in the package
-\texttt{hrcm} of the repository, and is covered by tests. Its results are
-written to a CSV file next to the study note. The numbers in this document are
-macros generated from those files by \texttt{build.py}; none is typed by hand.
+\paragraph{Verdicts.} Each entry ends in one of four verdicts. \verdict{new}: the
+model says something the literature does not, and it can be tested.
+\verdict{known}: the model reproduces an existing answer, possibly under another
+name. \verdict{out-of-reach}: the model has no means to address the question of
+the paradox; a calculation may still be made on a related question it can reach,
+and that calculation then has its own claim. \verdict{solved}: the paradox is
+resolved in the literature and is listed for completeness.
+
+\paragraph{Calculations.} Every calculation is done in Python, in the folder
+\texttt{paradoxes/<id>/} of the repository, with the library \texttt{hrcm}, and
+is covered by tests. Its results are written to CSV files in the same folder. The
+numbers in this document are macros generated from those files by
+\texttt{build.py}; none is typed by hand. Where a chapter speaks of an independent
+implementation, a second program was written from the protocol alone, without the
+code of the first, and compared with it.
 
 \paragraph{Protocol before numbers.} Before a calculation runs, its protocol,
 with the quantities, the grid and the thresholds that decide the verdict, is
-committed. An outcome that misses a threshold is reported as it is.
+committed. An outcome that misses a threshold is reported as it is. A change
+after the results is appended to the protocol as a dated addendum and named in
+the chapter.
 
 \paragraph{The question first.} Each chapter names, before its calculation, the
 question of the hypothesis it bears on and the outcome that would change the
@@ -68,8 +87,41 @@ literature. This is the rule the programme adopted in version 0.10.45 against
 drift away from its core questions.
 
 \paragraph{Claims.} A result enters the claim registry of the programme with its
-tests, like any other result. A verdict of \verdict{new} that would change the
-text of the hypothesis is proposed for a minor version and decided by the author.
+tests, like any other result; claims are named D1-103 and so on. A verdict of
+\verdict{new} that would change the text of the hypothesis is proposed for a
+minor version and decided by the author.
+
+\paragraph{Data and code.} The repository is
+\url{https://github.com/clickbytes/time-matters}; this document belongs to the
+tag \texttt{hrcm-\hrcmversion}. The registry of claims is in
+\texttt{registry/}, and each paradox has a folder with its protocol, code, tests,
+results and sources.
+
+\section{Model and notation}
+\label{sec:model}
+
+The model is a quantum walk on a line of sites $x\in\mathbb{Z}$. The state at a
+site has two components, an upper one $u$ and a lower one $d$. One tick of the
+clock is the step $U=S\,C(\theta)$. The coin $C(\theta)=\exp(-i\theta X)$, with
+$X$ the Pauli matrix that exchanges the two components, mixes them; the shift $S$
+moves the upper component one site to the right and the lower one one site to
+the left. The angle $\theta$ is the rest phase: the phase per tick of a carrier
+at rest, and the mass in lattice units. It may depend on the site, which is how
+barriers and fields are made.
+
+A plane wave of momentum $k$ has the quasi-energy $\omega$ per tick, with
+\begin{equation}
+\cos\omega=\cos k\cos\theta, \qquad \theta\le\omega\le\pi-\theta .
+\end{equation}
+Its group velocity is $v=\partial\omega/\partial k=\sin k\cos\theta/\sin\omega$,
+never above one site per tick: the step has a strict light cone. The rate of the
+carried clock, the response of the quasi-energy to the rest phase, is
+$\partial\omega/\partial\theta=\tan\theta/\tan\omega$. In the limit of small
+$k$, $\theta$ and $\omega$ the walk becomes the Dirac equation in one dimension,
+with mass $m$, energy $E$ and momentum $p$ proportional to $\theta$, $\omega$ and
+$k$; the rate of the carried clock then becomes $m/E$, the proper time per unit
+of coordinate time. A quasi-energy in the gap, $\omega<\theta$, has no real
+momentum; there the wave decays, which is tunnelling.
 
 \section{Catalogue}
 
@@ -80,7 +132,6 @@ text of the hypothesis is proposed for a minor version and decided by the author
 \input{generated/untested.tex}
 
 \ifnum\hrcmhasbib=1
-\nocite{*}
 \bibliographystyle{unsrtnat}
 \bibliography{generated/references}
 \fi

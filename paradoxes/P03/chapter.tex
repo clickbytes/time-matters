@@ -34,9 +34,13 @@ explicitly. Twenty random readings are used, and a second set of twenty chosen t
 reachable by the walk. For the third part (H3), one carrier is placed in a
 superposition of two rest phases, that is two masses. The Page--Wootters conditional
 state at clock reading $n$ is compared with the conditional state of the D1-099
-description at carried time $s$, after the map $s=nR$ with
-$R=\partial\omega/\partial\theta$, in three readings of the map (E1 literal, E2 with
-the opposite sign, E3 along the centre of the packet). The tolerance of the protocol
+description at carried time $s$, after the map $n\mapsto s=nR$ with
+$R=\partial\omega/\partial\theta$, in three readings of the map. The carried time
+is the Fourier variable of the mass label with kernel $\langle s|\theta\rangle=e^{i\theta s}$,
+while the Page--Wootters phase is $e^{-i\omega n}$. The readings are E1, the literal
+map, with the D1-099 state read at $s=+nR$; E2, the matched sign, read at $s=-nR$;
+and E3, read along the centre of the packet at $s=nR$ and coordinate time $t=n$.
+This sign convention is used throughout. The tolerance of the protocol
 only decides equal or not equal. The claim is D1-106; the protocol is
 \texttt{paradoxes/P03/protocol.md}.
 
@@ -46,7 +50,11 @@ equal $U^n\psi$ to \numPADHoneCondStates, and on rings with a finite period (for
 example $\theta=\pi/4$ on four sites, where $U^{\numPADHoneMinPeriodFour}=1$) the
 defect falls to \numPADHoneCommensurateDefect. A generic ring is not closed by a
 clock of $N_t$ ticks: the defect on the grid reaches \numPADHoneLargestGridDefect.
-This is the walk history state of Lomoc et al. \citep{P03:lomoc2022}.
+This is the walk history state of Lomoc et al. \citep{P03:lomoc2022}. The walk is
+therefore a Page--Wootters history only on rings where $U^{N_t}=1$ (or with an open
+clock); on a generic ring the cyclic history state does not solve the constraint.
+The walk also has an external tick by construction, so building a history state from
+it says nothing about the timelessness of the Wheeler--DeWitt equation.
 
 The objection of Kucha\v{r} appears as expected: the naive probability is
 \numPADHtwoNaiveMax{} for every reading with $n_2\neq n_1$. With a memory qubit the
@@ -60,7 +68,11 @@ a largest probability of \numPADHtwoReachableMaxProbability, and the same agreem
 For the fifth coordinate, the comparison depends on the carrier. For a carrier at
 rest the conditional state of D1-099 equals the Page--Wootters one with the
 rest-phase count as clock: to \numPADHthreeRestRaw{} with the matched sign of the map
-(E2), and to \numPADHthreeRestPhaseFree{} up to a global phase with the literal map.
+(E2). The literal map (E1) does not meet the frozen equality of the protocol: it
+agrees only up to a global phase (to \numPADHthreeRestPhaseFree), and the matched sign
+had to be added after the first run (see the addendum to the protocol). At rest the
+equality is an identity and not a test, because $\omega(0,\theta)=\theta$, so $R=1$ and
+the map is the identity on the rest phase.
 For a moving carrier it does not (Figure~\ref{fig:p03}): the distance after removing
 a global phase with the matched sign is \numPADHthreeMovingMatched{} at one of the
 two momenta tried and \numPADHthreeQuarterMatched{} at the other, and
@@ -71,9 +83,11 @@ zero at rest, where $\omega=\theta$ is linear, and \numPADHthreeOmegaMismatchEig
 and \numPADHthreeOmegaMismatch{} at the two moving momenta; since $\omega$ is not
 linear in $\theta$, one map cannot serve two masses. At the momentum where $\omega$
 does not depend on $\theta$ the two coincide (\numPADHthreeZeroRate), trivially.
-Along the centre of the packet the D1-099 conditional state is frozen at rest
-(distance \numPADHthreeFrozenRest{} from the Page--Wootters state), because the
-carried time of the worldline cancels the phase.
+In the third reading (E3) the D1-099 state is followed along the centre of the
+packet, so the carried time of that worldline cancels the phase: for a carrier at rest
+the conditional state then does not change with the tick, whereas the Page--Wootters
+conditional state does, and the distance between them is
+\numPADHthreeFrozenRest{} (up to a global phase).
 
 \begin{figure}[ht]
 \centering
@@ -112,7 +126,7 @@ names it only as a direction.
 the packet nor the way of comparing a state with a mass label with a conditional
 state, so these choices were made and are reported. The distances are between
 unnormalised vectors and also between vectors up to a global phase; the literal
-map has the opposite sign to the Page--Wootters phase, and the matched sign
-had to be added. Rest means a plane wave, with no packet width. The ring is at most
+map ($s=+nR$) has the opposite sign to the Page--Wootters phase, and the matched sign
+($s=-nR$, E2) had to be added. Rest means a plane wave, with no packet width. The ring is at most
 a few dozen sites and the clock is cyclic, so readings above $N_t-1$ do not exist.
 Nothing here tests whether the fifth coordinate is physical.

@@ -98,3 +98,7 @@ result is a split, to be decided by the author.
   opposite sign to PW's e^{−iωn} (E1); the sign-flipped map is E2 and the comoving reading E3. "Carrier at rest" is
   the plane wave k = 0 (no packet width). For a moving carrier R is taken at the mean θ; R = 0 at k = π/2 is degenerate
   (ω does not depend on θ) and is listed apart. Whether to compare raw vectors or rays is not fixed; both are reported.
+
+## Addendum 2026-12-03 (referee report)
+
+Sign convention: carried time s = nR, R = d omega / d theta, kernel exp(i theta s); E1 reads at s = +nR, E2 at s = -nR (the matched sign, added after the first run), E3 along the centre at s = nR, t = n. E1 does not meet the frozen equality at rest (only up to a global phase). The walk is a Page-Wootters history only where U^{N_t} = 1; equality at rest follows from omega(0, theta) = theta.

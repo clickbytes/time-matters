@@ -188,3 +188,10 @@ def test_the_latex_sources_are_ascii():
     for path in [root / "supplement.tex", *root.glob("P*/chapter.tex")]:
         bad = sorted({c for c in path.read_text(encoding="utf-8") if ord(c) > 127 or (ord(c) < 32 and c != "\n")})
         assert not bad, f"{path.name}: write {bad} as LaTeX commands"
+
+
+def test_titles_are_braced_once_so_the_style_keeps_capitals():
+    assert supplement.protect_titles("title = {Hartman effect}, booktitle = {A}") == \
+        "title = {{Hartman effect}}, booktitle = {A}"
+    assert supplement.protect_titles("title={{Already}}") == "title={{Already}}"
+    assert supplement.protect_titles("title = {{A} and {B}}") == "title = {{{A} and {B}}}"

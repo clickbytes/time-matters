@@ -52,3 +52,7 @@ Classifying the result honestly. The three regimes of §2 are those of a chaotic
 - Scholarpedia citation for [goussev2012] (volume, number, DOI): scholarpedia.org returned an expired certificate; the arXiv record is used.
 - What [peres1984], [jalabert2001], [cucchietti2003], [safranek2019] establish beyond their titles: from memory.
 - The regime classification for the walk in the last section is my inference, not a published result.
+
+## Addendum 2026-12-03 (referee report)
+
+Uniform error: dephasing in a translation-invariant (integrable) system, Gaussian then a slow non-exponential tail; Peres 1984 and Prosen and Znidaric, J. Phys. A 35, 1455 (2002), doi 10.1088/0305-4470/35/6/309. Disordered error: golden rule, Jacquod, Silvestrov, Beenakker, PRE 64, 055203(R) (2001), doi 10.1103/PhysRevE.64.055203. Jalabert and Pastawski concern classically chaotic systems. Loschmidt echo in quantum walks: Omanakuttan and Lakshminarayan, PRE 103, 012207 (2021); Lomoc et al. is about history states, not echoes. DOIs checked against Crossref.

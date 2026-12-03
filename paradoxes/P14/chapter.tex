@@ -3,9 +3,12 @@
 
 \paragraph{The paradox.} A clock sent along two paths at once, with different
 proper times on the two paths, should lose the visibility of its interference
-fringes in proportion to the difference of the proper times
-\citep{P14:zych2011}. The effect has not been measured with a genuine internal
-clock.
+fringes. The visibility is $V=|\cos(\Delta E\,\Delta\tau/2\hbar)|$, with $\Delta E$
+the energy gap of the internal clock and $\Delta\tau$ the difference of the
+proper times; it is periodic in $\Delta\tau$ and not proportional to it
+\citep{P14:zych2011}. A which-path clock with an artificial time-dilation
+analogue has been realised with a spin-state atom \citep{P14:margalit2015}; the
+gravitational effect has not been measured with a genuine internal clock.
 
 \paragraph{The question it bears on.} Whether a carrier whose internal state is a
 superposition of two rest phases reproduces this visibility, with the phase
@@ -28,34 +31,53 @@ exactly in momentum space, which is the limit of an arbitrarily large ring. The
 controls (no splitting, no difference between the paths) give visibility one to
 machine precision and pass. The agreement thresholds were fixed before the run.
 
-\paragraph{Results.} Case S agrees with Zych et al. Over \numPBENMax{} ticks the
+\paragraph{Results.} Case S agrees with the prediction. Over \numPBENMax{} ticks the
 largest departure of the visibility from the prediction is \numPBEDoneSMax{} in
-the largest case, and the first zero of the visibility falls within
-\numPBEDtwoSMax{} (relative) of the predicted one (Figure~\ref{fig:p14}, left).
+the largest case (Figure~\ref{fig:p14}, left). This is a weak test: at zero
+momentum the phase carried by the walk equals the rest phase itself, so the
+agreement shows that the rest phase is carried, and within the run the total
+loss of visibility is only of order \numPBESBigEffect{}. The first zero of the
+visibility is reached only by extrapolation, so its agreement to \numPBEDtwoSMax{}
+(relative) with the predicted zero is a check of the algebra of the carried
+phases, not of an observed fringe.
+
 Case V did not pass the frozen rules. For the packet moving against the one at
-rest, the visibility departs from the $|\cos|$ law, with the largest departure
-\numPBEDoneVMax{} against a threshold set at one part in a thousand, and the
-first zero was off by \numPBEDtwoVMax{} in the worst case (Figure~\ref{fig:p14},
-right). By the rule fixed in the protocol the result was the verdict \emph{new},
+rest, the visibility departs from the $|\cos|$ law at both velocities,
+\numPBEVSlowPar{} and \numPBEVFastPar{} in the units of the walk. The largest departure is
+\numPBEVSlowDev{} at \numPBEVSlowPar{} and \numPBEVFastDev{} at \numPBEVFastPar{} (largest splitting),
+against a threshold of one part in a thousand. The first zero is off by the
+relative error \numPBEVSlowDtwo{} at \numPBEVSlowPar{} and \numPBEVFastDtwo{} at \numPBEVFastPar{}
+(relative to the predicted zero tick; the threshold was one percent).
+By the rule fixed in the protocol the frozen outcome was the verdict \emph{new},
 pending review.
 
-The review was an independent replication in real space. It explained the
-disagreement fully by wave-packet kinematics that the prediction of the protocol
-had omitted: the coherent average over the momenta of the packet, the different
-group velocities of the two internal levels, and the overlaps of the spinors. A
-prediction that keeps these three effects reproduces the walk to $10^{-12}$ in
-the cases of V (D1-108). The disagreement is therefore a property of the
-prediction as frozen and not of the carried clock, and the frozen verdict was
-revised after review, not by changing the threshold.
+After review the verdict is \emph{known by literature}. The two are stated side
+by side. Frozen: \emph{new} for case V, by the rule of the protocol, with the
+threshold unchanged. After review: \emph{known}, because the kinematic and
+recoil corrections to clock interferometry, which make the simple $|\cos|$ law
+with the carried proper time fail for moving packets, are described in
+\citet{P14:roura2020} and \citet{P14:loriani2019}. The review was an
+independent implementation in real space. A prediction that keeps the coherent
+average over the momenta of the packet, the different group velocities of the two
+internal levels and the overlaps of the spinors reproduces the walk to
+$10^{-12}$ in the cases of V (D1-108). That extended prediction is in effect the
+exact overlap of two Gaussian evolutions, so the agreement is a consistency check
+of the computation and not a test. What case V shows is that the simple
+$|\cos|$ law with the carried proper time fails for moving packets, as the cited
+works describe.
 
 \begin{figure}[htbp]
 \centering
 \begin{tikzpicture}
-\begin{axis}[width=6cm, height=6cm, xlabel={tick $n$}, ylabel={visibility}, title={case S}, legend pos=south west, legend style={font=\scriptsize}]
-\addplot[blue, thick, skip coords between index={364}{2912}]
-  table[col sep=comma, x=n, y=V] {P14/results/visibility.csv};
-\addplot[red, dashed, skip coords between index={364}{2912}]
-  table[col sep=comma, x=n, y=V_Z] {P14/results/visibility.csv};
+\begin{axis}[width=6cm, height=6cm, xlabel={tick $n$}, ylabel={$1-V$}, ymode=log, title={case S}, legend pos=south east, legend style={font=\scriptsize}]
+\addplot[blue, thick, unbounded coords=discard,
+  x filter/.code={\ifnum\coordindex<1092 \def\pgfmathresult{inf}\fi
+    \ifnum\coordindex>1455 \def\pgfmathresult{inf}\fi}]
+  table[col sep=comma, x=n, y expr=1-\thisrow{V}] {P14/results/visibility.csv};
+\addplot[red, dashed, unbounded coords=discard,
+  x filter/.code={\ifnum\coordindex<1092 \def\pgfmathresult{inf}\fi
+    \ifnum\coordindex>1455 \def\pgfmathresult{inf}\fi}]
+  table[col sep=comma, x=n, y expr=1-\thisrow{V_Z}] {P14/results/visibility.csv};
 \legend{walk, $|\cos(\Delta\varphi/2)|$}
 \end{axis}
 \begin{axis}[at={(8cm,0)}, width=6cm, height=6cm, xlabel={tick $n$}, title={case V}]
@@ -66,28 +88,31 @@ revised after review, not by changing the threshold.
 \end{axis}
 \end{tikzpicture}
 \caption{Visibility of the interference of a carrier with two rest phases
-against the tick. Left: packets at rest at two field strengths (smallest case),
-where the walk and the prediction coincide. Right: one packet at rest and one
-moving, where the plain prediction departs from the walk by wave-packet
+against the tick. Left: loss of visibility $1-V$ (logarithmic axis) for packets at rest at two
+field strengths, in the largest case of S (both fractions equal to \numPBEEtaBig{}), where the walk
+and the prediction coincide; the loss stays far below one within the run. Right: one packet at rest and one
+moving (velocity \numPBEVFastPar{}), where the plain prediction departs from the walk by wave-packet
 kinematics.}
 \label{fig:p14}
 \end{figure}
 
 The change-of-units map of D3-015 gives the first zero of the visibility for
-strontium atoms at one metre of height as \numPBEStrontiumSeconds{} seconds, to
-the digits stated there. This checks the map and not the walk.
+strontium atoms at one metre of height as \numPBEStrontiumSeconds{} seconds.
+This checks the map and not the walk.
 
 \paragraph{Verdict.} \verdict{known}. The carried clock gives the which-path loss
 of visibility of Zych et al. without an added rule: the internal clock is a rest
 phase, so the which-path information is already in the carried time. The
-claim is recorded as a reformulation (D1-108). The frozen rules gave \emph{new}
-for case V; the review showed that this came from the omitted kinematics of the
-packets, and the final verdict is \emph{known}.
+claim is recorded as a reformulation (D1-108). Frozen outcome: \emph{new} for
+case V. Post-review verdict: \emph{known}, by the literature on kinematic and
+recoil corrections \citep{P14:roura2020,P14:loriani2019}; the threshold was not
+changed.
 
-\paragraph{Limits.} Case S is a weak test: within \numPBENMax{} ticks the largest
-loss of visibility is only of order \numPBESBigEffect{}, far from the first
-zero. The first zero is reached only by extrapolation of the carried phases,
-which is a check of the algebra and not of an observed fringe. Case V agrees
-only with the corrected prediction, which was found after the disagreement and
-was not frozen in advance. The strontium number tests the map of units, not the
+\paragraph{Limits.} Case S is a weak test: at zero momentum the carried phase is the rest phase,
+and within \numPBENMax{} ticks the largest loss of visibility is only of order
+\numPBESBigEffect{}, far from the first zero. The first zero is reached only by
+extrapolation of the carried phases, which is a check of the algebra and not of
+an observed fringe. Case V agrees only with the extended prediction, which was
+found after the disagreement, was not frozen in advance and is in effect the
+exact overlap of two Gaussian evolutions. The strontium number tests the map of units, not the
 walk, and nothing here measures a real internal clock.

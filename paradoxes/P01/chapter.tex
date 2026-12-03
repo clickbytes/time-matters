@@ -6,9 +6,13 @@ particle could not cross. How long it spends inside has no single answer: the
 dwell time, the phase (Wigner) time and the Larmor time differ
 \citep{P01:buttiker1983,P01:hauge1989,P01:landauer1994}. The phase time stops
 growing with the length of an opaque barrier, so that the implied speed exceeds
-any bound (the Hartman effect, \citealp{P01:hartman1962}); the resolution
-usually given is that the delay is a reshaping of the packet and not a signal
-\citep{P01:winful2006}. A Larmor clock built into rubidium atoms measured a
+any bound (the Hartman effect, \citealp{P01:hartman1962}); two
+resolutions are given. One holds that the delay is a reshaping of the packet,
+the front being filtered, and not a signal \citep{P01:landauer1994,P01:chiao1997}.
+The other, by Winful, holds that the group delay is the lifetime of energy stored
+in the barrier and escaping through both ends, not a transit time, and that the
+Hartman effect is the saturation of that stored energy \citep{P01:winful2006}.
+A Larmor clock built into rubidium atoms measured a
 traversal time in 2020 \citep{P01:ramos2020}; what that number means remains
 disputed.
 
@@ -16,7 +20,8 @@ disputed.
 ordinary count of ticks (D1-064). The frozen protocol asks three things about
 the clock a carrier holds inside a barrier, where it has no classical
 worldline. Q1: is the carried time non-negative? Q2: is it never larger than
-the coordinate time spent there? Q3: does any clock reading imply a signal
+the Larmor (in-plane, B\"uttiker) time, one of several candidates for the time
+spent there? Q3: does any clock reading imply a signal
 outside the light cone of the walk? A failure of Q1 or Q2 in any case would
 require a qualification of the statement that time is carried by matter.
 
@@ -30,81 +35,134 @@ of which \numPABOpaqueCases{} are opaque (transmission below $10^{-2}$).
 Three clocks are compared on the same states. The dwell time $\tau_D$ is the
 expected number of ticks spent on the barrier sites. The phase time $\tau_\varphi$
 is the response of the transmitted phase to the quasi-energy. The Larmor
-(B\"uttiker) time $\tau_y$ is the response of the transmitted phase to a
-potential on the barrier sites \citep{P01:buttiker1983}. The carried time
-$\tau_\theta = -\partial \arg t/\partial\theta_b$ is the response of the
-transmitted phase to the rest phase inside the barrier; it is the clock of the
+(in-plane, B\"uttiker) time $\tau_y$ is the response of the transmitted phase to a
+potential on the barrier sites \citep{P01:buttiker1983}; its out-of-plane
+partner $\tau_z$ is the response of the spin component along the field, and the
+B\"uttiker traversal time is the modulus $(\tau_y^2+\tau_z^2)^{1/2}$. The carried
+time $\tau_\theta = -\partial \arg t/\partial\theta_b$ is the response of the
+transmitted phase to the rest phase inside the barrier, and $\tau_{\theta z}$ is
+its out-of-plane partner. The carried time is the clock of the
 carrier itself, and in this model it is the B\"uttiker clock coupled to the mass
-term (the scalar density) instead of the potential. Derivatives are central
+term (the scalar density) instead of the potential. A clock read as the response
+of a phase to a perturbation of an arbitrary operator is the general Larmor-type
+construction of \citet{P01:sokolovski1987} and \citet{P01:leavens1989}; the
+carried time is a special case of it. The nearest earlier work on tunnelling times
+of a walk is the continuous-time walk of \citet{P01:ni2023}; no discrete-time
+Wigner or Larmor study was found. Derivatives are central
 differences, each repeated at a second step and required to agree. Controls
 (unitarity, the free barrier, two sum rules, the continuum limit and the light
-cone) are fixed before any decision is read, and all of them pass. A second agent
-replicated the scattering problem with an open-system solver in high-precision
-arithmetic.
+cone) are fixed before any decision is read, and all of them pass. An independent
+implementation (an open-system solver in high-precision arithmetic) replicated
+the scattering problem.
 
-\paragraph{Results.} Q1 holds: the carried time is positive in every case, with
-\numPABNegativeCarried{} negative cases (smallest value \numPABMinCarried{} ticks,
-and \numPABMinCarriedOpaque{} in opaque cases). Q2 holds: the carried time never
-exceeds the Larmor time (\numPABFasterCarried{} cases), and the ratio
-$\tau_\theta/\tau_y$ lies between \numPABMinCarriedOverLarmor{} and
-\numPABMaxCarriedOverLarmor{}. In opaque barriers it lies between
-\numPABMinCarriedOverLarmorOpaque{} and \numPABMaxCarriedOverLarmorOpaque{}, and
-it is a distinct clock: it differs from the Larmor time by up to
-\numPABRelLarmor{} in relative terms in the opaque cases. The Hartman effect
+\paragraph{Results.} The three questions are answered by the numbers below, but
+they are consequences of the definition of the carried clock and of the step,
+checked numerically; they are not independent tests of the hypothesis (see the
+argument after Figure~\ref{fig:p01grid}). Q1 holds: the carried time is positive in
+every case, with \numPABNegativeCarried{} negative cases (smallest value
+\numPABMinCarried{} ticks, and \numPABMinCarriedOpaque{} in opaque cases). Q2 holds
+against the Larmor time $\tau_y$ and against nothing else: the carried time never
+exceeds it (\numPABFasterCarried{} cases), and the ratio $\tau_\theta/\tau_y$ lies
+between \numPABMinCarriedOverLarmor{} and \numPABMaxCarriedOverLarmor{}. In opaque
+barriers it lies between \numPABMinCarriedOverLarmorOpaque{} and
+\numPABMaxCarriedOverLarmorOpaque{}. The out-of-plane times, which the protocol
+defines and which B\"uttiker expected to dominate in opaque barriers, behave
+differently: over the opaque cases the ratio $\tau_{\theta z}/\tau_z$ lies between
+\numPABThetazOverZMin{} and \numPABThetazOverZMax{}, so the carried out-of-plane
+time is not bounded by $\tau_z$. Against the B\"uttiker modulus
+$(\tau_y^2+\tau_z^2)^{1/2}$ the carried time is at most a fraction
+\numPABCarriedOverModulusMax{} in the opaque cases. Because $\tau_y$ saturates
+with $L$ (below) while $\tau_z$ grows, the statement that the carried time is
+never larger than the time spent in the barrier is a statement about $\tau_y$.
+
+Identification (D5). In the opaque cases the largest relative difference of
+$\tau_\theta$ from the Larmor time is \numPABRelLarmor{}, from the dwell time
+\numPABRelDwell{} and from the phase time \numPABRelPhase{}. The frozen rule calls
+$\tau_\theta$ a distinct clock if each of these exceeds one percent in at least
+half of the opaque cases; the fractions of opaque cases above one percent are
+\numPABFracLarmor{} (Larmor), \numPABFracDwell{} (dwell) and \numPABFracPhase{}
+(phase), so the carried clock is distinct under the rule.
+
+The Hartman effect
 appears as expected (Figure~\ref{fig:p01grid}): in \numPABHartmanSaturating{} of
 \numPABHartmanPairs{} opaque pairs the phase time at double the length changes
 by a factor of at most \numPABHartmanRatio{} when the barrier grows from sixteen
 to thirty-two sites, the carried time by at most \numPABHartmanRatioCarried{} and
 the Larmor time by at most \numPABHartmanRatioLarmor{}. The phase time is shorter
 than the light-crossing time $L$ in \numPABFastPhase{} of the \numPABGridCases{}
-cases (\numPABFastPhaseOpaque{} of the \numPABOpaqueCases{} opaque ones), the
-dwell and Larmor times in \numPABFastDwell{}. Yet the amplitude beyond the light
-cone of the walk is exactly zero (leak \numPABLightConeLeak{}), so Q3 holds: the
-apparent superluminal delay is reshaping of the packet, not a signal.
+cases (\numPABFastPhaseOpaque{} of the \numPABOpaqueCases{} opaque ones), and the
+Larmor time in \numPABFastLarmor{}. The dwell time is also below $L$ in
+\numPABFastDwell{} cases, but it is not counted as apparently faster than light:
+it is the occupation of the barrier divided by the incident flux, averaged over
+transmitted and reflected particles, so a small value in an opaque barrier means a
+small occupation and not a fast crossing; it is not a velocity. Yet the amplitude
+beyond the light cone of the walk is exactly zero (leak \numPABLightConeLeak{}), so
+Q3 holds: the delay is not a signal. Whether the delay is a reshaping of the
+packet, as Landauer and Martin and Chiao and Steinberg argue, or a stored-energy
+lifetime, as Winful argues, is not tested here: the packet requirement below
+failed.
 
 \begin{figure}[htbp]
 \centering
 \begin{tikzpicture}
 \begin{axis}[width=12cm, height=7cm, xmode=log, ymode=log,
-  xlabel={barrier length $L$ (sites)}, ylabel={time (ticks)},
-  legend pos=north west, legend cell align=left]
-\addplot[only marks, mark=o, mark size=2pt, blue]
-  table[col sep=comma, x=L, y=tau_phi] {P01/results/grid.csv};
-\addplot[only marks, mark=square, mark size=2pt, red]
-  table[col sep=comma, x=L, y=tau_theta] {P01/results/grid.csv};
-\addplot[domain=1:32, samples=2, black, dashed] {x};
-\legend{phase time $\tau_\varphi$, carried time $\tau_\theta$, light crossing $L$}
+  xlabel={barrier length $L$ (sites)}, ylabel={$\tau_\theta/\tau_y$},
+  legend pos=south west, legend cell align=left]
+\addplot[only marks, mark=o, mark size=2pt, blue,
+  discard if not={opaque}{0}] table[col sep=comma, x=L, y=ratio_theta_y] {P01/results/grid.csv};
+\addplot[only marks, mark=square*, mark size=2pt, red,
+  discard if not={opaque}{1}] table[col sep=comma, x=L, y=ratio_theta_y] {P01/results/grid.csv};
+\legend{non-opaque cases, opaque cases}
 \end{axis}
 \end{tikzpicture}
-\caption{Phase time and carried time against barrier length for all cases of
-the grid. The phase time levels off and falls below the light-crossing time
-(dashed) for opaque barriers; the carried time stays positive and below the
-Larmor time.}
+\caption{Ratio of the carried time to the Larmor time against barrier length for
+all cases of the grid; opaque cases (transmission below $10^{-2}$) are filled
+squares, the others open circles. The ratio stays below one in every case.}
 \label{fig:p01grid}
 \end{figure}
+
+Q1 to Q3 follow from three facts, which the numbers confirm. First,
+$\tau_S\le\tau_D$: the sum rule identifies the carried time with a dwell of the
+scalar density $\psi^\dagger X\psi$, and since $X$ has eigenvalues $\pm1$,
+$|\psi^\dagger X\psi|\le\psi^\dagger\psi$ holds at every site, so the weighted
+dwell cannot exceed the dwell time. Second, in the evanescent region the
+weight $\tan\omega/\tan\theta_b$ below lies strictly between zero and one for
+$0<\omega<\theta_b$, which fixes Q1 and Q2 in the opaque limit. Third, Q3 is
+the strict light cone of the step $SC$, which holds by construction. Q1 to Q3 are
+therefore consequences of the definition of the carried clock and of the step,
+checked numerically, and not independent tests of the hypothesis. The largest
+observed ratio $\tau_S/\tau_D$ is \numPABSOverDMax{}.
 
 In the evanescent region the carried clock has a closed form (D1-104). For
 the decaying eigenvector $\chi$ at quasi-energy $\omega<\theta_b$ the expectation
 of the clock operator per unit weight is
 $\langle\chi|X|\chi\rangle/\langle\chi|\chi\rangle=\tan\omega/\tan\theta_b$,
 the mirror of $\tan\theta/\tan\omega$ in free flight. In the Dirac limit the two
-rates are $m/E$ in free flight and $E/m$ under the barrier. Hence
+rates are $m/E$ in free flight and $E/m$ under the barrier; the latter follows in
+two lines from the evanescent solution of the Dirac equation, for which
+$(|u|^2-|d|^2)/(|u|^2+|d|^2)=E/m$. This is a choice, not a measurement. Continuing
+the free-flight rate $m/E$ analytically under the barrier, where $E<m$, would
+give a rate above one and a clock faster than coordinate time. The clock here is
+defined, following the protocol, as the Hellmann-Feynman response to the rest
+phase, which weights the scalar density and gives $E/m<1$; this definition, not an
+observation, decides Q2. Hence
 $\tau_\theta/\tau_y\to\tan\omega/\tan\theta_b<1$ in a long opaque barrier: the
 clock of matter keeps running under the barrier, slower than coordinate time.
-The opaque ratio $\tau_\theta/\tau_y$ divided by the small-angle weight
-$\omega/\theta_b$ named in the protocol lies in the range \numPABWeightRatioMin{}
-to \numPABWeightRatioMax{}; the small-angle form is therefore off at the larger
-angles, which is why the exact weight was needed.
+In the opaque cases the ratio of $\tau_\theta/\tau_y$ to the small-angle weight
+$\omega/\theta_b$ named in the protocol lies between \numPABWeightRatioMin{} and
+\numPABWeightRatioMax{}, i.e.\ the small-angle form is off by up to
+\numPABPercentOffMax{} percent (and by at least \numPABPercentOffMin{} percent),
+which is why the exact weight was needed.
 
 The controls pass. Unitarity holds to \numPABUnitarityError{}, the free barrier
 reproduces the free transmission to \numPABFreeTransmissionError{} and the carried
 time of free flight to \numPABFreeCarriedError{}, and the two sum rules close to
 \numPABSumRuleLarmor{} (Larmor) and \numPABSumRuleCarried{} (carried, against the
 scalar-density dwell). The continuum check against the Dirac mass barrier
-\citep{P01:bialynicki1994} shows convergence of order \numPABContinuumOrderT{}
-for the modulus of the amplitude, \numPABContinuumOrderDelay{} for the delay and
-\numPABContinuumOrderMass{} for the mass response per halving of the lattice
-spacing (Figure~\ref{fig:p01cont}). At the finest spacing the errors are
+\citep{P01:bialynicki1994} shows an error ratio of about four per halving of the lattice spacing, which is
+second-order convergence: \numPABContinuumOrderT{} for the modulus of the
+amplitude, \numPABContinuumOrderDelay{} for the delay and
+\numPABContinuumOrderMass{} for the mass response (Figure~\ref{fig:p01cont}). At the finest spacing the errors are
 \numPABContinuumErrorT{}, \numPABContinuumErrorDelay{} and
 \numPABContinuumErrorMass{}.
 
@@ -129,26 +187,29 @@ One frozen requirement was not met, and it is stated literally: for a Gaussian
 packet with the momentum width fixed in the protocol, the delay of the
 transmitted centroid was required to agree with $\tau_\varphi-L/v$ within ten
 percent. It agreed in \numPABPacketsAgree{} of \numPABPackets{} cases, with a
-largest relative error of \numPABPacketDelayError{}. The reason is that an opaque
+largest relative error of \numPABPacketDelayError{}. A likely reason is that an opaque
 barrier filters the spectrum of the packet, so that the centroid moves by more
 than the group delay of the central momentum. With a packet four times narrower
 in momentum, the agreement is \numPABPacketsAgreeNarrow{} of \numPABPackets{}
 cases (largest error \numPABPacketDelayErrorNarrow{}). The verdict does not
 depend on this requirement.
 
-\paragraph{Verdict.} \verdict{known}. Q1, Q2 and Q3 all hold, so D1-064 needs
-no qualification here. The walk reproduces the tunnelling-time paradox and its
+\paragraph{Verdict.} \verdict{known}. Q1, Q2 and Q3 all hold, but as consequences
+of the definitions, so they add no evidence for or against D1-064. The walk
+reproduces the tunnelling-time paradox and its
 standard resolution: the phase time saturates and looks faster than light, while
 the front respects the light cone. The carried clock is recorded as a
 reformulation of the B\"uttiker local time with the clock coupled to the mass
 term (D1-103). The literature screen found no earlier definition of that clock
 for a walk; this is absence of evidence only. The closed form
 $\tan\omega/\tan\theta_b$ (D1-104) was found by the replication and checked
-numerically; its novelty is unknown, and no written proof exists yet.
+numerically; it is the lattice form of the Hellmann-Feynman calculation at complex
+momentum, and its novelty is unknown. No written proof exists yet.
 
 \paragraph{Limits.} Only one family of barriers is covered (square, on a
 two-component walk in one dimension) and one grid of \numPABGridCases{} cases.
-The packet requirement was not met at the frozen width. The identification of
+The packet requirement was not met at the frozen width, so the reshaping
+interpretation of the delay is untested. The identification of
 the carried time with a weighted dwell rests on the sum rule, checked
 numerically and not proved. Nothing here says what the rubidium measurement
 means, and the hypothesis that time is tied to matter is not tested outside the

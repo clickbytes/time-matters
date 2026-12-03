@@ -89,4 +89,4 @@ the protocol does not decide it.
   translation was used; the other order only adds a phase common to both levels with a common T.
 - T's translation uses n times the mean group velocity difference, not the exact centroid (a constant
   Berry-phase offset of the spinor gauge is not removed).
-- D3 is computed with `quantum_units.first_dark_time`; "to the digits stated" taken as three decimals.
+- D3 is computed with `quantum_units.first_dark_time`; the zero is 10.676 s (D3-015 states 10.68 s; the registry is corrected separately).

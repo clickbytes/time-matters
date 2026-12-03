@@ -8,6 +8,8 @@
 
 **What it changed:** The supplement on open paradoxes gets its first results: five paradoxes computed on the walk and nine chapters on paradoxes the model cannot reach, in [paradoxes/](paradoxes/README.md), one folder per paradox with its code, data, tests, literature and LaTeX chapter. Each computation followed a protocol committed before any number and was replicated by an independent method.
 
+**On main, not yet released:** An outside referee read the supplement of 0.10.54 and asked for a major revision ([reviews/0.10.55.md](reviews/0.10.55.md), 39 findings, 38 accepted). No new calculation was needed and nothing changes the hypothesis.
+
 **Registry:** 230 claims · 11 assumed · 69 derived · 3 checked · 24 reproduced · 50 computed · 10 reported · 43 open · 18 answered · 1 refuted · 1 withdrawn · [all claims](claims/README.md)
 
 <!-- status:end -->

@@ -10,7 +10,7 @@ Planck 2018 gives H0 = 67.4 +- 0.5 km/s/Mpc (flat LCDM; Planck Collaboration 202
 
 ## What the lattice model lacks
 
-A cosmology. The model has no gravity, no Friedmann equations, no matter or radiation content, no recombination physics and no sound horizon. The change-of-units argument scales all masses and clock rates together and therefore cannot change a dimensionless ratio such as the one between a distance-ladder and a CMB-derived expansion rate. To say anything about H0 the programme would need a dynamical spacetime with a scale factor a(t) (for example a position- and time-dependent coin angle theta(x,t) that plays the role of the metric), a source of energy-momentum, and a description of the photon-baryon plasma. This is out of reach.
+A cosmology. The model has no gravity, no Friedmann equations, no matter or radiation content, no recombination physics and no sound horizon. The change-of-units argument scales all masses and clock rates together and therefore cannot remove a disagreement between a distance-ladder and a CMB-derived expansion rate, which are two measurements of the same rate in the same units. To say anything about H0 the programme would need a dynamical spacetime with a scale factor a(t) (for example a position- and time-dependent coin angle theta(x,t) that plays the role of the metric), a source of energy-momentum, and a description of the photon-baryon plasma. This is out of reach.
 
 ## References
 

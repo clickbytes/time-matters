@@ -1,0 +1,11 @@
+name,value
+n_opaque,46.0
+min_thetaz_over_z_opaque,1.1315239075778647
+max_thetaz_over_z_opaque,3.6905648709107317
+max_tau_theta_over_modulus_opaque,0.3131983999135077
+max_tau_S_over_tau_D,0.911487925901199
+min_evanescent_weight_opaque,0.34375
+max_evanescent_weight_opaque,0.916666666667
+max_percent_off_small_angle_opaque,20.341961858909098
+min_percent_off_small_angle_opaque,0.5649535330545574
+n_fast_modulus,42.0

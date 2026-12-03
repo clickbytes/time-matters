@@ -195,3 +195,10 @@ Judging from the searches above (absence of evidence only):
 | Individual numerical results of the attoclock papers | not extracted |
 | Büttiker 1983 original formulas for tau_y, tau_z (signs) | paper not readable; signs taken from the review [P01:privitera2004] (garbled glyphs) |
 | Ajaib 2015 / 2016 and Found. Phys. 45, 1586 (2015) mentioned by Lantigua-Maziero | not checked |
+
+## Added after the wave-6 review
+
+- Chiao and Steinberg, Progress in Optics 37, 345-405 (1997), doi 10.1016/S0079-6638(08)70341-X [P01:chiao1997]: reshaping (front filtering) view; title and pages checked in Crossref. Reshaping is attributed to Landauer and Martin [P01:landauer1994] and Chiao and Steinberg; Winful's resolution is the separate stored-energy lifetime [P01:winful2006].
+- Ni and Zheng, Entropy 25, 1231 (2023), doi 10.3390/e25081231 [P01:ni2023]: first detection and tunnelling time of a continuous-time quantum walk; DOI checked on the publisher's page. Nearest prior work; no discrete-time Wigner or Larmor study found.
+- Leavens and Aers [P01:leavens1989] and Sokolovski and Baskin [P01:sokolovski1987]: Larmor-type clock for an arbitrary perturbation; the carried time is a special case. Novelty of the lattice form tan(omega)/tan(theta_b) stays unknown.
+- Not checked: whether Viana Gomes and Peres or Matulis et al. state the E/m weight of the Dirac mass barrier.

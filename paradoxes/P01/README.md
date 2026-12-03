@@ -9,7 +9,7 @@ Numbers for the chapter: `numbers.toml` (macros `numPAB...`).
 
 D1-064 asks whether time is strictly tied to matter. In the walk the clock a carrier holds is its
 rest phase per tick. Q1: is the carried time inside a barrier non-negative? Q2: is it never larger
-than the coordinate time spent there (tau_theta <= tau_y)? Q3: does any clock reading imply a signal
+than the coordinate time spent there (tau_theta <= tau_y, the Larmor in-plane Buttiker time, not a coordinate time)? Q3: does any clock reading imply a signal
 outside the light cone of the walk?
 
 ## Method
@@ -33,7 +33,7 @@ minus the same for the free walk.
 | C2 tau_phi, tau_D, tau_theta (relative) | 2.2e-10, 1.2e-14, 6.4e-10 | 1e-8 |
 | C3 sum rule with tau_y (relative) | 2.2e-10 | 1e-8 |
 | C3 sum rule with tau_theta, tau_S (relative) | 6.3e-10 | 1e-8 |
-| C4 error ratio per halving of epsilon: abs t, delay, mass response (smallest) | 3.98, 4.00, 4.00 | at least 1.8 |
+| C4 error ratio per halving of epsilon (second order): abs t, delay, mass response (smallest) | 3.98, 4.00, 4.00 | at least 1.8 |
 | C5 probability beyond the light cone | 0 | 1e-15 |
 
 At epsilon = 0.01 the relative errors against the Dirac reference are 6.9e-4 (|t|), 1.5e-5 (delay),
@@ -89,3 +89,13 @@ front respects the light cone exactly. The carried time is the mass-coupled Buet
    tau_y and tau_D coincide.
 8. `tests/test_supplement.py::test_the_protocol_is_committed_before_the_first_result` fails while the
    protocol is committed and the results are not (empty `min`); it clears once the results are committed.
+
+## Review addendum (wave 6)
+
+Q1-Q3 follow from the definitions: |psi^dagger X psi| <= psi^dagger psi gives tau_S <= tau_D, the
+evanescent weight tan(omega)/tan(theta_b) lies in (0, 1), and Q3 is the strict light cone of the step.
+They are checks of the definition, not independent tests. `summaries.py` writes `results/review.csv`
+(aggregates of grid.csv): over the 46 opaque cases tau_thetaz/tau_z lies between 1.13 and 3.69, tau_theta
+is at most 0.31 of the Buttiker modulus sqrt(tau_y^2 + tau_z^2), and the small-angle weight omega/theta_b
+is off by 0.6 to 20 percent. The dwell time is not counted as superluminal (not a velocity). Reshaping
+(Landauer-Martin, Chiao-Steinberg) and Winful's stored-energy view are separate resolutions; neither is tested.

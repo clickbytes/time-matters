@@ -328,3 +328,52 @@ csv = "results/continuum.csv"
 where = { eps = "0.01" }
 column = "err_mass"
 format = ".1e"
+
+[[number]]
+name = "numPABThetazOverZMin"
+csv = "results/review.csv"
+where = { name = "min_thetaz_over_z_opaque" }
+column = "value"
+format = ".2f"
+
+[[number]]
+name = "numPABThetazOverZMax"
+csv = "results/review.csv"
+where = { name = "max_thetaz_over_z_opaque" }
+column = "value"
+format = ".2f"
+
+[[number]]
+name = "numPABCarriedOverModulusMax"
+csv = "results/review.csv"
+where = { name = "max_tau_theta_over_modulus_opaque" }
+column = "value"
+format = ".2f"
+
+[[number]]
+name = "numPABSOverDMax"
+csv = "results/review.csv"
+where = { name = "max_tau_S_over_tau_D" }
+column = "value"
+format = ".3f"
+
+[[number]]
+name = "numPABPercentOffMax"
+csv = "results/review.csv"
+where = { name = "max_percent_off_small_angle_opaque" }
+column = "value"
+format = ".0f"
+
+[[number]]
+name = "numPABPercentOffMin"
+csv = "results/review.csv"
+where = { name = "min_percent_off_small_angle_opaque" }
+column = "value"
+format = ".1f"
+
+[[number]]
+name = "numPABFastModulus"
+csv = "results/review.csv"
+where = { name = "n_fast_modulus" }
+column = "value"
+format = ".0f"

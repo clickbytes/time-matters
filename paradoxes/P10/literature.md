@@ -10,7 +10,7 @@ Bottle: the best single result is UCNtau at Los Alamos, which stores ultracold n
 
 ## What the lattice model lacks
 
-The weak interaction. The walk has one particle with a rest phase theta and no decay: no beta decay, no weak coupling, no proton or electron, no neutron-antineutrino-W structure, no phase-space factor and no lifetime. Unitarity of the walk forbids decay of a single stable particle, and the lifetime depends on the coupling constants g_A and V_ud and on radiative corrections that need quantum field theory. A decaying particle is also not accessible by the change-of-units argument, because a lifetime is dimensionful only through a coupling that does not exist in the model. Out of reach.
+The weak interaction. The walk has one particle with a rest phase theta and no decay: no beta decay, no weak coupling, no proton or electron, no neutron-antineutrino-W structure, no phase-space factor and no lifetime. Decay into a continuum is unitary, but the walk has no second species and no decay channel, and the lifetime depends on the coupling constants g_A and V_ud and on radiative corrections that need quantum field theory. A decaying particle is also not accessible by the change-of-units argument, because a lifetime is dimensionful only through a coupling that does not exist in the model. Out of reach.
 
 ## References
 
