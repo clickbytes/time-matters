@@ -8,7 +8,9 @@
 
 **What it changed:** An outside referee read the supplement of 0.10.54 and asked for a major revision ([reviews/0.10.55.md](reviews/0.10.55.md), 39 findings, 38 accepted). No new calculation was needed and nothing changes the hypothesis.
 
-**Registry:** 230 claims · 11 assumed · 69 derived · 3 checked · 24 reproduced · 50 computed · 10 reported · 43 open · 18 answered · 1 refuted · 1 withdrawn · [all claims](claims/README.md)
+**On main, not yet released:** Work is now kept in [GitHub issues](https://github.com/clickbytes/time-matters/issues): every idea, piece of knowledge, study and follow-up has one, and [AGENTS.md](AGENTS.md) says how they are used and how worker agents are coordinated from them. The first study run this way is [issue #4](https://github.com/clickbytes/time-matters/issues/4), on a question of the author. Nothing changes the hypothesis.
+
+**Registry:** 239 claims · 13 assumed · 70 derived · 3 checked · 24 reproduced · 52 computed · 10 reported · 47 open · 18 answered · 1 refuted · 1 withdrawn · [all claims](claims/README.md)
 
 <!-- status:end -->
 
@@ -42,6 +44,8 @@ clocks can be assigned to matter, the causal structure cannot. See
 ## Current research results
 
 [Consolidation at 0.10.45: literature, drift and the queue](reviews/0.10.45.md).
+
+- [D1-115 to D1-117 — An uneven field, seen by matter that flies through it, removes interference only across the motion](directions/d1-duration/uneven-field/README.md). If the field that sets the rate of matter had a small random part, frozen in the cosmic rest frame through which the laboratory moves at 370 km/s, heavy objects would lose their interference at a rate proportional to the square of the mass, only between paths separated across our direction of flight, and light would not be touched. Free particles allow a random part of at most 1.7e-22 at a grain size of 100 nm; there an object of 5,000 atomic mass units would lose its interference in a second. The noise is of the kind collapse models use and selects no outcome; its direction dependence is stated in words in the literature and was not found calculated. On the walk 32 of 36 frozen test cases passed and four failed. Both assumptions are inputs; nothing changes in the hypothesis.
 
 - [D1-102 — A field that scales the whole step makes the red shift universal and leaves free fall to the inertia of the binding](directions/d1-duration/weak-pair/README.md). If the field slows the whole step, motion and binding included, every bound state has the universal red shift and falls with the factor w0 J. For the weakly bound pair this misses one carrier by 0.001 to 0.013 at the smallest step, at first order where it is resolved: the inertia of the binding.
 

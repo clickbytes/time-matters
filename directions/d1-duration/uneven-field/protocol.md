@@ -287,3 +287,59 @@ did not exist when it was written.
    systematically incorporated into phenomenological studies") and no
    calculation of it. By decision rule 2 the transverse-only law is therefore
    not labelled `new`.
+
+## Addendum 2 (2026-12-03, after the lattice run and the replication)
+
+Nothing above is changed. This addendum records the outcome of the frozen
+requirements and what was added after it.
+
+1. **Outcome.** The run took 1234 s on one thread. Of 43 cases 36 were
+   eligible; 32 passed and 4 failed:
+   - L1, smooth pattern, (theta0, k0) = (0.1, 0.05), sigma 0.1, rho 0: fitted
+     rate 0.005695 against 0.006860, 17 percent low, standard error 0.000207;
+   - L2, (0.1, 0.05), sigma 0.2: fitted over predicted 0.593;
+   - L2, (0.2, 0.1), sigma 0.1: fitted over predicted 0.798;
+   - L3, (0.1, 0.2), sigma 0.2: the visibility is not flat. It is 0.57 at
+     tick 500 and 0.49 at tick 2000 against a plateau of 0.605; the largest
+     deviation is 0.123. Its ratio to the side-by-side prediction is 18.
+   L4 passed in all 8 cases and L5 to 2.2e-16. By decision rule 1 the laws of
+   the walk, as frozen, do not hold in every eligible case.
+2. **Replication.** An independent code (shift in momentum space, pattern
+   built from its structure factor, its own seeds, 200 realisations) ran seven
+   cases. Six passed. The L2 case (0.1, 0.05), sigma 0.2 failed there too, at
+   0.587. The values of the two codes agree within three combined standard
+   errors in every case compared.
+3. **Added after the result, and no requirement.** `second_order` in
+   `src/hrcm/uneven_field.py` evaluates the same second-order perturbation
+   theory at a finite number of ticks, without the long-time limit that the
+   predictions of Part L took. The requirement L2 used the long-time rate in a
+   window that ends at tick 110, while the limit needs a number of ticks large
+   against 2 pi over the distance of the eigenphase from its band edge: 534
+   ticks for (0.1, 0.05) and 270 for (0.2, 0.1). At finite time the same theory
+   gives 0.62 and 0.86 of the long-time rate in the two failed cases and
+   between 0.98 and 1.00 in the five that passed. In all seven the lattice is
+   4 to 8 percent below it. The fault is in the protocol, which stated the
+   long-time law without its condition.
+4. **The failed L1 case.** Up to an exponent of one half the measured
+   exponent follows second order at finite time within 10 percent in the four
+   cases examined, this one included. Second order has a slow onset, 0.14 at
+   tick 50 where the long-time rate gives 0.34, followed by an overshoot, and
+   the two cancel in its fit through the origin. The lattice shows the onset
+   and not the overshoot: at the end of the window of seven sample ticks,
+   exponent 2.5, it is 19 percent below second order. The scattering rate of
+   this case is 0.58 of the distance to the band edge, so an expansion in weak
+   scattering is not safe there; but the case with the same pattern and
+   rho = 0.5 passes at 1.002. The cause is not established.
+5. **The failed L3 case.** The protocol chose the cases of L3 with Chat(2 k0)
+   below one hundredth of Chat(0) and called the reflection negligible. In
+   the failed case Gamma_b n reaches 0.11 by tick 2000; in the case that
+   passed it is 2e-8. The decline of the visibility after tick 500 is of that
+   size. This reading is not tested either.
+6. **Files added.** `tests/test_uneven_field_bounds.py`,
+   `tests/test_uneven_field_finite_time.py`, `tests/test_uneven_field_outcome.py`
+   and `tests/test_uneven_field_replication.py`.
+7. **What the failures do not touch.** Part C is a separate derivation,
+   checked by quadrature. For an atom in the laboratory the distance to the
+   band edge is its kinetic energy against the cosmic frame over hbar, about
+   1e20 per second, and the rates of Part B are of the order of one per second.
+   The lattice runs do not reach that regime and do not test it.
