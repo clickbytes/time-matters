@@ -137,11 +137,31 @@ Who decides what:
   changes) are prepared as a pull request and merged only after the author of
   the hypothesis has approved it.
 - New intuitions and questions of the author are recorded in the registry as
-  questions with an id, whenever they come.
+  questions with an id, whenever they come, and each gets an issue.
 
 The queue is the "What remains" section in `HYPOTHESIS.md`. Every
 report after an iteration says what was decided, what it changes in the
 hypothesis, and what it opens.
+
+### Issues
+
+Every idea, piece of knowledge, study and follow-up has a
+[GitHub issue](https://github.com/clickbytes/time-matters/issues), so that
+nothing raised in a session is lost. The places divide as follows.
+
+| Where | What it holds |
+|---|---|
+| Issue | one idea or study: the core question, what is known, the plan, a comment for each stage, and links to commits, claims and the release |
+| `registry/*.toml` | claims, assumptions and questions with permanent ids |
+| `TODO.md` | the order of the next iterations, each linked to its issue |
+| `CHANGELOG.md` | what each release contains |
+
+An issue starts as an `idea`, becomes a `study` when it is scheduled, and is
+closed by the release that settles it, with the decision in the closing
+comment. Commits name their issue. Follow-up questions are opened as new
+issues before the old one is closed. [AGENTS.md](AGENTS.md) gives the
+labels, the contents of an issue and the rules for the coordinator and the
+worker agents.
 
 Record each research iteration in the repository. State the question, define
 the physical entities, preparation and observables, and register the assumptions
