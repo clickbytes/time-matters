@@ -5,11 +5,11 @@ Generated from the [claim registry](../registry). Use the permanent ID to link t
 | direction | assumed | derived | checked | reproduced | computed | reported | open | answered | refuted | withdrawn | total |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | core |  | 1 |  | 13 |  | 3 | 33 | 2 |  |  | 52 |
-| d1 | 8 | 40 | 2 | 2 | 47 | 2 | 12 | 12 |  |  | 125 |
+| d1 | 8 | 40 | 2 | 2 | 48 | 2 | 12 | 12 |  |  | 126 |
 | d3 | 1 | 12 | 1 | 2 | 3 | 2 | 1 | 1 | 1 | 1 | 25 |
 | d4 | 2 | 5 |  | 5 |  | 3 | 1 |  |  |  | 16 |
 | d5 | 2 | 12 |  | 2 | 2 |  | 1 | 3 |  |  | 22 |
-| all | 13 | 70 | 3 | 24 | 52 | 10 | 48 | 18 | 1 | 1 | 240 |
+| all | 13 | 70 | 3 | 24 | 53 | 10 | 48 | 18 | 1 | 1 | 241 |
 
 ## CORE
 
@@ -1927,7 +1927,7 @@ Assumes [D1-071](#d1-071)
 
 For the uniform walk with rest phase theta_b at a quasi-energy omega inside its gap (omega < theta_b), the decaying eigenvector chi (k = i kappa, cosh kappa = cos omega / cos theta_b) has <chi|X|chi>/<chi|chi> = tan(omega)/tan(theta_b). For a propagating wave the same rate, d omega / d theta at fixed k, is tan(theta)/tan(omega). Consequently, in a long opaque barrier the carried time and the Buettiker time obey tau_theta/tau_y -> tan(omega)/tan(theta_b) < 1: the clock of matter keeps running under the barrier, slower than the Buettiker (Larmor in-plane) time. The continuum (Dirac) limit of both rates is m/E in free flight and E/m under the barrier.
 
-Derived by the independent replication of P01 (sin omega / (sin theta_b cosh kappa) with cosh kappa = cos omega / cos theta_b) and checked numerically to ten digits; the opaque ratio reaches it to 1e-9 by L = 32 or 64. The protocol compared the opaque ratio with the small-angle form omega/theta_b; the ratio of the two lies between 0.797 and 0.994 over the opaque cases, so the small-angle form is up to about 20 % off at the larger angles. No written proof in proofs/ yet, hence checked and not derived. The Dirac form E/m follows in two lines from the evanescent Dirac spinor; the lattice form tan(omega)/tan(theta_b) was not found in a source, and the clock coupled to an arbitrary operator goes back to Leavens and Aers and to Sokolovski and Baskin. Since the review of 0.10.55 (reviews/): Q1 and Q2 of P01 follow from this weight lying in (0, 1) and from |psi^dagger X psi| <= psi^dagger psi, so they are consequences of the definition of the carried clock, checked numerically.
+Derived by the independent replication of P01 (sin omega / (sin theta_b cosh kappa) with cosh kappa = cos omega / cos theta_b) and checked numerically to ten digits; the opaque ratio reaches it to 1e-9 by L = 32 or 64. The protocol compared the opaque ratio with the small-angle form omega/theta_b; the ratio of the two lies between 0.797 and 0.994 over the opaque cases, so the small-angle form is up to about 20 % off at the larger angles. No written proof in proofs/ yet, hence checked and not derived. The Dirac form E/m follows in two lines from the evanescent Dirac spinor; the lattice form tan(omega)/tan(theta_b) was not found in a source, and the clock coupled to an arbitrary operator goes back to Leavens and Aers and to Sokolovski and Baskin. Since the review of 0.10.55 (reviews/): Q1 and Q2 of P01 follow from this weight lying in (0, 1) and from |psi^dagger X psi| <= psi^dagger psi, so they are consequences of the definition of the carried clock, checked numerically. Searched again on 2026-12-03 (issue #11): neither Viana Gomes and Peres (2008) nor Matulis et al. (2012) defines a time on a Dirac mass barrier or states the weight E/m; the novelty stays unknown (paradoxes/P01/literature.md).
 
 Assumes [D1-103](#d1-103)
 
@@ -2110,6 +2110,18 @@ Assumes [D1-060](#d1-060), [D1-064](#d1-064), [D1-096](#d1-096), [D1-109](#d1-10
 Source · The author, session of 2026-12-03
 
 [Record](../registry/d1.toml)
+
+### D1-119
+
+**The loss of interference predicted by an uneven field follows our direction of flight through the cosmic frame, once per sidereal day** · computation · computed · novelty reformulation · since 0.10.59
+
+Under D1-114 and part 6 of D1-115, for a laboratory at latitude 48.21 degrees north and the direction of motion of Planck 2018 (right ascension 167.942 and declination -6.944 degrees), the quantity s = sin^2 of the angle between an axis of the apparatus and the velocity varies over one sidereal day, and by D1-115 a separation along the axis loses interference by its part d sqrt(s) across the velocity. For the molecule of Fein et al. 2019 at the largest strength allowed by D1-117 (sigma = 1.67e-22 at a grain size of 100 nm) and its separation of 266 nm, the visibility ratio runs over the day from 0.852 to 0.820 for a vertical axis, from 0.990 to 0.820 for a horizontal east-west axis and from 0.998 to 0.820 for the axis of azimuth 105 degrees; for a separation of 100 nm it runs from 0.9985 to 0.923 for the east-west axis. At the equator a north-south axis, and at the pole the vertical axis, have a constant angle to the velocity and no daily change.
+
+Issue #20, work package WP2 of issue #24. Geometry of known quantities applied to part 6 of D1-115, with two independent implementations (rotation matrices and spherical triangles) that agree to 1e-6 in s at all 1440 samples, 13 axes and 3 latitudes. The visibility ratios use the largest strength allowed by D1-117 and are the largest effect the idea allows, not a prediction of the strength; the grain size is not known. Check C3 of the protocol had a sign wrong and was corrected by addendum 1 before any table existed. The yearly change of the velocity (up to 8 percent from the orbit of the Earth) is not included. A daily modulation of decoherence from a motion through a medium is the idea of dark-matter searches (Riedel 2013; Riedel and Yavin 2017); no such proposal for collapse-type or frozen random noise was found in two searches.
+
+Assumes [D1-114](#d1-114), [D1-115](#d1-115), [D1-117](#d1-117)
+
+[Record](../registry/d1.toml) · [test_methods_agree_at_every_sample_axis_and_latitude](../tests/test_daily_signal_replication.py) · [test_the_two_routes_to_the_equatorial_direction_agree](../tests/test_daily_signal_replication.py) · [test_c4_landmarks](../tests/test_daily_signal.py) · [test_c8_signal_csv_is_reproducible](../tests/test_daily_signal.py) · [Study](../directions/d1-duration/daily-signal/README.md)
 
 ## D3
 

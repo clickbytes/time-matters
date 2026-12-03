@@ -1826,3 +1826,22 @@ since = "0.10.58"
 assumes = ["D1-060", "D1-064", "D1-096", "D1-109"]
 source = "The author, session of 2026-12-03"
 note = "Issue #25, WP18 of issue #24, read on 2026-12-03. The reading in which the rate of a clock and forward motion share one budget is already a theorem of the walk, D1-060, repeated on a grid to 1e-12 in tests/test_budget_of_rate_and_motion.py. It is known under other names: Feynman's checkerboard (Jacobson and Schulman, J. Phys. A 17, 375, 1984; record checked in Crossref), the Dirac equation as a unitary lattice automaton (Bialynicki-Birula, Phys. Rev. D 49, 6920, 1994; record checked in Crossref; Meyer 1996 and Strauch 2006, abstracts read) and Penrose's zig-zag electron (Colin and Wiseman, as recorded in D1-060). What differs from 'only motion' is the end of rest: at rest the vector of D1-060 is (1, 0, 0), the clock runs at the rate 1 with no forward motion, so in the walk rest is the turning of the carrier and not an absence of change; the rate comes from motion alone only if turning is counted as motion. Potential energy enters through the field b of D1-096. Whether the core of the hypothesis becomes looser, with named variants, is the author's (issue #18). Related: ARC-061 (which of time and change comes first), still open."
+
+[[claim]]
+id = "D1-119"
+title = "The loss of interference predicted by an uneven field follows our direction of flight through the cosmic frame, once per sidereal day"
+statement = '''Under D1-114 and part 6 of D1-115, for a laboratory at latitude 48.21 degrees north and the direction of motion of Planck 2018 (right ascension 167.942 and declination -6.944 degrees), the quantity s = sin^2 of the angle between an axis of the apparatus and the velocity varies over one sidereal day, and by D1-115 a separation along the axis loses interference by its part d sqrt(s) across the velocity. For the molecule of Fein et al. 2019 at the largest strength allowed by D1-117 (sigma = 1.67e-22 at a grain size of 100 nm) and its separation of 266 nm, the visibility ratio runs over the day from 0.852 to 0.820 for a vertical axis, from 0.990 to 0.820 for a horizontal east-west axis and from 0.998 to 0.820 for the axis of azimuth 105 degrees; for a separation of 100 nm it runs from 0.9985 to 0.923 for the east-west axis. At the equator a north-south axis, and at the pole the vertical axis, have a constant angle to the velocity and no daily change.'''
+kind = "computation"
+status = "computed"
+novelty = "reformulation"
+direction = "d1"
+since = "0.10.59"
+source = "directions/d1-duration/daily-signal/README.md"
+assumes = ["D1-114", "D1-115", "D1-117"]
+evidence = [
+    "tests/test_daily_signal_replication.py::test_methods_agree_at_every_sample_axis_and_latitude",
+    "tests/test_daily_signal_replication.py::test_the_two_routes_to_the_equatorial_direction_agree",
+    "tests/test_daily_signal.py::test_c4_landmarks",
+    "tests/test_daily_signal.py::test_c8_signal_csv_is_reproducible",
+]
+note = "Issue #20, work package WP2 of issue #24. Geometry of known quantities applied to part 6 of D1-115, with two independent implementations (rotation matrices and spherical triangles) that agree to 1e-6 in s at all 1440 samples, 13 axes and 3 latitudes. The visibility ratios use the largest strength allowed by D1-117 and are the largest effect the idea allows, not a prediction of the strength; the grain size is not known. Check C3 of the protocol had a sign wrong and was corrected by addendum 1 before any table existed. The yearly change of the velocity (up to 8 percent from the orbit of the Earth) is not included. A daily modulation of decoherence from a motion through a medium is the idea of dark-matter searches (Riedel 2013; Riedel and Yavin 2017); no such proposal for collapse-type or frozen random noise was found in two searches."
