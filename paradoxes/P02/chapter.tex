@@ -3,16 +3,131 @@
 
 \paragraph{The paradox.} Quantum mechanics has no operator for time, as Pauli
 noted, so the distribution of the instant at which a particle reaches a detector
-has no standard rule. The flux of probability, the distribution of Kijowski and
-other proposals disagree, and experiments to decide among them are planned.
+has no standard rule \citep{P02:allcock1969a,P02:kijowski1974,P02:timeqm2002}.
+The flux of probability, the distribution of Kijowski and other proposals
+disagree, and experiments to decide among them are planned. Measuring
+repeatedly, as a stroboscopic detector does, adds a second difficulty: the
+first-detection time depends on the sampling
+\citep{P02:grunbaum2013,P02:friedman2017,P02:thiel2018}.
 
-\paragraph{The question it bears on.} Whether time carried by matter fixes an
-arrival distribution without an added rule, with the detector modelled as a
-physical interaction and not as a postulate (D1-064, principle 2).
+\paragraph{The question it bears on.} If time is a count of the ticks of matter,
+one might hope that the instant a carrier reaches a detector follows from the walk
+alone, with the detector as one more physical interaction and no added rule
+(D1-064, principle 2). The frozen protocol asks three things. First, does the
+first-detection distribution depend on how strongly the detector couples? If it
+does, an added rule, the detector model, is needed, as in ordinary quantum
+mechanics. Second, which known candidate distribution does the walk follow in the
+weak- and the strong-coupling limits? Third, is any detection earlier than the
+light cone allows? The outcome that would change the text of the hypothesis is
+that the first question gets the answer ``no dependence''; the expected outcome
+is dependence.
 
-\paragraph{The calculation.} On the lattice time is a count of steps, so a
-first-arrival distribution follows from an absorbing site. It is compared with
-the flux and Kijowski distributions in the continuum limit, and the size of the
-difference is set against what an experiment could resolve.
+\paragraph{Method.} The walk is $U=SC(\theta)$ on a ring so large that nothing
+wraps. The initial state is a Gaussian packet on the positive band, centred
+before a detector at a site $D$. The detector removes the fraction
+$\gamma$ of the amplitude on site $D$ at every tick. This is the exact statistics
+of a unitary coupling of site $D$ to a fresh detector mode at every tick, so the
+detector is a physical interaction and $\gamma=1$ is stroboscopic projective
+detection. Five values of $\gamma$ run from weak to full. The detected
+probability per tick, normalised over ticks, is the first-detection distribution.
+It is compared, in total variation distance, with four references computed on the
+same lattice without a detector: the exact lattice flux, the density at the
+detector (the quantum clock of Maccone and Sacha, \citealt{P02:maccone2020}), the
+Kijowski form with the walk dispersion \citep{P02:kijowski1974,P02:kijowski1999},
+and the local kinetic density \citep{P02:echanobe2008}. Twelve states are run:
+eight single packets (two values of $\theta$, two velocities, two widths) and four
+equal-weight superpositions of two velocities, the case where the candidates
+separate most. A distribution is said to follow a candidate only if its distance
+is small and less than half of the next one. An independent replication
+(\texttt{paradoxes/P02/replication.py}) agrees with the main computation. The full
+protocol is in \texttt{paradoxes/P02/protocol.md} and the claim is D1-105.
 
-\paragraph{Result.} Not yet computed.
+\paragraph{Results.} The first-detection distribution depends on $\gamma$. The
+total variation distance between the distributions at two coupling strengths
+exceeds the threshold of the protocol in \numPACStatesAbove{} of the twelve states,
+with a largest value of \numPACMaxTVWeakStrong. The one state below it is the
+fastest, widest packet at the larger $\theta$ (distance \numPACNarrowTVWeakStrong),
+where all candidates nearly coincide. The detected probability itself grows with
+$\gamma$. For a two-packet state it is \numPACPairDetWeak{} at weak coupling and
+\numPACPairDetStrong{} at full coupling, and the distance between the two
+normalised distributions is \numPACPairTVWeakStrong.
+
+Figure~\ref{fig:p02} shows the detected probability for three coupling strengths in
+the twelve states. It rises with $\gamma$ in every state, so there is no
+suppression of detection by frequent measurement: the ratio of the detected
+probability at full coupling to that at a tenth of it lies between
+\numPACZenoRatioMin{} and \numPACZenoRatioMax{} (for the two-packet state above,
+\numPACPairZeno). The quantum Zeno effect \citep{P02:misra1977} needs the interval
+between measurements to go to zero, and a fixed tick does not do that, so there is
+no continuum Zeno limit here. What a single absorbing site does show is the lattice
+form of Zeno reflection. The independent replication solves it exactly for a plane
+wave of group velocity $v$ at $\gamma=1$: it is detected with probability
+$2v/(1+v)$, reflected with probability $(1-v)/(1+v)$, and nothing is transmitted.
+Slow carriers are therefore reflected rather than detected. Averaging the detection
+probability over the momentum distribution of each packet reproduces the measured
+detected probability at full coupling, to six digits in the case of the larger
+$\theta$ and the larger velocity.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}
+\begin{axis}[width=\linewidth,height=6cm,xlabel={state (row of the table of results)},
+  ylabel={detected probability},legend pos=north west,legend cell align=left,
+  xtick=data,ymin=0]
+\addplot+[only marks,mark=square*] table[col sep=comma,x expr=\coordindex,y=pdet_0p01]
+  {P02/results/summary.csv};
+\addplot+[only marks,mark=triangle*] table[col sep=comma,x expr=\coordindex,y=pdet_0p1]
+  {P02/results/summary.csv};
+\addplot+[only marks,mark=*] table[col sep=comma,x expr=\coordindex,y=pdet_1]
+  {P02/results/summary.csv};
+\legend{$\gamma$ weak,$\gamma$ one tenth,$\gamma$ full}
+\end{axis}
+\end{tikzpicture}
+\caption{Detected probability against the state, for three detector strengths.
+States are the twelve rows of \texttt{P02/results/summary.csv} in file order: eight
+single packets, then four two-packet states.}
+\label{fig:p02}
+\end{figure}
+
+At weak coupling the distribution follows the density at the detector. In all
+twelve states (\numPACWeakNearestRho{} of them) the density $\rho_D$ is the closest
+candidate, with a distance between \numPACWeakRhoMin{} and \numPACWeakRhoMax, while the
+flux and the Kijowski form are much further (\numPACWeakJOfWorst{} for the flux in
+the state with the largest $\rho_D$ distance). This is nearly a tautology: to
+first order in $\gamma$ the detected probability at a tick is $\gamma$ times the
+density on the site, by construction of the detector. The flux has a negative part
+of at most \numPACWeakJNegMass, even for the two-packet states, so there is no
+backflow to report on the lattice.
+
+At full coupling the distribution follows none of the four candidates (\numPACStrongNone{}
+states follow none). For the first state of the table the distances are
+\numPACStrongRho{} to the density, \numPACStrongJ{} to the flux, \numPACStrongPiK{} to
+the Kijowski form and \numPACStrongKin{} to the kinetic density, and the nearest is
+never below half of the next one. Finally, no detection is earlier than the light
+cone: the detected probability is exactly zero before it, and the earliest
+detection comes at least \numPACMinMargin{} ticks after it, for every $\gamma$ and
+every state.
+
+\paragraph{Verdict.} \verdict{known}. The walk needs a detector model, like
+ordinary quantum mechanics: the time carried by matter does not fix an arrival
+distribution without it. The weak limit returns the density at the detector, the
+strong limit returns no single candidate, and causality holds. This is the lattice
+instance of the first-detection literature
+\citep{P02:grunbaum2013,P02:friedman2017,P02:thiel2018}, and the claim D1-105
+records it as known. Nothing is proposed for a new version of the hypothesis.
+
+\paragraph{Limits.} Control C4 of the protocol failed, and it is reported as it
+is. It required the means of the flux and of the Kijowski form to lie within
+\numPACFourThreshold{} (relative) of the free-flight arrival time for the widest
+packets. The worst deviation is \numPACFourWorstDev, and the control passes in only
+one of the four states (deviation \numPACFourPassingDev). The reason is that the
+means are averages of the length divided by the group velocity $v(k)$ over the
+positive momenta, and for the small central momenta of these packets the divergence
+of $1/v$ at small $k$ raises the mean; the premise of a narrow momentum distribution
+was not met. Nothing was tuned, and the flux and the Kijowski form agree with each
+other where they miss the free flight. Further limits: the run stops at a fixed
+number of ticks, so heavy slow tails of the distributions are cut alike for all
+candidates; reflected and left-moving parts never reach the detector; sites with
+negligible initial probability are set to zero so that the light-cone control is
+not empty; and one stroboscopic detector at one site is not a model of a real
+detector.

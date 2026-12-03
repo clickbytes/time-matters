@@ -26,7 +26,7 @@
 | 3 | Strictly local walks with a common time (D1-077) | ARC-065, ARC-046, ARC-044 | Two bands of any finite range: the straight-line condition on branch points (D1-082) with the algebraic form of det(W(k) − λ). |
 | 4 | When good clocks agree (D1 task 5, D5) | ARC-047, ARC-065, principle 4 | Three clocks satisfying D1-004: pairwise agreement within the sum of their bounds, and the rank test of ARC-058 on the n + 1 readings of D5-004. |
 
-**Supplement track (from 0.10.53).** The [supplement on open paradoxes](paradoxes/README.md) runs beside the queue, its calculations delegated: P01 tunnelling time first (protocol before numbers, three clocks against the light cone of the walk), then P02 time of arrival, then the readings P03 and P04.
+**Supplement track (from 0.10.53).** The [supplement on open paradoxes](paradoxes/README.md) computed P01, P02, P03, P04 and P14 in 0.10.54 (D1-103 to D1-108) and wrote the chapters of P05 to P13. Next: an outside review of the compiled supplement by a fresh reader, a written proof of D1-104, and the P01 packet test with a narrower packet as a new protocol.
 
 D1-095, the author's question of a second time conjugate to mass and a five-dimensional description, is recorded and not scheduled on its own. Iteration 2 touches it: a clock in two paths is a carrier in a superposition of rest phases.
 

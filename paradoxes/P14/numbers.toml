@@ -1,0 +1,118 @@
+[[number]]
+name = "numPBEDoneSMax"
+csv = "results/decisions.csv"
+where = { decision = "D1_S" }
+column = "value"
+format = ".2e"
+
+[[number]]
+name = "numPBEDoneVMax"
+csv = "results/decisions.csv"
+where = { decision = "D1_V" }
+column = "value"
+format = ".3f"
+
+[[number]]
+name = "numPBEDtwoSMax"
+csv = "results/decisions.csv"
+where = { decision = "D2_S" }
+column = "value"
+format = ".2e"
+
+[[number]]
+name = "numPBEDtwoVMax"
+csv = "results/decisions.csv"
+where = { decision = "D2_V" }
+column = "value"
+format = ".2f"
+
+[[number]]
+name = "numPBEDthreeSeconds"
+csv = "results/decisions.csv"
+where = { decision = "D3" }
+column = "value"
+format = ".4f"
+
+[[number]]
+name = "numPBESBigDev"
+csv = "results/cases.csv"
+where = { case = "S_eta0.01_beta0.01" }
+column = "max_dev"
+format = ".2e"
+
+[[number]]
+name = "numPBESBigEffect"
+csv = "results/cases.csv"
+where = { case = "S_eta0.01_beta0.01" }
+column = "max_one_minus_vz"
+format = ".2e"
+
+[[number]]
+name = "numPBESBigZeroWalk"
+csv = "results/cases.csv"
+where = { case = "S_eta0.01_beta0.01" }
+column = "n0_walk"
+format = ".0f"
+
+[[number]]
+name = "numPBESBigZeroPred"
+csv = "results/cases.csv"
+where = { case = "S_eta0.01_beta0.01" }
+column = "n0_pred"
+format = ".0f"
+
+[[number]]
+name = "numPBESSmallZeroWalk"
+csv = "results/cases.csv"
+where = { case = "S_eta0.001_beta0.001" }
+column = "n0_walk"
+format = ".0f"
+
+[[number]]
+name = "numPBESSmallZeroPred"
+csv = "results/cases.csv"
+where = { case = "S_eta0.001_beta0.001" }
+column = "n0_pred"
+format = ".0f"
+
+[[number]]
+name = "numPBEVFastDev"
+csv = "results/cases.csv"
+where = { case = "V_eta0.01_v0.3" }
+column = "max_dev"
+format = ".3f"
+
+[[number]]
+name = "numPBEVFastEffect"
+csv = "results/cases.csv"
+where = { case = "V_eta0.01_v0.3" }
+column = "max_one_minus_vz"
+format = ".3f"
+
+[[number]]
+name = "numPBEVFastZeroWalk"
+csv = "results/cases.csv"
+where = { case = "V_eta0.01_v0.3" }
+column = "n0_walk"
+format = ".0f"
+
+[[number]]
+name = "numPBEVFastZeroPred"
+csv = "results/cases.csv"
+where = { case = "V_eta0.01_v0.3" }
+column = "n0_pred"
+format = ".0f"
+
+[[number]]
+name = "numPBEStrontiumSeconds"
+csv = "results/decisions.csv"
+where = { decision = "D3" }
+column = "value"
+format = ".3f"
+
+[[number]]
+name = "numPBENMax"
+csv = "results/cases.csv"
+where = { case = "S_eta0.01_beta0.01" }
+column = "n_max"
+format = ".0f"

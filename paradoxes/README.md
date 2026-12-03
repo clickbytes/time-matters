@@ -9,11 +9,11 @@ A chapter ends with one verdict: **new** (the model says something the literatur
 | | Paradox | In the literature | Verdict | Question it bears on | Claims |
 
 |---|---|---|---|---|---|
-| [P01](P01/) | Tunnelling time | open | planned | Whether the clock a carrier holds stays an ordinary count of ticks where matter has no classical path: non-negative inside the barrier, never faster than coordinate time, and with no reading that implies a signal outside the light cone (D1-064). | none |
-| [P02](P02/) | Time of arrival | open | planned | Whether time carried by matter fixes an arrival distribution without an added rule, with the detector as a physical interaction (D1-064, principle 2). | none |
-| [P03](P03/) | Problem of time in quantum gravity | open | planned | Whether D1-099 is the Page-Wootters construction for one carrier (D1-095). | none |
-| [P04](P04/) | Arrow of time (Loschmidt) | open | planned | None that a calculation could change: the note records why. | none |
-| [P14](P14/) | Quantum twin paradox (proper time in superposition) | untested prediction | planned | Whether the carried clock gives the which-path loss of visibility of Zych et al. without an added rule (D3-015, D1-095). | none |
+| [P01](P01/) | Tunnelling time | open | known | Whether the clock a carrier holds stays an ordinary count of ticks where matter has no classical path: non-negative inside the barrier, never faster than coordinate time, and with no reading that implies a signal outside the light cone (D1-064). | D1-103, D1-104 |
+| [P02](P02/) | Time of arrival | open | known | Whether time carried by matter fixes an arrival distribution without an added rule, with the detector as a physical interaction (D1-064, principle 2). | D1-105 |
+| [P03](P03/) | Problem of time in quantum gravity | open | known | Whether D1-099 is the Page-Wootters construction for one carrier (D1-095). | D1-106 |
+| [P04](P04/) | Arrow of time (Loschmidt) | open | out-of-reach | None that a calculation could change: the note records why. | D1-107 |
+| [P14](P14/) | Quantum twin paradox (proper time in superposition) | untested prediction | known | Whether the carried clock gives the which-path loss of visibility of Zych et al. without an added rule (D3-015, D1-095). | D1-108 |
 | [P05](P05/) | Charge in free fall | largely resolved, debated | out-of-reach |  | none |
 | [P06](P06/) | Hubble tension | open | out-of-reach |  | none |
 | [P07](P07/) | Black hole information | open, with recent progress | out-of-reach |  | none |

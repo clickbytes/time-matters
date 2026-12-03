@@ -8,9 +8,9 @@
 
 **What it changed:** A [supplement on open paradoxes](paradoxes/README.md) starts, written in LaTeX with every number generated from Python. Its catalogue lists thirteen paradoxes: four get a chapter with a calculation or a reading (tunnelling time, time of arrival, the problem of time in quantum gravity, the arrow of time), seven are out of reach of the lattice model, two are solved. Each chapter names the question of the hypothesis it bears on and ends with a verdict: new, known or out of reach. No calculation has run yet. Releases now attach the paper as PDF and the supplement as PDF, and a workflow compiles both on every push that touches `paper/`.
 
-**On main, not yet released:** The [supplement on open paradoxes](paradoxes/README.md) moves from `paper/supplement/` to a top-level `paradoxes/` tree with one folder per paradox (`paradoxes/<id>/`). Each folder holds its own catalogue entry (`entry.toml`) and, when it has results, its own number definitions (`numbers.toml`), chapter and bibliography; `build.py` assembles the catalogue, the chapters, the numbers and the bibliography from them. A fourteenth paradox, the quantum twin paradox (proper time in superposition), is added to the catalogue. The LaTeX supplement now supports pgfplots figures and a BibTeX bibliography.
+**On main, not yet released:** The supplement on open paradoxes gets its first results: five paradoxes computed on the walk and nine chapters on paradoxes the model cannot reach, in [paradoxes/](paradoxes/README.md), one folder per paradox with its code, data, tests, literature and LaTeX chapter. Each computation followed a protocol committed before any number and was replicated by an independent method.
 
-**Registry:** 224 claims · 11 assumed · 69 derived · 2 checked · 24 reproduced · 45 computed · 10 reported · 43 open · 18 answered · 1 refuted · 1 withdrawn · [all claims](claims/README.md)
+**Registry:** 230 claims · 11 assumed · 69 derived · 3 checked · 24 reproduced · 50 computed · 10 reported · 43 open · 18 answered · 1 refuted · 1 withdrawn · [all claims](claims/README.md)
 
 <!-- status:end -->
 

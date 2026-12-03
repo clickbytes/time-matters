@@ -3,11 +3,114 @@
 
 \paragraph{The paradox.} The microscopic laws run the same forwards and
 backwards, while the world has a direction. The usual answer is a past of low
-entropy, which is itself unexplained.
+entropy, which is itself unexplained \citep{P04:albert2000,P04:penrose1979}. The
+objection of Loschmidt is that a reversible law cannot, by itself, make the
+entropy of a closed system grow.
 
 \paragraph{The question it bears on.} None that a calculation could change. The
-step of the walk is unitary and reversible, so the model inherits the problem.
-This chapter will state that in one page and close with the verdict
-\verdict{out-of-reach}.
+step of the walk is unitary and reversible, so the model inherits the problem and
+the verdict is \verdict{out-of-reach}. The frozen protocol asks one question tied to
+the programme: how precisely must the clock of matter, the rest phase $\theta$, be
+reversed for the past to return? The answer is the decay of the Loschmidt echo with
+the error $\delta\theta$ \citep{P04:peres1984,P04:jalabert2001,P04:gorin2006}.
 
-\paragraph{Result.} Not yet written.
+\paragraph{Method.} The ring has $2048$ sites and the initial state is one site, in
+the upper component. One tick is $U=SC(\theta)$, and the exact inverse is the
+unshift followed by the coin with $-\theta$. Two rest phases are used. First, the
+return $U^{-n}U^n\psi$ is checked to rounding. Second, the Shannon entropy of the
+position distribution in bins of sixteen sites is followed in time, and the slope
+of the entropy against $\ln n$ is fitted over $n$ from fifty to one thousand;
+ballistic spreading would give slope one, and the protocol required it to lie
+within one tenth of one. Third, the echo $M(n)=|\langle\psi|U'^{-n}U^n|\psi\rangle|^2$
+is computed with a reversal that uses $\theta+\delta\theta$ everywhere (uniform
+error) and with an independent random error at every site (disordered error, drawn
+once from a fixed seed). The decay of $\ln M$ is fitted against $n^2$ (Gaussian
+regime) and against $n$ (exponential regime), and the regime with the smaller
+residual is reported. For the disordered error the rate is fitted as $\delta^p$,
+and the protocol required $p$ in a window of width four tenths around two for the name of Fermi's
+golden rule. Finally the error $\delta\theta_{1/2}$ at which $M$ is one half after one
+thousand ticks is found by bisection. The protocol is
+\texttt{paradoxes/P04/protocol.md} and the claim is D1-107.
+
+\paragraph{Results.} The walk is exactly reversible. After the exact inverse step
+the state returns to its initial value to \numPAEReversalLow{} for the small
+$\theta$ and to \numPAEReversalHigh{} for the large one, after one thousand ticks, and
+the coarse-grained entropy returns to its initial value to \numPAEReturnLow{} and
+\numPAEReturnHigh. The model has no arrow of time.
+
+The slope requirement failed, and it is stated literally. The entropy grows from
+zero to at most \numPAEEntropyMaxLow{} for the small $\theta$ and \numPAEEntropyMaxHigh{}
+for the large one. The fitted slope of the entropy against $\ln n$ is
+\numPAESlopeLow{} and \numPAESlopeHigh{}, and the protocol required a value within
+one tenth of one. Neither value meets it. The reason is that ballistic spreading
+of the whole packet was assumed, but for a small $\theta$ most of the probability
+sits in the two fronts that move at nearly the speed of light, and only a small
+part spreads between them; the sixteen-site coarse-grained entropy then saturates
+well below its ceiling (this is an inference from the shape of the packet, not a
+separate test). The failure does not change the verdict.
+
+Figure~\ref{fig:p04} shows the echo for the small $\theta$. With the uniform error
+the echo decays as a Gaussian in $n$ for small $\delta\theta$: at the middle error
+the echo after one thousand ticks is \numPAEEchoUniformMidLow, and the residual of
+the Gaussian fit is \numPAEGaussResidMidLow{} against \numPAEExpResidMidLow{} for the
+exponential one. At the largest uniform error the fits change places, with residuals
+\numPAEGaussResidLarge{} and \numPAEExpResidLarge{}, and neither is good. For the large
+$\theta$ the Gaussian regime wins at all three uniform errors (echo
+\numPAEEchoUniformMidHigh{} at the middle one and \numPAEEchoHalfCheck{} at the
+largest). With the disordered error the exponential regime wins in all six cases;
+at the middle error and the small $\theta$ the relative residual is
+\numPAEDisorderRelExp{} against \numPAEDisorderRelGauss{} for the Gaussian one. The
+rate divided by $\delta^2$ is \numPAEDisorderRateLow{} (small $\theta$) and
+\numPAEDisorderRateHigh{} (large $\theta$), constant for small errors. The fitted
+exponents are \numPAEExponentDisorderLow{} and \numPAEExponentDisorderHigh{}, both in the
+range of the golden rule; for the uniform error the same fit gives
+\numPAEExponentUniformLow{} and \numPAEExponentUniformHigh, outside the range, but
+there the regime is Gaussian and the number is not a golden-rule exponent.
+
+The programme's number is the error that destroys the return. For the small
+$\theta$ the echo after one thousand ticks is one half at
+$\delta\theta=\numPAEHalfUniformLow$ for a uniform error and at
+\numPAEHalfDisorderLow{} for a disordered one; for the large $\theta$ the values are
+\numPAEHalfUniformHigh{} and \numPAEHalfDisorderHigh. A clock error that is the same
+at every site destroys the return far sooner than independent errors of the same
+size.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}
+\begin{axis}[width=\linewidth,height=6cm,xlabel={tick $n$},ylabel={echo $M(n)$},
+  legend pos=south west,legend cell align=left,ymin=0,ymax=1]
+\addplot+[no marks,thick] table[col sep=comma,x=n,y=M,
+  x filter/.expression={(\coordindex<2010 && \thisrow{theta}*10<2 && abs(\thisrow{delta}*10000-10)<5) ? x : nan}]
+  {P04/results/echo.csv};
+\addplot+[no marks,thick,dashed] table[col sep=comma,x=n,y=M,
+  x filter/.expression={(\coordindex<2010 && \thisrow{theta}*10<2 && abs(\thisrow{delta}*1000-10)<5) ? x : nan}]
+  {P04/results/echo.csv};
+\addplot+[no marks,thick,dotted] table[col sep=comma,x=n,y=M,
+  x filter/.expression={(\coordindex>=2010 && \thisrow{theta}*10<2 && abs(\thisrow{delta}*20-2)<1) ? x : nan}]
+  {P04/results/echo.csv};
+\legend{uniform error one thousandth,uniform error one hundredth,disordered error one tenth}
+\end{axis}
+\end{tikzpicture}
+\caption{The Loschmidt echo against the tick for the small rest phase: uniform
+errors of one thousandth and one hundredth, and a disordered error of one tenth, from
+\texttt{P04/results/echo.csv}.}
+\label{fig:p04}
+\end{figure}
+
+\paragraph{Verdict.} \verdict{out-of-reach}. The walk is exactly reversible, so it
+has no arrow, and the objection of Loschmidt applies to it unchanged. The echo
+regimes are the lattice instance of known physics: the Gaussian decay for a uniform
+error and the golden-rule decay for a disordered one, as described for the Loschmidt
+echo in general \citep{P04:peres1984,P04:jalabert2001,P04:gorin2006}, and the
+history of quantum walks already uses them \citep{P04:lomoc2022}. The claim D1-107
+records them with novelty known. No Lyapunov regime was looked for or found.
+
+\paragraph{Limits.} The slope requirement of the protocol failed, as stated above.
+The protocol does not say which rest phase the echo uses, and both were used; the
+fits pass through the origin and are taken over the ticks before the echo first
+falls below its lower limit, so the residuals are small in absolute terms; the
+disordered echo uses one realisation, so the rates carry a sample noise that is not
+quantified; and the error that halves the echo is the smallest crossing found on a
+logarithmic grid, since the echo is not monotone in the error. The ring wraps only
+after about a thousand ticks, so nothing wraps in the run.

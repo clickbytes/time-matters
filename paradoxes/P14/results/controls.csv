@@ -1,0 +1,9 @@
+control,case,max_dev_from_one,limit,passed
+C1,S_eta0_beta0.001,0,1e-12,1
+C1,S_eta0_beta0.01,0,1e-12,1
+C1,V_eta0_v0.1,0,1e-12,1
+C1,V_eta0_v0.3,0,1e-12,1
+C2,S_eta0.001_beta0,0,1e-10,1
+C2,V_eta0.001_v0,0,1e-10,1
+C2,S_eta0.01_beta0,0,1e-10,1
+C2,V_eta0.01_v0,0,1e-10,1

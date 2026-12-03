@@ -1,0 +1,330 @@
+# Numbers of P01 that enter the chapter; every value is a cell of results/*.csv.
+
+[[number]]
+name = "numPABGridCases"
+csv = "results/decisions.csv"
+where = { decision = "D1" }
+column = "n_used"
+format = ".0f"
+
+[[number]]
+name = "numPABOpaqueCases"
+csv = "results/decisions.csv"
+where = { decision = "D1" }
+column = "n_opaque_used"
+format = ".0f"
+
+[[number]]
+name = "numPABExcludedCases"
+csv = "results/decisions.csv"
+where = { decision = "D1" }
+column = "n_excluded"
+format = ".0f"
+
+[[number]]
+name = "numPABNegativeCarried"
+csv = "results/decisions.csv"
+where = { decision = "D1" }
+column = "count_all"
+format = ".0f"
+
+[[number]]
+name = "numPABNegativeCarriedOpaque"
+csv = "results/decisions.csv"
+where = { decision = "D1" }
+column = "count_opaque"
+format = ".0f"
+
+[[number]]
+name = "numPABMinCarried"
+csv = "results/decisions.csv"
+where = { decision = "D1" }
+column = "min_tau_theta"
+format = ".3f"
+
+[[number]]
+name = "numPABMinCarriedOpaque"
+csv = "results/decisions.csv"
+where = { decision = "D1" }
+column = "min_tau_theta_opaque"
+format = ".3f"
+
+[[number]]
+name = "numPABFasterCarried"
+csv = "results/decisions.csv"
+where = { decision = "D2" }
+column = "count_all"
+format = ".0f"
+
+[[number]]
+name = "numPABFasterCarriedOpaque"
+csv = "results/decisions.csv"
+where = { decision = "D2" }
+column = "count_opaque"
+format = ".0f"
+
+[[number]]
+name = "numPABMaxCarriedOverLarmor"
+csv = "results/decisions.csv"
+where = { decision = "D2" }
+column = "max_ratio_theta_y"
+format = ".3f"
+
+[[number]]
+name = "numPABMinCarriedOverLarmor"
+csv = "results/decisions.csv"
+where = { decision = "D2" }
+column = "min_ratio_theta_y"
+format = ".3f"
+
+[[number]]
+name = "numPABMaxCarriedOverLarmorOpaque"
+csv = "results/decisions.csv"
+where = { decision = "D2" }
+column = "max_ratio_theta_y_opaque"
+format = ".3f"
+
+[[number]]
+name = "numPABMinCarriedOverLarmorOpaque"
+csv = "results/decisions.csv"
+where = { decision = "D2" }
+column = "min_ratio_theta_y_opaque"
+format = ".3f"
+
+[[number]]
+name = "numPABWeightRatioMin"
+csv = "results/decisions.csv"
+where = { decision = "D2" }
+column = "min_ratio_over_weight_opaque"
+format = ".3f"
+
+[[number]]
+name = "numPABWeightRatioMax"
+csv = "results/decisions.csv"
+where = { decision = "D2" }
+column = "max_ratio_over_weight_opaque"
+format = ".3f"
+
+[[number]]
+name = "numPABFastPhase"
+csv = "results/decisions.csv"
+where = { decision = "D3" }
+column = "n_fast_phi"
+format = ".0f"
+
+[[number]]
+name = "numPABFastDwell"
+csv = "results/decisions.csv"
+where = { decision = "D3" }
+column = "n_fast_D"
+format = ".0f"
+
+[[number]]
+name = "numPABFastLarmor"
+csv = "results/decisions.csv"
+where = { decision = "D3" }
+column = "n_fast_y"
+format = ".0f"
+
+[[number]]
+name = "numPABFastPhaseOpaque"
+csv = "results/decisions.csv"
+where = { decision = "D3" }
+column = "n_fast_phi_opaque"
+format = ".0f"
+
+[[number]]
+name = "numPABPackets"
+csv = "results/decisions.csv"
+where = { decision = "D3" }
+column = "n_packets"
+format = ".0f"
+
+[[number]]
+name = "numPABPacketsAgree"
+csv = "results/decisions.csv"
+where = { decision = "D3" }
+column = "n_packet_agree"
+format = ".0f"
+
+[[number]]
+name = "numPABPacketDelayError"
+csv = "results/decisions.csv"
+where = { decision = "D3" }
+column = "max_packet_error"
+format = ".2f"
+
+[[number]]
+name = "numPABPacketsAgreeNarrow"
+csv = "results/decisions.csv"
+where = { decision = "D3" }
+column = "n_packet_agree_narrow"
+format = ".0f"
+
+[[number]]
+name = "numPABPacketDelayErrorNarrow"
+csv = "results/decisions.csv"
+where = { decision = "D3" }
+column = "max_packet_error_narrow"
+format = ".2f"
+
+[[number]]
+name = "numPABLightConeLeak"
+csv = "results/decisions.csv"
+where = { decision = "D3" }
+column = "c5_leak"
+format = ".0f"
+
+[[number]]
+name = "numPABHartmanPairs"
+csv = "results/decisions.csv"
+where = { decision = "D4" }
+column = "n_pairs"
+format = ".0f"
+
+[[number]]
+name = "numPABHartmanSaturating"
+csv = "results/decisions.csv"
+where = { decision = "D4" }
+column = "n_saturating"
+format = ".0f"
+
+[[number]]
+name = "numPABHartmanRatio"
+csv = "results/decisions.csv"
+where = { decision = "D4" }
+column = "max_ratio_phi"
+format = ".4f"
+
+[[number]]
+name = "numPABHartmanRatioCarried"
+csv = "results/decisions.csv"
+where = { decision = "D4" }
+column = "max_ratio_theta"
+format = ".4f"
+
+[[number]]
+name = "numPABHartmanRatioLarmor"
+csv = "results/decisions.csv"
+where = { decision = "D4" }
+column = "max_ratio_y"
+format = ".4f"
+
+[[number]]
+name = "numPABRelLarmor"
+csv = "results/decisions.csv"
+where = { decision = "D5" }
+column = "max_rel_y"
+format = ".2f"
+
+[[number]]
+name = "numPABRelDwell"
+csv = "results/decisions.csv"
+where = { decision = "D5" }
+column = "max_rel_D"
+format = ".2f"
+
+[[number]]
+name = "numPABRelPhase"
+csv = "results/decisions.csv"
+where = { decision = "D5" }
+column = "max_rel_phi"
+format = ".2f"
+
+[[number]]
+name = "numPABFracLarmor"
+csv = "results/decisions.csv"
+where = { decision = "D5" }
+column = "frac_y"
+format = ".2f"
+
+[[number]]
+name = "numPABFracDwell"
+csv = "results/decisions.csv"
+where = { decision = "D5" }
+column = "frac_D"
+format = ".2f"
+
+[[number]]
+name = "numPABFracPhase"
+csv = "results/decisions.csv"
+where = { decision = "D5" }
+column = "frac_phi"
+format = ".2f"
+
+[[number]]
+name = "numPABUnitarityError"
+csv = "results/controls.csv"
+where = { name = "C1_unitarity" }
+column = "value"
+format = ".1e"
+
+[[number]]
+name = "numPABFreeTransmissionError"
+csv = "results/controls.csv"
+where = { name = "C2_t" }
+column = "value"
+format = ".1e"
+
+[[number]]
+name = "numPABFreeCarriedError"
+csv = "results/controls.csv"
+where = { name = "C2_tau_theta" }
+column = "value"
+format = ".1e"
+
+[[number]]
+name = "numPABSumRuleLarmor"
+csv = "results/controls.csv"
+where = { name = "C3_sum_rule_y" }
+column = "value"
+format = ".1e"
+
+[[number]]
+name = "numPABSumRuleCarried"
+csv = "results/controls.csv"
+where = { name = "C3_sum_rule_theta" }
+column = "value"
+format = ".1e"
+
+[[number]]
+name = "numPABContinuumOrderT"
+csv = "results/controls.csv"
+where = { name = "C4_abs_t" }
+column = "value"
+format = ".2f"
+
+[[number]]
+name = "numPABContinuumOrderDelay"
+csv = "results/controls.csv"
+where = { name = "C4_delay" }
+column = "value"
+format = ".2f"
+
+[[number]]
+name = "numPABContinuumOrderMass"
+csv = "results/controls.csv"
+where = { name = "C4_mass" }
+column = "value"
+format = ".2f"
+
+[[number]]
+name = "numPABContinuumErrorT"
+csv = "results/continuum.csv"
+where = { eps = "0.01" }
+column = "err_abs_t"
+format = ".1e"
+
+[[number]]
+name = "numPABContinuumErrorDelay"
+csv = "results/continuum.csv"
+where = { eps = "0.01" }
+column = "err_delay"
+format = ".1e"
+
+[[number]]
+name = "numPABContinuumErrorMass"
+csv = "results/continuum.csv"
+where = { eps = "0.01" }
+column = "err_mass"
+format = ".1e"

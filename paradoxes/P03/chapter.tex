@@ -2,13 +2,117 @@
 \label{sec:p03}
 
 \paragraph{The paradox.} The Wheeler--DeWitt equation, which joins quantum theory
-and gravity, contains no time. Page and Wootters (1983) proposed that time is a
-correlation between a clock and the rest of the matter.
+and gravity, contains no time \citep{P03:dewitt1967,P03:kuchar1992,P03:isham1993}.
+Page and Wootters (1983) proposed that time is a correlation between a clock and the
+rest of the matter \citep{P03:pagewootters1983}. The proposal meets an objection of
+Kucha\v{r}: conditioning the global state on a first clock reading gives zero
+probability for a later one.
 
-\paragraph{The question it bears on.} Whether the description of the time
-carried by matter as a fifth coordinate (D1-099) is the Page--Wootters
-construction for one carrier, which bears on the author's question of a second
-time (D1-095). The relational reading of time is the thesis of the programme
-and is not new; this chapter records the correspondence.
+\paragraph{The question it bears on.} Whether the description of the time carried by
+matter as a fifth coordinate (D1-099) is the Page--Wootters construction for one
+carrier, which bears on the author's question of a second time (D1-095). The frozen
+protocol splits it in two. Does the history state of the walk reproduce its
+evolution exactly, and what does the objection of Kucha\v{r} give on the walk? Is
+the fifth coordinate of D1-099 the Page--Wootters clock, or a different variable? No
+outcome can change the text of the hypothesis on its own. The relational reading
+of time is the thesis of the programme and is not new, and the history state of a
+one-dimensional walk was built by Lomoc et al. \citep{P03:lomoc2022}; this chapter
+places D1-099 in that literature.
 
-\paragraph{Result.} Not yet written.
+\paragraph{Method.} The walk is $U=SC(\theta)$ on a ring, with dense matrices. For
+the first part (H1), the history state is $N_t^{-1/2}\sum_n|n\rangle\otimes U^n\psi$
+on a cyclic clock of $N_t$ ticks, built by applying the constraint operator
+$T\otimes U$ step by step, with no use of a formula for $U^n$. The constraint
+defect, the norm of the constraint applied to the history state, is compared with
+its closed form (only the first clock slice differs, so it is
+$N_t^{-1/2}\|U^{N_t}\psi-\psi\|$), over a grid of ring sizes, clock lengths and two
+values of $\theta$, and on rings where $U$ has a finite period. For the second part
+(H2), two readings $n_1<n_2$ at sites $x_1,x_2$ give three probabilities: the naive
+Page--Wootters one, the sequential one, and one with a memory qubit in the
+construction of Giovannetti, Lloyd and Maccone \citep{P03:giovannetti2015}, built
+explicitly. Twenty random readings are used, and a second set of twenty chosen to be
+reachable by the walk. For the third part (H3), one carrier is placed in a
+superposition of two rest phases, that is two masses. The Page--Wootters conditional
+state at clock reading $n$ is compared with the conditional state of the D1-099
+description at carried time $s$, after the map $s=nR$ with
+$R=\partial\omega/\partial\theta$, in three readings of the map (E1 literal, E2 with
+the opposite sign, E3 along the centre of the packet). The tolerance of the protocol
+only decides equal or not equal. The claim is D1-106; the protocol is
+\texttt{paradoxes/P03/protocol.md}.
+
+\paragraph{Results.} The history state reproduces the evolution. The defect equals
+its closed form to \numPADHoneClosedForm{} over the grid, the conditional states
+equal $U^n\psi$ to \numPADHoneCondStates, and on rings with a finite period (for
+example $\theta=\pi/4$ on four sites, where $U^{\numPADHoneMinPeriodFour}=1$) the
+defect falls to \numPADHoneCommensurateDefect. A generic ring is not closed by a
+clock of $N_t$ ticks: the defect on the grid reaches \numPADHoneLargestGridDefect.
+This is the walk history state of Lomoc et al. \citep{P03:lomoc2022}.
+
+The objection of Kucha\v{r} appears as expected: the naive probability is
+\numPADHtwoNaiveMax{} for every reading with $n_2\neq n_1$. With a memory qubit the
+conditional probability equals the sequential one to
+\numPADHtwoMemoryMinusSequential. Of the twenty literal draws only
+\numPADHtwoLiteralNonzero{} have a non-zero sequential probability, because the walk
+moves one site per tick and a random site is often of the wrong parity or outside
+the light cone; the second set has \numPADHtwoReachableNonzero{} non-zero cases, with
+a largest probability of \numPADHtwoReachableMaxProbability, and the same agreement.
+
+For the fifth coordinate, the comparison depends on the carrier. For a carrier at
+rest the conditional state of D1-099 equals the Page--Wootters one with the
+rest-phase count as clock: to \numPADHthreeRestRaw{} with the matched sign of the map
+(E2), and to \numPADHthreeRestPhaseFree{} up to a global phase with the literal map.
+For a moving carrier it does not (Figure~\ref{fig:p03}): the distance after removing
+a global phase with the matched sign is \numPADHthreeMovingMatched{} at one of the
+two momenta tried and \numPADHthreeQuarterMatched{} at the other, and
+\numPADHthreeMovingOppositeSign{} with the literal sign at the first. The cause is
+that the relative phase between the two masses is $(\omega_2-\omega_1)n$ in the
+Page--Wootters history, and $R(\theta_2-\theta_1)n$ after the map. The mismatch is
+zero at rest, where $\omega=\theta$ is linear, and \numPADHthreeOmegaMismatchEighth{}
+and \numPADHthreeOmegaMismatch{} at the two moving momenta; since $\omega$ is not
+linear in $\theta$, one map cannot serve two masses. At the momentum where $\omega$
+does not depend on $\theta$ the two coincide (\numPADHthreeZeroRate), trivially.
+Along the centre of the packet the D1-099 conditional state is frozen at rest
+(distance \numPADHthreeFrozenRest{} from the Page--Wootters state), because the
+carried time of the worldline cancels the phase.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}
+\begin{axis}[width=\linewidth,height=6cm,xlabel={momentum $k$ of the carrier},
+  ylabel={distance between conditional states},ymode=log,legend pos=east,
+  legend cell align=left,ymin=1e-16,ymax=1]
+\addplot+[only marks,mark=*] table[col sep=comma,x=k,y=max_dist_phasefree,
+  x filter/.expression={(mod(\coordindex,3)==1 && \coordindex<12) ? x : nan}]
+  {P03/results/h3.csv};
+\addplot+[only marks,mark=triangle*] table[col sep=comma,x=k,y=max_dist_phasefree,
+  x filter/.expression={(mod(\coordindex,3)==0 && \coordindex<12) ? x : nan}]
+  {P03/results/h3.csv};
+\legend{matched sign (E2),literal sign (E1)}
+\end{axis}
+\end{tikzpicture}
+\caption{Distance between the Page--Wootters conditional state and the
+conditional state of D1-099 after the map $n\mapsto nR$, up to a global phase, for
+the four momenta of \texttt{P03/results/h3.csv}. Equality (about $10^{-15}$) holds
+at rest and at the momentum where the rate $R$ vanishes, not in between.}
+\label{fig:p03}
+\end{figure}
+
+\paragraph{Verdict.} \verdict{known}. The history state, the objection of Kucha\v{r}
+and its repair by a memory qubit are the Page--Wootters and
+Giovannetti--Lloyd--Maccone constructions on the walk, and the history state is
+already in the literature \citep{P03:lomoc2022}. The claim D1-106 is a
+reformulation: at rest the fifth coordinate of D1-099 is a Page--Wootters clock
+counting rest phase, and for a moving carrier it is a different variable, because
+$\omega$ is not linear in the rest phase. The relation to the condition
+$\det H=0$ of D1-099 is that both it and the constraint $W\Psi=\Psi$ of the history
+state remove one degree of freedom; this study does not compute that relation and
+names it only as a direction.
+
+\paragraph{Limits.} The protocol fixes neither the size of the ring, the clock,
+the packet nor the way of comparing a state with a mass label with a conditional
+state, so these choices were made and are reported. The distances are between
+unnormalised vectors and also between vectors up to a global phase; the literal
+map has the opposite sign to the Page--Wootters phase, and the matched sign
+had to be added. Rest means a plane wave, with no packet width. The ring is at most
+a few dozen sites and the clock is cyclic, so readings above $N_t-1$ do not exist.
+Nothing here tests whether the fifth coordinate is physical.

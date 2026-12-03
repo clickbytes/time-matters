@@ -5,11 +5,11 @@ Generated from the [claim registry](../registry). Use the permanent ID to link t
 | direction | assumed | derived | checked | reproduced | computed | reported | open | answered | refuted | withdrawn | total |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | core |  | 1 |  | 13 |  | 3 | 33 | 2 |  |  | 52 |
-| d1 | 6 | 39 | 1 | 2 | 40 | 2 | 7 | 12 |  |  | 109 |
+| d1 | 6 | 39 | 2 | 2 | 45 | 2 | 7 | 12 |  |  | 115 |
 | d3 | 1 | 12 | 1 | 2 | 3 | 2 | 1 | 1 | 1 | 1 | 25 |
 | d4 | 2 | 5 |  | 5 |  | 3 | 1 |  |  |  | 16 |
 | d5 | 2 | 12 |  | 2 | 2 |  | 1 | 3 |  |  | 22 |
-| all | 11 | 69 | 2 | 24 | 45 | 10 | 43 | 18 | 1 | 1 | 224 |
+| all | 11 | 69 | 3 | 24 | 50 | 10 | 43 | 18 | 1 | 1 | 230 |
 
 ## CORE
 
@@ -1817,7 +1817,7 @@ Four of nine strength–speed combinations resolve an increase from three partic
 
 The author's question of 2026-12-02: there may be a second time, and the description may then need five dimensions. Read through the walk: the eigenphase of a carrier is omega(k, m), its group velocity is the derivative in the momentum k and the rate of a carried process is the derivative in the rest phase m (D1-065). The time carried by matter therefore stands to the rest phase as position stands to momentum. Is this carried time an independent coordinate, conjugate to mass, beside the time of the description, and does treating it as a fifth dimension predict anything that the four-dimensional description does not: for a carrier in a superposition of rest phases, which is what a clock is (D3-014), and for the criterion of a common time (D1-074), a condition on the surface omega over k and m?
 
-The idea has precedents, read as abstracts. Greenberger, J. Math. Phys. 11, 2329 (1970), makes proper time an extra degree of freedom with mass as its conjugate, starting from the gravitational red shift. Wesson's space-time-matter theory relates a fifth coordinate to the rest mass of a particle (arXiv:gr-qc/0302092). Bars' two-time physics has two times in 4+2 dimensions, removed from observation by a gauge symmetry (arXiv:hep-th/0606045). Apadula, Bisio, D'Ariano and Perinotti treat the gap of the D1-007 walk as conjugate to proper time (D1-081). In standard quantum mechanics a fixed mass cannot be superposed, which freezes the fifth direction; internal energy unfreezes it for clocks. First calculation: for a carrier in a superposition of two rest phases, the packet in the variable conjugate to m, whether its centre is the carried time of D1-065 and whether its width limits the resolution of the clock. The question changes the hypothesis only if the fifth coordinate gives an observable that the four-dimensional description lacks. 0.10.48: D1-099 answers it for one band of a carrier. The carried time is the Fourier conjugate of the rest phase and gives a geometric reading of D1-074, and no observable beyond the four-dimensional description. Open beyond that: several bands and interacting carriers.
+The idea has precedents, read as abstracts. Greenberger, J. Math. Phys. 11, 2329 (1970), makes proper time an extra degree of freedom with mass as its conjugate, starting from the gravitational red shift. Wesson's space-time-matter theory relates a fifth coordinate to the rest mass of a particle (arXiv:gr-qc/0302092). Bars' two-time physics has two times in 4+2 dimensions, removed from observation by a gauge symmetry (arXiv:hep-th/0606045). Apadula, Bisio, D'Ariano and Perinotti treat the gap of the D1-007 walk as conjugate to proper time (D1-081). In standard quantum mechanics a fixed mass cannot be superposed, which freezes the fifth direction; internal energy unfreezes it for clocks. First calculation: for a carrier in a superposition of two rest phases, the packet in the variable conjugate to m, whether its centre is the carried time of D1-065 and whether its width limits the resolution of the clock. The question changes the hypothesis only if the fifth coordinate gives an observable that the four-dimensional description lacks. 0.10.48: D1-099 answers it for one band of a carrier. The carried time is the Fourier conjugate of the rest phase and gives a geometric reading of D1-074, and no observable beyond the four-dimensional description. Open beyond that: several bands and interacting carriers. Since 0.10.54 the supplement paradox P03 (D1-106) sets the fifth coordinate of D1-099 against the Page-Wootters construction: it is the Page-Wootters clock read in the rest phase for a carrier at rest, and differs from it for a moving carrier.
 
 Assumes [D1-065](#d1-065), [D1-074](#d1-074)
 
@@ -1908,6 +1908,78 @@ Tests the coordinator's conjecture of D1-101 in the ray limit, from the saved ta
 Assumes [D1-101](#d1-101), [D1-097](#d1-097)
 
 [Record](../registry/d1.toml) · [test_a_field_that_scales_the_whole_step_gives_a_universal_red_shift_and_the_fall_factor_w0_j](../tests/test_weak_pair.py) · [test_inertia_of_the_weakly_bound_pair_differs_from_its_rest_phase_at_first_order](../tests/test_weak_pair.py) · [Study](../directions/d1-duration/weak-pair/README.md)
+
+### D1-103
+
+**Tunnelling on the walk: the carried time is a mass-coupled Buettiker clock, non-negative and never faster than coordinate time** · computation · computed · novelty reformulation · since 0.10.54
+
+On the walk cos omega = cos k cos theta with a barrier of L sites where theta = theta_b > theta_0, at quasi-energy omega in (theta_0, theta_b), let the carried time be tau_theta = -d arg t / d theta_b at fixed omega, the response of the transmitted amplitude to the rest phase inside the barrier. On 108 cases (theta_0 in {0.1, 0.2}, theta_b in {0.3, 0.5, 0.8}, L from 1 to 32, three omega), 46 of them opaque (T < 0.01): tau_theta is positive in every case (smallest 0.111 ticks), never exceeds the potential-coupled Buettiker time tau_y (ratio 0.104 to 0.911), and satisfies the sum rule T tau_theta^T + R tau_theta^R = sum over the barrier of <psi|X|psi> per unit flux to 6e-10. The phase time saturates with L (tau_phi(32)/tau_phi(16) at most 1.0023 in the five opaque pairs) and is shorter than the light-crossing time L in 43 of the 46 opaque cases, while the amplitude beyond the light cone of the walk is exactly zero. In opaque barriers tau_theta/tau_y tends to tan(omega)/tan(theta_b) (D1-104).
+
+Supplement paradox P01, frozen protocol paradoxes/P01/protocol.md. The walk reproduces the tunnelling-time paradox and its known resolution: the Hartman saturation of the phase time looks faster than light, the front does not. The carried clock is the local Larmor time of Buettiker with the clock coupled to the mass term (scalar density) instead of the potential; the literature screen found no prior definition of that clock for a walk or of a mass-coupled Larmor time, which is absence of evidence only. Questions Q1 to Q3 of the protocol hold, so D1-064 needs no qualification here. One frozen requirement was not met: the delay of a packet with momentum width 0.02 agreed with tau_phi - L/v within 10 % in 3 of 16 cases, because the barrier filters the spectrum (with width 0.005, 12 of 16). The verdict does not depend on it. Computed by a delegated agent and replicated by a second agent with an open-system solver in 40-digit arithmetic to 4e-10.
+
+Assumes [D1-071](#d1-071)
+
+[Record](../registry/d1.toml) · [test_unitarity_and_sum_rules](../paradoxes/P01/test_p01.py) · [test_light_cone_on_a_small_ring](../paradoxes/P01/test_p01.py) · [test_continuum_error_falls_with_epsilon](../paradoxes/P01/test_p01.py) · [test_saved_grid_is_reproduced](../paradoxes/P01/test_p01.py) · [test_open_system_case_and_sum_rules](../paradoxes/P01/test_replication.py) · [Study](../paradoxes/P01/README.md)
+
+### D1-104
+
+**Under a barrier the clock of matter runs at tan(omega)/tan(theta_b) of coordinate time, the mirror of tan(theta)/tan(omega) in free flight** · theorem · checked · novelty unknown · since 0.10.54
+
+For the uniform walk with rest phase theta_b at a quasi-energy omega inside its gap (omega < theta_b), the decaying eigenvector chi (k = i kappa, cosh kappa = cos omega / cos theta_b) has <chi|X|chi>/<chi|chi> = tan(omega)/tan(theta_b). For a propagating wave the same rate, d omega / d theta at fixed k, is tan(theta)/tan(omega). Consequently, in a long opaque barrier the carried time and the Buettiker time obey tau_theta/tau_y -> tan(omega)/tan(theta_b) < 1: the clock of matter keeps running under the barrier, slower than coordinate time. The continuum (Dirac) limit of both rates is m/E in free flight and E/m under the barrier.
+
+Derived by the replication agent of P01 (sin omega / (sin theta_b cosh kappa) with cosh kappa = cos omega / cos theta_b) and checked numerically to ten digits; the opaque ratio reaches it to 1e-9 by L = 32 or 64. The protocol compared the ratio with the small-angle form omega/theta_b, which is 3 to 18 % off at the larger angles. No written proof in proofs/ yet, hence checked and not derived. The literature note of P01 states the Dirac form E/m as derived there and not found in a source.
+
+Assumes [D1-103](#d1-103)
+
+[Record](../registry/d1.toml) · [test_evanescent_weight_is_tan_ratio](../paradoxes/P01/test_replication.py) · [test_uniform_walk_is_free_flight](../paradoxes/P01/test_replication.py) · [Study](../paradoxes/P01/README.md)
+
+### D1-105
+
+**Time of arrival on the walk depends on the detector: the ticks of matter do not fix it without a detector model** · computation · computed · novelty known · since 0.10.54
+
+A positive-band packet on the walk meets a detector at site D that removes a fraction gamma of the amplitude on D at every tick (the statistics of a unitary coupling to a fresh detector mode). On 12 states (single packets with theta in {0.1, 0.3}, v0 in {0.3, 0.6}, sigma_x in {10, 30}, and two-packet superpositions), the normalised first-detection distributions for gamma = 0.03 and gamma = 1 differ in total variation by more than 0.05 in 11 states (largest 0.407). At gamma = 0.01 the distribution follows the density at the detector, rho_D (distance 0.0009 to 0.016); at gamma = 1 it follows none of the lattice flux, the Kijowski form with the walk dispersion, rho_D and the local kinetic density. For these states the detection probability grows with gamma. At gamma = 1 a plane wave of group velocity v is detected with probability 2v/(1+v) and reflected with probability (1-v)/(1+v), so slow carriers are reflected rather than detected; the average of 2v/(1+v) over each packet gives its detection probability. No detection occurs before the light cone (earliest at least 85 ticks after it).
+
+Supplement paradox P02, frozen protocol paradoxes/P02/protocol.md. The walk needs a detector model like ordinary quantum mechanics, so time carried by matter does not settle the arrival-time question on its own; the result is the lattice instance of the first-detection literature (Gruenbaum et al. 2013, Friedman, Kessler and Barkai 2017, Thiel et al. 2018). The weak-coupling agreement with rho_D is nearly a tautology (F = gamma rho_D to first order). Control C4 failed in three of four states: the mean arrival of J and of the Kijowski form missed (D - x0)/v0 by up to 23 % because the |a|^2-average of 1/v diverges at small k; the premise of a narrow momentum distribution does not hold there. The continuum Zeno limit requires the sampling interval to go to zero, which a fixed tick does not do; the reflection of slow carriers by one absorbing site is its lattice form. That formula and the replication (renewal recursion and sparse non-unitary powers, agreeing with the saved summary to 4e-9 to 8e-4 relative) are by a second agent.
+
+Assumes [D1-071](#d1-071)
+
+[Record](../registry/d1.toml) · [test_norm_conserved](../paradoxes/P02/test_p02.py) · [test_flux_sum_rule](../paradoxes/P02/test_p02.py) · [test_light_cone](../paradoxes/P02/test_p02.py) · [test_summary_cells_reproduce](../paradoxes/P02/test_p02.py) · [test_renewal_equals_sparse_matrix_powers](../paradoxes/P02/test_replication.py) · [test_pdet_and_tv_against_known_values](../paradoxes/P02/test_replication.py) · [test_projective_detection_of_a_packet_is_the_average_of_two_v_over_one_plus_v](../paradoxes/P02/test_replication.py) · [Study](../paradoxes/P02/README.md)
+
+### D1-106
+
+**The walk as a Page-Wootters history; the fifth coordinate of D1-099 is the Page-Wootters clock for a carrier at rest only** · computation · computed · novelty reformulation · since 0.10.54
+
+For the walk, the history state N_t^{-1/2} sum_n |n> (x) U^n |psi> on a cyclic clock of N_t ticks has the constraint defect N_t^{-1/2} ||U^{N_t} psi - psi|| (equal to the closed form to 1.5e-14; zero on commensurate rings such as theta = pi/4 with 4 sites and 8 ticks), and its conditional states are U^n psi to 1.3e-13. Conditioning on a first reading gives zero probability for any later reading (the objection of Kuchar), and a memory qubit in the Giovannetti-Lloyd-Maccone construction restores the sequential probabilities to 1.4e-14. For a carrier in a superposition of two rest phases, the D1-099 description conditioned on the carried time s equals the Page-Wootters state with the clock replaced by the rest-phase count (s = -n d omega/d theta) to 5e-15 at rest, and differs for a moving carrier (distance 0.020 at k = pi/8 up to a global phase), because omega is not linear in theta.
+
+Supplement paradox P03, frozen protocol paradoxes/P03/protocol.md. The history state of a one-dimensional walk was built by Lomoc et al. (2022, see paradoxes/P03/literature.md), so H1 and H2 are known. H3 places D1-099: its fifth coordinate is the Fourier variable of the mass label already carried by the matter, not an added clock register; it coincides with a Page-Wootters rest-phase clock only where the carrier spreads in it in step with coordinate time, which is the det H = 0 condition of D1-099 for a common time. The sign of the D1-099 phase is the conjugate of the Page-Wootters convention. Answers part of D1-095.
+
+Assumes [D1-099](#d1-099)
+
+[Record](../registry/d1.toml) · [test_defect_equals_closed_form_and_conditional_states_equal_powers](../paradoxes/P03/test_p03.py) · [test_two_time_probabilities_naive_zero_memory_equals_sequential](../paradoxes/P03/test_p03.py) · [test_carried_time_conditional_equals_clock_conditional_at_rest_only](../paradoxes/P03/test_p03.py) · [Study](../paradoxes/P03/README.md)
+
+### D1-107
+
+**The walk is exactly reversible; reversing the clock of matter with an error delta theta destroys the echo in the known Gaussian and golden-rule regimes** · computation · computed · novelty known · since 0.10.54
+
+On a ring of 2048 sites the walk returns to its initial state under the exact inverse step to 1.1e-13 after 1000 ticks, and the coarse-grained position entropy returns to zero; the walk has no arrow of time. If the reversal uses theta + delta theta everywhere, the Loschmidt echo decays as a Gaussian in n delta theta for small delta theta; with an independent random error in [-delta, delta] at every site it decays exponentially at a rate proportional to delta^p with p = 1.97 (theta = 0.1) and 1.86 (theta = 0.5). The echo after 1000 ticks halves at delta theta = 3.13e-3 (uniform) and 3.90e-2 (disordered) for theta = 0.1, and 1.42e-3 and 3.31e-2 for theta = 0.5.
+
+Supplement paradox P04, frozen protocol paradoxes/P04/protocol.md, verdict out of reach: a unitary model inherits the objection of Loschmidt. The regimes are those of Peres (1984), Jalabert and Pastawski (2001) and Gorin et al. (2006). One frozen requirement failed: the slope of the entropy against ln n was 0.489 and 0.836, not within 0.1 of 1; the expectation of ballistic spreading in the protocol ignored that at small theta the probability sits in the fronts. The uniform-error echo at the halving values was recomputed independently by the coordinator in momentum space (0.5001 and 0.5006).
+
+Assumes [D1-071](#d1-071)
+
+[Record](../registry/d1.toml) · [test_exact_reversal](../paradoxes/P04/test_p04.py) · [test_small_echo_is_gaussian](../paradoxes/P04/test_p04.py) · [test_disorder_is_exponential_with_delta_squared](../paradoxes/P04/test_p04.py) · [test_csv_cells_reproduce](../paradoxes/P04/test_p04.py) · [Study](../paradoxes/P04/README.md)
+
+### D1-108
+
+**The quantum twin paradox on the walk: a carrier with two rest phases loses visibility by the difference of carried times, as Zych et al. predict** · computation · computed · novelty reformulation · since 0.10.54
+
+A walk carrier whose internal state is an equal superposition of two rest phases theta_2 = theta_1 (1 + eta) is sent along two paths. For two packets at rest at field strengths differing by a fraction beta (eta, beta in {1e-3, 1e-2}), the visibility follows |cos(Delta phi / 2)| with Delta phi from the carried phases to 3.5e-6 over 4000 ticks, and its first zero falls within 5.7e-4 of the prediction. For a packet moving at v = 0.3 against one at rest, the visibility departs from the |cos| law averaged over momenta by up to 0.022; a coherent wave-packet prediction that keeps the coherent momentum average, the different group velocities of the two internal levels and the spinor overlaps reproduces it to 1e-12. The map of D3-015 gives the first zero for strontium at 1 m as 10.676 s.
+
+Supplement paradox P14, frozen protocol paradoxes/P14/protocol.md, against Zych, Costa, Pikovski and Brukner, Nat. Commun. 2, 505 (2011). For the moving case the frozen rules gave the verdict new, with review; the review (an independent replication in real space) showed the disagreement is the known wave-packet kinematics that the prediction of the protocol omitted, so the paradox verdict is known. The internal clock is a rest phase, so no added rule is needed for the which-path information. Case S is a weak test: the largest loss of visibility within 4000 ticks is 1.8e-3.
+
+Assumes [D1-071](#d1-071), [D1-097](#d1-097), [D3-015](#d3-015)
+
+[Record](../registry/d1.toml) · [test_cos_law_in_case_s_on_a_short_run](../paradoxes/P14/test_p14.py) · [test_first_zero_of_case_s_matches_the_prediction](../paradoxes/P14/test_p14.py) · [test_strontium_first_zero_is_10_676_seconds](../paradoxes/P14/test_p14.py) · [test_case_v_matches_coherent_not_plain_zych](../paradoxes/P14/test_replication.py) · [Study](../paradoxes/P14/README.md)
 
 ## D3
 

@@ -1,0 +1,162 @@
+# Cells of paradoxes/P02/results/*.csv that become LaTeX macros (prefix PAC).
+
+[[number]]
+name = "numPACZenoRatioMin"
+csv = "results/decisions.csv"
+where = { decision = "D1", state = "all", quantity = "min_zeno_ratio" }
+column = "value"
+format = ".2f"
+
+[[number]]
+name = "numPACZenoRatioMax"
+csv = "results/decisions.csv"
+where = { decision = "D1", state = "all", quantity = "max_zeno_ratio" }
+column = "value"
+format = ".2f"
+
+[[number]]
+name = "numPACMaxTVWeakStrong"
+csv = "results/decisions.csv"
+where = { decision = "D1", state = "all", quantity = "max_tv" }
+column = "value"
+format = ".3f"
+
+[[number]]
+name = "numPACStatesAbove"
+csv = "results/decisions.csv"
+where = { decision = "D1", state = "all", quantity = "n_states_above" }
+column = "value"
+format = ".0f"
+
+[[number]]
+name = "numPACWeakNearestRho"
+csv = "results/decisions.csv"
+where = { decision = "D2", state = "all", quantity = "n_follow_rho" }
+column = "value"
+format = ".0f"
+
+[[number]]
+name = "numPACStrongNone"
+csv = "results/decisions.csv"
+where = { decision = "D3", state = "all", quantity = "n_follow_none" }
+column = "value"
+format = ".0f"
+
+[[number]]
+name = "numPACMinMargin"
+csv = "results/decisions.csv"
+where = { decision = "D4", state = "all", quantity = "min_margin_ticks" }
+column = "value"
+format = ".0f"
+
+[[number]]
+name = "numPACPairDetWeak"
+csv = "results/summary.csv"
+where = { state = "pair_t0p1_v0p3_0p6_s10" }
+column = "pdet_0p01"
+format = ".4f"
+
+[[number]]
+name = "numPACPairDetStrong"
+csv = "results/summary.csv"
+where = { state = "pair_t0p1_v0p3_0p6_s10" }
+column = "pdet_1"
+format = ".4f"
+
+[[number]]
+name = "numPACPairTVWeakStrong"
+csv = "results/summary.csv"
+where = { state = "pair_t0p1_v0p3_0p6_s10" }
+column = "tv_d1"
+format = ".3f"
+
+[[number]]
+name = "numPACNarrowTVWeakStrong"
+csv = "results/summary.csv"
+where = { state = "single_t0p3_v0p6_s30" }
+column = "tv_d1"
+format = ".3f"
+
+[[number]]
+name = "numPACFourWorstDev"
+csv = "results/controls.csv"
+where = { control = "C4_J", state = "all" }
+column = "value"
+format = ".3f"
+
+[[number]]
+name = "numPACWeakRhoMax"
+csv = "results/decisions.csv"
+where = { decision = "D2", state = "single_t0p1_v0p3_s10", quantity = "tv_rho" }
+column = "value"
+format = ".3f"
+
+[[number]]
+name = "numPACWeakRhoMin"
+csv = "results/decisions.csv"
+where = { decision = "D2", state = "single_t0p3_v0p6_s30", quantity = "tv_rho" }
+column = "value"
+format = ".4f"
+
+[[number]]
+name = "numPACWeakJOfWorst"
+csv = "results/decisions.csv"
+where = { decision = "D2", state = "single_t0p1_v0p3_s10", quantity = "tv_J" }
+column = "value"
+format = ".3f"
+
+[[number]]
+name = "numPACWeakJNegMass"
+csv = "results/decisions.csv"
+where = { decision = "D2", state = "single_t0p3_v0p6_s30", quantity = "j_neg_mass" }
+column = "value"
+format = ".1e"
+
+[[number]]
+name = "numPACStrongRho"
+csv = "results/decisions.csv"
+where = { decision = "D3", state = "single_t0p1_v0p3_s10", quantity = "tv_rho" }
+column = "value"
+format = ".3f"
+
+[[number]]
+name = "numPACStrongJ"
+csv = "results/decisions.csv"
+where = { decision = "D3", state = "single_t0p1_v0p3_s10", quantity = "tv_J" }
+column = "value"
+format = ".3f"
+
+[[number]]
+name = "numPACStrongPiK"
+csv = "results/decisions.csv"
+where = { decision = "D3", state = "single_t0p1_v0p3_s10", quantity = "tv_PiK" }
+column = "value"
+format = ".3f"
+
+[[number]]
+name = "numPACStrongKin"
+csv = "results/decisions.csv"
+where = { decision = "D3", state = "single_t0p1_v0p3_s10", quantity = "tv_kin" }
+column = "value"
+format = ".3f"
+
+[[number]]
+name = "numPACFourPassingDev"
+csv = "results/controls.csv"
+where = { control = "C4_J", state = "single_t0p3_v0p6_s30" }
+column = "value"
+format = ".4f"
+
+[[number]]
+name = "numPACFourThreshold"
+csv = "results/controls.csv"
+where = { control = "C4_J", state = "all" }
+column = "threshold"
+format = ".2f"
+
+[[number]]
+name = "numPACPairZeno"
+csv = "results/decisions.csv"
+where = { decision = "D1", state = "pair_t0p1_v0p3_0p6_s10", quantity = "zeno_ratio" }
+column = "value"
+format = ".2f"

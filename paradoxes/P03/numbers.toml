@@ -1,0 +1,132 @@
+[[number]]
+name = "numPADHoneClosedForm"
+csv = "results/decisions.csv"
+where = { decision = "H1_closed_form" }
+column = "value"
+format = ".1e"
+
+[[number]]
+name = "numPADHoneCondStates"
+csv = "results/decisions.csv"
+where = { decision = "H1_cond_states" }
+column = "value"
+format = ".1e"
+
+[[number]]
+name = "numPADHoneCommensurateDefect"
+csv = "results/decisions.csv"
+where = { decision = "H1_commensurate_defect" }
+column = "value"
+format = ".1e"
+
+[[number]]
+name = "numPADHoneLargestGridDefect"
+csv = "results/decisions.csv"
+where = { decision = "H1_largest_grid_defect" }
+column = "value"
+format = ".3f"
+
+[[number]]
+name = "numPADHtwoNaiveMax"
+csv = "results/decisions.csv"
+where = { decision = "H2_naive_zero" }
+column = "value"
+format = ".1e"
+
+[[number]]
+name = "numPADHtwoMemoryMinusSequential"
+csv = "results/decisions.csv"
+where = { decision = "H2_memory_vs_sequential" }
+column = "value"
+format = ".1e"
+
+[[number]]
+name = "numPADHtwoReachableMaxProbability"
+csv = "results/decisions.csv"
+where = { decision = "H2_reachable_max_sequential" }
+column = "value"
+format = ".3f"
+
+[[number]]
+name = "numPADHthreeRestRaw"
+csv = "results/decisions.csv"
+where = { decision = "H3_E2_rest" }
+column = "value"
+format = ".1e"
+
+[[number]]
+name = "numPADHthreeRestPhaseFree"
+csv = "results/decisions.csv"
+where = { decision = "H3_E1_rest_phasefree" }
+column = "value"
+format = ".1e"
+
+[[number]]
+name = "numPADHthreeMovingOppositeSign"
+csv = "results/decisions.csv"
+where = { decision = "H3_E1_moving_phasefree" }
+column = "value"
+format = ".3f"
+
+[[number]]
+name = "numPADHthreeMovingMatched"
+csv = "results/decisions.csv"
+where = { decision = "H3_E2_moving_phasefree" }
+column = "value"
+format = ".3f"
+
+[[number]]
+name = "numPADHthreeFrozenRest"
+csv = "results/decisions.csv"
+where = { decision = "H3_E3_rest_phasefree" }
+column = "value"
+format = ".2f"
+
+[[number]]
+name = "numPADHthreeOmegaMismatch"
+csv = "results/h3.csv"
+where = { case = "j2", convention = "E2" }
+column = "omega_mismatch"
+format = ".2e"
+
+[[number]]
+name = "numPADHoneMinPeriodFour"
+csv = "results/h1.csv"
+where = { kind = "period", n_sites = "4", theta = "0.785398163397" }
+column = "min_period"
+format = ".0f"
+
+[[number]]
+name = "numPADHthreeOmegaMismatchEighth"
+csv = "results/h3.csv"
+where = { case = "j1", convention = "E2" }
+column = "omega_mismatch"
+format = ".2e"
+
+[[number]]
+name = "numPADHthreeQuarterMatched"
+csv = "results/h3.csv"
+where = { case = "j2", convention = "E2" }
+column = "max_dist_phasefree"
+format = ".4f"
+
+[[number]]
+name = "numPADHtwoLiteralNonzero"
+csv = "results/decisions.csv"
+where = { decision = "H2_literal_nonzero_count" }
+column = "value"
+format = ".0f"
+
+[[number]]
+name = "numPADHtwoReachableNonzero"
+csv = "results/decisions.csv"
+where = { decision = "H2_reachable_nonzero_count" }
+column = "value"
+format = ".0f"
+
+[[number]]
+name = "numPADHthreeZeroRate"
+csv = "results/decisions.csv"
+where = { decision = "H3_E2_zeroRate_phasefree" }
+column = "value"
+format = ".1e"

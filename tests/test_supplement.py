@@ -43,9 +43,13 @@ def test_latex_escaping_and_the_generated_catalogue():
     assert supplement.latex("a & b_c 50% $x$") == r"a \& b\_c 50\% \$x\$"
     entries = supplement.load()
     table = supplement.catalogue_tex(entries)
-    assert r"P01 & Tunnelling time & open & \verdict{planned} \\" in table
+    first = supplement.load()[0]
+    assert f"P01 & Tunnelling time & open & \\verdict{{{first['verdict']}}} \\\\" in table
     untested = supplement.untested_tex(entries)
-    assert "P06" in untested and "P01" not in untested and "P14" not in untested
+    for p in supplement.load():
+        has_chapter = (supplement.ROOT / "paradoxes" / p["id"] / "chapter.tex").exists()
+        listed = f"\\item[{p['id']} " in untested
+        assert listed == (p["verdict"] in ("out-of-reach", "solved") and not has_chapter), p["id"]
     assert r"\input{P01/chapter}" in supplement.chapters_tex(entries)
 
 
@@ -164,6 +168,8 @@ def test_the_protocol_is_committed_before_the_first_result(entry):
     if protocol is None and not committed:
         pytest.skip("nothing committed yet")  # protocol and results still to be committed together
     assert protocol is not None, f"{entry['id']}: results committed without a protocol"
+    if not committed:
+        pytest.skip("results not committed yet")
     assert protocol <= min(committed)
 
 
@@ -180,5 +186,5 @@ def test_bibliography_text_is_made_safe_for_pdflatex():
 def test_the_latex_sources_are_ascii():
     root = supplement.ROOT / "paradoxes"
     for path in [root / "supplement.tex", *root.glob("P*/chapter.tex")]:
-        bad = sorted({c for c in path.read_text(encoding="utf-8") if ord(c) > 127})
+        bad = sorted({c for c in path.read_text(encoding="utf-8") if ord(c) > 127 or (ord(c) < 32 and c != "\n")})
         assert not bad, f"{path.name}: write {bad} as LaTeX commands"

@@ -1,0 +1,7 @@
+decision,outcome,n_used,n_excluded,n_opaque_used,count_all,count_opaque,min_tau_theta,min_tau_theta_opaque,max_ratio_theta_y,min_ratio_theta_y,max_ratio_theta_y_opaque,min_ratio_theta_y_opaque,min_ratio_over_weight_opaque,max_ratio_over_weight_opaque,max_gap_over_tau_y,n_fast_phi,n_fast_D,n_fast_y,n_fast_phi_opaque,n_packets,n_packet_agree,max_packet_error,n_packet_agree_narrow,max_packet_error_narrow,c5_leak,n_pairs,n_saturating,max_ratio_phi,min_ratio_phi,max_ratio_theta,max_ratio_y,max_rel_y,max_rel_D,max_rel_phi,frac_y,frac_D,frac_phi
+D1,Q1 holds,108,0,46,0,0,0.111413146555,0.427785446028,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+D2,Q2 holds,108,0,46,0,0,,,0.911487925947,0.103841597648,0.911487925947,0.27382450611,0.796580381412,0.994350464669,-0.088512074053,,,,,,,,,,,,,,,,,,,,,,
+D3,Q3 holds,108,0,,,,,,,,,,,,,54,75,75,43,16,3,3.46435898724,12,0.445623707213,0,,,,,,,,,,,,
+D4,saturation in 5 of 5 pairs,,,,,,,,,,,,,,,,,,,,,,,,,5,5,1.00232794613,1.00000000055,1.00523936974,1.00293907879,,,,,,
+D5,distinct,,,46,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.72617549389,0.726175493891,0.860447278488,1,1,1
+verdict,known,108,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,

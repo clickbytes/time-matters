@@ -1,0 +1,202 @@
+[[number]]
+name = "numPAESlopeLow"
+csv = "results/decisions.csv"
+where = { decision = "E2_slope_theta0.1" }
+column = "value"
+format = ".3f"
+
+[[number]]
+name = "numPAEReversalLow"
+csv = "results/decisions.csv"
+where = { decision = "E1_theta0.1" }
+column = "value"
+format = ".1e"
+
+[[number]]
+name = "numPAEReturnLow"
+csv = "results/decisions.csv"
+where = { decision = "E2_return_theta0.1" }
+column = "value"
+format = ".1e"
+
+[[number]]
+name = "numPAEEntropyMaxLow"
+csv = "results/decisions.csv"
+where = { decision = "E2_Smax_theta0.1" }
+column = "value"
+format = ".2f"
+
+[[number]]
+name = "numPAEHalfUniformLow"
+csv = "results/decisions.csv"
+where = { decision = "E5_uniform_theta0.1" }
+column = "value"
+format = ".2e"
+
+[[number]]
+name = "numPAEHalfDisorderLow"
+csv = "results/decisions.csv"
+where = { decision = "E5_disorder_theta0.1" }
+column = "value"
+format = ".2e"
+
+[[number]]
+name = "numPAEExponentDisorderLow"
+csv = "results/decisions.csv"
+where = { decision = "E4_p_disorder_theta0.1" }
+column = "value"
+format = ".2f"
+
+[[number]]
+name = "numPAEExponentUniformLow"
+csv = "results/decisions.csv"
+where = { decision = "E4_p_uniform_theta0.1" }
+column = "value"
+format = ".2f"
+
+[[number]]
+name = "numPAEEchoUniformMidLow"
+csv = "results/fits.csv"
+where = { kind = "uniform", theta = "0.1", delta = "0.001" }
+column = "M_final"
+format = ".3f"
+
+[[number]]
+name = "numPAEGaussResidMidLow"
+csv = "results/fits.csv"
+where = { kind = "uniform", theta = "0.1", delta = "0.001" }
+column = "resid_gauss"
+format = ".1e"
+
+[[number]]
+name = "numPAEExpResidMidLow"
+csv = "results/fits.csv"
+where = { kind = "uniform", theta = "0.1", delta = "0.001" }
+column = "resid_exp"
+format = ".1e"
+
+[[number]]
+name = "numPAEDisorderRateLow"
+csv = "results/fits.csv"
+where = { kind = "disorder", theta = "0.1", delta = "0.01" }
+column = "rate_over_delta2"
+format = ".3f"
+
+[[number]]
+name = "numPAESlopeHigh"
+csv = "results/decisions.csv"
+where = { decision = "E2_slope_theta0.5" }
+column = "value"
+format = ".3f"
+
+[[number]]
+name = "numPAEReversalHigh"
+csv = "results/decisions.csv"
+where = { decision = "E1_theta0.5" }
+column = "value"
+format = ".1e"
+
+[[number]]
+name = "numPAEReturnHigh"
+csv = "results/decisions.csv"
+where = { decision = "E2_return_theta0.5" }
+column = "value"
+format = ".1e"
+
+[[number]]
+name = "numPAEEntropyMaxHigh"
+csv = "results/decisions.csv"
+where = { decision = "E2_Smax_theta0.5" }
+column = "value"
+format = ".2f"
+
+[[number]]
+name = "numPAEHalfUniformHigh"
+csv = "results/decisions.csv"
+where = { decision = "E5_uniform_theta0.5" }
+column = "value"
+format = ".2e"
+
+[[number]]
+name = "numPAEHalfDisorderHigh"
+csv = "results/decisions.csv"
+where = { decision = "E5_disorder_theta0.5" }
+column = "value"
+format = ".2e"
+
+[[number]]
+name = "numPAEExponentDisorderHigh"
+csv = "results/decisions.csv"
+where = { decision = "E4_p_disorder_theta0.5" }
+column = "value"
+format = ".2f"
+
+[[number]]
+name = "numPAEExponentUniformHigh"
+csv = "results/decisions.csv"
+where = { decision = "E4_p_uniform_theta0.5" }
+column = "value"
+format = ".2f"
+
+[[number]]
+name = "numPAEEchoUniformMidHigh"
+csv = "results/fits.csv"
+where = { kind = "uniform", theta = "0.5", delta = "0.001" }
+column = "M_final"
+format = ".3f"
+
+[[number]]
+name = "numPAEGaussResidMidHigh"
+csv = "results/fits.csv"
+where = { kind = "uniform", theta = "0.5", delta = "0.001" }
+column = "resid_gauss"
+format = ".1e"
+
+[[number]]
+name = "numPAEExpResidMidHigh"
+csv = "results/fits.csv"
+where = { kind = "uniform", theta = "0.5", delta = "0.001" }
+column = "resid_exp"
+format = ".1e"
+
+[[number]]
+name = "numPAEDisorderRateHigh"
+csv = "results/fits.csv"
+where = { kind = "disorder", theta = "0.5", delta = "0.01" }
+column = "rate_over_delta2"
+format = ".3f"
+
+[[number]]
+name = "numPAEGaussResidLarge"
+csv = "results/fits.csv"
+where = { kind = "uniform", theta = "0.1", delta = "0.01" }
+column = "resid_gauss"
+format = ".3f"
+
+[[number]]
+name = "numPAEExpResidLarge"
+csv = "results/fits.csv"
+where = { kind = "uniform", theta = "0.1", delta = "0.01" }
+column = "resid_exp"
+format = ".3f"
+
+[[number]]
+name = "numPAEDisorderRelGauss"
+csv = "results/fits.csv"
+where = { kind = "disorder", theta = "0.1", delta = "0.01" }
+column = "rel_gauss"
+format = ".3f"
+
+[[number]]
+name = "numPAEDisorderRelExp"
+csv = "results/fits.csv"
+where = { kind = "disorder", theta = "0.1", delta = "0.01" }
+column = "rel_exp"
+format = ".3f"
+
+[[number]]
+name = "numPAEEchoHalfCheck"
+csv = "results/fits.csv"
+where = { kind = "uniform", theta = "0.5", delta = "0.01" }
+column = "M_final"
+format = ".3f"
