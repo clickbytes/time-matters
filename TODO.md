@@ -33,6 +33,19 @@ The live state of each item is its [GitHub issue](https://github.com/clickbytes/
 
 **Line opened on 2026-12-03.** The [analysis of what links the unsolved paradoxes](https://github.com/clickbytes/time-matters/issues/3) opened six items: an uneven tick field ([#4](https://github.com/clickbytes/time-matters/issues/4), done in 0.10.56), the rest frame of the lattice ([#5](https://github.com/clickbytes/time-matters/issues/5)), the carried clock on the negative branch ([#6](https://github.com/clickbytes/time-matters/issues/6)), the gap and a sharp count of ticks ([#7](https://github.com/clickbytes/time-matters/issues/7)), records from several clocks ([#8](https://github.com/clickbytes/time-matters/issues/8)) and a field made by matter ([#9](https://github.com/clickbytes/time-matters/issues/9), the author's decision). The study of #4 opened four more: bulk bodies in the uneven field ([#19](https://github.com/clickbytes/time-matters/issues/19), recommended next of this line, because it can close the idea), the daily signal ([#20](https://github.com/clickbytes/time-matters/issues/20)), inputs that could not be verified ([#21](https://github.com/clickbytes/time-matters/issues/21)) and a field that acts on light too ([#22](https://github.com/clickbytes/time-matters/issues/22)). Their place in the order above is not decided.
 
+**Plan for smaller agents ([#24](https://github.com/clickbytes/time-matters/issues/24)).** From 2026-12-03 only smaller models work on what is left of this line. Issue #24 holds the rules for a session without a large model (one package per session, protocol before numbers, every derivation and every number twice, no label `new` and no change of the hypothesis without the author) and the order of the packages. Take the first one whose box in #24 is not ticked:
+
+| Package | Work | Issue |
+|---|---|---|
+| WP0 | This entry in TODO.md | #24 |
+| WP1 | Second literature search for the direction dependence | [#21](https://github.com/clickbytes/time-matters/issues/21) |
+| WP2 | The daily signal in numbers, geometry only | [#20](https://github.com/clickbytes/time-matters/issues/20) |
+| WP3 | The two missing source texts (Kovachy, Fein supplement) | [#21](https://github.com/clickbytes/time-matters/issues/21) |
+| WP4 | Bulk bodies: cantilever and LISA Pathfinder; can close the idea | [#19](https://github.com/clickbytes/time-matters/issues/19) |
+| WP5 | A field that acts on light too | [#22](https://github.com/clickbytes/time-matters/issues/22) |
+
+The approved queue above (#14, #16, #17) follows when the packages are done, unless the author says otherwise.
+
 D1-095, the author's question of a second time conjugate to mass and a five-dimensional description, is recorded and not scheduled on its own. Iteration 2 touches it: a clock in two paths is a carrier in a superposition of rest phases.
 
 No marker experiment is queued: D3-013 gives the outcome of the cubic-bank test, readings of 32 and 36. The follow-ups of D1-093 (ramp shape) and D1-094 (larger rings) are parked.
