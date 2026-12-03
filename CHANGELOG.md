@@ -9,6 +9,10 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.61 — 2026-12-03
+
+- **Time operators of the walk (WP8, [#7](https://github.com/clickbytes/time-matters/issues/7); [D1-121](claims/README.md#d1-121), [D1-122](claims/README.md#d1-122)).** With no rest phase the shift has the position as a time operator: `U^dagger T1 U = T1 + 1` exactly, and the arrival tick at an absorbing site is the site minus the initial position. For a rest phase in (0, pi/2) no self-adjoint operator can satisfy the covariance `U^dagger e^{isT} U = e^{is} e^{isT}`, because the spectrum of the walk has a gap around 1 and that covariance forces the whole circle. Both results are `known`: Proposition 2.6 and Example 2.7 of arXiv:1901.10665 (Funakawa et al., 2019), read in full text. The weak (commutator) form for a rest phase is open and has its own issue.
+
 ## 0.10.60 — 2026-12-03
 
 - **Missing source texts (WP3, [#21](https://github.com/clickbytes/time-matters/issues/21)).** Kovachy et al. 2015 (Nature 528, 530) and Fein et al. 2019 (Nature Physics 15, 1242) are closed access: no preprint in arXiv or INSPIRE, no open copy in Semantic Scholar or Unpaywall. Their numbers are not taken from summaries; the bounds of D1-117 stand as computed.

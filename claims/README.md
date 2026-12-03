@@ -5,11 +5,11 @@ Generated from the [claim registry](../registry). Use the permanent ID to link t
 | direction | assumed | derived | checked | reproduced | computed | reported | open | answered | refuted | withdrawn | total |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | core |  | 1 |  | 13 |  | 3 | 33 | 2 |  |  | 52 |
-| d1 | 8 | 41 | 2 | 2 | 48 | 2 | 12 | 12 |  |  | 127 |
+| d1 | 8 | 43 | 2 | 2 | 48 | 2 | 12 | 12 |  |  | 129 |
 | d3 | 1 | 12 | 1 | 2 | 3 | 2 | 1 | 1 | 1 | 1 | 25 |
 | d4 | 2 | 5 |  | 5 |  | 3 | 1 |  |  |  | 16 |
 | d5 | 2 | 12 |  | 2 | 2 |  | 1 | 3 |  |  | 22 |
-| all | 13 | 71 | 3 | 24 | 53 | 10 | 48 | 18 | 1 | 1 | 242 |
+| all | 13 | 73 | 3 | 24 | 53 | 10 | 48 | 18 | 1 | 1 | 244 |
 
 ## CORE
 
@@ -2134,6 +2134,34 @@ Issue #10, work package WP7 of issue #24. This is the written derivation of the 
 Assumes [D1-007](#d1-007), [D1-103](#d1-103)
 
 [Record](../registry/d1.toml) · [Proof](../proofs/D1-120.md) · [test_general_solver_reproduces_the_library_on_a_uniform_barrier](../tests/test_walk_sum_rules.py) · [test_sum_rule_on_the_uniform_barriers](../tests/test_walk_sum_rules.py) · [test_sum_rule_needs_neither_symmetry_nor_uniformity](../tests/test_walk_sum_rules.py) · [test_flux_is_conserved_for_every_barrier](../tests/test_walk_sum_rules.py) · [test_s1_weight_of_the_decaying_and_the_growing_mode_and_its_inverse_in_the_dispersion](../tests/test_walk_sum_rules.py) · [test_s1_the_left_eigenvector_of_the_decaying_mode_is_the_growing_mode](../tests/test_walk_sum_rules.py) · [test_s2_ratio_of_scalar_dwell_to_dwell_is_exact_and_tends_to_the_weight](../tests/test_walk_sum_rules.py) · [test_s2_the_ratio_of_the_two_clocks_is_the_ratio_of_the_two_dwells_and_the_weight](../tests/test_walk_sum_rules.py) · [test_s3_mirror_symmetric_barrier_has_transmission_and_reflection_phases_locked](../tests/test_walk_sum_rules.py) · [test_s3_without_the_mirror_symmetry_the_phases_are_not_locked](../tests/test_walk_sum_rules.py) · [test_s3_derivatives_of_the_two_phases_agree_for_the_uniform_barrier](../tests/test_walk_sum_rules.py) · [test_the_original_float_model_agrees_with_the_dwell_sums_to_1e_9](../tests/test_walk_sum_rules.py) · [Study](../paradoxes/P01/README.md)
+
+### D1-121
+
+**With no rest phase the walk has a sharp arrival tick: its time operator is the position, and the arrival tick is the site minus the initial position** · theorem · derived · novelty known · since 0.10.61
+
+For the walk U = S C(0) (pure shift, D1-007 at theta = 0) and T1 with (T1 psi)_x = (x u_x, -x d_x): (1) U^dagger T1 U = T1 + 1 on every finitely supported state, with the sign +1; (2) for a fully absorbing site d and an initial state whose d-component lies left of d, the probability of absorption at tick k is |u_0(d - k)|^2, so the arrival tick is d minus the initial position.
+
+Issue #7, work package WP8 of issue #24. The scalar shift with the position as time operator is Example 2.7 of Funakawa, Matsuzawa, Suzuki, Sasaki and Teranishi, arXiv:1901.10665 (read in full text on 2026-12-03); the two-component form is the same computation with the sign fixed by our convention. Novelty known, not new.
+
+Assumes [D1-007](#d1-007)
+
+Source · proofs/D1-121.md
+
+[Record](../registry/d1.toml) · [Proof](../proofs/D1-121.md) · [test_d1_121_covariance_of_the_position_time_operator_at_theta_zero](../tests/test_arrival_time_walk.py) · [test_d1_121_the_sign_is_plus_one_and_minus_one_fails](../tests/test_arrival_time_walk.py) · [test_d1_121_arrival_tick_is_the_site_minus_the_initial_position](../tests/test_arrival_time_walk.py)
+
+### D1-122
+
+**For a rest phase in (0, pi/2) the walk has no self-adjoint time operator in the covariance sense: its spectrum has a gap of width 2 theta at one** · theorem · derived · novelty known · since 0.10.61
+
+For the walk U = S C(theta) with 0 < theta < pi/2 there is no self-adjoint operator T (possibly unbounded) with U^dagger exp(isT) U = exp(is) exp(isT) for all real s. The reason: this covariance makes the spectrum of U invariant under every rotation, so it would be the whole circle, while the spectrum of U is {exp(i omega): theta <= |omega| <= pi - theta} and omits a neighbourhood of 1 of radius 2 sin(theta/2).
+
+Issue #7, work package WP8 of issue #24. The general statement is Proposition 2.6 of arXiv:1901.10665 (read in full text on 2026-12-03): an essentially self-adjoint strong time operator forces sigma(U) = whole circle. The walk is a special case with a gap. Novelty known. The weak (commutator) form for theta > 0 is not decided; see the follow-up issue.
+
+Assumes [D1-007](#d1-007)
+
+Source · proofs/D1-122.md
+
+[Record](../registry/d1.toml) · [Proof](../proofs/D1-122.md) · [test_d1_122_spectrum_of_the_walk_has_a_gap_of_width_two_theta_at_one](../tests/test_arrival_time_walk.py) · [test_d1_122_eigenphases_satisfy_the_dispersion_relation](../tests/test_arrival_time_walk.py) · [test_d1_122_position_candidate_is_not_covariant_for_theta_positive](../tests/test_arrival_time_walk.py) · [test_d1_122_arrival_distribution_is_not_sharp_for_theta_positive](../tests/test_arrival_time_walk.py)
 
 ## D3
 

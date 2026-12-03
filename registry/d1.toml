@@ -1873,3 +1873,42 @@ evidence = [
     "tests/test_walk_sum_rules.py::test_the_original_float_model_agrees_with_the_dwell_sums_to_1e_9",
 ]
 note = "Issue #10, work package WP7 of issue #24. This is the written derivation of the statement of D1-104, which stays as it is (status checked, novelty unknown); the author may promote D1-104 to derived with proof proofs/D1-120.md. Every part was derived twice by two Sonnet agents that did not see each other's work (the sum rule by a window identity and by the Wigner-Smith matrix; the weight, the limit and the mirror lemma by explicit components and by a bi-orthogonal Hellmann-Feynman argument); the pairs agreed, with one difference of convention (the constant phase of the reflection amplitude seen from the right, which depends on the reference site). The weight under the barrier is the inverse of the free-flight rate tan(theta)/tan(omega) because the left eigenvector of the decaying mode is the growing mode, so that the plain Hermitian Hellmann-Feynman argument does not apply. The error of the opaque limit is exactly (1 - w^2) eps/(1 + w eps) with eps from the interference of the decaying and the growing mode, which is of order L T. Not proved: alpha is not zero (a scan of 3 x 5 x 5 parameter sets gave |alpha| > 0.86 and |beta/alpha| < 0.976); the continuum value E/m of D1-104; anything about packets. Literature (arXiv abstracts only, 2026-12-03): the generalized Wigner-Smith operator for an arbitrary perturbation parameter is an established tool (arXiv:2408.11360, 2410.19357, 2508.05039); three abstract searches for Wigner-Smith, dwell time or tunnelling time together with a quantum walk found no record; Smith 1960 and Buettiker 1983 are named from memory and not read. Novelty is therefore reformulation, never new."
+
+[[claim]]
+id = "D1-121"
+title = "With no rest phase the walk has a sharp arrival tick: its time operator is the position, and the arrival tick is the site minus the initial position"
+statement = '''For the walk U = S C(0) (pure shift, D1-007 at theta = 0) and T1 with (T1 psi)_x = (x u_x, -x d_x): (1) U^dagger T1 U = T1 + 1 on every finitely supported state, with the sign +1; (2) for a fully absorbing site d and an initial state whose d-component lies left of d, the probability of absorption at tick k is |u_0(d - k)|^2, so the arrival tick is d minus the initial position.'''
+kind = "theorem"
+status = "derived"
+novelty = "known"
+direction = "d1"
+since = "0.10.61"
+source = "proofs/D1-121.md"
+proof = "proofs/D1-121.md"
+assumes = ["D1-007"]
+evidence = [
+    "tests/test_arrival_time_walk.py::test_d1_121_covariance_of_the_position_time_operator_at_theta_zero",
+    "tests/test_arrival_time_walk.py::test_d1_121_the_sign_is_plus_one_and_minus_one_fails",
+    "tests/test_arrival_time_walk.py::test_d1_121_arrival_tick_is_the_site_minus_the_initial_position",
+]
+note = "Issue #7, work package WP8 of issue #24. The scalar shift with the position as time operator is Example 2.7 of Funakawa, Matsuzawa, Suzuki, Sasaki and Teranishi, arXiv:1901.10665 (read in full text on 2026-12-03); the two-component form is the same computation with the sign fixed by our convention. Novelty known, not new."
+
+[[claim]]
+id = "D1-122"
+title = "For a rest phase in (0, pi/2) the walk has no self-adjoint time operator in the covariance sense: its spectrum has a gap of width 2 theta at one"
+statement = '''For the walk U = S C(theta) with 0 < theta < pi/2 there is no self-adjoint operator T (possibly unbounded) with U^dagger exp(isT) U = exp(is) exp(isT) for all real s. The reason: this covariance makes the spectrum of U invariant under every rotation, so it would be the whole circle, while the spectrum of U is {exp(i omega): theta <= |omega| <= pi - theta} and omits a neighbourhood of 1 of radius 2 sin(theta/2).'''
+kind = "theorem"
+status = "derived"
+novelty = "known"
+direction = "d1"
+since = "0.10.61"
+source = "proofs/D1-122.md"
+proof = "proofs/D1-122.md"
+assumes = ["D1-007"]
+evidence = [
+    "tests/test_arrival_time_walk.py::test_d1_122_spectrum_of_the_walk_has_a_gap_of_width_two_theta_at_one",
+    "tests/test_arrival_time_walk.py::test_d1_122_eigenphases_satisfy_the_dispersion_relation",
+    "tests/test_arrival_time_walk.py::test_d1_122_position_candidate_is_not_covariant_for_theta_positive",
+    "tests/test_arrival_time_walk.py::test_d1_122_arrival_distribution_is_not_sharp_for_theta_positive",
+]
+note = "Issue #7, work package WP8 of issue #24. The general statement is Proposition 2.6 of arXiv:1901.10665 (read in full text on 2026-12-03): an essentially self-adjoint strong time operator forces sigma(U) = whole circle. The walk is a special case with a gap. Novelty known. The weak (commutator) form for theta > 0 is not decided; see the follow-up issue."

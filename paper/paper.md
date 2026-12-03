@@ -1,5 +1,5 @@
 # Time, matter and the choice of description
-**Version:** 0.10.60 · Paper of the HRCM research programme. Every statement carries the id of its claim in the [registry](../claims/README.md); proofs are in [`proofs/`](../proofs/README.md) and every claim names the tests that check it.
+**Version:** 0.10.61 · Paper of the HRCM research programme. Every statement carries the id of its claim in the [registry](../claims/README.md); proofs are in [`proofs/`](../proofs/README.md) and every claim names the tests that check it.
 
 ## Abstract
 
