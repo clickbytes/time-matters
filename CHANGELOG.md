@@ -7,6 +7,10 @@ and have no tags.
 
 ## Unreleased
 
+Nothing yet.
+
+## 0.10.56 — 2026-12-03
+
 Work is now kept in [GitHub issues](https://github.com/clickbytes/time-matters/issues): every idea, piece of knowledge, study and follow-up has one, and [AGENTS.md](AGENTS.md) says how they are used and how worker agents are coordinated from them. The first study run this way is [issue #4](https://github.com/clickbytes/time-matters/issues/4), on a question of the author. Nothing changes the hypothesis.
 
 - **An uneven field ([D1-115](claims/README.md#d1-115)).** The author asked whether space-time is uneven at small scales along the path we fly ([D1-111](claims/README.md#d1-111)). Taken as an assumption: the field that sets the rate of matter has a small random part, frozen in the rest frame of the lattice ([D1-113](claims/README.md#d1-113)), and that frame is the rest frame of the cosmic background, through which the laboratory moves at 369.82 km/s ([D1-114](claims/README.md#d1-114)). Then a heavy object loses its interference at a rate proportional to the square of its mass, only between paths separated across our direction of flight; free matter is heated only across it; light is not touched. For a point particle it is the decoherence formula of the CSL collapse model with the separation replaced by its transverse part. Each realisation is unitary, so interference is lost in the mean and no outcome is selected. The direction dependence is stated in words by Adler (2018) and was not found calculated; the claim is recorded as a reformulation.
