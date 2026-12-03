@@ -59,3 +59,16 @@ None. The result is a table of predictions. It decides nothing about the hypothe
 ## Limits stated in advance
 
 The visibility ratio uses the largest strength allowed by D1-117 and is therefore an upper bound on the effect, not a prediction of it. The correlation length `l` is not measured. The model is a Gaussian phase with the correlation function of D1-113. The motion of the Earth around the Sun (a change of the velocity of up to 30 km/s with the season, which is a yearly signal) is not included; the velocity is the one of the Sun.
+
+## Addendum 1 (2026-12-03, written after method B had run and printed its numbers)
+
+**C3 was wrong as written.** It stated that for the vertical axis `a_up` equals `cos(phi - delta_v)` at hour angle 0 and `cos(phi + delta_v)` at hour angle 180 degrees. The closed formula of the Definitions section gives `a_up = sin(phi) sin(delta_v) + cos(phi) cos(delta_v) cos(H)`, so at `H = 180` degrees it is `-cos(phi + delta_v)`, with a minus sign. At latitude `48.21` degrees and `delta_v` of about `-6.9` degrees, `a_up` runs from about `-0.75` to `+0.57` and changes sign during the day, so the condition that C3 itself stated ("`a_up` keeps one sign over the day") does not hold there, and the maximum of `s` is 1. The error is in the closed formula, found by the author of method B; it does not come from a computed table, and no tolerance is changed.
+
+**C3, corrected.** For the vertical axis, `a_up` ranges over `[-cos(phi + delta_v), cos(phi - delta_v)]` when `phi + delta_v` and `phi - delta_v` are both in `[0, 90]` degrees (the range of the first sign-changing case) and in general between the values at hour angles 0 and 180 degrees. Then, to `1e-5`:
+
+- `s_min = 1 - max(cos^2(phi - delta_v), cos^2(phi + delta_v))`;
+- `s_max = 1` if the interval `[-cos(phi + delta_v), cos(phi - delta_v)]` contains 0 (that is, if the two end values have opposite signs), and `s_max = 1 - min(cos^2(phi - delta_v), cos^2(phi + delta_v))` otherwise.
+
+The tolerance `1e-5` is that of the original C3; it covers the sampling of the grid, which does not hit the extreme hour angles exactly (the largest miss of `0.125` degrees changes `s` by less than `1e-5`).
+
+Nothing else in the protocol changes. The tables were not yet produced when this addendum was written.
