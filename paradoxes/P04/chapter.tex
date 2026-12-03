@@ -80,14 +80,14 @@ size.
 \begin{tikzpicture}
 \begin{axis}[width=\linewidth,height=6cm,xlabel={tick $n$},ylabel={echo $M(n)$},
   legend pos=south west,legend cell align=left,ymin=0,ymax=1]
-\addplot+[no marks,thick] table[col sep=comma,x=n,y=M,
-  x filter/.expression={(\coordindex<2010 && \thisrow{theta}*10<2 && abs(\thisrow{delta}*10000-10)<5) ? x : nan}]
+\addplot+[no marks,thick,
+  x filter/.expression={(\coordindex<2010 && \thisrow{theta}*10<2 && abs(\thisrow{delta}*10000-10)<5) ? x : nan}] table[col sep=comma,x=n,y=M]
   {P04/results/echo.csv};
-\addplot+[no marks,thick,dashed] table[col sep=comma,x=n,y=M,
-  x filter/.expression={(\coordindex<2010 && \thisrow{theta}*10<2 && abs(\thisrow{delta}*1000-10)<5) ? x : nan}]
+\addplot+[no marks,thick,dashed,
+  x filter/.expression={(\coordindex<2010 && \thisrow{theta}*10<2 && abs(\thisrow{delta}*1000-10)<5) ? x : nan}] table[col sep=comma,x=n,y=M]
   {P04/results/echo.csv};
-\addplot+[no marks,thick,dotted] table[col sep=comma,x=n,y=M,
-  x filter/.expression={(\coordindex>=2010 && \thisrow{theta}*10<2 && abs(\thisrow{delta}*20-2)<1) ? x : nan}]
+\addplot+[no marks,thick,dotted,
+  x filter/.expression={(\coordindex>=2010 && \thisrow{theta}*10<2 && abs(\thisrow{delta}*20-2)<1) ? x : nan}] table[col sep=comma,x=n,y=M]
   {P04/results/echo.csv};
 \legend{uniform error one thousandth,uniform error one hundredth,disordered error one tenth}
 \end{axis}
