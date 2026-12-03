@@ -6,4 +6,4 @@ model = "Every carrier holds its own clock, the rest phase. A barrier on the lat
 question = "Whether the clock a carrier holds stays an ordinary count of ticks where matter has no classical path: non-negative inside the barrier, never faster than coordinate time, and with no reading that implies a signal outside the light cone (D1-064)."
 verdict = "known"
 order = 1
-claims = ["D1-103", "D1-104"]
+claims = ["D1-103", "D1-104", "D1-120"]

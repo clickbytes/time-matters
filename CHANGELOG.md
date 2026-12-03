@@ -7,8 +7,12 @@ and have no tags.
 
 ## Unreleased
 
-- **Missing source texts (WP3, [#21](https://github.com/clickbytes/time-matters/issues/21)).** Kovachy et al. 2015 (Nature 528, 530) and Fein et al. 2019 (Nature Physics 15, 1242) are closed access: no preprint in arXiv or INSPIRE, no open copy in Semantic Scholar or Unpaywall. Their numbers are not taken from summaries; the bounds of D1-117 stand as computed.
 Nothing yet.
+
+## 0.10.60 — 2026-12-03
+
+- **Missing source texts (WP3, [#21](https://github.com/clickbytes/time-matters/issues/21)).** Kovachy et al. 2015 (Nature 528, 530) and Fein et al. 2019 (Nature Physics 15, 1242) are closed access: no preprint in arXiv or INSPIRE, no open copy in Semantic Scholar or Unpaywall. Their numbers are not taken from summaries; the bounds of D1-117 stand as computed.
+- **A written proof of the evanescent clock rate (WP7, [#10](https://github.com/clickbytes/time-matters/issues/10), [D1-120](claims/README.md#d1-120)).** On the walk the carried time of a barrier obeys the sum rule `T tau^T + R tau^R = N` (the scalar dwell for the mass, the ordinary dwell for the potential) with no symmetry assumed, the phases of the transmitted and reflected waves are locked for a mirror-symmetric barrier, and the weight of the decaying and the growing mode is `tan(omega)/tan(theta_b)`. The ratio of the carried time to the Buettiker time of a uniform barrier is exactly `(w + eps)/(1 + w eps)` and tends to `w` with an error of order `L T`. The statement of D1-104 is therefore derived (`proofs/D1-120.md`, 12 tests); D1-104 itself is not edited. Every part was derived twice by two independent agents. Novelty `reformulation`, never `new`: the identity is the generalized Wigner-Smith relation (abstract-level search only).
 
 ## 0.10.59 — 2026-12-03
 

@@ -9,7 +9,7 @@ A chapter ends with one verdict: **new** (the model says something the literatur
 | | Paradox | In the literature | Verdict | Question it bears on | Claims |
 
 |---|---|---|---|---|---|
-| [P01](P01/) | Tunnelling time | open | known | Whether the clock a carrier holds stays an ordinary count of ticks where matter has no classical path: non-negative inside the barrier, never faster than coordinate time, and with no reading that implies a signal outside the light cone (D1-064). | D1-103, D1-104 |
+| [P01](P01/) | Tunnelling time | open | known | Whether the clock a carrier holds stays an ordinary count of ticks where matter has no classical path: non-negative inside the barrier, never faster than coordinate time, and with no reading that implies a signal outside the light cone (D1-064). | D1-103, D1-104, D1-120 |
 | [P02](P02/) | Time of arrival | open | known | Whether time carried by matter fixes an arrival distribution without an added rule, with the detector as a physical interaction (D1-064, principle 2). | D1-105 |
 | [P03](P03/) | Problem of time in quantum gravity | open | known | Whether D1-099 is the Page-Wootters construction for one carrier (D1-095). | D1-106 |
 | [P04](P04/) | Arrow of time (Loschmidt) | open | out-of-reach | None that a calculation could change: the note records why. | D1-107 |

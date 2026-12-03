@@ -44,7 +44,7 @@ The live state of each item is its [GitHub issue](https://github.com/clickbytes/
 | WP4 | Bulk bodies: cantilever and LISA Pathfinder; can close the idea | [#19](https://github.com/clickbytes/time-matters/issues/19) |
 | WP5 | A field that acts on light too | [#22](https://github.com/clickbytes/time-matters/issues/22) |
 | WP6 (done in 0.10.59: not stated, novelty stays `unknown`) | Do the Dirac mass-barrier papers state the weight E/m (reading, size S) | [#11](https://github.com/clickbytes/time-matters/issues/11) |
-| WP7 | A written proof of the evanescent clock rate of D1-104 | [#10](https://github.com/clickbytes/time-matters/issues/10) |
+| WP7 (done: D1-120, proofs/D1-120.md) | A written proof of the evanescent clock rate of D1-104 | [#10](https://github.com/clickbytes/time-matters/issues/10) |
 | WP8 | The gap forbids a sharp count of ticks: proof, test, literature | [#7](https://github.com/clickbytes/time-matters/issues/7) |
 | WP9 (done: briefs posted on #18, #9, #15) | Decision briefs for the author (size S) | [#18](https://github.com/clickbytes/time-matters/issues/18), [#9](https://github.com/clickbytes/time-matters/issues/9) |
 | WP10 | P01 with a narrower packet, as a new protocol | [#13](https://github.com/clickbytes/time-matters/issues/13) |

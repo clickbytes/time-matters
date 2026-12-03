@@ -5,11 +5,11 @@ Generated from the [claim registry](../registry). Use the permanent ID to link t
 | direction | assumed | derived | checked | reproduced | computed | reported | open | answered | refuted | withdrawn | total |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | core |  | 1 |  | 13 |  | 3 | 33 | 2 |  |  | 52 |
-| d1 | 8 | 40 | 2 | 2 | 48 | 2 | 12 | 12 |  |  | 126 |
+| d1 | 8 | 41 | 2 | 2 | 48 | 2 | 12 | 12 |  |  | 127 |
 | d3 | 1 | 12 | 1 | 2 | 3 | 2 | 1 | 1 | 1 | 1 | 25 |
 | d4 | 2 | 5 |  | 5 |  | 3 | 1 |  |  |  | 16 |
 | d5 | 2 | 12 |  | 2 | 2 |  | 1 | 3 |  |  | 22 |
-| all | 13 | 70 | 3 | 24 | 53 | 10 | 48 | 18 | 1 | 1 | 241 |
+| all | 13 | 71 | 3 | 24 | 53 | 10 | 48 | 18 | 1 | 1 | 242 |
 
 ## CORE
 
@@ -2122,6 +2122,18 @@ Issue #20, work package WP2 of issue #24. Geometry of known quantities applied t
 Assumes [D1-114](#d1-114), [D1-115](#d1-115), [D1-117](#d1-117)
 
 [Record](../registry/d1.toml) · [test_methods_agree_at_every_sample_axis_and_latitude](../tests/test_daily_signal_replication.py) · [test_the_two_routes_to_the_equatorial_direction_agree](../tests/test_daily_signal_replication.py) · [test_c4_landmarks](../tests/test_daily_signal.py) · [test_c8_signal_csv_is_reproducible](../tests/test_daily_signal.py) · [Study](../directions/d1-duration/daily-signal/README.md)
+
+### D1-120
+
+**On the walk the carried time of a barrier is a weighted dwell time, and in a long opaque barrier its ratio to the Buettiker time tends to tan(omega)/tan(theta_b)** · theorem · derived · novelty reformulation · since 0.10.60
+
+For the walk U = S P C with coin exp(-i theta_x X) and site phase exp(-i V_x), a barrier of L sites with arbitrary theta_x and V_x, and omega in the open band of the uniform outside walk (theta_0 > 0): (1) T tau^T + R tau^R = N for the derivative of the transmission and reflection phases with respect to the potential (N = sum of psi^+ psi over the barrier, the dwell) and with respect to theta on all barrier sites (N = sum of psi^+ X psi, the scalar dwell), with no symmetry or uniformity assumed. (2) If the profile is symmetric under x -> L-1-x, in particular for the uniform barrier, Re(t conj r) = 0, so arg t - arg r = +-pi/2, tau^T = tau^R, and tau_y = tau_D, tau_theta = tau_S, tau_theta/tau_y = N_S/N_D. (3) For theta_0 < omega < theta_b the decaying mode (k = i kappa, cosh kappa = cos omega / cos theta_b) and the growing mode (X chi) both have chi^+ X chi / chi^+ chi = tan(omega)/tan(theta_b) = w, and d omega / d theta at fixed k is 1/w. (4) Inside the barrier psi_x = A exp(-kappa x) chi + B exp(-kappa (L-1-x)) X chi exactly, N_S/N_D = (w + eps)/(1 + w eps) with |eps| <= 1 and, if alpha is not zero, |N_S/N_D - w| <= (1 + |w|) 2 L |beta/alpha| exp(-2 kappa (L-1)) = O(L T), with limit (N_S/N_D - w)/(L exp(-2 kappa L)) -> 2 (1 - w^2)(exp(2 kappa) - 1) Re(beta/alpha), where psi_{L-1} = t (alpha chi + beta X chi) and alpha, beta depend on omega, theta_0, theta_b only.
+
+Issue #10, work package WP7 of issue #24. This is the written derivation of the statement of D1-104, which stays as it is (status checked, novelty unknown); the author may promote D1-104 to derived with proof proofs/D1-120.md. Every part was derived twice by two Sonnet agents that did not see each other's work (the sum rule by a window identity and by the Wigner-Smith matrix; the weight, the limit and the mirror lemma by explicit components and by a bi-orthogonal Hellmann-Feynman argument); the pairs agreed, with one difference of convention (the constant phase of the reflection amplitude seen from the right, which depends on the reference site). The weight under the barrier is the inverse of the free-flight rate tan(theta)/tan(omega) because the left eigenvector of the decaying mode is the growing mode, so that the plain Hermitian Hellmann-Feynman argument does not apply. The error of the opaque limit is exactly (1 - w^2) eps/(1 + w eps) with eps from the interference of the decaying and the growing mode, which is of order L T. Not proved: alpha is not zero (a scan of 3 x 5 x 5 parameter sets gave |alpha| > 0.86 and |beta/alpha| < 0.976); the continuum value E/m of D1-104; anything about packets. Literature (arXiv abstracts only, 2026-12-03): the generalized Wigner-Smith operator for an arbitrary perturbation parameter is an established tool (arXiv:2408.11360, 2410.19357, 2508.05039); three abstract searches for Wigner-Smith, dwell time or tunnelling time together with a quantum walk found no record; Smith 1960 and Buettiker 1983 are named from memory and not read. Novelty is therefore reformulation, never new.
+
+Assumes [D1-007](#d1-007), [D1-103](#d1-103)
+
+[Record](../registry/d1.toml) · [Proof](../proofs/D1-120.md) · [test_general_solver_reproduces_the_library_on_a_uniform_barrier](../tests/test_walk_sum_rules.py) · [test_sum_rule_on_the_uniform_barriers](../tests/test_walk_sum_rules.py) · [test_sum_rule_needs_neither_symmetry_nor_uniformity](../tests/test_walk_sum_rules.py) · [test_flux_is_conserved_for_every_barrier](../tests/test_walk_sum_rules.py) · [test_s1_weight_of_the_decaying_and_the_growing_mode_and_its_inverse_in_the_dispersion](../tests/test_walk_sum_rules.py) · [test_s1_the_left_eigenvector_of_the_decaying_mode_is_the_growing_mode](../tests/test_walk_sum_rules.py) · [test_s2_ratio_of_scalar_dwell_to_dwell_is_exact_and_tends_to_the_weight](../tests/test_walk_sum_rules.py) · [test_s2_the_ratio_of_the_two_clocks_is_the_ratio_of_the_two_dwells_and_the_weight](../tests/test_walk_sum_rules.py) · [test_s3_mirror_symmetric_barrier_has_transmission_and_reflection_phases_locked](../tests/test_walk_sum_rules.py) · [test_s3_without_the_mirror_symmetry_the_phases_are_not_locked](../tests/test_walk_sum_rules.py) · [test_s3_derivatives_of_the_two_phases_agree_for_the_uniform_barrier](../tests/test_walk_sum_rules.py) · [test_the_original_float_model_agrees_with_the_dwell_sums_to_1e_9](../tests/test_walk_sum_rules.py) · [Study](../paradoxes/P01/README.md)
 
 ## D3
 
