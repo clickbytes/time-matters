@@ -165,7 +165,7 @@ wheels = [
 
 [[package]]
 name = "hrcm"
-version = "0.10.54"
+version = "0.10.55"
 source = { editable = "." }
 dependencies = [
     { name = "numpy" },

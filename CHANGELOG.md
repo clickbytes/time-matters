@@ -7,6 +7,10 @@ and have no tags.
 
 ## Unreleased
 
+Nothing yet.
+
+## 0.10.55 — 2026-12-03
+
 An outside referee read the supplement of 0.10.54 and asked for a major revision ([reviews/0.10.55.md](reviews/0.10.55.md), 39 findings, 38 accepted). No new calculation was needed and nothing changes the hypothesis.
 
 - P01: the three questions on the carried clock (positive, below the Larmor time, no signal outside the light cone) follow from the definition of that clock and from the step; the chapter now says so and gives the two-line argument. The Larmor time is no longer called coordinate time, the out-of-plane times are reported, and the reshaping resolution is credited to Landauer and Martin and to Chiao and Steinberg.

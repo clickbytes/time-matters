@@ -86,11 +86,11 @@ $\theta$ and the larger velocity.
 \begin{axis}[width=\linewidth,height=6cm,xlabel={state (row of Table~\ref{tab:p02states})},
   ylabel={detected probability},legend pos=north west,legend cell align=left,
   xtick=data,ymin=0]
-\addplot+[only marks,mark=square*] table[col sep=comma,x expr=\coordindex,y=pdet_0p01]
+\addplot+[only marks,mark=square*] table[col sep=comma,x expr=\coordindex+1,y=pdet_0p01]
   {P02/results/summary.csv};
-\addplot+[only marks,mark=triangle*] table[col sep=comma,x expr=\coordindex,y=pdet_0p1]
+\addplot+[only marks,mark=triangle*] table[col sep=comma,x expr=\coordindex+1,y=pdet_0p1]
   {P02/results/summary.csv};
-\addplot+[only marks,mark=*] table[col sep=comma,x expr=\coordindex,y=pdet_1]
+\addplot+[only marks,mark=*] table[col sep=comma,x expr=\coordindex+1,y=pdet_1]
   {P02/results/summary.csv};
 \legend{$\gamma$ one hundredth,$\gamma$ one tenth,$\gamma$ one}
 \end{axis}
