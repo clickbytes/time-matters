@@ -17,6 +17,7 @@ therefore the macro \\numPABDwellTime.
 
 import csv
 import re
+import unicodedata
 import tomllib
 from pathlib import Path
 
@@ -133,6 +134,38 @@ def specs(entries, root=ROOT):
     return result
 
 
+_GREEK = dict(zip("\u03b1\u03b2\u03b3\u03b4\u03b5\u03b6\u03b7\u03b8\u03b9\u03ba\u03bb\u03bc\u03bd\u03be\u03c0\u03c1\u03c3\u03c4\u03c5\u03c6\u03c7\u03c8\u03c9"
+                  "\u0393\u0394\u0398\u039b\u039e\u03a0\u03a3\u03a6\u03a8\u03a9",
+                  ["alpha", "beta", "gamma", "delta", "epsilon", "zeta", "eta", "theta", "iota", "kappa",
+                   "lambda", "mu", "nu", "xi", "pi", "rho", "sigma", "tau", "upsilon", "phi", "chi", "psi",
+                   "omega", "Gamma", "Delta", "Theta", "Lambda", "Xi", "Pi", "Sigma", "Phi", "Psi", "Omega"]))
+_ACCENTS = {"\u0301": "'", "\u0300": "`", "\u0302": "^", "\u0308": '"', "\u030c": "v", "\u0303": "~",
+            "\u030a": "r", "\u0327": "c", "\u0328": "k", "\u0306": "u", "\u0304": "=", "\u030b": "H"}
+_SPECIAL = {"\u2014": "---", "\u2013": "--", "\u2018": "`", "\u2019": "'", "\u201c": "``", "\u201d": "''",
+            "\u0142": r"{\l}", "\u0141": r"{\L}", "\u00f8": r"{\o}", "\u00d8": r"{\O}", "\u00df": r"{\ss}",
+            "\u00e6": r"{\ae}", "\u0131": r"{\i}", "\u00a0": "~"}
+
+
+def ascii_tex(text, where="text"):
+    """Replace non-ASCII characters by LaTeX commands that pdflatex and BibTeX accept."""
+    out = []
+    for ch in text:
+        if ord(ch) < 128:
+            out.append(ch)
+        elif ch in _GREEK:
+            out.append("{$\\" + _GREEK[ch] + "$}")
+        elif ch in _SPECIAL:
+            out.append(_SPECIAL[ch])
+        else:
+            base, *marks = unicodedata.normalize("NFD", ch)
+            if len(marks) == 1 and marks[0] in _ACCENTS and ord(base) < 128:
+                base = r"\i" if base == "i" else base
+                out.append("{\\" + _ACCENTS[marks[0]] + "{" + base + "}}")
+            else:
+                raise SystemExit(f"{where}: no LaTeX form for {ch!r} (U+{ord(ch):04X})")
+    return "".join(out)
+
+
 def references_bib(entries, root=ROOT):
     """All references.bib files joined; keys are unique and start with '<id>:'."""
     parts, seen = [], set()
@@ -140,7 +173,7 @@ def references_bib(entries, root=ROOT):
         path = root / SUPPLEMENT / p["id"] / "references.bib"
         if not path.exists():
             continue
-        text = path.read_text(encoding="utf-8")
+        text = ascii_tex(path.read_text(encoding="utf-8"), str(path.relative_to(root)))
         for key in re.findall(r"@\w+\{([^,]+),", text):
             key = key.strip()
             if not key.startswith(p["id"] + ":"):

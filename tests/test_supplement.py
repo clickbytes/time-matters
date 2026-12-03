@@ -165,3 +165,20 @@ def test_the_protocol_is_committed_before_the_first_result(entry):
         pytest.skip("nothing committed yet")  # protocol and results still to be committed together
     assert protocol is not None, f"{entry['id']}: results committed without a protocol"
     assert protocol <= min(committed)
+
+
+def test_bibliography_text_is_made_safe_for_pdflatex():
+    assert supplement.ascii_tex("Čapek — σ, Büttiker, ł") == \
+        r"{\v{C}}apek --- {$\sigma$}, B{\"{u}}ttiker, {\l}"
+    with pytest.raises(SystemExit):
+        supplement.ascii_tex("☃")
+    generated = supplement.generated()
+    bib = next(text for path, text in generated.items() if path.name == "references.bib")
+    assert all(ord(c) < 128 for c in bib)
+
+
+def test_the_latex_sources_are_ascii():
+    root = supplement.ROOT / "paradoxes"
+    for path in [root / "supplement.tex", *root.glob("P*/chapter.tex")]:
+        bad = sorted({c for c in path.read_text(encoding="utf-8") if ord(c) > 127})
+        assert not bad, f"{path.name}: write {bad} as LaTeX commands"
