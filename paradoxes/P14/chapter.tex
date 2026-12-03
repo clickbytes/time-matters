@@ -52,16 +52,16 @@ revised after review, not by changing the threshold.
 \centering
 \begin{tikzpicture}
 \begin{axis}[width=6cm, height=6cm, xlabel={tick $n$}, ylabel={visibility}, title={case S}, legend pos=south west, legend style={font=\scriptsize}]
-\addplot[blue, thick, skip coords between index={364}{2911}]
+\addplot[blue, thick, skip coords between index={364}{2912}]
   table[col sep=comma, x=n, y=V] {P14/results/visibility.csv};
-\addplot[red, dashed, skip coords between index={364}{2911}]
+\addplot[red, dashed, skip coords between index={364}{2912}]
   table[col sep=comma, x=n, y=V_Z] {P14/results/visibility.csv};
 \legend{walk, $|\cos(\Delta\varphi/2)|$}
 \end{axis}
 \begin{axis}[at={(8cm,0)}, width=6cm, height=6cm, xlabel={tick $n$}, title={case V}]
-\addplot[blue, thick, skip coords between index={0}{2547}]
+\addplot[blue, thick, skip coords between index={0}{2548}]
   table[col sep=comma, x=n, y=V] {P14/results/visibility.csv};
-\addplot[red, dashed, skip coords between index={0}{2547}]
+\addplot[red, dashed, skip coords between index={0}{2548}]
   table[col sep=comma, x=n, y=V_Z] {P14/results/visibility.csv};
 \end{axis}
 \end{tikzpicture}
