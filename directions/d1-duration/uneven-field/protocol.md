@@ -244,3 +244,46 @@ Grid: l from 1e-9 m to 1e-3 m in half decades (13 values). For each l:
 | `directions/d1-duration/uneven-field/experiments.toml` | inputs of Part B with sources |
 | `directions/d1-duration/uneven-field/replication.py` | an independent implementation of three to five numbers |
 | `directions/d1-duration/uneven-field/README.md` | the study note |
+
+## Addendum 1 (2026-12-03, before any bound was computed)
+
+The literature note is complete. This addendum fixes the inputs of Part B and
+corrects one decision rule. No lattice result had been seen and `bounds.csv`
+did not exist when it was written.
+
+1. **Velocity.** w = 369.82 km/s (Planck 2018, Table 3).
+2. **B1 uses one interferometer**, Fein et al. 2019. Mass 26,777 Da. T is the
+   coherence time the Letter states, 7.5 ms. The Letter states no path
+   separation, so d is the grating period, 266 nm. The Letter gives the ratio
+   of observed to expected visibility as 0.93 +- 0.06; f is that value less
+   two standard errors, 0.81. The size of the molecule is not in the Letter;
+   it is taken as the diameter of a homogeneous sphere of that mass at
+   1000 kg/m^3, 4.4e-9 m. That is an estimate, and the molecule is not a
+   sphere.
+3. **The half-metre atom interferometer** (Kovachy et al., Nature 528, 530) is
+   not used. Only its abstract could be read, and the atom and the time in
+   superposition are not verified. Its separation of 54 cm would bound large
+   correlation lengths far better than item 2 does.
+4. **B2 uses one bound**, the free rubidium cloud of Kovachy et al., Phys.
+   Rev. Lett. 114, 143004: a heating rate of 20 +- 30 pK/s, taken at two
+   standard errors, 80 pK/s. By C2 a measured direction at the angle alpha to
+   w heats at k_B dT/dt = m h sin^2(alpha). With the convention of B1 for an
+   orientation that changes during the day, the mean of sin^2 is one half, so
+   h_max = 2 k_B (dT/dt) / m = 1.53e-8 W/kg for m = 86.909 u. The trapped
+   caesium condensate of Laloe et al. is not used, because it is not free.
+5. **Correction of decision rule 3.** As frozen, the rule would call the idea
+   "within reach" on the strength of a large correlation length, where an
+   object would have to be held on two paths more than that length apart: a
+   millimetre at the top of the grid. That is not within reach of any
+   experiment. The words "for some l" in the first two cases of rule 3 now
+   mean: for some l of the grid that is at most the separation already shown
+   for molecules, 266 nm. The third case, *closed*, is unchanged and uses all
+   rows with both flags true. The rule was changed after rough estimates made
+   by hand and before any computed bound; the change makes the first case
+   harder to meet.
+6. **Novelty.** The literature note finds the direction dependence stated in
+   words (Adler 2018: the noise of collapse models at rest in the frame of
+   the cosmic background, with a direction dependence "that has not been
+   systematically incorporated into phenomenological studies") and no
+   calculation of it. By decision rule 2 the transverse-only law is therefore
+   not labelled `new`.
