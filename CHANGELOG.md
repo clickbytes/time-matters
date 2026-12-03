@@ -9,6 +9,10 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.62 — 2026-12-03
+
+- **Correction of the mechanical bounds (WP4 step 1, [#19](https://github.com/clickbytes/time-matters/issues/19)).** Checked against the original papers, three numbers of the uneven-field literature note (section A4) did not hold: the bulk heating bound is 3.1e-11 s^-1 in its source (the 2022 review prints 3.3e-11); the cantilever bound of 2.0e-10 s^-1 is not stated in its source (only a force-noise limit and a curve); the LISA Pathfinder bound of 3.8e-9 s^-1 is in no source read. The note of [D1-117](claims/README.md#d1-117) carried a comparison computed from those numbers, now corrected. The claim and its numbers are unchanged. The choice of mechanical bound for the decision is for the author ([#19](https://github.com/clickbytes/time-matters/issues/19), `needs-author`).
+
 ## 0.10.61 — 2026-12-03
 
 - **Time operators of the walk (WP8, [#7](https://github.com/clickbytes/time-matters/issues/7); [D1-121](claims/README.md#d1-121), [D1-122](claims/README.md#d1-122)).** With no rest phase the shift has the position as a time operator: `U^dagger T1 U = T1 + 1` exactly, and the arrival tick at an absorbing site is the site minus the initial position. For a rest phase in (0, pi/2) no self-adjoint operator can satisfy the covariance `U^dagger e^{isT} U = e^{is} e^{isT}`, because the spectrum of the walk has a gap around 1 and that covariance forces the whole circle. Both results are `known`: Proposition 2.6 and Example 2.7 of arXiv:1901.10665 (Funakawa et al., 2019), read in full text. The weak (commutator) form for a rest phase is open and has its own issue.
