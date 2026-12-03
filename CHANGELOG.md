@@ -7,6 +7,10 @@ and have no tags.
 
 ## Unreleased
 
+Nothing yet.
+
+## 0.10.54 — 2026-12-03
+
 The supplement on open paradoxes gets its first results: five paradoxes computed on the walk and nine chapters on paradoxes the model cannot reach, in [paradoxes/](paradoxes/README.md), one folder per paradox with its code, data, tests, literature and LaTeX chapter. Each computation followed a protocol committed before any number and was replicated by an independent method.
 
 - **Tunnelling time (P01, [D1-103](claims/README.md#d1-103), [D1-104](claims/README.md#d1-104)).** The clock a carrier holds, its rest phase, keeps running under a barrier: it is never negative and never faster than coordinate time, and in an opaque barrier it runs at tan(omega)/tan(theta_b) of coordinate time, the mirror of tan(theta)/tan(omega) in free flight. The phase time saturates (Hartman effect) and looks faster than light while the front respects the light cone exactly. Verdict known; the carried clock is a mass-coupled Buettiker clock.
