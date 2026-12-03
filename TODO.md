@@ -40,7 +40,7 @@ The live state of each item is its [GitHub issue](https://github.com/clickbytes/
 | WP0 (done) | This entry in TODO.md | #24 |
 | WP1 (done in 0.10.58) | Second literature search for the direction dependence: none found, novelty stays `reformulation` | [#21](https://github.com/clickbytes/time-matters/issues/21) |
 | WP2 (done in 0.10.59, D1-119) | The daily signal in numbers, geometry only | [#20](https://github.com/clickbytes/time-matters/issues/20) |
-| WP3 | The two missing source texts (Kovachy, Fein supplement) | [#21](https://github.com/clickbytes/time-matters/issues/21) |
+| WP3 (done: both texts are closed access, no numbers taken from summaries) | The two missing source texts (Kovachy, Fein supplement) | [#21](https://github.com/clickbytes/time-matters/issues/21) |
 | WP4 | Bulk bodies: cantilever and LISA Pathfinder; can close the idea | [#19](https://github.com/clickbytes/time-matters/issues/19) |
 | WP5 | A field that acts on light too | [#22](https://github.com/clickbytes/time-matters/issues/22) |
 | WP6 (done in 0.10.59: not stated, novelty stays `unknown`) | Do the Dirac mass-barrier papers state the weight E/m (reading, size S) | [#11](https://github.com/clickbytes/time-matters/issues/11) |

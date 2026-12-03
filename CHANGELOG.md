@@ -7,6 +7,7 @@ and have no tags.
 
 ## Unreleased
 
+- **Missing source texts (WP3, [#21](https://github.com/clickbytes/time-matters/issues/21)).** Kovachy et al. 2015 (Nature 528, 530) and Fein et al. 2019 (Nature Physics 15, 1242) are closed access: no preprint in arXiv or INSPIRE, no open copy in Semantic Scholar or Unpaywall. Their numbers are not taken from summaries; the bounds of D1-117 stand as computed.
 Nothing yet.
 
 ## 0.10.59 — 2026-12-03
