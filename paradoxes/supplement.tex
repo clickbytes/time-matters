@@ -10,6 +10,10 @@
 \usepackage{booktabs,longtable}
 \usepackage{pgfplots}
 \pgfplotsset{compat=1.18}
+\pgfplotsset{discard if not/.style 2 args={x filter/.append code={%
+  \edef\tempa{\thisrow{#1}}\edef\tempb{#2}%
+  \ifx\tempa\tempb\else\def\pgfmathresult{inf}\fi}}}
+
 \usepackage[numbers]{natbib}
 \usepackage[hidelinks]{hyperref}
 

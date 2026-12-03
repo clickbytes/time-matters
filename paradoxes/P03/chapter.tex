@@ -82,10 +82,10 @@ carried time of the worldline cancels the phase.
   ylabel={distance between conditional states},ymode=log,legend pos=north east,
   legend cell align=left,ymin=1e-16,ymax=1]
 \addplot+[only marks,mark=*,
-  x filter/.expression={(mod(\coordindex,3)==1 && \coordindex<12) ? x : nan}] table[col sep=comma,x=k,y=max_dist_phasefree]
+  discard if not={convention}{E2}] table[col sep=comma,x=k,y=max_dist_phasefree]
   {P03/results/h3.csv};
 \addplot+[only marks,mark=triangle*,
-  x filter/.expression={(mod(\coordindex,3)==0 && \coordindex<12) ? x : nan}] table[col sep=comma,x=k,y=max_dist_phasefree]
+  discard if not={convention}{E1}] table[col sep=comma,x=k,y=max_dist_phasefree]
   {P03/results/h3.csv};
 \legend{matched sign (E2),literal sign (E1)}
 \end{axis}
