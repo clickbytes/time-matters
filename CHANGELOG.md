@@ -7,7 +7,7 @@ and have no tags.
 
 ## Unreleased
 
-Nothing yet.
+- **Question D1-118 read (WP18, [#25](https://github.com/clickbytes/time-matters/issues/25)).** The author's intuition that time may be only motion is, in the walk, the theorem D1-060: the rate of a clock and the forward motion of its carrier share one budget, `D^2 + v^2 / cos(theta)^2 = 1`, known as Feynman's checkerboard and the Dirac walk. At rest the carrier still turns, so the rate comes from motion alone only if turning counts as motion. A test repeats the identity to 1e-12. Whether the core becomes looser is the author's decision (#18).
 
 ## 0.10.58 — 2026-12-03
 

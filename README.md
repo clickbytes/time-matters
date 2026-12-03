@@ -8,6 +8,8 @@
 
 **What it changed:** The first work package of the plan for smaller agents ([#24](https://github.com/clickbytes/time-matters/issues/24)) and one new question of the author. No result of the hypothesis changes.
 
+**On main, not yet released:** - **Question D1-118 read (WP18, [#25](https://github.com/clickbytes/time-matters/issues/25)).** The author's intuition that time may be only motion is, in the walk, the theorem D1-060: the rate of a clock and the forward motion of its carrier share one budget, `D^2 + v^2 / cos(theta)^2 = 1`, known as Feynman's checkerboard and the Dirac walk. At rest the carrier still turns, so the rate comes from motion alone only if turning counts as motion. A test repeats the identity to 1e-12. Whether the core becomes looser is the author's decision (#18).
+
 **Registry:** 240 claims · 13 assumed · 70 derived · 3 checked · 24 reproduced · 52 computed · 10 reported · 48 open · 18 answered · 1 refuted · 1 withdrawn · [all claims](claims/README.md)
 
 <!-- status:end -->

@@ -55,7 +55,7 @@ The live state of each item is its [GitHub issue](https://github.com/clickbytes/
 | WP15 | When good clocks agree, first step | [#17](https://github.com/clickbytes/time-matters/issues/17) |
 | WP16 | Records from several clocks (after WP15) | [#8](https://github.com/clickbytes/time-matters/issues/8) |
 | WP17 | Strictly local walks with a common time; a null result is allowed | [#16](https://github.com/clickbytes/time-matters/issues/16) |
-| WP18 | Is time only motion? The budget of rate and forward motion in the walk, and a looser core (size S) | [#25](https://github.com/clickbytes/time-matters/issues/25) |
+| WP18 (done, unreleased) | Is time only motion? The budget of rate and forward motion in the walk, and a looser core (size S) | [#25](https://github.com/clickbytes/time-matters/issues/25) |
 
 Sizes, dependencies and the decision rule of each package are in #24. The approved queue above (#14, #16, #17) is now WP14, WP17 and WP15. #9, #15 and #18 stay with the author.
 
