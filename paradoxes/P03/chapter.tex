@@ -79,7 +79,7 @@ carried time of the worldline cancels the phase.
 \centering
 \begin{tikzpicture}
 \begin{axis}[width=\linewidth,height=6cm,xlabel={momentum $k$ of the carrier},
-  ylabel={distance between conditional states},ymode=log,legend pos=east,
+  ylabel={distance between conditional states},ymode=log,legend pos=north east,
   legend cell align=left,ymin=1e-16,ymax=1]
 \addplot+[only marks,mark=*,
   x filter/.expression={(mod(\coordindex,3)==1 && \coordindex<12) ? x : nan}] table[col sep=comma,x=k,y=max_dist_phasefree]
