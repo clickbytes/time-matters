@@ -246,6 +246,30 @@ The author's question of 2026-12-02: there may be a second time, and the descrip
 
 [D1-095 and dependencies](claims/README.md#d1-095)
 
+### Does matter move backward in time at the lowest level?
+
+The author's intuition of 2026-12-03: travel into the past does not exist for anything large, but particles at the lowest level may move both ways in time, and that is why they appear and disappear. Read through the walk: a carrier already moves in a zig-zag in space, with the gap as the rate of turning, and on the second branch of the spectrum, with eigenvalue exp(+i omega), the rate of a carried process changes sign (D1-060). Does the carried clock of D1-103 count backward when a carrier crosses a barrier on that branch, as in the Klein regime of a potential barrier, and what does "time is tied to matter" (D1-064) say there?
+
+[D1-109 and dependencies](claims/README.md#d1-109)
+
+### Is the rest frame of the lattice the rest frame of the cosmic background?
+
+The author's remark of 2026-12-03: we move through the cosmic rest frame at a few hundred kilometres per second. The walk has a rest frame of its own, the one in which the lattice is at rest, and a common step number beside the ticks carried by matter. If the two frames are one, the step number is the time of matter at rest in the cosmic background, and a laboratory flies through the lattice at a known velocity whose direction turns daily and whose size changes yearly. Which departures of the walk from exact relativity become a daily and a yearly signal, and what do published clock comparisons then allow for the step?
+
+[D1-110 and dependencies](claims/README.md#d1-110)
+
+### Is the field that sets the rate of matter uneven at small scales?
+
+The author's question of 2026-12-03: space-time may be uneven at small scales along the path we fly, and there may be outside parameters that nobody has taken into account. Read through the walk, the field b of D1-096 can be uneven in four ways: the same everywhere and for all matter but changing in time, which is a change of units (D3-015); smooth in space and the same for all matter, which is gravity (D1-097); different for different kinds of matter, which free fall bounds (D1-098); and small and random. What does matter show that flies through a small random part, and what do measurements allow?
+
+[D1-111 and dependencies](claims/README.md#d1-111)
+
+### The gap forbids a sharp count of ticks
+
+For theta = 0 the step of the D1-007 walk is a shift: the position along the motion grows by one per tick, so the instant of arrival at a site is the initial position and is sharp. For theta > 0 there is no self-adjoint T with U^dagger T U = T + 1, because that relation makes the spectrum of U invariant under every rotation of the unit circle, while the spectrum has two gaps of width 2 theta around 1 and -1.
+
+[D1-112 and dependencies](claims/README.md#d1-112)
+
 ## D3
 
 ### Does the change of units stay a convention for quantum matter?

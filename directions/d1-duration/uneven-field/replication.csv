@@ -1,0 +1,8 @@
+case,set,params,predicted,fitted,se,passed,note
+1,L1 smooth,theta0=0.1;k0=0.05;smooth;sigma=0.05;rho=0.0,0.00171506,0.00159617,8.05492e-05,True,eligible=True; ticks=29; v=0.4459; D=0.8940; Gf=8.986e-04; Gb=8.165e-04
+2,L1 smooth,theta0=0.2;k0=0.4;smooth;sigma=0.1;rho=0.5,0.000817781,0.000733524,7.55569e-05,True,eligible=True; ticks=40; v=0.8870; D=0.4253; Gf=1.636e-03; Gb=1.153e-11
+3,L1 white,theta0=0.2;k0=0.1;white;sigma=0.1;rho=0.0,0.00162671,0.00147171,6.88485e-05,True,eligible=True; ticks=30; v=0.4418; D=0.8926; Gf=7.214e-04; Gb=9.053e-04
+4,L2,theta0=0.1;k0=0.05;white;sigma=0.2;one track,0.000897122,0.000526493,1.68868e-05,False,eligible=True; ticks=11; ratio=0.587; v=0.4459
+5,L3,theta0=0.2;k0=0.4;smooth;sigma=0.1;d=256,0.623732,0.599114,0.022562,True,ticks>=577: 29; max|V-plateau|=0.0379; worst margin thr-dev=0.0358; V(2000)=0.5991; side-by-side pred=0.0380; ratio=15.78; Gf=1.636e-03; Gb=1.153e-11
+6,L4,theta0=0.2;k0=0.0;uniform redrawn;sigma=0.125;rho=0.5,0.0003125,0.000292516,2.79035e-05,True,ticks=40
+7,L5,theta0=0.0;k0=0.2;white;sigma=0.2;realisations=5,0,2.21378e-13,nan,True,fitted = max |c-1| over all realisations and ticks 1..2000

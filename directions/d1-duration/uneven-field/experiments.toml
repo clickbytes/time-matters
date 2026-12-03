@@ -1,0 +1,33 @@
+# Inputs of Part B of the uneven-field study (issue #4).
+# Every number comes from an entry of literature.md that was verified from the
+# full text, or is computed from such numbers by a rule that addendum 1 of
+# protocol.md states. Entered before bounds.csv existed.
+
+[frame]
+# Velocity of the Sun against the cosmic microwave background.
+w_m_per_s = 369820.0
+source = "Planck Collaboration, Astron. Astrophys. 641, A1 (2020), Table 3: 369.82 +- 0.11 km/s toward (l, b) = (264.021, 48.253) deg; literature.md D4, full text read"
+
+[[interferometer]]
+name = "Fein et al. 2019, molecules beyond 25 kDa"
+# 26,777 Da, the mass the Letter uses for its macroscopicity.
+mass_kg = 4.4464e-23
+# The coherence time the Letter states.
+time_s = 7.5e-3
+# The grating period; the Letter states no path separation.
+separation_m = 2.66e-7
+# Not in the Letter: the diameter of a homogeneous sphere of this mass at
+# 1000 kg/m^3, an estimate (addendum 1).
+size_m = 4.4e-9
+# Observed over expected visibility 0.93 +- 0.06, less two standard errors.
+visibility_ratio = 0.81
+source = "Fein et al., Nature Physics 15, 1242 (2019), DOI 10.1038/s41567-019-0663-9; literature.md D1, full text read"
+
+[[heating]]
+name = "Kovachy et al. 2015, free 87Rb cloud lensed to picokelvin"
+# Heating rate 20 +- 30 pK/s, taken at two standard errors (80 pK/s) and
+# converted by h_max = 2 k_B (dT/dt) / m with m = 86.909 u (addendum 1).
+h_max_w_per_kg = 1.5307e-8
+# Diameter of a rubidium atom, a standard value; it decides no row.
+size_m = 5.0e-10
+source = "Kovachy et al., Phys. Rev. Lett. 114, 143004 (2015), DOI 10.1103/PhysRevLett.114.143004; literature.md D3, full text read"
