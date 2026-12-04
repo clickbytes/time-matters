@@ -25,6 +25,12 @@ the interaction between two clocks properties of the network, or of the reading?
 
 ## Results so far
 
+- **D5-014 (computed, [study](records/README.md)).** Copied basis-symbol
+  records remain readable under diagonal storage and obey the stated
+  leakage bound under weak transitions. Physical-observable transport
+  preserves every prediction. Agreeing coordinate bits can carry no original
+  information; global coherence survives and no unique outcome is selected.
+
 - **D5-013 (computed, [study](clock-agreement/README.md)).** The frozen rotor
   bounds pass even when calibrated rates are not rank one. In the four-qubit
   network, physical-observable transport preserves all predictions; a
