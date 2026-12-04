@@ -38,9 +38,9 @@ than of spacetime? Within general relativity this now has a precise answer
   by Ω² and every mass and clock frequency by 1/Ω, changes no count of clock
   cycles (D3-001). In a static field it can make time run uniformly everywhere;
   the whole gravitational redshift and the fall of a body at rest are then
-  carried by a position-dependent scale of matter (D3-002). For a homogeneous
-  universe it can remove the expansion altogether and replace it by a growth of
-  the scale of matter (D3-006).
+  carried by a position-dependent scale of matter (D3-002). In a homogeneous,
+  isotropic, spatially flat FLRW universe it can replace expansion by growth
+  of matter scales on a non-expanding flat background (D3-006).
 - **What matter cannot carry: the shape of the light cones.** The bending of
   light, the Sagnac effect, gravitational waves and all curvature of empty
   space are the same in every such description (D3-003, D3-004, D3-005). The
@@ -93,8 +93,9 @@ models, and the directions exist to produce them.
 ### Decided so far
 
 - **The founding idea (D3).** The weak form is true (D3-002). The strong form
-  is false for an isolated mass (D3-003) and true for a homogeneous universe
-  (D3-006). It has no observable version of its own: only a difference of scale
+  is false for an isolated mass (D3-003); the flat-background rewriting holds
+  for homogeneous, isotropic, spatially flat FLRW cosmology (D3-006).
+  It has no observable version of its own: only a difference of scale
   between kinds of matter would be observable, and the programme predicts none
   (D3-008).
 - **Clocks in a network (D5).** A network of n ≥ 4 pairwise-coupled clocks has

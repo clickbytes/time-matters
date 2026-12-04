@@ -25,9 +25,17 @@ The live state of each item is its [GitHub issue](https://github.com/clickbytes/
 | Order | Iteration | Core question | First calculation |
 |---:|:--|:--|:--|
 | 1 | The inertia of a bound pair (after D1-102) ([#14](https://github.com/clickbytes/time-matters/issues/14)) | ARC-041, ARC-044 | Rest phase times inverse inertia, w0 J, of a pair many sites in size with an interaction of a range of its own, against the step. Outcome that changes the text: whether the step must be bounded through bound matter (first order) or the bounds of D1-098 return for a field acting on motion (second order). |
-| 2 | A reader from outside ([#15](https://github.com/clickbytes/time-matters/issues/15)) | none | The [paper](paper/paper.md) of 0.10.52 exists. The author gives it to a physicist; the answers become claims or corrections. |
-| 3 | Strictly local walks with a common time (D1-077) ([#16](https://github.com/clickbytes/time-matters/issues/16)) | ARC-065, ARC-046, ARC-044 | Two bands of any finite range: the straight-line condition on branch points (D1-082) with the algebraic form of det(W(k) − λ). |
-| 4 | When good clocks agree (D1 task 5, D5) ([#17](https://github.com/clickbytes/time-matters/issues/17)) | ARC-047, ARC-065, principle 4 | Three clocks satisfying D1-004: pairwise agreement within the sum of their bounds, and the rank test of ARC-058 on the n + 1 readings of D5-004. |
+| 2 | When good clocks agree ([#17](https://github.com/clickbytes/time-matters/issues/17)) | ARC-047, ARC-065, principle 4 | Three classical rotors satisfying D1-004, then four quantum clocks and the five D5-004 readings; compare transported physical observables and calibrated rate rank separately. |
+| 3 | Persistent records ([#8](https://github.com/clickbytes/time-matters/issues/8)) | ARC-042, ARC-047 | After #17, copy basis symbols to two registers; test original-symbol information, register agreement and coherence separately. |
+| 4 | Restricted local walks ([#16](https://github.com/clickbytes/time-matters/issues/16)) | ARC-065, ARC-046, ARC-044 | Analytic test of two split steps with nonnegative mass-linear angles summing to the rest phase; the general D1-077 remains separate. |
+| 5 | Source-rule synthesis ([#9](https://github.com/clickbytes/time-matters/issues/9)) | ARC-040, ARC-041, ARC-056 | Compare classical-density and operator-energy candidates; prepare a next-study protocol for the author's decision, without adopting a postulate. |
+
+This programme was approved on 2026-12-04 in [#32](https://github.com/clickbytes/time-matters/issues/32).
+The [programme card](reviews/quantum-time/programme.md) records its baseline,
+dependencies, exact design and progress. Its order is #14 → #17 → #8 → #16 →
+the #9 proposal. Other #24 packages retain their states and are not marked
+complete by this reprioritization. The outside reader [#15](https://github.com/clickbytes/time-matters/issues/15)
+remains an independent task for the author. #30/PR #31 is a separate study.
 
 **Supplement track (from 0.10.53).** The [supplement on open paradoxes](paradoxes/README.md) computed P01, P02, P03, P04 and P14 in 0.10.54 (D1-103 to D1-108) and wrote the chapters of P05 to P13. The outside review was done in 0.10.55 ([reviews/0.10.55.md](reviews/0.10.55.md)). Next: a written proof of D1-104 ([#10](https://github.com/clickbytes/time-matters/issues/10)), the Dirac literature on its weight ([#11](https://github.com/clickbytes/time-matters/issues/11)), a P02 state with overlapping components ([#12](https://github.com/clickbytes/time-matters/issues/12)) and the P01 packet test with a narrower packet as a new protocol ([#13](https://github.com/clickbytes/time-matters/issues/13)).
 
@@ -41,11 +49,11 @@ The live state of each item is its [GitHub issue](https://github.com/clickbytes/
 | WP1 (done in 0.10.58) | Second literature search for the direction dependence: none found, novelty stays `reformulation` | [#21](https://github.com/clickbytes/time-matters/issues/21) |
 | WP2 (done in 0.10.59, D1-119) | The daily signal in numbers, geometry only | [#20](https://github.com/clickbytes/time-matters/issues/20) |
 | WP3 (done: both texts are closed access, no numbers taken from summaries) | The two missing source texts (Kovachy, Fein supplement) | [#21](https://github.com/clickbytes/time-matters/issues/21) |
-| WP4 | Bulk bodies: cantilever and LISA Pathfinder; can close the idea | [#19](https://github.com/clickbytes/time-matters/issues/19) |
+| WP4 (blocked at protocol; steps 1–3 done) | Bulk bodies: cantilever and LISA Pathfinder; author must choose valid source bounds | [#19](https://github.com/clickbytes/time-matters/issues/19) |
 | WP5 | A field that acts on light too | [#22](https://github.com/clickbytes/time-matters/issues/22) |
 | WP6 (done in 0.10.59: not stated, novelty stays `unknown`) | Do the Dirac mass-barrier papers state the weight E/m (reading, size S) | [#11](https://github.com/clickbytes/time-matters/issues/11) |
 | WP7 (done: D1-120, proofs/D1-120.md) | A written proof of the evanescent clock rate of D1-104 | [#10](https://github.com/clickbytes/time-matters/issues/10) |
-| WP8 | The gap forbids a sharp count of ticks: proof, test, literature | [#7](https://github.com/clickbytes/time-matters/issues/7) |
+| WP8 (done in 0.10.61) | The gap forbids a sharp count of ticks: D1-121 and D1-122 | [#7](https://github.com/clickbytes/time-matters/issues/7) |
 | WP9 (done: briefs posted on #18, #9, #15) | Decision briefs for the author (size S) | [#18](https://github.com/clickbytes/time-matters/issues/18), [#9](https://github.com/clickbytes/time-matters/issues/9) |
 | WP10 | P01 with a narrower packet, as a new protocol | [#13](https://github.com/clickbytes/time-matters/issues/13) |
 | WP11 | P02 with overlapping packets at the detector (backflow) | [#12](https://github.com/clickbytes/time-matters/issues/12) |
@@ -57,7 +65,9 @@ The live state of each item is its [GitHub issue](https://github.com/clickbytes/
 | WP17 | Strictly local walks with a common time; a null result is allowed | [#16](https://github.com/clickbytes/time-matters/issues/16) |
 | WP18 (done, unreleased) | Is time only motion? The budget of rate and forward motion in the walk, and a looser core (size S) | [#25](https://github.com/clickbytes/time-matters/issues/25) |
 
-Sizes, dependencies and the decision rule of each package are in #24. The approved queue above (#14, #16, #17) is now WP14, WP17 and WP15. #9, #15 and #18 stay with the author.
+Sizes, dependencies and the decision rule of each package are in #24. The
+approved programme above orders WP14 → WP15 → WP16 → WP17, then prepares
+the #9 decision brief. Adoption of #9, #15 and #18 stays with the author.
 
 D1-095, the author's question of a second time conjugate to mass and a five-dimensional description, is recorded and not scheduled on its own. Iteration 2 touches it: a clock in two paths is a carrier in a superposition of rest phases.
 

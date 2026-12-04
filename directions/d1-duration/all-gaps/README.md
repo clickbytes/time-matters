@@ -134,8 +134,9 @@ uv run --locked pytest tests/test_dispersion.py
 
 ## Decision and next branches
 
-Two bands are not enough for a common time, and a common limiting speed is
-not the obstacle. The deviation from Lorentz's law is of second order in
+The two-band trace family tested here does not give a common time; this does
+not exclude arbitrary finite-range two-band walks (D1-077). A common limiting
+speed is not the obstacle. The deviation from Lorentz's law is of second order in
 the rest phase for the single-step walk and of first order for the
 split-step walk, so its size is not a property of the class.
 

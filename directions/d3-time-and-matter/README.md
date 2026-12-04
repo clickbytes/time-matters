@@ -30,7 +30,7 @@ Code: `hrcm.conformal`. Tests: `tests/test_conformal.py`.
 | D3-003 | refuted, [proof](../../proofs/D3-003.md) | **The strong form is false** for an isolated mass. A flat geometry bends no light, and the Weyl tensor of the field of a mass cannot be rescaled away. |
 | D3-004 | derived, [proof](../../proofs/D3-004.md) | Light deflection is (1 + γ)·2GM/(c²b). Lapse only: γ = 0, half. Matter scale only: γ = −1, none. Both are excluded by measurement. |
 | D3-005 | derived, [proof](../../proofs/D3-005.md) | The Sagnac effect comes from a one-form that no rescaling changes. |
-| D3-006 | derived, [proof](../../proofs/D3-006.md) | **For a homogeneous universe the strong form holds:** cosmic expansion can be described entirely as growth of the scale of matter in a flat geometry. |
+| D3-006 | derived, [proof](../../proofs/D3-006.md) | **For homogeneous, isotropic, spatially flat FLRW cosmology:** a universal change of units replaces expansion by growth of matter scales on a non-expanding flat background. |
 | D3-007 | answered | Is there any observable version of the founding idea? No. |
 | D3-008 | derived, [proof](../../proofs/D3-008.md) | Only a *difference* of scale between kinds of matter is observable. A scale common to all matter is a convention, or a different law of redshift. |
 | D3-009 | reported | Clock comparisons find no such difference, to about 3·10⁻⁷ for hydrogen against caesium. |
@@ -41,7 +41,7 @@ Also proved here: the archive claim ARC-012 ([proof](../../proofs/ARC-012.md)).
 
 - What can be assigned to matter is one function, the *scale*: enough for the
   redshift, for the fall of bodies at rest, and for the whole expansion of a
-  homogeneous universe.
+  homogeneous, isotropic, spatially flat FLRW universe.
 - What cannot be assigned to matter is the *shape of the light cones*: light
   bending, signal delay, the Sagnac effect, gravitational waves, and all vacuum
   curvature.
