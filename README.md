@@ -8,7 +8,7 @@
 
 **What it changed:** - **Bounded clock agreement and rate factors ([#17](https://github.com/clickbytes/time-matters/issues/17), D5-013).** Independent implementations verify 196 rotor rows, 180 quantum rows and 42 rank matrices. All eligible rotor bounds pass, while differential rates lack a common factor. Physical clock predictions survive all five transported descriptions; a single-probe coupling defect breaks rank-one compatibility, and collective coordinate flips measure different clocks. Includes independent fresh-table verification and the existing context/check interface. Freezes the reviewed basis-symbol record protocol for #8 before its calculations.
 
-**Registry:** 246 claims · 13 assumed · 73 derived · 3 checked · 24 reproduced · 55 computed · 10 reported · 48 open · 18 answered · 1 refuted · 1 withdrawn · [all claims](claims/README.md)
+**Registry:** 247 claims · 13 assumed · 73 derived · 3 checked · 24 reproduced · 56 computed · 10 reported · 48 open · 18 answered · 1 refuted · 1 withdrawn · [all claims](claims/README.md)
 
 <!-- status:end -->
 

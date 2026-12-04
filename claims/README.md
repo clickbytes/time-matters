@@ -8,8 +8,8 @@ Generated from the [claim registry](../registry). Use the permanent ID to link t
 | d1 | 8 | 43 | 2 | 2 | 49 | 2 | 12 | 12 |  |  | 130 |
 | d3 | 1 | 12 | 1 | 2 | 3 | 2 | 1 | 1 | 1 | 1 | 25 |
 | d4 | 2 | 5 |  | 5 |  | 3 | 1 |  |  |  | 16 |
-| d5 | 2 | 12 |  | 2 | 3 |  | 1 | 3 |  |  | 23 |
-| all | 13 | 73 | 3 | 24 | 55 | 10 | 48 | 18 | 1 | 1 | 246 |
+| d5 | 2 | 12 |  | 2 | 4 |  | 1 | 3 |  |  | 24 |
+| all | 13 | 73 | 3 | 24 | 56 | 10 | 48 | 18 | 1 | 1 | 247 |
 
 ## CORE
 
@@ -3000,3 +3000,15 @@ Frozen protocol, independent path/phase implementations and analytic derivation.
 Assumes [D1-004](#d1-004), [D5-001](#d5-001), [D5-004](#d5-004), [D5-012](#d5-012)
 
 [Record](../registry/d5.toml) · [test_unwrapped_rotor_path_and_theorem_hypotheses](../tests/test_clock_agreement.py) · [test_transport_signed_control_and_full_hamiltonian_scale](../tests/test_clock_agreement.py) · [test_rank_thresholds_and_scoped_invalidity](../tests/test_clock_agreement.py) · [test_same_transition_transported_and_collective_control](../tests/test_clock_agreement_replication.py) · [test_verifier_rejects_nonfinite_or_tampered_frequencies](../tests/test_clock_agreement_replication.py) · [Study](../directions/d5-subsystems/clock-agreement/README.md)
+
+### D5-014
+
+**Basis records preserve information under supported storage, while agreement alone does not** · computation · computed · novelty reformulation · since 0.10.65
+
+In the frozen four-qubit record study, copying orthogonal source symbols into blank registers and then applying diagonal storage preserves disjoint physical conditional distributions and the fixed decoder. All eligible leakage checks under the specified source or register transitions satisfy min(1,t^2*(sum|g|)^2) to the frozen tolerance. Physical-observable transport preserves the predictions in five descriptions. Copied coordinate registers relative to the source can agree with zero original-symbol information; physical records can retain the original symbol while agreement with the current source falls. Global coherent-versus-mixture trace distance and controlled full echoes distinguish coherence from mere agreement.
+
+576 physical settings, five descriptions, two observable families; independently implemented matrix-exponential and spectral evolution. Fixed basis, tensor factors, quantum formalism and preparation are inputs. Initial-support hypotheses gate each leakage bound. Neither arbitrary-state cloning nor a unique measurement outcome is derived. The note includes an independent proof of support preservation and the unitary perturbation estimate.
+
+Assumes [ARC-001](#arc-001), [D5-001](#d5-001), [D5-013](#d5-013)
+
+[Record](../registry/d5.toml) · [test_pulse_truth_table_and_hermitian_hamiltonians](../tests/test_record_persistence.py) · [test_calibration_ties_and_reference_c_local_unreadability](../tests/test_record_persistence.py) · [test_echo_reverses_known_storage_but_copy_only_can_retain_phase](../tests/test_record_persistence.py) · [test_support_failures_remain_distinct_from_ineligible_cases](../tests/test_record_persistence.py) · [test_no_copy_gate_and_source_agreement_lapse_are_distinct](../tests/test_record_persistence_replication.py) · [test_verifier_rejects_changed_decoder_and_coherent_symbol_score](../tests/test_record_persistence_replication.py) · [Study](../directions/d5-subsystems/records/README.md)

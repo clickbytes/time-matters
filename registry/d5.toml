@@ -233,3 +233,24 @@ evidence = [
     "tests/test_clock_agreement_replication.py::test_same_transition_transported_and_collective_control",
     "tests/test_clock_agreement_replication.py::test_verifier_rejects_nonfinite_or_tampered_frequencies",
 ]
+
+[[claim]]
+id = "D5-014"
+title = "Basis records preserve information under supported storage, while agreement alone does not"
+statement = '''In the frozen four-qubit record study, copying orthogonal source symbols into blank registers and then applying diagonal storage preserves disjoint physical conditional distributions and the fixed decoder. All eligible leakage checks under the specified source or register transitions satisfy min(1,t^2*(sum|g|)^2) to the frozen tolerance. Physical-observable transport preserves the predictions in five descriptions. Copied coordinate registers relative to the source can agree with zero original-symbol information; physical records can retain the original symbol while agreement with the current source falls. Global coherent-versus-mixture trace distance and controlled full echoes distinguish coherence from mere agreement.'''
+kind = "computation"
+status = "computed"
+novelty = "reformulation"
+direction = "d5"
+since = "0.10.65"
+source = "directions/d5-subsystems/records/README.md"
+note = "576 physical settings, five descriptions, two observable families; independently implemented matrix-exponential and spectral evolution. Fixed basis, tensor factors, quantum formalism and preparation are inputs. Initial-support hypotheses gate each leakage bound. Neither arbitrary-state cloning nor a unique measurement outcome is derived. The note includes an independent proof of support preservation and the unitary perturbation estimate."
+assumes = ["ARC-001", "D5-001", "D5-013"]
+evidence = [
+    "tests/test_record_persistence.py::test_pulse_truth_table_and_hermitian_hamiltonians",
+    "tests/test_record_persistence.py::test_calibration_ties_and_reference_c_local_unreadability",
+    "tests/test_record_persistence.py::test_echo_reverses_known_storage_but_copy_only_can_retain_phase",
+    "tests/test_record_persistence.py::test_support_failures_remain_distinct_from_ineligible_cases",
+    "tests/test_record_persistence_replication.py::test_no_copy_gate_and_source_agreement_lapse_are_distinct",
+    "tests/test_record_persistence_replication.py::test_verifier_rejects_changed_decoder_and_coherent_symbol_score",
+]
