@@ -1912,3 +1912,21 @@ evidence = [
     "tests/test_arrival_time_walk.py::test_d1_122_arrival_distribution_is_not_sharp_for_theta_positive",
 ]
 note = "Issue #7, work package WP8 of issue #24. The general statement is Proposition 2.6 of arXiv:1901.10665 (read in full text on 2026-12-03): an essentially self-adjoint strong time operator forces sigma(U) = whole circle. The walk is a special case with a gap. Novelty known. The weak (commutator) form for theta > 0 is not decided; see the follow-up issue."
+
+[[claim]]
+id = "D1-126"
+title = "The frozen finite-range pair study has an unresolved acceptance verdict"
+statement = '''For the smooth scalar-kick pair with masses (0.2,0.4), depth 0.04, physical ranges 8 and 16 and the six frozen refinements, the sparse and independent transfer estimates agree within 2e-7 in Q and 1e-8 in physical rest energy on all eight replicated larger rings. Nevertheless 17 of 24 primary rings fail the cut-tail requirement, no complete numerical level/gap enclosure is supplied, and both continuum empirical Q uncertainties exceed 1e-7. The two ranges therefore support neither a convergence-order verdict nor a resolved continuum offset under this protocol. The computed result is the execution-limit decision, not a certified value of Q.'''
+kind = "computation"
+status = "computed"
+novelty = "reformulation"
+direction = "d1"
+since = "0.10.63"
+source = "directions/d1-duration/ranged-pair/README.md"
+assumes = ["D1-101", "D1-102"]
+evidence = [
+    "tests/test_ranged_pair_artifacts.py::test_frozen_inventory_and_literal_execution_limits",
+    "tests/test_ranged_pair_artifacts.py::test_independent_discrete_agreement_does_not_promote_failed_cases",
+    "tests/test_ranged_pair_decision.py::test_nonunit_continuum_requires_independent_evidence_and_never_proves_equality",
+]
+note = "Issue #14, programme #32. Protocol frozen in cbce6d4 before calculations; three methods sealed independently. D1-123..125 remain reserved for separate PR #31. The ray interpretation and locality of spatially varying U^b are unverified. A new continuation must address finite-volume and numerical-enclosure limits; no hypothesis change follows."

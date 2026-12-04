@@ -5,11 +5,11 @@ Generated from the [claim registry](../registry). Use the permanent ID to link t
 | direction | assumed | derived | checked | reproduced | computed | reported | open | answered | refuted | withdrawn | total |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | core |  | 1 |  | 13 |  | 3 | 33 | 2 |  |  | 52 |
-| d1 | 8 | 43 | 2 | 2 | 48 | 2 | 12 | 12 |  |  | 129 |
+| d1 | 8 | 43 | 2 | 2 | 49 | 2 | 12 | 12 |  |  | 130 |
 | d3 | 1 | 12 | 1 | 2 | 3 | 2 | 1 | 1 | 1 | 1 | 25 |
 | d4 | 2 | 5 |  | 5 |  | 3 | 1 |  |  |  | 16 |
 | d5 | 2 | 12 |  | 2 | 2 |  | 1 | 3 |  |  | 22 |
-| all | 13 | 73 | 3 | 24 | 53 | 10 | 48 | 18 | 1 | 1 | 244 |
+| all | 13 | 73 | 3 | 24 | 54 | 10 | 48 | 18 | 1 | 1 | 245 |
 
 ## CORE
 
@@ -2162,6 +2162,18 @@ Assumes [D1-007](#d1-007)
 Source · proofs/D1-122.md
 
 [Record](../registry/d1.toml) · [Proof](../proofs/D1-122.md) · [test_d1_122_spectrum_of_the_walk_has_a_gap_of_width_two_theta_at_one](../tests/test_arrival_time_walk.py) · [test_d1_122_eigenphases_satisfy_the_dispersion_relation](../tests/test_arrival_time_walk.py) · [test_d1_122_position_candidate_is_not_covariant_for_theta_positive](../tests/test_arrival_time_walk.py) · [test_d1_122_arrival_distribution_is_not_sharp_for_theta_positive](../tests/test_arrival_time_walk.py)
+
+### D1-126
+
+**The frozen finite-range pair study has an unresolved acceptance verdict** · computation · computed · novelty reformulation · since 0.10.63
+
+For the smooth scalar-kick pair with masses (0.2,0.4), depth 0.04, physical ranges 8 and 16 and the six frozen refinements, the sparse and independent transfer estimates agree within 2e-7 in Q and 1e-8 in physical rest energy on all eight replicated larger rings. Nevertheless 17 of 24 primary rings fail the cut-tail requirement, no complete numerical level/gap enclosure is supplied, and both continuum empirical Q uncertainties exceed 1e-7. The two ranges therefore support neither a convergence-order verdict nor a resolved continuum offset under this protocol. The computed result is the execution-limit decision, not a certified value of Q.
+
+Issue #14, programme #32. Protocol frozen in cbce6d4 before calculations; three methods sealed independently. D1-123..125 remain reserved for separate PR #31. The ray interpretation and locality of spatially varying U^b are unverified. A new continuation must address finite-volume and numerical-enclosure limits; no hypothesis change follows.
+
+Assumes [D1-101](#d1-101), [D1-102](#d1-102)
+
+[Record](../registry/d1.toml) · [test_frozen_inventory_and_literal_execution_limits](../tests/test_ranged_pair_artifacts.py) · [test_independent_discrete_agreement_does_not_promote_failed_cases](../tests/test_ranged_pair_artifacts.py) · [test_nonunit_continuum_requires_independent_evidence_and_never_proves_equality](../tests/test_ranged_pair_decision.py) · [Study](../directions/d1-duration/ranged-pair/README.md)
 
 ## D3
 

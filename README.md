@@ -8,7 +8,7 @@
 
 **What it changed:** - **Correction of the mechanical bounds (WP4 step 1, [#19](https://github.com/clickbytes/time-matters/issues/19)).** Checked against the original papers, three numbers of the uneven-field literature note (section A4) did not hold: the bulk heating bound is 3.1e-11 s^-1 in its source (the 2022 review prints 3.3e-11); the cantilever bound of 2.0e-10 s^-1 is not stated in its source (only a force-noise limit and a curve); the LISA Pathfinder bound of 3.8e-9 s^-1 is in no source read. The note of [D1-117](claims/README.md#d1-117) carried a comparison computed from those numbers, now corrected. The claim and its numbers are unchanged. The choice of mechanical bound for the decision is for the author ([#19](https://github.com/clickbytes/time-matters/issues/19), `needs-author`).
 
-**Registry:** 244 claims · 13 assumed · 73 derived · 3 checked · 24 reproduced · 53 computed · 10 reported · 48 open · 18 answered · 1 refuted · 1 withdrawn · [all claims](claims/README.md)
+**Registry:** 245 claims · 13 assumed · 73 derived · 3 checked · 24 reproduced · 54 computed · 10 reported · 48 open · 18 answered · 1 refuted · 1 withdrawn · [all claims](claims/README.md)
 
 <!-- status:end -->
 
