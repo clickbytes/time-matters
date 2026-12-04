@@ -2,6 +2,8 @@
 
 | Evidence | Decision | Consequence |
 |---|---|---|
+| [Programme source proposal](../reviews/quantum-time/source-proposal.md) | Compare classical expectation and joint operator dynamics without confusing test models, marginal contrast and outcomes. | Recommend the bounded operator benchmark for author review; no postulate adopted. |
+| [D1-127 — Restricted local walks](../directions/d1-duration/local-product/README.md) | No frozen two-split-step coefficient tuple has an exact common rate on a regular open patch. | General finite-range locality and spatially varying U^b remain open; a next family must change a premise. |
 | [D5-014 — Basis records](../directions/d5-subsystems/records/README.md) | Physical copied symbols survive diagonal storage; supported leakage bounds pass. Agreeing local coordinates may carry no original information, and global coherence remains. | Use fixed decoders and transported effects; neither redundant agreement nor loss of local contrast selects an outcome. Proceed to #16. |
 | [D5-013 — Clock agreement](../directions/d5-subsystems/clock-agreement/README.md) | Every eligible rotor bound passes, yet differential rates are not rank one. Physical quantum predictions are invariant; a coupling defect breaks their common factor. | Preserve distinct bound/rank verdicts; use transported physical effects for records in #8. |
 | [D1-126 — Finite-range pair](../directions/d1-duration/ranged-pair/README.md) | Both ranges remain unresolved despite discrete numerical agreement: tail and uncertainty requirements fail. | Preserve the execution limit; #17 is next. A new #14 protocol must address exterior tails and phase/root enclosures. |

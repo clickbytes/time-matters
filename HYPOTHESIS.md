@@ -1,6 +1,6 @@
 # HRCM — current formulation
 
-**Version:** 0.10.65 · **Date:** 2026-12-04 · **Status:** research programme, not a confirmed theory
+**Version:** 0.10.66 · **Date:** 2026-12-04 · **Status:** research programme, not a confirmed theory
 
 This file is the versioned text of the hypothesis. It changes only on `main`,
 and every change bumps the version (see [WORKFLOW.md](WORKFLOW.md)). The
@@ -197,8 +197,10 @@ models, and the directions exist to produce them.
   deviation depends on the momentum of the carrier alone (D1-081). A step
   that hops to every distance has Lorentz's law for every rest phase
   (D1-084); the simplest local steps have no common time but an absolute
-  one (D1-079). D1-089 excludes two-split-step products and one tested
-four-component family. The general finite-range question (D1-077) is open. The tests in
+  one (D1-079). D1-089 excludes three specified two-split-step products and
+  one tested four-component family. D1-127 extends the two-step exclusion
+  to all nonnegative mass-linear coin coefficients summing to one, including
+  the boundary. The general finite-range question (D1-077) is open. The tests in
   D1-083 use one kind of clock each. Electron-capture rates for two ions at
   one nominal speed give a moving ratio with 3.4% uncertainty (D1-085).
   D1-092 gives separate primary pion and muon bounds, at different speeds.

@@ -2,6 +2,7 @@
 
 | Entity | Operational meaning | Where it enters the argument |
 |---|---|---|
+| Entire trace obstruction | A local simple complex band root forced to k=i*m/2 would make an entire identity contradict momentum periodicity and rest normalization; its scope is the frozen two-step family. | [D1-127](../proofs/D1-127.md) |
 | Readable basis record | A fixed decoder applied to conditional 0/1 register distributions; total variation diagnoses information separately from agreement. Coherent inputs have no hidden original-symbol score. | [D5-014](../directions/d5-subsystems/records/README.md) |
 | Transported clock and rate matrix | The same preparation, Hamiltonian and physical effect conjugated by a basis permutation; calibrated rates include their baseline. A coordinate-bit flip may select a different transition. | [D5-013](../directions/d5-subsystems/clock-agreement/README.md) |
 | Composite rest-inertia factor | `Q_lambda=w0*w''(0)` in total lattice momentum; compare separately with the continuum factor of the same interaction and with the relativistic value one. An exploratory estimate with failed spectral/error checks is not an accepted factor. | [D1-126](../directions/d1-duration/ranged-pair/README.md) |

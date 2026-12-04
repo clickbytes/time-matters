@@ -7,6 +7,10 @@ clean checkout, repository identity check PASS. The aim is reproducible
 decisions, counterexamples or explicit execution limits, not an assumed
 universal theory. Existing questions ARC-040/041/042/044/046/047/065 apply.
 
+## Completion and handover
+
+All four bounded studies have an independently checked result or a documented execution boundary, with their own releases 0.10.63–0.10.66. The [source proposal](source-proposal.md) compares their scope and specifies one next benchmark without adopting a new law. The unresolved finite-range certificates and general locality problem remain open. No unique-outcome mechanism, universal field equation or atom bound was obtained by combining the examples. PR31/#30 and the other #24 packages were not incorporated.
+
 ## Queue and ownership
 
 | Order | Package | State | Protocol / dependency |
@@ -14,8 +18,8 @@ universal theory. Existing questions ARC-040/041/042/044/046/047/065 apply.
 | 1 | [#14](https://github.com/clickbytes/time-matters/issues/14), extended pair | D1-126: execution limit, 0.10.63; question open | [Study](../../directions/d1-duration/ranged-pair/README.md), [protocol](../../directions/d1-duration/ranged-pair/protocol.md) |
 | 2 | [#17](https://github.com/clickbytes/time-matters/issues/17), clock agreement | D5-013: independently verified, 0.10.64 | [Protocol](../../directions/d5-subsystems/clock-agreement/protocol.md) |
 | 3 | [#8](https://github.com/clickbytes/time-matters/issues/8), records | D5-014: independently verified, 0.10.65 | [Study](../../directions/d5-subsystems/records/README.md), #17 controls passed |
-| 4 | [#16](https://github.com/clickbytes/time-matters/issues/16), bounded locality test | Reviewed protocol; next package | [Protocol](../../directions/d1-duration/local-product/protocol.md) |
-| 5 | [#9](https://github.com/clickbytes/time-matters/issues/9), source proposal | Synthesis pending | Author decides any new postulate |
+| 4 | [#16](https://github.com/clickbytes/time-matters/issues/16), bounded locality test | D1-127: exact family exclusion, 0.10.66 | [Study](../../directions/d1-duration/local-product/README.md), general D1-077 open |
+| 5 | [#9](https://github.com/clickbytes/time-matters/issues/9), source proposal | Reviewed proposal ready, 0.10.66 | [Decision brief](source-proposal.md), [review](source-proposal-review.md); author decides adoption |
 
 The coordinator owns issues, queue, frozen protocols, exact worker file lists,
 claim IDs, branches, merges and releases. Up to three workers work inside one

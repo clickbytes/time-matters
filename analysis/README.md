@@ -1,5 +1,7 @@
 # Reproducing the analyses
 
+[Restricted locality](../directions/d1-duration/local-product/README.md), D1-127, is an analytic proof with exact symbolic evidence: `context D1-127` and `check D1-127`. It has no artificial CSV replay. The [programme handover](../reviews/quantum-time/source-proposal.md) links all four studies and their limits.
+
 [Persistent records](../directions/d5-subsystems/records/README.md), D5-014, provides `context D5-014` and `check D5-014 --release` for fixed calibrations, matched conditional channels and independent observation verification.
 
 [Clock agreement](../directions/d5-subsystems/clock-agreement/README.md), D5-013, has `context D5-013` and `check D5-013 --release` recipes for all three tables and an independent fresh-data verifier.

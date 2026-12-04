@@ -4,6 +4,7 @@
 
 | Release | Result | Remaining question |
 |---|---|---|
+| [0.10.66 · D1-127](directions/d1-duration/local-product/README.md) | Exact exclusion of the complete frozen two-split-step simplex, with independent proofs and symbolic checks. | General D1-077 stays open; [source proposal #9](reviews/quantum-time/source-proposal.md) is ready for the author. |
 | [0.10.65 · D5-014](directions/d5-subsystems/records/README.md) | Copied basis symbols stay readable under diagonal storage and obey the tested leakage bound; agreement can exist without information, while global coherence survives. | Restricted locality in #16, then a source proposal in #9. Unique outcomes remain open. |
 | [0.10.64 · D5-013](directions/d5-subsystems/clock-agreement/README.md) | Bounded agreement does not imply a common factor; physical transport passes, while a one-probe defect breaks rate compatibility. | Test readable records with fixed decoders in #8. |
 | [0.10.63 · D1-126](directions/d1-duration/ranged-pair/README.md) | Three independent finite-range pair methods agree numerically on the discrete subset, but the frozen tail, spectral-enclosure and continuum-error requirements leave both ranges unresolved. | A separate protocol for exterior tails and phase/root errors; proceed to #17 in this programme. |
@@ -30,8 +31,10 @@ The live state of each item is its [GitHub issue](https://github.com/clickbytes/
 | 1 (execution limit recorded) | The inertia of a bound pair ([#14](https://github.com/clickbytes/time-matters/issues/14)) | ARC-041, ARC-044 | D1-126 leaves both finite-range families unresolved. A new continuation must control exterior tails and phase/root errors before classifying discretization or the continuum interaction. Second order alone would not restore atom bounds. |
 | 2 (completed in 0.10.64) | When good clocks agree ([#17](https://github.com/clickbytes/time-matters/issues/17)) | ARC-047, ARC-065, principle 4 | Three classical rotors satisfying D1-004, then four quantum clocks and the five D5-004 readings; compare transported physical observables and calibrated rate rank separately. |
 | 3 (completed in 0.10.65) | Persistent records ([#8](https://github.com/clickbytes/time-matters/issues/8)) | ARC-042, ARC-047 | After #17, copy basis symbols to two registers; test original-symbol information, register agreement and coherence separately. |
-| 4 | Restricted local walks ([#16](https://github.com/clickbytes/time-matters/issues/16)) | ARC-065, ARC-046, ARC-044 | Analytic test of two split steps with nonnegative mass-linear angles summing to the rest phase; the general D1-077 remains separate. |
-| 5 | Source-rule synthesis ([#9](https://github.com/clickbytes/time-matters/issues/9)) | ARC-040, ARC-041, ARC-056 | Compare classical-density and operator-energy candidates; prepare a next-study protocol for the author's decision, without adopting a postulate. |
+| 4 (family completed in 0.10.66) | Restricted local walks ([#16](https://github.com/clickbytes/time-matters/issues/16)) | ARC-065, ARC-046, ARC-044 | Analytic test of two split steps with nonnegative mass-linear angles summing to the rest phase; the general D1-077 remains separate. |
+| 5 (proposal ready in 0.10.66) | Source-rule synthesis ([#9](https://github.com/clickbytes/time-matters/issues/9)) | ARC-040, ARC-041, ARC-056 | Compare classical-density and operator-energy candidates; prepare a next-study protocol for the author's decision, without adopting a postulate. |
+
+The four bounded studies are complete as verified results or a documented execution boundary. The independently reviewed [source proposal](reviews/quantum-time/source-proposal.md) is ready for the author; its next experiment is proposed, not started. #14 remains unresolved and D1-077 remains general and open. Other work below retains its previous state.
 
 This programme was approved on 2026-12-04 in [#32](https://github.com/clickbytes/time-matters/issues/32).
 The [programme card](reviews/quantum-time/programme.md) records its baseline,
@@ -65,7 +68,7 @@ remains an independent task for the author. #30/PR #31 is a separate study.
 | WP14 (execution limit in 0.10.63; question open) | Finite-range pair, D1-126; further numerical continuation needs a new protocol | [#14](https://github.com/clickbytes/time-matters/issues/14) |
 | WP15 (done in 0.10.64, D5-013) | When good clocks agree, first step | [#17](https://github.com/clickbytes/time-matters/issues/17) |
 | WP16 (done in 0.10.65, D5-014) | Records from several clocks (after WP15) | [#8](https://github.com/clickbytes/time-matters/issues/8) |
-| WP17 | Strictly local walks with a common time; a null result is allowed | [#16](https://github.com/clickbytes/time-matters/issues/16) |
+| WP17 (frozen family done in 0.10.66, D1-127; general question open) | Strictly local walks with a common time; a null result is allowed | [#16](https://github.com/clickbytes/time-matters/issues/16) |
 | WP18 (done, unreleased) | Is time only motion? The budget of rate and forward motion in the walk, and a looser core (size S) | [#25](https://github.com/clickbytes/time-matters/issues/25) |
 
 Sizes, dependencies and the decision rule of each package are in #24. The

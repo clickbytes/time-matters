@@ -1,5 +1,7 @@
 # Manuscript
 
+[Programme #32](../reviews/quantum-time/programme.md) now records four completed bounded iterations. [D1-127](../proofs/D1-127.md) excludes the frozen two-split-step family, and the independently reviewed [source brief](../reviews/quantum-time/source-proposal.md) states the next proposed test and the open boundaries.
+
 [Basis records, D5-014](../directions/d5-subsystems/records/README.md) separates original-symbol retention from register/current-source agreement and from global coherence.
 
 [Clock agreement, D5-013](../directions/d5-subsystems/clock-agreement/README.md) separates path-error bounds from calibrated rate rank and distinguishes a transported physical probe from a collective coordinate transition.

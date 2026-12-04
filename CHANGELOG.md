@@ -9,6 +9,11 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.66 — 2026-12-04
+
+- **Exact restricted-locality exclusion ([#16](https://github.com/clickbytes/time-matters/issues/16), D1-127).** Two independently sealed proofs and exact symbolic checks exclude every coefficient tuple of the frozen mass-linear two-split-step family, including its boundary. A simple complex branch point would have to move along k=i*m/2, contradicting the entire trace's periodicity and rest normalization; independent exponential and harmonic-growth arguments agree. No sampling substitutes for proof. General D1-077 and locality of spatially varying U^b remain open.
+- **Programme completed and source proposal prepared ([#32](https://github.com/clickbytes/time-matters/issues/32), [#9](https://github.com/clickbytes/time-matters/issues/9)).** D1-126 records the finite-range execution boundary, D5-013 separates bounded agreement from a common rate factor, D5-014 states readable-record conditions and counterexamples, and D1-127 settles the bounded analytic family. The independently reviewed source brief compares classical expectation and operator-energy candidates, distinguishes the test models and gives a concrete next protocol. It recommends a bounded operator benchmark; no field-source postulate is adopted. #19 applies only to a mapped stochastic component and #30/PR31 stays separate.
+
 ## 0.10.65 — 2026-12-04
 
 - **Readable basis-symbol records ([#8](https://github.com/clickbytes/time-matters/issues/8), D5-014).** Independent matrix-exponential and spectral implementations verify 60 calibrations, 2880 conditional channels and 5760 record descriptions. Fixed physical decoders preserve copied symbols under diagonal storage, all eligible leakage bounds pass, and changing the source can break current agreement while keeping the original record. Agreeing coordinate bits can carry no original information; joint coherence survives controlled reversal. Includes independent fresh-table verification and the context/check recipe. No arbitrary-state cloning or unique-outcome rule is inferred.
