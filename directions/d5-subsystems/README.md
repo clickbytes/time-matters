@@ -25,6 +25,13 @@ the interaction between two clocks properties of the network, or of the reading?
 
 ## Results so far
 
+- **D5-013 (computed, [study](clock-agreement/README.md)).** The frozen rotor
+  bounds pass even when calibrated rates are not rank one. In the four-qubit
+  network, physical-observable transport preserves all predictions; a
+  one-probe coupling defect breaks a common factor, and a collective
+  coordinate transition is a different clock. The next study tests records
+  using these same physical-observable conventions.
+
 Code: `hrcm.readings`. Tests: `tests/test_readings.py`.
 
 - **D5-001 (derived, [proof](../../proofs/D5-001.md)) — relative reading.**
