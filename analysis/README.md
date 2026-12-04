@@ -1,5 +1,7 @@
 # Reproducing the analyses
 
+[Clock agreement](../directions/d5-subsystems/clock-agreement/README.md), D5-013, has `context D5-013` and `check D5-013 --release` recipes for all three tables and an independent fresh-data verifier.
+
 The [finite-range pair study](../directions/d1-duration/ranged-pair/README.md)
 has three independently sealed methods and explicit unresolved decisions.
 Run `uv run --locked context D1-126` or `uv run --locked check D1-126 --release`

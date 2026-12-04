@@ -1,5 +1,5 @@
 # Time, matter and the choice of description
-**Version:** 0.10.63 · Paper of the HRCM research programme. Every statement carries the id of its claim in the [registry](../claims/README.md); proofs are in [`proofs/`](../proofs/README.md) and every claim names the tests that check it.
+**Version:** 0.10.64 · Paper of the HRCM research programme. Every statement carries the id of its claim in the [registry](../claims/README.md); proofs are in [`proofs/`](../proofs/README.md) and every claim names the tests that check it.
 
 ## Abstract
 
@@ -44,6 +44,7 @@ At 0.10.51 the registry holds 224 claims (D1: 102, ARC: 95, D3: 15, D5: 12). By 
 | D1-096 | the field scales the gap of every carrier | assumed | known |
 | D1-097, D1-098 | universal red shift, carrier-dependent fall, bounds on the step | derived, computed | reformulation |
 | D1-100 to D1-102 | bound pairs: first-order deviation; field on the whole step | computed | reformulation |
+| D5-013 | bounded clock agreement, rate rank and physical transport | computed, reformulation |
 | D1-126 | finite-range pair: frozen acceptance remains unresolved | computed | reformulation |
 | D3-013 | identifiability of a duration from records | derived | reformulation |
 | D5-004, D5-009 | readings of a clock network; the dynamics selects one | derived | reformulation, new |
@@ -101,6 +102,8 @@ This section is brief; it records results that bear on what a clock is, not on t
 **Duration from records.** Irreversible records order two snapshots of one history. A duration is a function of the records exactly when some combination of the marker responses equals one on the admissible activities [D3-013, derived, reformulation]. For power-law responses $a^j/64$ and $K$ distinct positive levels the duration is identifiable exactly when the number of banks is at least $K$; on an interval $[1,2]$ it is identifiable for no finite number, and the smallest worst-case relative error of any reading is $1/T_J(\kappa)$, equal to $1/3$, $1/17$, $1/99$, $1/577$ for one to four banks [D3-013]. A silent interval leaves no record if every response vanishes at zero activity [D3-013]. In the simulation of D3-012, 32 elapsed units at activity 1.5 read as 36.045 with a design interval [35.2998, 36.7900] with two banks, the extremal pair for $J=2$ [D3-012, D3-013]. The mathematics is Chebyshev's extremal polynomial and the moment problem, and several records with different responses are established practice in time-temperature integrators and two-nuclide burial dating [D3-011, D3-013]. The responses are prescribed. Within this model records made by change measure change, and the time of an interval in which nothing changes is not in them; the claim does not answer the questions ARC-061 and ARC-064 (HYPOTHESIS.md). The marker series is closed.
 
 **Good clocks.** Read from the length of its path, a subsystem is a good clock when its kinetic energy stays away from zero [D1-004]; read by counting periods, when its period is insensitive to its energy [D1-005] (HYPOTHESIS.md).
+
+**Bounded agreement versus a common factor.** In the frozen three-rotor test, all 192 individual and pairwise bounds pass, but the differential-energy rate matrix is incompatible with rank one. In the four-qubit network, physical predictions agree across the five chosen descriptions when preparation, Hamiltonian and observable are transported together. The standard, ground-source and uniformly scaled physical rates are rank-one compatible; doubling one probe coupling breaks that compatibility. A reference-coordinate flip can instead measure a collective transition. The two independent implementations agree across all 180 quantum cases and 42 rank matrices [D5-013, computed, reformulation]. This is a finite test of prior conditions, not a derivation of universal time or source dynamics.
 
 ## 5. A lattice test bed
 
@@ -228,7 +231,7 @@ D1-059 and D1-042 (gap coupling and the relativity requirement), D1-071 (one ste
 ### 8.4 Open questions, in the order of the research queue (TODO.md)
 
 1. **Composite inertia** (ARC-041, ARC-044). D1-126 records the finite-range study's execution limit. Any continuation needs a new protocol for exterior tails and phase/root errors; neither a convergence order nor a continuum offset is established. Second order alone would not restore atom bounds. Full pair motion in a gradient remains untested.
-2. **When good clocks agree** (ARC-047, ARC-065, principle 4), #17: three classical rotors satisfying D1-004, separately four quantum clocks and the five canonical D5-004 descriptions. Compare bounded agreement with a common calibrated rate factor and transport the same physical observables.
+2. **When good clocks agree** (ARC-047, ARC-065, principle 4), #17: D5-013 completes the frozen finite study. Bounded agreement and a common factor differ; physical transport passes, while a probe-coupling defect breaks the common factor. Universality beyond these conditions remains open.
 3. **Records**, #8: after #17, test whether fixed decoders retain original basis-symbol information, separately from register agreement, current-source agreement and global coherence. This does not select a unique outcome.
 4. **Restricted local walks**, #16: test the specified continuous family of two split steps analytically, with branch collisions excluded. Any exclusion applies to that family; general D1-077 remains open.
 5. **Source proposal**, #9: compare classical-density and operator-energy candidates and prepare a next-study protocol. The author decides any new postulate. An outside reader of this paper (#15) remains an independent author task.

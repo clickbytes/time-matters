@@ -1,6 +1,6 @@
 # HRCM — current formulation
 
-**Version:** 0.10.63 · **Date:** 2026-12-04 · **Status:** research programme, not a confirmed theory
+**Version:** 0.10.64 · **Date:** 2026-12-04 · **Status:** research programme, not a confirmed theory
 
 This file is the versioned text of the hypothesis. It changes only on `main`,
 and every change bumps the version (see [WORKFLOW.md](WORKFLOW.md)). The
@@ -105,6 +105,9 @@ models, and the directions exist to produce them.
   leaves a single reading (D5-009); each other reading stays valid for as long
   as its reference clock does not tunnel (D5-010). Dilation is the same for all
   kinds of clocks exactly when the coupling is between their energies (D5-012).
+  D5-013 independently verifies the frozen rotor and four-qubit comparison:
+  bounded agreement need not give a rank-one rate matrix, and transported
+  physical probes keep their predictions across the five chosen descriptions.
 - **Good clocks (D1).** Read from the length of its path, a subsystem is a good
   clock when its kinetic energy stays away from zero (D1-004). Read by counting
   periods, when its period is insensitive to its energy (D1-005).
@@ -350,7 +353,10 @@ D1-097 and D1-098 carry out the free-fall iteration for single carriers.
 D1-100 shows that a bound state need not follow them: for the contact-bound
 pair the deviation is of first order in the step. Whether that holds for a
 weakly bound body, or for a binding with a range of its own, decides how
-strongly free fall constrains the walk and is the next calculation.
+strongly free fall constrains the walk. D1-101 and D1-102 test weak contact
+binding. D1-126 records the finite-range execution limit: the frozen tail
+and uncertainty checks do not establish an order or continuum offset. The
+current programme queue and remaining certificates are in TODO.md.
 
 The author's question D3-014 is answered for one quantum particle (D3-015):
 the convention of the founding idea survives. For quantum fields it stays

@@ -1,5 +1,13 @@
 # Paths in tests and modules are relative to the repository root.
 # Replays write the named tables with --out. Independent audits accept --data.
+[D5-013]
+module = "src/hrcm/clock_agreement.py"
+tests = ["tests/test_clock_agreement.py", "tests/test_clock_agreement_replication.py"]
+tables = ["rotor.csv", "quantum.csv", "ranks.csv"]
+next = "Proceed to #8 using transported physical effects and fixed basis-symbol decoders."
+limit = "Specified rotor and diagonal four-qubit preparations; no derived universal coupling, gravitational dynamics or unique outcomes."
+preparation = "Three rotors and three quantum probes plus a source; five descriptions, phase and energy differences, baseline-inclusive rate matrices."
+
 [D1-126]
 module = "src/hrcm/ranged_pair.py"
 tests = ["tests/test_ranged_pair.py", "tests/test_ranged_pair_transfer.py", "tests/test_ranged_pair_continuum.py", "tests/test_ranged_pair_decision.py", "tests/test_ranged_pair_artifacts.py"]

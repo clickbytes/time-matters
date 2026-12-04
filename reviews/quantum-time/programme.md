@@ -12,8 +12,8 @@ universal theory. Existing questions ARC-040/041/042/044/046/047/065 apply.
 | Order | Package | State | Protocol / dependency |
 |---|---|---|---|
 | 1 | [#14](https://github.com/clickbytes/time-matters/issues/14), extended pair | D1-126: execution limit, 0.10.63; question open | [Study](../../directions/d1-duration/ranged-pair/README.md), [protocol](../../directions/d1-duration/ranged-pair/protocol.md) |
-| 2 | [#17](https://github.com/clickbytes/time-matters/issues/17), clock agreement | Reviewed protocol; next package | [Protocol](../../directions/d5-subsystems/clock-agreement/protocol.md) |
-| 3 | [#8](https://github.com/clickbytes/time-matters/issues/8), records | Approved, waiting | Uses #17 definitions and controls |
+| 2 | [#17](https://github.com/clickbytes/time-matters/issues/17), clock agreement | D5-013: independently verified, 0.10.64 | [Protocol](../../directions/d5-subsystems/clock-agreement/protocol.md) |
+| 3 | [#8](https://github.com/clickbytes/time-matters/issues/8), records | Reviewed protocol; next package | [Protocol](../../directions/d5-subsystems/records/protocol.md), #17 controls passed |
 | 4 | [#16](https://github.com/clickbytes/time-matters/issues/16), bounded locality test | Approved, waiting | Separate analytic protocol |
 | 5 | [#9](https://github.com/clickbytes/time-matters/issues/9), source proposal | Synthesis pending | Author decides any new postulate |
 

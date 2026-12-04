@@ -9,6 +9,10 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.64 — 2026-12-04
+
+- **Bounded clock agreement and rate factors ([#17](https://github.com/clickbytes/time-matters/issues/17), D5-013).** Independent implementations verify 196 rotor rows, 180 quantum rows and 42 rank matrices. All eligible rotor bounds pass, while differential rates lack a common factor. Physical clock predictions survive all five transported descriptions; a single-probe coupling defect breaks rank-one compatibility, and collective coordinate flips measure different clocks. Includes independent fresh-table verification and the existing context/check interface. Freezes the reviewed basis-symbol record protocol for #8 before its calculations.
+
 ## 0.10.63 — 2026-12-04
 
 - **Finite-range pair execution limit ([#14](https://github.com/clickbytes/time-matters/issues/14), D1-126).** Three independently sealed methods reproduce 24 sparse-ring, 8 transfer and 36 continuum samples. All eight discrete comparisons pass the numerical agreement tolerances, but 17 primary rings fail the cut-tail rule, numerical spectral/error enclosures are absent and both continuum error indicators exceed the frozen target. Both ranges remain unresolved; no order, continuum-offset verdict or atom bound is inferred. Includes an independent fresh-table verifier and a `context`/`check` replay recipe.

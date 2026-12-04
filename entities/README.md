@@ -2,6 +2,7 @@
 
 | Entity | Operational meaning | Where it enters the argument |
 |---|---|---|
+| Transported clock and rate matrix | The same preparation, Hamiltonian and physical effect conjugated by a basis permutation; calibrated rates include their baseline. A coordinate-bit flip may select a different transition. | [D5-013](../directions/d5-subsystems/clock-agreement/README.md) |
 | Composite rest-inertia factor | `Q_lambda=w0*w''(0)` in total lattice momentum; compare separately with the continuum factor of the same interaction and with the relativistic value one. An exploratory estimate with failed spectral/error checks is not an accepted factor. | [D1-126](../directions/d1-duration/ranged-pair/README.md) |
 | Carried time | The coordinate conjugate to the rest phase of a carrier, as position is to momentum; its mean grows at the rate of a carried process. | [D1-099 — The time carried by matter as a fifth coordinate: a common time is the absence of independent spreading in it](../directions/d1-duration/fifth-coordinate/README.md) |
 | Fall factor of a carrier | Passive weight over inertia of a carrier at rest in a field that scales its gap, θ cot θ for the rest phase θ. | [D1-097 — In a field that scales the gap, the red shift is universal and free fall is not](../directions/d1-duration/free-fall/README.md) |
