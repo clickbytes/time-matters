@@ -7,7 +7,7 @@ and have no tags.
 
 ## Unreleased
 
-Nothing yet.
+- P15 (issue #30): the grandfather paradox as a test of the record rule. Verdict known; claims D1-123 to D1-125; no version bump.
 
 ## 0.10.62 — 2026-12-03
 

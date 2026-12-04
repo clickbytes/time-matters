@@ -1,0 +1,9 @@
+id = "P15"
+name = "Grandfather paradox (a closed causal loop and the record rule)"
+literature = "open, with competing proposals"
+problem = "A traveller into the past could prevent her own departure. Classical physics forbids the self-contradicting histories; the quantum proposals differ on what replaces them (Deutsch: a fixed point that is a mixed state of the loop; Lloyd et al.: post-selection, which gives such histories zero weight). No closed timelike curve has been observed, so the proposals are compared on models only."
+model = "The walk has no loop: the clock carried by matter is a count of ticks that does not decrease. The exact inverse of one step is the same walk with the sign of the rest phase reversed, a region the model does not contain. The study asks what entering such a region costs, what each of the two rules does with a loop that carries a count, and what a record costs in reversibility."
+question = "Which rule for closing a causal loop agrees with the clock of matter as a count of ticks that does not decrease, and does the walk itself single out a number of records at which a reading becomes a fact (D1-064, principle 2 of HYPOTHESIS.md, issue #8)."
+verdict = "known"
+order = 15
+claims = ["D1-123", "D1-124", "D1-125"]

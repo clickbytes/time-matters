@@ -1912,3 +1912,51 @@ evidence = [
     "tests/test_arrival_time_walk.py::test_d1_122_arrival_distribution_is_not_sharp_for_theta_positive",
 ]
 note = "Issue #7, work package WP8 of issue #24. The general statement is Proposition 2.6 of arXiv:1901.10665 (read in full text on 2026-12-03): an essentially self-adjoint strong time operator forces sigma(U) = whole circle. The walk is a special case with a gap. Novelty known. The weak (commutator) form for theta > 0 is not decided; see the follow-up issue."
+
+[[claim]]
+id = "D1-123"
+title = "On the walk the exact inverse of a tick is the walk with the sign of the rest phase reversed (components swapped, conjugated by the shift)"
+statement = '''For U = S C(theta) on a ring, with Q the swap of the two components, Q U^-1 Q = S^-1 U(-theta) S with U(-theta) = S C(-theta).'''
+kind = "theorem"
+status = "checked"
+novelty = "known"
+direction = "d1"
+since = "0.10.62"
+source = "paradoxes/P15/protocol.md"
+evidence = [
+    "paradoxes/P15/test_p15.py::test_reversal_is_the_walk_with_the_rest_phase_reversed",
+]
+note = "Issue #30, P15. Checked numerically on a ring of 24 sites at three values of theta; the identity is a matrix identity and is not written out as a proof. Reversal of a clock is the reversal of the sign of the rest phase, a region the model does not contain."
+
+[[claim]]
+id = "D1-124"
+title = "At a step of the rest phase the reflected flux of a wave is 1 - v^2 for theta -> -theta and (1 - v)/(1 + v) for theta -> 0, to 1e-9 on 40 cases"
+statement = '''For the walk U = S C(theta_x) with theta_x = theta_0 for x < 0 and theta_b for x >= 0, a unit-flux right-moving wave of group velocity v in the open band of the theta_0 region is reflected with flux R = 1 - v^2 if theta_b = -theta_0 and R = (1 - v)/(1 + v) if theta_b = 0. Computed for theta_0 in {0.2, 0.4, 0.7, 1.1} and five frequencies per family, by direct mode matching (deviation from the formula at most 1.3e-15) and by the minimum transmission of a slab (agreement with the matching to 8.1e-6).'''
+kind = "computation"
+status = "checked"
+novelty = "unknown"
+direction = "d1"
+since = "0.10.62"
+source = "paradoxes/P15/protocol.md"
+evidence = [
+    "paradoxes/P15/test_p15.py::test_interface_formulas_at_one_new_case",
+    "paradoxes/P15/test_p15.py::test_decisions_recorded_and_controls_pass",
+]
+note = "Issue #30, P15. Found in exploration at other values of theta_0 and confirmed at new ones under the frozen protocol (a check of a conjecture, not a prediction). Not proved. The theta -> 0 formula is the same function of v as the reflection of a unit absorber in D1-105; The step to theta = 0 and the unit absorber give the same complex reflection amplitude (3.2e-16 on 20 cases; both impose a zero lower component at site -1), the step to -theta does not (paradoxes/P15/results/same_condition.csv, issue #33). Novelty against the literature on the one-dimensional Dirac equation with a mass step was not searched: unknown. The author may judge whether it is new."
+
+[[claim]]
+id = "D1-125"
+title = "With a count register the post-selection rule forbids every loop that is not a whole number of wraps, and Deutsch's rule admits it only with a register that does not count"
+statement = '''For the grandfather circuit of Lloyd et al. with a loop system (qubit, register Z_d) in which one traversal adds Delta mod d to the register: (1) the post-selected weight is cos^2(alpha/2) times the weight without a register if d divides Delta, and zero if 1 <= Delta <= d - 1 (all tested alpha, d <= 16); (2) the uniform state is a fixed point of Deutsch's map and, for gcd(Delta, d) = 1, every fixed point has a register distribution uniform inside each orbit of m -> m + Delta (spread at most 1.4e-14); the fixed point is not unique (its space has dimension 4 for d = 4, Delta = 1, alpha = pi/2). Both are consequences of Tr Inc^Delta = d if d | Delta and 0 otherwise, and of shift invariance.'''
+kind = "computation"
+status = "checked"
+novelty = "known"
+direction = "d1"
+since = "0.10.62"
+source = "paradoxes/P15/protocol.md"
+evidence = [
+    "paradoxes/P15/test_p15.py::test_lloyd_weight_by_projection_equals_partial_trace",
+    "paradoxes/P15/test_p15.py::test_grandfather_circuit_without_clock",
+    "paradoxes/P15/test_p15.py::test_decisions_recorded_and_controls_pass",
+]
+note = "Issue #30, P15. The two rules and the circuit are those of Lloyd et al. 2011 (arXiv:1005.2219, full text read); the count register is added here and its consequences follow from algebra, so this is a check of code and structure, not a discovery. Post-selection also forbids the loop at alpha = 0 where nothing is paradoxical. A finite register is needed for Deutsch's theorem; nothing is claimed for d -> infinity. Recomputed by a second agent that did not see the code (R at three cases, M at two, w at four, fixed-point dimension): agreement to ten digits. Tape of E3: no intrinsic threshold at the grid used (decision rows E3_step_*, E3_floor in results/decisions.csv); not a claim, the tape is one model of a record."

@@ -23,3 +23,4 @@ A chapter ends with one verdict: **new** (the model says something the literatur
 | [P11](P11/) | Dark matter and the lithium problem | open | out-of-reach |  | none |
 | [P12](P12/) | Twin paradox | solved | solved |  | none |
 | [P13](P13/) | Olbers' paradox, Maxwell's demon, Gibbs paradox | solved | solved |  | none |
+| [P15](P15/) | Grandfather paradox (a closed causal loop and the record rule) | open, with competing proposals | known | Which rule for closing a causal loop agrees with the clock of matter as a count of ticks that does not decrease, and does the walk itself single out a number of records at which a reading becomes a fact (D1-064, principle 2 of HYPOTHESIS.md, issue #8). | D1-123, D1-124, D1-125 |
