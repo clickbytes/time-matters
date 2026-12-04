@@ -1,5 +1,13 @@
 # Paths in tests and modules are relative to the repository root.
 # Replays write the named tables with --out. Independent audits accept --data.
+[D1-126]
+module = "src/hrcm/ranged_pair.py"
+tests = ["tests/test_ranged_pair.py", "tests/test_ranged_pair_transfer.py", "tests/test_ranged_pair_continuum.py", "tests/test_ranged_pair_decision.py", "tests/test_ranged_pair_artifacts.py"]
+tables = ["results.csv", "replication.csv", "continuum.csv", "decisions.csv"]
+next = "Proceed to #17; any #14 continuation needs a new protocol for exterior-tail and validated phase/root errors."
+limit = "Both ranges unresolved: fixed-ring tail failures, no enclosed level/gap certificate, continuum error target failed."
+preparation = "Even relative sector r=2*a*j; masses 0.2,0.4; scalar bump depth 0.04, ranges 8,16; six refinements and three independently sealed methods."
+
 [D1-093]
 module = "src/hrcm/journey_clock.py"
 tests = ["tests/test_journey_clock.py", "tests/test_journey_decision.py", "tests/test_matched_journey_verification.py"]

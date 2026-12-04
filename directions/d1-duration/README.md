@@ -24,6 +24,12 @@ are open now are listed in the [research queue](../../TODO.md) and in the
 
 ## Results so far
 
+[D1-126 — Finite-range pair execution limit](ranged-pair/README.md).
+Three independent methods retain the full frozen grid. The discrete
+comparisons agree, but tail, spectral-enclosure and continuum-accuracy
+requirements fail; both ranges remain unresolved. No order or atom bound
+is inferred. The approved programme proceeds to #17.
+
 [D1-115 to D1-117 — An uneven field, seen by matter that flies through it, removes interference only across the motion](uneven-field/README.md). If the field that sets the rate of matter had a small random part, frozen in the cosmic rest frame through which the laboratory moves at 370 km/s, heavy objects would lose their interference at a rate proportional to the square of the mass, only between paths separated across our direction of flight, and light would not be touched. Free particles allow a random part of at most 1.7e-22 at a grain size of 100 nm; there an object of 5,000 atomic mass units would lose its interference in a second. The noise is of the kind collapse models use and selects no outcome; its direction dependence is stated in words in the literature and was not found calculated. On the walk 32 of 36 frozen test cases passed and four failed. Both assumptions are inputs; nothing changes in the hypothesis.
 
 [D1-119 — The daily signal of the uneven field](daily-signal/README.md). If the uneven field exists, the loss of interference of a heavy object follows the angle between the axis of the apparatus and our direction of flight through the cosmic frame, once per sidereal day: for a horizontal east-west axis in Vienna the visibility of the molecule of Fein et al. would run between 0.99 and 0.82 at the largest strength the measurements allow, for a vertical axis only between 0.85 and 0.82. A table of predictions, computed twice by independent methods; not a result about nature.

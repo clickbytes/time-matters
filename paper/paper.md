@@ -1,5 +1,5 @@
 # Time, matter and the choice of description
-**Version:** 0.10.62 · Paper of the HRCM research programme. Every statement carries the id of its claim in the [registry](../claims/README.md); proofs are in [`proofs/`](../proofs/README.md) and every claim names the tests that check it.
+**Version:** 0.10.63 · Paper of the HRCM research programme. Every statement carries the id of its claim in the [registry](../claims/README.md); proofs are in [`proofs/`](../proofs/README.md) and every claim names the tests that check it.
 
 ## Abstract
 
@@ -31,7 +31,7 @@ At 0.10.51 the registry holds 224 claims (D1: 102, ARC: 95, D3: 15, D5: 12). By 
 | D3-002 | in a static field the whole red shift and the fall at rest can be carried by matter | derived | known |
 | D3-003 | all of gravity of an isolated mass as a scale of matter | refuted | known |
 | D3-004, D3-005 | light bending and Sagnac effect stay in the geometry | derived | known |
-| D3-006 | homogeneous universe: expansion as growth of the scale of matter | derived | known |
+| D3-006 | homogeneous, isotropic, spatially flat FLRW universe: expansion as growth of matter scales | derived | known |
 | D3-008 | observable content only through a difference of exponents between kinds of matter | derived | known |
 | D3-009 | clock comparisons bound that difference (about $3\cdot10^{-7}$) | reported | known |
 | D3-015 | the convention is exact for one quantum particle | derived | known |
@@ -44,6 +44,7 @@ At 0.10.51 the registry holds 224 claims (D1: 102, ARC: 95, D3: 15, D5: 12). By 
 | D1-096 | the field scales the gap of every carrier | assumed | known |
 | D1-097, D1-098 | universal red shift, carrier-dependent fall, bounds on the step | derived, computed | reformulation |
 | D1-100 to D1-102 | bound pairs: first-order deviation; field on the whole step | computed | reformulation |
+| D1-126 | finite-range pair: frozen acceptance remains unresolved | computed | reformulation |
 | D3-013 | identifiability of a duration from records | derived | reformulation |
 | D5-004, D5-009 | readings of a clock network; the dynamics selects one | derived | reformulation, new |
 
@@ -169,6 +170,20 @@ The nonzero red-shift deviation is what variant A puts in: the field scales the 
 
 So a field that scales the whole step removes the red-shift problem and leaves a smaller first-order deviation of the fall, in the inertia of the binding [D1-102]. Such a field acts on motion, as a lapse does, and is no longer a field acting on matter alone [D1-102]. The result is read from the saved table of D1-101 without a new simulation. The step $U^b(x)$ is not constructed as a walk, and the ray limit is assumed [D1-102]. A field acting on the rest phase alone does not treat bound matter as the equivalence principle requires; free fall of bound matter thus favours a field acting on motion, the geometric reading (HYPOTHESIS.md). That a lattice has different rest and kinetic masses is known [20], recalled and not checked [D1-102].
 
+### 6.5 Finite-range continuation
+
+The smooth finite-range continuation of D1-102 compares a sparse walk, an
+independent transfer recurrence and the continuum limit of the same scalar
+interaction [D1-126]. Continuous does not mean relativistic: the separate
+comparisons are `1-Q_lambda`, `Q_cont-Q_lambda` and `1-Q_cont`. Both tested
+ranges remain unresolved under the frozen rules. Eight discrete comparisons
+agree numerically, but finite-ring tails and missing numerical spectral/error
+enclosures prevent acceptance, and the continuum uncertainty targets fail.
+The exploratory values therefore establish neither an order nor a nonunit
+continuum factor. No atom bound is restored and no packet-fall or local-field
+construction is supplied. The detailed protocol, three sealed reports and
+fresh-table verifier are in `directions/d1-duration/ranged-pair/`.
+
 ## 7. Relation to the literature
 
 **What is known.** The registry marks the following as known or as reformulations, and this paper repeats the marking.
@@ -212,10 +227,11 @@ D1-059 and D1-042 (gap coupling and the relativity requirement), D1-071 (one ste
 
 ### 8.4 Open questions, in the order of the research queue (TODO.md)
 
-1. **The inertia of a bound pair** (ARC-041, ARC-044). The rest phase times the inverse inertia, $w_0J$, of a pair many sites in size with an interaction of a range of its own, against the step. If the shortfall stays first order, the step must be bounded through bound matter; if it is second order, the bounds of D1-098 return for a field acting on motion [D1-102, TODO.md]. Also not done: two-particle packets in a gradient (to test the ray limit), equal gaps and variant B, a contact phase shrinking with the step, the split-step walk in the same field [D1-100, D1-101].
-2. **A short paper with a reader from outside**: this paper. TODO.md records it as proposed to come before D1-077; the author decides.
-3. **Strictly local walks with a common time** (D1-077; ARC-065, ARC-046, ARC-044): two bands of any finite range, using the straight-line condition on branch points [D1-082] and the algebraic form of $\det(W(k)-\lambda)$. A no-go makes the deviation a property of the whole class; an example becomes the model the programme moves to [D1-077, review 0.10.45].
-4. **When good clocks agree** (ARC-047, ARC-065, principle 4): whether mutual agreement of three clocks satisfying D1-004 selects a reading where the dynamics alone does not, with the rank test of ARC-058 on the $n+1$ readings [TODO.md].
+1. **Composite inertia** (ARC-041, ARC-044). D1-126 records the finite-range study's execution limit. Any continuation needs a new protocol for exterior tails and phase/root errors; neither a convergence order nor a continuum offset is established. Second order alone would not restore atom bounds. Full pair motion in a gradient remains untested.
+2. **When good clocks agree** (ARC-047, ARC-065, principle 4), #17: three classical rotors satisfying D1-004, separately four quantum clocks and the five canonical D5-004 descriptions. Compare bounded agreement with a common calibrated rate factor and transport the same physical observables.
+3. **Records**, #8: after #17, test whether fixed decoders retain original basis-symbol information, separately from register agreement, current-source agreement and global coherence. This does not select a unique outcome.
+4. **Restricted local walks**, #16: test the specified continuous family of two split steps analytically, with branch collisions excluded. Any exclusion applies to that family; general D1-077 remains open.
+5. **Source proposal**, #9: compare classical-density and operator-energy candidates and prepare a next-study protocol. The author decides any new postulate. An outside reader of this paper (#15) remains an independent author task.
 
 Parked: the shape of the ramp [D1-093], larger rings [D1-094], an interacting stationary clock and probe [D1-057], and the moving-readout design [D1-017]. The quantum-field case of the change of units [D3-014 part b] is open and was to be settled by reading and not by a calculation of ours (TODO.md). Of the questions inherited from the archive, ARC-040 (the full dynamics of general relativity), ARC-041 (the equivalence principle), ARC-042 (quantum rules), ARC-043 (the arrow of time), ARC-044 (a prediction not put in by hand), ARC-045 (three dimensions) and ARC-046 (a universal limiting speed) remain open, and nineteen questions of the author's later matrix (ARC-061 to ARC-080) are open apart from the founding idea (HYPOTHESIS.md).
 

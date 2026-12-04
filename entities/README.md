@@ -2,6 +2,7 @@
 
 | Entity | Operational meaning | Where it enters the argument |
 |---|---|---|
+| Composite rest-inertia factor | `Q_lambda=w0*w''(0)` in total lattice momentum; compare separately with the continuum factor of the same interaction and with the relativistic value one. An exploratory estimate with failed spectral/error checks is not an accepted factor. | [D1-126](../directions/d1-duration/ranged-pair/README.md) |
 | Carried time | The coordinate conjugate to the rest phase of a carrier, as position is to momentum; its mean grows at the rate of a carried process. | [D1-099 — The time carried by matter as a fifth coordinate: a common time is the absence of independent spreading in it](../directions/d1-duration/fifth-coordinate/README.md) |
 | Fall factor of a carrier | Passive weight over inertia of a carrier at rest in a field that scales its gap, θ cot θ for the rest phase θ. | [D1-097 — In a field that scales the gap, the red shift is universal and free fall is not](../directions/d1-duration/free-fall/README.md) |
 | Identifiable duration | A duration that is a function of the cumulative hazards of the available marker banks for every admissible history. | [D3-013 — Marker banks needed to identify a duration, and the error with too few](../directions/d3-time-and-matter/marker-identifiability/README.md) |

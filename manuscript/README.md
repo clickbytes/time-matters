@@ -1,5 +1,10 @@
 # Manuscript
 
+The [finite-range pair continuation](../directions/d1-duration/ranged-pair/README.md)
+(D1-126) separates lattice error from a continuum interaction benchmark.
+Its frozen acceptance requirements remain unresolved; it does not restore
+composite atom bounds or prove a nonunit continuum factor.
+
 The [paper](../paper/paper.md) states the programme as it stands at each release: what is true, what is a
 convention, what is refuted and what is known. It is attached to every GitHub release as PDF, Markdown and HTML, together with the
 [supplement on open paradoxes](../paradoxes/README.md), written in LaTeX with every number

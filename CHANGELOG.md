@@ -9,6 +9,11 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.63 — 2026-12-04
+
+- **Finite-range pair execution limit ([#14](https://github.com/clickbytes/time-matters/issues/14), D1-126).** Three independently sealed methods reproduce 24 sparse-ring, 8 transfer and 36 continuum samples. All eight discrete comparisons pass the numerical agreement tolerances, but 17 primary rings fail the cut-tail rule, numerical spectral/error enclosures are absent and both continuum error indicators exceed the frozen target. Both ranges remain unresolved; no order, continuum-offset verdict or atom bound is inferred. Includes an independent fresh-table verifier and a `context`/`check` replay recipe.
+- **Approved programme ([#32](https://github.com/clickbytes/time-matters/issues/32)).** Preserves #14 → #17 → #8 → #16 → a source proposal for #9, verified source notes, the actual D3-006 cosmological scope and the restricted scope of the two-band exclusion. Freezes the independently reviewed #17 protocol before its calculations. No field-source postulate is adopted; PR #31 remains separate.
+
 ## 0.10.62 — 2026-12-03
 
 - **Correction of the mechanical bounds (WP4 step 1, [#19](https://github.com/clickbytes/time-matters/issues/19)).** Checked against the original papers, three numbers of the uneven-field literature note (section A4) did not hold: the bulk heating bound is 3.1e-11 s^-1 in its source (the 2022 review prints 3.3e-11); the cantilever bound of 2.0e-10 s^-1 is not stated in its source (only a force-noise limit and a curve); the LISA Pathfinder bound of 3.8e-9 s^-1 is in no source read. The note of [D1-117](claims/README.md#d1-117) carried a comparison computed from those numbers, now corrected. The claim and its numbers are unchanged. The choice of mechanical bound for the decision is for the author ([#19](https://github.com/clickbytes/time-matters/issues/19), `needs-author`).

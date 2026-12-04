@@ -1,5 +1,10 @@
 # Reproducing the analyses
 
+The [finite-range pair study](../directions/d1-duration/ranged-pair/README.md)
+has three independently sealed methods and explicit unresolved decisions.
+Run `uv run --locked context D1-126` or `uv run --locked check D1-126 --release`
+for the complete four-table replay and independent verifier.
+
 The [simulation audit from the first studies through 0.10.39](simulation-audit.md)
 lists which historical programs survive, which outputs agree on replay and
 where an original study can only be reconstructed from its description.
