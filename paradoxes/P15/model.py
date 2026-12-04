@@ -346,3 +346,31 @@ def echo_tape_enumeration(k, n, theta, n_sites=41, spread=3):
 def echo_tape_dense(k, n, theta, n_sites=41, spread=3):
     """The density-matrix model on the small ring of the enumeration control."""
     return echo_tape(k, theta, (n,), n_sites, spread)[n]["M"]
+
+
+# ------------------------------------------------------------------ Addendum: the boundary condition of the interface
+
+
+def interface_amplitude(omega, theta0, thetab):
+    """r = beta/alpha of the interface of `interface`, and the lower component d of the wave at site -1 (before the coin),
+    for a unit-flux transmitted wave. Same conventions as `interface`."""
+    chi_r, k = right_mover(omega, theta0)
+    chi_l, _ = left_mover(omega, theta0)
+    psi0, _ = right_mover(omega, thetab)
+    m_out, m_b, phase = coin(theta0), coin(thetab), np.exp(1j * omega)
+    d = phase * (m_b[1, 0] * psi0[0] + m_b[1, 1] * psi0[1])
+    u = (psi0[0] / phase - m_out[0, 1] * d) / m_out[0, 0]
+    basis = np.column_stack([np.exp(-1j * k) * chi_r, np.exp(1j * k) * chi_l])
+    alpha, beta = np.linalg.solve(basis, np.array([u, d]))
+    return complex(beta / alpha), complex(d)
+
+
+def absorber_amplitude(omega, theta0):
+    """r of a unit absorber at site 0 (both components removed after every tick, D1-105 with gamma = 1) in the theta0 region.
+
+    Stationary condition: the state at site 0 is zero after the tick, so the lower component fed into site -1 is zero,
+    i.e. the wave of sites <= -1, alpha e^{-ik} chi_r + beta e^{ik} chi_l, has zero lower component at site -1.
+    """
+    chi_r, k = right_mover(omega, theta0)
+    chi_l, _ = left_mover(omega, theta0)
+    return complex(-np.exp(-2j * k) * chi_r[1] / chi_l[1])

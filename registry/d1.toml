@@ -1942,7 +1942,7 @@ evidence = [
     "paradoxes/P15/test_p15.py::test_interface_formulas_at_one_new_case",
     "paradoxes/P15/test_p15.py::test_decisions_recorded_and_controls_pass",
 ]
-note = "Issue #30, P15. Found in exploration at other values of theta_0 and confirmed at new ones under the frozen protocol (a check of a conjecture, not a prediction). Not proved. The theta -> 0 formula is the same function of v as the reflection of a unit absorber in D1-105; that it is the same mechanism is an interpretation. Novelty against the literature on the one-dimensional Dirac equation with a mass step was not searched: unknown. The author may judge whether it is new."
+note = "Issue #30, P15. Found in exploration at other values of theta_0 and confirmed at new ones under the frozen protocol (a check of a conjecture, not a prediction). Not proved. The theta -> 0 formula is the same function of v as the reflection of a unit absorber in D1-105; The step to theta = 0 and the unit absorber give the same complex reflection amplitude (3.2e-16 on 20 cases; both impose a zero lower component at site -1), the step to -theta does not (paradoxes/P15/results/same_condition.csv, issue #33). Novelty against the literature on the one-dimensional Dirac equation with a mass step was not searched: unknown. The author may judge whether it is new."
 
 [[claim]]
 id = "D1-125"

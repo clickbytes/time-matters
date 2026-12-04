@@ -73,3 +73,13 @@ def test_echo_does_not_depend_on_the_ring_size():
             assert len(ms) == 3 and max(ms) - min(ms) <= 1e-12
     by_theta = {r["theta"]: float(r["M"]) for r in rows if r["ring"] == "600" and r["k"] == "4"}
     assert by_theta["0.1"] > 10 * by_theta["0.9"]  # the dependence on theta is not a grid effect
+
+
+def test_step_to_zero_rest_phase_is_the_boundary_condition_of_the_absorber():
+    with open(RESULTS / "same_condition.csv", encoding="utf-8", newline="") as handle:
+        rows = list(csv.DictReader(handle))
+    assert len(rows) == 20
+    assert max(float(r["dev_amplitude_zero"]) for r in rows) <= 1e-12
+    assert max(float(r["d_site_minus1_zero"]) for r in rows) <= 1e-12
+    assert min(float(r["dev_amplitude_flip"]) for r in rows) >= 0.05  # the step to -theta is another condition
+    assert min(float(r["d_site_minus1_flip"]) for r in rows) >= 0.05

@@ -19,14 +19,14 @@ Citations `[key]` refer to `references.bib` (prefix `P15:`). Checked on 2026-12-
 
 ## 3. Going back in time as an antiparticle
 
-- [stueckelberg1941pairs], [stueckelberg1941mechanics] (abstracts of the 2009 reprints). The first says the mechanics of relativity can be put in a form that lets one understand the creation of pairs of particles of opposite electric charge without the quantum theory; the second says a slight modification of Einstein's mechanics (extremum of `(1/2) integral of dq.dq dlambda` in place of `integral of m ds`) gives a new relativistic mechanics whose results do not differ for gravitational and electromagnetic fields, and in which new fields would cause the creation of particles. Neither abstract speaks of motion backwards in time. The original pages of the 1941 papers in Helvetica Physica Acta were not seen (the reprint pages are given in the bibliography).
+- Stueckelberg 1941 (two papers of Helvetica Physica Acta 14): **not entered in the bibliography**, see "Not read in the original" below. Feynman's abstract attributes the reading of negative-energy solutions as waves backwards in time to him.
 - [feynman1949] (Feynman, Phys. Rev. 76, 749; abstract). The theory of holes is replaced by a reinterpretation of the solutions of the Dirac equation. The "negative energy states" appear as waves travelling away from the external potential backwards in time, "as by Stueckelberg". Experimentally such a wave corresponds to a positron approaching the potential and annihilating the electron. This is the source for reading a reversed sign of the rest phase as an antiparticle that moves forward.
 
 ## 4. Records and collapse
 
 - [zurek2003] (Zurek, Rev. Mod. Phys. 75, 715, arXiv quant-ph/0105127; abstract). The environment monitors certain observables of the system and destroys interference between the pointer states; in measurements, einselection replaces the quantum entanglement between apparatus and system with a classical correlation. Hence a record is a correlation with many environment degrees of freedom; the abstract does not say when a correlation is "a fact".
 - [diosi1989] (Diosi, Phys. Rev. A 40, 1165; abstract). Gravitational measures are used to reduce macroscopic quantum fluctuations of the mass density; for massive objects, unwanted macroscopic superpositions are destroyed in very short times.
-- [diosi1987] (Diosi, Phys. Lett. A 120, 377) and [penrose1996] (Penrose, Gen. Relativ. Gravit. 28, 581): **record only**. Not read. What is stated about them in the protocol comes from [donadi2021].
+- Diosi 1987 and Penrose 1996: **not entered in the bibliography**, see "Not read in the original" below. Their content here is only what [donadi2021] says of them.
 - [donadi2021] (Donadi et al., Nat. Phys. 17, 74, arXiv 2111.13490; abstract). Penrose proposed that a spatial superposition collapses as a back-reaction from spacetime; he provided a heuristic formula for the decay time, similar to one suggested earlier by Diosi, hence the Diosi-Penrose model. A dedicated underground experiment sets a lower bound on the effective size of the mass density of nuclei about three orders of magnitude larger than previous bounds, which rules out the natural parameter-free version of the model. (The arXiv identifier given from memory in the discussion of 2026-12-04, 2004.14181, was wrong; the right one is 2111.13490.)
 
 ## 5. In this repository
@@ -35,10 +35,10 @@ Citations `[key]` refer to `references.bib` (prefix `P15:`). Checked on 2026-12-
 - D1-105 (P02): a unit absorber at one site reflects a plane wave of group velocity `v` with probability `(1 - v)/(1 + v)`.
 - Issue #8: when does a reading become a fact; issue #3: what links the unsolved paradoxes.
 
-## Not read in the original (attempted on 2026-12-04)
+## Not read in the original (attempted on 2026-12-04; removed from references.bib)
 
-- [penrose1996] and [diosi1987]: the publishers' pages are closed, Semantic Scholar and OpenAlex return no abstract and no open copy. Neither was read, and no statement of this repository depends on what they contain; their content is taken from [donadi2021] only.
-- [stueckelberg1941pairs] and [stueckelberg1941mechanics]: the originals are digitised on e-periodica.ch (Helvetica Physica Acta 14, articles 703 and the one on the mechanics of the point particle), but the PDF download is behind a verification challenge, which was not bypassed. Only the abstracts of the 2009 reprints were read. The statement about moving backwards in time rests on [feynman1949] (abstract), which attributes it to Stueckelberg.
+- Penrose 1996 (Gen. Relativ. Gravit. 28, 581, doi 10.1007/BF02105068) and Diosi 1987 (Phys. Lett. A 120, 377, doi 10.1016/0375-9601(87)90681-5): the publishers' pages are closed, Semantic Scholar and OpenAlex return no abstract and no open copy. Neither was read, and no statement of this repository depends on what they contain; their content is taken from [donadi2021] only.
+- Stueckelberg, Helv. Phys. Acta 14 (1941), 'Remarque a propos de la creation de paires de particules en theorie de relativite' (doi 10.1007/978-3-7643-8878-2_19 for the 2009 reprint) and 'La mecanique du point materiel en theorie de relativite et en theorie des quanta' (reprint doi ..._20): the originals are digitised on e-periodica.ch (Helvetica Physica Acta 14, articles 703 and the one on the mechanics of the point particle), but the PDF download is behind a verification challenge, which was not bypassed. Only the abstracts of the 2009 reprints were read (the first says the mechanics of relativity can describe the creation of pairs of opposite charge; the second proposes a modified relativistic mechanics in which new fields would create particles; neither abstract mentions motion backwards in time).
 
 ## Not searched
 

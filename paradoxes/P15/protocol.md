@@ -243,3 +243,15 @@ in {0.1, 0.3, 0.5, 0.9} on rings of 261, 600 and 1200 sites (261 is the smallest
 difference between rings is at most 1e-12 (`test_echo_does_not_depend_on_the_ring_size`), and `M(k = 4)` falls from
 about 0.72 at `theta = 0.1` to about 0.011 at `theta = 0.9`. So the dependence on `theta` is real, not a grid effect.
 It is not monotone at `k = 16` (`theta = 0.5` is lower than `0.9`), so "a heavier clock records more cheaply" is not claimed.
+
+## Addendum of 2026-12-04 (second; not a decision of this protocol): is the step to zero the absorber's boundary condition?
+
+Question of issue #33. `same_condition.py` computes, on the 20 cases of E1b (`theta_0` in {0.2, 0.4, 0.7, 1.1}, five
+frequencies), the complex reflection amplitude of (i) a unit absorber at one site (both components removed after every tick,
+D1-105 with `gamma = 1`; stationary condition: zero lower component of the `theta_0` wave at site -1), (ii) the step to
+`theta_b = 0`, (iii) the step to `theta_b = -theta_0`. Result: (ii) equals (i) to 3.2e-16 in amplitude (so also in phase) and
+has lower component exactly 0 at site -1; (iii) differs from (i) by at least 0.099 and has lower component at least 0.10 there.
+Reading: the step to rest phase 0 and the absorber impose the same condition on the wave that arrives, no incoming
+left-mover from the right (an algebraic fact, here confirmed); the step to `-theta` does not. This links P15 to P02
+(the absorber) and does not link the `-theta` reflection to it. Not tested: whether this explains the loss of a sharp arrival
+tick for `theta > 0` (D1-122) or the carried moment of P01; those remain open on issue #33.
