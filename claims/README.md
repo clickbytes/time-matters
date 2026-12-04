@@ -8,8 +8,8 @@ Generated from the [claim registry](../registry). Use the permanent ID to link t
 | d1 | 8 | 43 | 2 | 2 | 49 | 2 | 12 | 12 |  |  | 130 |
 | d3 | 1 | 12 | 1 | 2 | 3 | 2 | 1 | 1 | 1 | 1 | 25 |
 | d4 | 2 | 5 |  | 5 |  | 3 | 1 |  |  |  | 16 |
-| d5 | 2 | 12 |  | 2 | 2 |  | 1 | 3 |  |  | 22 |
-| all | 13 | 73 | 3 | 24 | 54 | 10 | 48 | 18 | 1 | 1 | 245 |
+| d5 | 2 | 12 |  | 2 | 3 |  | 1 | 3 |  |  | 23 |
+| all | 13 | 73 | 3 | 24 | 55 | 10 | 48 | 18 | 1 | 1 | 246 |
 
 ## CORE
 
@@ -2988,3 +2988,15 @@ Assumes [ARC-001](#arc-001)
 Source · D5 task 5; archive 0.2 postulate 8
 
 [Record](../registry/d5.toml) · [Proof](../proofs/D5-012.md) · [test_dilation_is_universal_exactly_for_energy_energy_coupling](../tests/test_clocks.py)
+
+### D5-013
+
+**Bounded clock agreement and a common factor are distinct tests** · computation · computed · novelty reformulation · since 0.10.64
+
+In the frozen three-rotor and four-qubit study of issue #17, all eligible rotor pair bounds hold, while differential rotor energy changes fail the rank-one rate test. In the quantum network, transported physical probes agree across five canonical descriptions: standard, ground-source and uniformly scaled controls have rank-one compatible calibrated rates, whereas doubling only one source coupling gives resolved incompatibility. Reference-coordinate flips that become collective transitions are different clocks, not failures of physical-observable covariance.
+
+Frozen protocol, independent path/phase implementations and analytic derivation. Turning-point intervals are ineligible under D1-004. Finite preparations and three physical probes; no universal time law or gravity dynamics is derived. D1-004, D5-007 and D5-012 supply the prior analytic mechanisms.
+
+Assumes [D1-004](#d1-004), [D5-001](#d5-001), [D5-004](#d5-004), [D5-012](#d5-012)
+
+[Record](../registry/d5.toml) · [test_unwrapped_rotor_path_and_theorem_hypotheses](../tests/test_clock_agreement.py) · [test_transport_signed_control_and_full_hamiltonian_scale](../tests/test_clock_agreement.py) · [test_rank_thresholds_and_scoped_invalidity](../tests/test_clock_agreement.py) · [test_same_transition_transported_and_collective_control](../tests/test_clock_agreement_replication.py) · [test_verifier_rejects_nonfinite_or_tampered_frequencies](../tests/test_clock_agreement_replication.py) · [Study](../directions/d5-subsystems/clock-agreement/README.md)

@@ -8,7 +8,7 @@
 
 **What it changed:** - **Finite-range pair execution limit ([#14](https://github.com/clickbytes/time-matters/issues/14), D1-126).** Three independently sealed methods reproduce 24 sparse-ring, 8 transfer and 36 continuum samples. All eight discrete comparisons pass the numerical agreement tolerances, but 17 primary rings fail the cut-tail rule, numerical spectral/error enclosures are absent and both continuum error indicators exceed the frozen target. Both ranges remain unresolved; no order, continuum-offset verdict or atom bound is inferred. Includes an independent fresh-table verifier and a `context`/`check` replay recipe. - **Approved programme ([#32](https://github.com/clickbytes/time-matters/issues/32)).** Preserves #14 → #17 → #8 → #16 → a source proposal for #9, verified source notes, the actual D3-006 cosmological scope and the restricted scope of the two-band exclusion. Freezes the independently reviewed #17 protocol before its calculations. No field-source postulate is adopted; PR #31 remains separate.
 
-**Registry:** 245 claims · 13 assumed · 73 derived · 3 checked · 24 reproduced · 54 computed · 10 reported · 48 open · 18 answered · 1 refuted · 1 withdrawn · [all claims](claims/README.md)
+**Registry:** 246 claims · 13 assumed · 73 derived · 3 checked · 24 reproduced · 55 computed · 10 reported · 48 open · 18 answered · 1 refuted · 1 withdrawn · [all claims](claims/README.md)
 
 <!-- status:end -->
 

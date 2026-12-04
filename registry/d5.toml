@@ -213,3 +213,23 @@ note = "The quantum formulation of the equivalence principle (Zych, Brukner 2018
 proof = "proofs/D5-012.md"
 assumes = ["ARC-001"]
 evidence = ["tests/test_clocks.py::test_dilation_is_universal_exactly_for_energy_energy_coupling"]
+
+[[claim]]
+id = "D5-013"
+title = "Bounded clock agreement and a common factor are distinct tests"
+statement = '''In the frozen three-rotor and four-qubit study of issue #17, all eligible rotor pair bounds hold, while differential rotor energy changes fail the rank-one rate test. In the quantum network, transported physical probes agree across five canonical descriptions: standard, ground-source and uniformly scaled controls have rank-one compatible calibrated rates, whereas doubling only one source coupling gives resolved incompatibility. Reference-coordinate flips that become collective transitions are different clocks, not failures of physical-observable covariance.'''
+kind = "computation"
+status = "computed"
+novelty = "reformulation"
+direction = "d5"
+since = "0.10.64"
+source = "directions/d5-subsystems/clock-agreement/README.md"
+note = "Frozen protocol, independent path/phase implementations and analytic derivation. Turning-point intervals are ineligible under D1-004. Finite preparations and three physical probes; no universal time law or gravity dynamics is derived. D1-004, D5-007 and D5-012 supply the prior analytic mechanisms."
+assumes = ["D1-004", "D5-001", "D5-004", "D5-012"]
+evidence = [
+    "tests/test_clock_agreement.py::test_unwrapped_rotor_path_and_theorem_hypotheses",
+    "tests/test_clock_agreement.py::test_transport_signed_control_and_full_hamiltonian_scale",
+    "tests/test_clock_agreement.py::test_rank_thresholds_and_scoped_invalidity",
+    "tests/test_clock_agreement_replication.py::test_same_transition_transported_and_collective_control",
+    "tests/test_clock_agreement_replication.py::test_verifier_rejects_nonfinite_or_tampered_frequencies",
+]
