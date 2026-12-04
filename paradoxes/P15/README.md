@@ -1,6 +1,6 @@
 # P15: the grandfather paradox as a test of the record rule
 
-State: literature checked, protocol frozen (`protocol.md`), nothing computed yet. Issue: #30.
+State: finished (verdict known). Issue: #30.
 
 ## Question
 
@@ -15,4 +15,4 @@ would need a closed timelike curve. What is tested is what the walk, with an add
 - Literature, with what is verified and how: [literature.md](literature.md)
 - Bibliography: [references.bib](references.bib)
 
-Not yet written: model, run, tests, results, numbers, chapter.
+Results: [results/decisions.csv](results/decisions.csv); chapter: [chapter.tex](chapter.tex).

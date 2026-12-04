@@ -5,11 +5,11 @@ Generated from the [claim registry](../registry). Use the permanent ID to link t
 | direction | assumed | derived | checked | reproduced | computed | reported | open | answered | refuted | withdrawn | total |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | core |  | 1 |  | 13 |  | 3 | 33 | 2 |  |  | 52 |
-| d1 | 8 | 43 | 2 | 2 | 48 | 2 | 12 | 12 |  |  | 129 |
+| d1 | 8 | 43 | 5 | 2 | 48 | 2 | 12 | 12 |  |  | 132 |
 | d3 | 1 | 12 | 1 | 2 | 3 | 2 | 1 | 1 | 1 | 1 | 25 |
 | d4 | 2 | 5 |  | 5 |  | 3 | 1 |  |  |  | 16 |
 | d5 | 2 | 12 |  | 2 | 2 |  | 1 | 3 |  |  | 22 |
-| all | 13 | 73 | 3 | 24 | 53 | 10 | 48 | 18 | 1 | 1 | 244 |
+| all | 13 | 73 | 6 | 24 | 53 | 10 | 48 | 18 | 1 | 1 | 247 |
 
 ## CORE
 
@@ -2162,6 +2162,36 @@ Assumes [D1-007](#d1-007)
 Source · proofs/D1-122.md
 
 [Record](../registry/d1.toml) · [Proof](../proofs/D1-122.md) · [test_d1_122_spectrum_of_the_walk_has_a_gap_of_width_two_theta_at_one](../tests/test_arrival_time_walk.py) · [test_d1_122_eigenphases_satisfy_the_dispersion_relation](../tests/test_arrival_time_walk.py) · [test_d1_122_position_candidate_is_not_covariant_for_theta_positive](../tests/test_arrival_time_walk.py) · [test_d1_122_arrival_distribution_is_not_sharp_for_theta_positive](../tests/test_arrival_time_walk.py)
+
+### D1-123
+
+**On the walk the exact inverse of a tick is the walk with the sign of the rest phase reversed (components swapped, conjugated by the shift)** · theorem · checked · novelty known · since 0.10.62
+
+For U = S C(theta) on a ring, with Q the swap of the two components, Q U^-1 Q = S^-1 U(-theta) S with U(-theta) = S C(-theta).
+
+Issue #30, P15. Checked numerically on a ring of 24 sites at three values of theta; the identity is a matrix identity and is not written out as a proof. Reversal of a clock is the reversal of the sign of the rest phase, a region the model does not contain.
+
+[Record](../registry/d1.toml) · [test_reversal_is_the_walk_with_the_rest_phase_reversed](../paradoxes/P15/test_p15.py) · [Study](../paradoxes/P15/protocol.md)
+
+### D1-124
+
+**At a step of the rest phase the reflected flux of a wave is 1 - v^2 for theta -> -theta and (1 - v)/(1 + v) for theta -> 0, to 1e-9 on 40 cases** · computation · checked · novelty unknown · since 0.10.62
+
+For the walk U = S C(theta_x) with theta_x = theta_0 for x < 0 and theta_b for x >= 0, a unit-flux right-moving wave of group velocity v in the open band of the theta_0 region is reflected with flux R = 1 - v^2 if theta_b = -theta_0 and R = (1 - v)/(1 + v) if theta_b = 0. Computed for theta_0 in {0.2, 0.4, 0.7, 1.1} and five frequencies per family, by direct mode matching (deviation from the formula at most 1.3e-15) and by the minimum transmission of a slab (agreement with the matching to 8.1e-6).
+
+Issue #30, P15. Found in exploration at other values of theta_0 and confirmed at new ones under the frozen protocol (a check of a conjecture, not a prediction). Not proved. The theta -> 0 formula is the same function of v as the reflection of a unit absorber in D1-105; that it is the same mechanism is an interpretation. Novelty against the literature on the one-dimensional Dirac equation with a mass step was not searched: unknown. The author may judge whether it is new.
+
+[Record](../registry/d1.toml) · [test_interface_formulas_at_one_new_case](../paradoxes/P15/test_p15.py) · [test_decisions_recorded_and_controls_pass](../paradoxes/P15/test_p15.py) · [Study](../paradoxes/P15/protocol.md)
+
+### D1-125
+
+**With a count register the post-selection rule forbids every loop that is not a whole number of wraps, and Deutsch's rule admits it only with a register that does not count** · computation · checked · novelty known · since 0.10.62
+
+For the grandfather circuit of Lloyd et al. with a loop system (qubit, register Z_d) in which one traversal adds Delta mod d to the register: (1) the post-selected weight is cos^2(alpha/2) times the weight without a register if d divides Delta, and zero if 1 <= Delta <= d - 1 (all tested alpha, d <= 16); (2) the uniform state is a fixed point of Deutsch's map and, for gcd(Delta, d) = 1, every fixed point has a register distribution uniform inside each orbit of m -> m + Delta (spread at most 1.4e-14); the fixed point is not unique (its space has dimension 4 for d = 4, Delta = 1, alpha = pi/2). Both are consequences of Tr Inc^Delta = d if d | Delta and 0 otherwise, and of shift invariance.
+
+Issue #30, P15. The two rules and the circuit are those of Lloyd et al. 2011 (arXiv:1005.2219, full text read); the count register is added here and its consequences follow from algebra, so this is a check of code and structure, not a discovery. Post-selection also forbids the loop at alpha = 0 where nothing is paradoxical. A finite register is needed for Deutsch's theorem; nothing is claimed for d -> infinity. Recomputed by a second agent that did not see the code (R at three cases, M at two, w at four, fixed-point dimension): agreement to ten digits. Tape of E3: no intrinsic threshold at the grid used (decision rows E3_step_*, E3_floor in results/decisions.csv); not a claim, the tape is one model of a record.
+
+[Record](../registry/d1.toml) · [test_lloyd_weight_by_projection_equals_partial_trace](../paradoxes/P15/test_p15.py) · [test_grandfather_circuit_without_clock](../paradoxes/P15/test_p15.py) · [test_decisions_recorded_and_controls_pass](../paradoxes/P15/test_p15.py) · [Study](../paradoxes/P15/protocol.md)
 
 ## D3
 

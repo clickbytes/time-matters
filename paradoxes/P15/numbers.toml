@@ -1,0 +1,140 @@
+[[number]]
+name = "numPBFReversal"
+csv = "results/decisions.csv"
+where = { decision = "E1a_reversal" }
+column = "value"
+format = ".1e"
+
+[[number]]
+name = "numPBFFluxDefect"
+csv = "results/decisions.csv"
+where = { decision = "E1b_flux" }
+column = "value"
+format = ".1e"
+
+[[number]]
+name = "numPBFMethodsDev"
+csv = "results/decisions.csv"
+where = { decision = "E1b_methods" }
+column = "value"
+format = ".1e"
+
+[[number]]
+name = "numPBFFlipDev"
+csv = "results/decisions.csv"
+where = { decision = "E1b_formula_flip" }
+column = "value"
+format = ".1e"
+
+[[number]]
+name = "numPBFZeroDev"
+csv = "results/decisions.csv"
+where = { decision = "E1b_formula_zero" }
+column = "value"
+format = ".1e"
+
+[[number]]
+name = "numPBFWeightWrapDev"
+csv = "results/decisions.csv"
+where = { decision = "E2_weight_wrap" }
+column = "value"
+format = ".1e"
+
+[[number]]
+name = "numPBFWeightZero"
+csv = "results/decisions.csv"
+where = { decision = "E2_weight_zero_nonwrap" }
+column = "value"
+format = ".1e"
+
+[[number]]
+name = "numPBFCountSpread"
+csv = "results/decisions.csv"
+where = { decision = "E2_count_uniform_coprime" }
+column = "value"
+format = ".1e"
+
+[[number]]
+name = "numPBFUniformResidual"
+csv = "results/decisions.csv"
+where = { decision = "E2_uniform_fixed" }
+column = "value"
+format = ".1e"
+
+[[number]]
+name = "numPBFTraceDefect"
+csv = "results/decisions.csv"
+where = { decision = "E2_C2_trace" }
+column = "value"
+format = ".1e"
+
+[[number]]
+name = "numPBFEnumDev"
+csv = "results/decisions.csv"
+where = { decision = "E3_C3_enumeration" }
+column = "value"
+format = ".1e"
+
+[[number]]
+name = "numPBFEchoLowOne"
+csv = "results/e3_echo.csv"
+where = { theta = "0.1", k = "1", n = "120" }
+column = "M"
+format = ".3f"
+
+[[number]]
+name = "numPBFEchoLowFour"
+csv = "results/e3_echo.csv"
+where = { theta = "0.1", k = "4", n = "120" }
+column = "M"
+format = ".3f"
+
+[[number]]
+name = "numPBFEchoLowSixteen"
+csv = "results/e3_echo.csv"
+where = { theta = "0.1", k = "16", n = "120" }
+column = "M"
+format = ".3f"
+
+[[number]]
+name = "numPBFEchoMidOne"
+csv = "results/e3_echo.csv"
+where = { theta = "0.5", k = "1", n = "120" }
+column = "M"
+format = ".3f"
+
+[[number]]
+name = "numPBFEchoMidFour"
+csv = "results/e3_echo.csv"
+where = { theta = "0.5", k = "4", n = "120" }
+column = "M"
+format = ".3f"
+
+[[number]]
+name = "numPBFEchoMidSixteen"
+csv = "results/e3_echo.csv"
+where = { theta = "0.5", k = "16", n = "120" }
+column = "M"
+format = ".3f"
+
+[[number]]
+name = "numPBFEchoHighOne"
+csv = "results/e3_echo.csv"
+where = { theta = "0.9", k = "1", n = "120" }
+column = "M"
+format = ".3f"
+
+[[number]]
+name = "numPBFEchoHighFour"
+csv = "results/e3_echo.csv"
+where = { theta = "0.9", k = "4", n = "120" }
+column = "M"
+format = ".3f"
+
+[[number]]
+name = "numPBFEchoHighSixteen"
+csv = "results/e3_echo.csv"
+where = { theta = "0.9", k = "16", n = "120" }
+column = "M"
+format = ".3f"
+

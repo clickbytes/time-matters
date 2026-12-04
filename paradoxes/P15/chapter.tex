@@ -1,0 +1,77 @@
+\section{Grandfather paradox: a closed causal loop and the record rule (P15)}
+\label{sec:p15}
+
+\paragraph{The paradox.} A traveller into the past could prevent her own
+departure. Classical physics forbids the self-contradicting histories
+\citep{P15:friedman1990}. Quantum proposals differ on what replaces them: Deutsch
+asks for a state of the loop that returns to itself \citep{P15:deutsch1991}; Lloyd
+and colleagues close the loop by post-selected teleportation, which gives a
+self-contradicting history weight zero \citep{P15:lloyd2011prl,P15:lloyd2011prd}. No
+closed timelike curve has been observed. The experiments are simulations
+\citep{P15:lloyd2011prl,P15:ringbauer2014}.
+
+\paragraph{The question it bears on.} The study does not test time travel. The walk
+has no loop. Its clock is a count of ticks that does not decrease, so a loop that
+returns to an earlier coordinate time after $\Delta$ ticks returns with the count
+increased by $\Delta$. The question, frozen in \texttt{paradoxes/P15/protocol.md}
+before any number, is which of the two rules agrees with that count, and whether the
+walk itself singles out a number of records at which a reading becomes a fact
+(D1-064, issue \#8).
+
+\paragraph{Method.} Three parts. E1: the exact inverse of a tick, and the reflection
+of a wave at a step of the rest phase, by direct mode matching and by the minimum
+transmission of a slab (two methods), at four values of $\theta_0$ not used when the
+formulas were found. E2: the grandfather circuit of Lloyd et al., with a loop system
+made of a qubit and a count register $\mathbb Z_d$ that is increased by $\Delta$ on
+each traversal, under Deutsch's rule (the fixed points of the map) and under
+post-selection (the weight $\|\mathrm{Tr}_B(U)\,|00\rangle\|^2/(\dim B)^2$, checked
+against the explicit projection). E3: a walker whose passage over $k$ detector sites is
+written once into fresh record cells, treated as a dephasing channel; the Loschmidt
+echo of the walker alone is followed for $k$ from $0$ to $16$. The protocol also
+discloses an earlier exploration that chose the design, including that the outcome of
+E3 was expected.
+
+\paragraph{Results.} The reversal identity holds to \numPBFReversal. At a step of the
+rest phase from $\theta_0$ to $-\theta_0$ the reflected fraction equals $1-v^2$ and at
+a step to $0$ it equals $(1-v)/(1+v)$, with $v$ the group velocity, in all $20$ cases
+of each family: the largest deviations are \numPBFFlipDev{} and \numPBFZeroDev, flux
+is conserved to \numPBFFluxDefect, and the slab method agrees with direct matching to
+\numPBFMethodsDev. The second formula is the reflection of a unit absorber in D1-105; that
+it is the same mechanism is an interpretation and is not tested here. Whether either
+formula is known in the literature on the one-dimensional Dirac equation with a mass
+step was not searched.
+
+For the circuit, post-selection gives weight zero to every loop with
+$1\le\Delta\le d-1$ (largest relative weight \numPBFWeightZero), and for $\Delta$ a
+multiple of $d$ it gives $\cos^2(\alpha/2)$ times the weight without a clock, to
+\numPBFWeightWrapDev. Without a clock the full NOT ($\alpha=\pi$) has weight zero, and
+Deutsch's fixed point is the uniform state and makes the grandfather die with
+probability one, both as in \citep{P15:lloyd2011prl}. With a clock that does not wrap,
+the uniform state is a fixed point of Deutsch's map (residual \numPBFUniformResidual)
+and in every case with $\gcd(\Delta,d)=1$ the register distribution of every fixed
+point is uniform inside the orbit (largest spread \numPBFCountSpread): Deutsch's rule
+admits the loop only with a register that no longer counts. The fixed point is not
+unique in these cases (the table gives its dimension). These are results of algebra
+that the code confirms (the trace of a cyclic shift, shift invariance), as the protocol
+said. Post-selection forbids every non-wrapping loop at every $\alpha$, including
+$\alpha=0$ where nothing paradoxical happens.
+
+The tape did not single out a number of records. After $120$ ticks at $\theta=\frac12$
+the echo is \numPBFEchoMidOne{} with one detector, \numPBFEchoMidFour{} with four and
+\numPBFEchoMidSixteen{} with sixteen; at $\theta=\frac1{10}$ it is \numPBFEchoLowOne{},
+\numPBFEchoLowFour{} and \numPBFEchoLowSixteen{}; at $\theta=\frac9{10}$ it is \numPBFEchoHighOne{},
+\numPBFEchoHighFour{} and \numPBFEchoHighSixteen{}. No step of the grid ($k=0\to1,\to2,\to4,\to8,\to16$) gave a drop by a factor ten at three of
+the four rest phases, and the echo with sixteen detectors was not within a tenth of that with eight at three
+of four: the protocol's outcome is \emph{no intrinsic threshold}. How the echo depends on $\theta$ is in
+\texttt{results/e3\_echo.csv}; the protocol allowed a statement that a heavier clock records more cheaply only if
+it held at every $k$ and $n$, and it does not (at sixteen detectors the order of $\theta=\frac12$ and $\frac9{10}$ is reversed).
+The density-matrix echo equals the sum
+over every tape to \numPBFEnumDev, and the trace is preserved to rounding.
+
+\paragraph{Verdict.} \verdict{known}. On a circuit with a count register the two rules give
+the answers of \citep{P15:lloyd2011prl} and the cost of a record is the dephasing of
+\citep{P15:zurek2003}. The study does not model a closed loop on the walk, the
+register is finite only because the fixed-point theorem needs it, and the tape is one
+model of a record. The reflection formulas are computed, not proved, and their novelty is
+\emph{unknown}. Nothing here changes the text of the hypothesis. Candidates for the author are on
+issue \#30.

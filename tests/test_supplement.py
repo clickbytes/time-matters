@@ -30,7 +30,7 @@ def test_the_catalogue_is_valid_and_every_tested_entry_names_its_question():
     entries = supplement.load()
     assert supplement.validate(entries) == []
     ids = [p["id"] for p in entries]
-    assert sorted(ids) == [f"P{i:02d}" for i in range(1, 15)]
+    assert sorted(ids) == [f"P{i:02d}" for i in range(1, 16)]
     assert ids[:5] == ["P01", "P02", "P03", "P04", "P14"]  # P14 is a tested entry, so it follows P04
     assert all(p["folder"] == p["id"] for p in entries)
     bad = [dict(entries[0], verdict="maybe"), dict(entries[1], question=""), dict(entries[2], folder="P99")]
