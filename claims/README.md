@@ -5,11 +5,11 @@ Generated from the [claim registry](../registry). Use the permanent ID to link t
 | direction | assumed | derived | checked | reproduced | computed | reported | open | answered | refuted | withdrawn | total |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | core |  | 1 |  | 13 |  | 3 | 33 | 2 |  |  | 52 |
-| d1 | 8 | 43 | 2 | 2 | 49 | 2 | 12 | 12 |  |  | 130 |
+| d1 | 8 | 44 | 2 | 2 | 49 | 2 | 12 | 12 |  |  | 131 |
 | d3 | 1 | 12 | 1 | 2 | 3 | 2 | 1 | 1 | 1 | 1 | 25 |
 | d4 | 2 | 5 |  | 5 |  | 3 | 1 |  |  |  | 16 |
 | d5 | 2 | 12 |  | 2 | 4 |  | 1 | 3 |  |  | 24 |
-| all | 13 | 73 | 3 | 24 | 56 | 10 | 48 | 18 | 1 | 1 | 247 |
+| all | 13 | 74 | 3 | 24 | 56 | 10 | 48 | 18 | 1 | 1 | 248 |
 
 ## CORE
 
@@ -1599,7 +1599,7 @@ Assumes [D1-074](#d1-074)
 
 Is there a family of steps of finite range with a finite register, of more than two components or of range beyond one site, whose eigenphase omega(k, m) satisfies omega_kk omega_mm = omega_km^2 on an interval of rest phases, so that carriers of all those rest phases are slowed alike at equal speed?
 
-D1-089 excludes specified local families. The general existence question D1-077 remains open. What is left of D1-047 after D1-074 to D1-076. Steps with exponentially decaying hopping can do it for rest phases near a given one; two-band walks of the form of D1-076 cannot. For a strictly local step exp(-i omega) is a root of a polynomial whose coefficients are Laurent polynomials in exp(i k), which is the constraint to use. D1-079 closes the two-band case of degree one, including a momentum of rest that moves with m. First calculations now: two bands with higher powers of exp(i k), as in a product of several steps; then a four-component register, for which the determinant condition can be tested on the characteristic polynomial without solving for omega. The walk of Apadula, Bisio, D'Ariano and Perinotti with the mass as a degree of freedom (J. Math. Phys. 61, 082202, 2020) has been read in part: it is the D1-007 walk itself, with the gap made a variable conjugate to proper time, and its symmetry transformations change the gap. It gives no walk with a developable dispersion and does not answer this question (D1-081). D1-082 adds a necessary condition for two bands of any range: the branch points of the dispersion must move in straight lines. A proof that no strictly local family exists would make a deviation from a common time a property of every such model; an example would be the model to move to.
+D1-089 excludes specified local families. D1-127 extends its three two-split-step examples to all nonnegative mass-linear coefficients summing to one, including simplex boundaries. The general existence question D1-077 remains open; any next family must change a premise of that entire-trace obstruction. What is left of D1-047 after D1-074 to D1-076. Steps with exponentially decaying hopping can do it for rest phases near a given one; two-band walks of the form of D1-076 cannot. For a strictly local step exp(-i omega) is a root of a polynomial whose coefficients are Laurent polynomials in exp(i k), which is the constraint to use. D1-079 closes the two-band case of degree one, including a momentum of rest that moves with m. First calculations now: two bands with higher powers of exp(i k), as in a product of several steps; then a four-component register, for which the determinant condition can be tested on the characteristic polynomial without solving for omega. The walk of Apadula, Bisio, D'Ariano and Perinotti with the mass as a degree of freedom (J. Math. Phys. 61, 082202, 2020) has been read in part: it is the D1-007 walk itself, with the gap made a variable conjugate to proper time, and its symmetry transformations change the gap. It gives no walk with a developable dispersion and does not answer this question (D1-081). D1-082 adds a necessary condition for two bands of any range: the branch points of the dispersion must move in straight lines. A proof that no strictly local family exists would make a deviation from a common time a property of every such model; an example would be the model to move to.
 
 Assumes [D1-074](#d1-074), [D1-076](#d1-076)
 
@@ -2174,6 +2174,18 @@ Issue #14, programme #32. Protocol frozen in cbce6d4 before calculations; three 
 Assumes [D1-101](#d1-101), [D1-102](#d1-102)
 
 [Record](../registry/d1.toml) · [test_frozen_inventory_and_literal_execution_limits](../tests/test_ranged_pair_artifacts.py) · [test_independent_discrete_agreement_does_not_promote_failed_cases](../tests/test_ranged_pair_artifacts.py) · [test_nonunit_continuum_requires_independent_evidence_and_never_proves_equality](../tests/test_ranged_pair_decision.py) · [Study](../directions/d1-duration/ranged-pair/README.md)
+
+### D1-127
+
+**Two mass-linear split steps cannot have an exact common rate on a regular open patch** · theorem · derived · novelty reformulation · since 0.10.66
+
+For U=W_cd W_ab with the repository split-step convention, coin angles a*m,b*m,c*m,d*m and nonnegative constants a+b+c+d=1, no regular eigenphase patch admits omega_m=F(omega_k) for a continuously differentiable F. The exclusion includes every simplex face and vertex. A zero Hessian on any real open patch would force a locally simple complex branch point onto k=i*m/2; the resulting entire trace identity contradicts momentum periodicity and rest normalization, independently also exponential independence and harmonic growth. This excludes the specified family, not general finite-range walks.
+
+Issue #16, programme #32; protocol committed in 46ece1c before proof calculations. Two independently sealed proofs and independent symbolic premises, then technical audit. Application of the prior branch-point obstruction and standard analytic identities; no novelty priority asserted. The local Taylor expansion establishes a simple rescaled root, not the exclusion by itself. D1-077 and locality of spatially varying U^b remain open.
+
+Assumes [D1-074](#d1-074), [D1-082](#d1-082)
+
+[Record](../registry/d1.toml) · [Proof](../proofs/D1-127.md) · [test_local_product_unitarity_determinant_and_rest_normalization](../tests/test_local_product.py) · [test_local_product_half_trace_matches_exact_laurent_operator](../tests/test_local_product.py) · [test_local_product_fourth_order_trace_is_exact_including_boundaries](../tests/test_local_product.py) · [Study](../directions/d1-duration/local-product/README.md)
 
 ## D3
 

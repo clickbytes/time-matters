@@ -8,7 +8,7 @@
 
 **What it changed:** - **Readable basis-symbol records ([#8](https://github.com/clickbytes/time-matters/issues/8), D5-014).** Independent matrix-exponential and spectral implementations verify 60 calibrations, 2880 conditional channels and 5760 record descriptions. Fixed physical decoders preserve copied symbols under diagonal storage, all eligible leakage bounds pass, and changing the source can break current agreement while keeping the original record. Agreeing coordinate bits can carry no original information; joint coherence survives controlled reversal. Includes independent fresh-table verification and the context/check recipe. No arbitrary-state cloning or unique-outcome rule is inferred. - **Next analytic package ([#16](https://github.com/clickbytes/time-matters/issues/16)).** Freezes the independently reviewed continuous family of two split steps, including simplex boundaries and regular-branch assumptions, before any new calculation or proof result.
 
-**Registry:** 247 claims · 13 assumed · 73 derived · 3 checked · 24 reproduced · 56 computed · 10 reported · 48 open · 18 answered · 1 refuted · 1 withdrawn · [all claims](claims/README.md)
+**Registry:** 248 claims · 13 assumed · 74 derived · 3 checked · 24 reproduced · 56 computed · 10 reported · 48 open · 18 answered · 1 refuted · 1 withdrawn · [all claims](claims/README.md)
 
 <!-- status:end -->
 

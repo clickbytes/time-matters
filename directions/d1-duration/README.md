@@ -24,6 +24,12 @@ are open now are listed in the [research queue](../../TODO.md) and in the
 
 ## Results so far
 
+[D1-127 — Two mass-linear split steps](local-product/README.md).
+Two independently sealed analytic arguments and exact symbolic checks exclude
+an exact common-rate law for the full frozen coefficient simplex, including
+its boundaries. General finite-range D1-077 and locality of spatially varying
+`U^b` remain open. The programme now prepares the #9 source proposal.
+
 [D1-126 — Finite-range pair execution limit](ranged-pair/README.md).
 Three independent methods retain the full frozen grid. The discrete
 comparisons agree, but tail, spectral-enclosure and continuum-accuracy
