@@ -234,3 +234,12 @@ components) and `P_rest` (all other sites). Tracing the cells out dephases the w
 An English report (chapter), a standard-library-and-numpy script (`model.py`, `run.py`), a test (`test_p15.py`), tables
 in `results/*.csv` (one per part and a `decisions.csv` with value, limit and pass for each decision above), and the claims
 of the registry that follow.
+
+## Addendum of 2026-12-04 (after the main run; not a decision of this protocol)
+
+Item 5 of the disclosure said the dependence of the echo on `theta` did not change between rings of 160 and 400 sites, and
+that the 160-site ring may have wrapped. To settle it, `grid_check.py` computes `M` at `n = 120`, `k` in {4, 16} and `theta`
+in {0.1, 0.3, 0.5, 0.9} on rings of 261, 600 and 1200 sites (261 is the smallest ring without wrapping). The largest
+difference between rings is at most 1e-12 (`test_echo_does_not_depend_on_the_ring_size`), and `M(k = 4)` falls from
+about 0.72 at `theta = 0.1` to about 0.011 at `theta = 0.9`. So the dependence on `theta` is real, not a grid effect.
+It is not monotone at `k = 16` (`theta = 0.5` is lower than `0.9`), so "a heavier clock records more cheaply" is not claimed.

@@ -62,3 +62,14 @@ def test_decisions_recorded_and_controls_pass():
     for name, row in d.items():
         if name.startswith(("E1a", "E1b_flux", "E1b_methods", "E2_C", "E3_C")):
             assert row["passed"] == "1", name
+
+
+def test_echo_does_not_depend_on_the_ring_size():
+    with open(RESULTS / "grid_check.csv", encoding="utf-8", newline="") as handle:
+        rows = list(csv.DictReader(handle))
+    for theta in ("0.1", "0.3", "0.5", "0.9"):
+        for k in ("4", "16"):
+            ms = [float(r["M"]) for r in rows if r["theta"] == theta and r["k"] == k]
+            assert len(ms) == 3 and max(ms) - min(ms) <= 1e-12
+    by_theta = {r["theta"]: float(r["M"]) for r in rows if r["ring"] == "600" and r["k"] == "4"}
+    assert by_theta["0.1"] > 10 * by_theta["0.9"]  # the dependence on theta is not a grid effect

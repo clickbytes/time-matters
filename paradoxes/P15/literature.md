@@ -35,6 +35,11 @@ Citations `[key]` refer to `references.bib` (prefix `P15:`). Checked on 2026-12-
 - D1-105 (P02): a unit absorber at one site reflects a plane wave of group velocity `v` with probability `(1 - v)/(1 + v)`.
 - Issue #8: when does a reading become a fact; issue #3: what links the unsolved paradoxes.
 
+## Not read in the original (attempted on 2026-12-04)
+
+- [penrose1996] and [diosi1987]: the publishers' pages are closed, Semantic Scholar and OpenAlex return no abstract and no open copy. Neither was read, and no statement of this repository depends on what they contain; their content is taken from [donadi2021] only.
+- [stueckelberg1941pairs] and [stueckelberg1941mechanics]: the originals are digitised on e-periodica.ch (Helvetica Physica Acta 14, articles 703 and the one on the mechanics of the point particle), but the PDF download is behind a verification challenge, which was not bypassed. Only the abstracts of the 2009 reprints were read. The statement about moving backwards in time rests on [feynman1949] (abstract), which attributes it to Stueckelberg.
+
 ## Not searched
 
 - Whether the reflection at a step of the rest phase (in particular `1 - v^2` for a sign flip and `(1 - v)/(1 + v)` for a step to zero, `protocol.md` section E1) is stated in the literature on the one-dimensional Dirac equation with a mass step or a mass domain wall. No search was made and no text was opened, so the novelty of those two formulas is `unknown`, not `new`.
