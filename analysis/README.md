@@ -1,5 +1,7 @@
 # Reproducing the analyses
 
+[Persistent records](../directions/d5-subsystems/records/README.md), D5-014, provides `context D5-014` and `check D5-014 --release` for fixed calibrations, matched conditional channels and independent observation verification.
+
 [Clock agreement](../directions/d5-subsystems/clock-agreement/README.md), D5-013, has `context D5-013` and `check D5-013 --release` recipes for all three tables and an independent fresh-data verifier.
 
 The [finite-range pair study](../directions/d1-duration/ranged-pair/README.md)

@@ -1,5 +1,13 @@
 # Paths in tests and modules are relative to the repository root.
 # Replays write the named tables with --out. Independent audits accept --data.
+[D5-014]
+module = "src/hrcm/record_persistence.py"
+tests = ["tests/test_record_persistence.py", "tests/test_record_persistence_replication.py"]
+tables = ["calibration.csv", "records.csv", "channels.csv"]
+next = "Proceed to the frozen #16 locality test, then compare source-rule candidates in #9."
+limit = "Specified basis, factors and unitary dynamics; no arbitrary-state copying or unique outcome. Leakage bounds require exact initial support."
+preparation = "Source C, blank registers A/B and auxiliary S; ideal copy/no-copy, fixed decoders, two transition modes and five descriptions."
+
 [D5-013]
 module = "src/hrcm/clock_agreement.py"
 tests = ["tests/test_clock_agreement.py", "tests/test_clock_agreement_replication.py"]

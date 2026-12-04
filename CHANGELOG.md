@@ -9,6 +9,11 @@ and have no tags.
 
 Nothing yet.
 
+## 0.10.65 — 2026-12-04
+
+- **Readable basis-symbol records ([#8](https://github.com/clickbytes/time-matters/issues/8), D5-014).** Independent matrix-exponential and spectral implementations verify 60 calibrations, 2880 conditional channels and 5760 record descriptions. Fixed physical decoders preserve copied symbols under diagonal storage, all eligible leakage bounds pass, and changing the source can break current agreement while keeping the original record. Agreeing coordinate bits can carry no original information; joint coherence survives controlled reversal. Includes independent fresh-table verification and the context/check recipe. No arbitrary-state cloning or unique-outcome rule is inferred.
+- **Next analytic package ([#16](https://github.com/clickbytes/time-matters/issues/16)).** Freezes the independently reviewed continuous family of two split steps, including simplex boundaries and regular-branch assumptions, before any new calculation or proof result.
+
 ## 0.10.64 — 2026-12-04
 
 - **Bounded clock agreement and rate factors ([#17](https://github.com/clickbytes/time-matters/issues/17), D5-013).** Independent implementations verify 196 rotor rows, 180 quantum rows and 42 rank matrices. All eligible rotor bounds pass, while differential rates lack a common factor. Physical clock predictions survive all five transported descriptions; a single-probe coupling defect breaks rank-one compatibility, and collective coordinate flips measure different clocks. Includes independent fresh-table verification and the existing context/check interface. Freezes the reviewed basis-symbol record protocol for #8 before its calculations.

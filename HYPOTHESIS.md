@@ -1,6 +1,6 @@
 # HRCM — current formulation
 
-**Version:** 0.10.64 · **Date:** 2026-12-04 · **Status:** research programme, not a confirmed theory
+**Version:** 0.10.65 · **Date:** 2026-12-04 · **Status:** research programme, not a confirmed theory
 
 This file is the versioned text of the hypothesis. It changes only on `main`,
 and every change bumps the version (see [WORKFLOW.md](WORKFLOW.md)). The
@@ -111,6 +111,11 @@ models, and the directions exist to produce them.
 - **Good clocks (D1).** Read from the length of its path, a subsystem is a good
   clock when its kinetic energy stays away from zero (D1-004). Read by counting
   periods, when its period is insensitive to its energy (D1-005).
+- **Prepared basis records (D5).** D5-014 verifies readable copied symbols
+  under diagonal storage and the specified leakage bound under transitions.
+  Transported physical effects preserve predictions; agreement of different
+  coordinate bits need not retain the symbol. Joint coherence remains, so
+  this result does not select a unique measurement outcome.
 - **Phase and survival (D1).** Two unitary models share the whole rest survival
   curve and free propagation, yet give different moving survival after two
   steps (D1-009). Coupling internal evolution through the gap gives a finite-time

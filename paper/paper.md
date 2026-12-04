@@ -1,5 +1,5 @@
 # Time, matter and the choice of description
-**Version:** 0.10.64 · Paper of the HRCM research programme. Every statement carries the id of its claim in the [registry](../claims/README.md); proofs are in [`proofs/`](../proofs/README.md) and every claim names the tests that check it.
+**Version:** 0.10.65 · Paper of the HRCM research programme. Every statement carries the id of its claim in the [registry](../claims/README.md); proofs are in [`proofs/`](../proofs/README.md) and every claim names the tests that check it.
 
 ## Abstract
 
@@ -44,6 +44,7 @@ At 0.10.51 the registry holds 224 claims (D1: 102, ARC: 95, D3: 15, D5: 12). By 
 | D1-096 | the field scales the gap of every carrier | assumed | known |
 | D1-097, D1-098 | universal red shift, carrier-dependent fall, bounds on the step | derived, computed | reformulation |
 | D1-100 to D1-102 | bound pairs: first-order deviation; field on the whole step | computed | reformulation |
+| D5-014 | readable basis records, leakage bounds and coherence controls | computed, reformulation |
 | D5-013 | bounded clock agreement, rate rank and physical transport | computed, reformulation |
 | D1-126 | finite-range pair: frozen acceptance remains unresolved | computed | reformulation |
 | D3-013 | identifiability of a duration from records | derived | reformulation |
@@ -104,6 +105,8 @@ This section is brief; it records results that bear on what a clock is, not on t
 **Good clocks.** Read from the length of its path, a subsystem is a good clock when its kinetic energy stays away from zero [D1-004]; read by counting periods, when its period is insensitive to its energy [D1-005] (HYPOTHESIS.md).
 
 **Bounded agreement versus a common factor.** In the frozen three-rotor test, all 192 individual and pairwise bounds pass, but the differential-energy rate matrix is incompatible with rank one. In the four-qubit network, physical predictions agree across the five chosen descriptions when preparation, Hamiltonian and observable are transported together. The standard, ground-source and uniformly scaled physical rates are rank-one compatible; doubling one probe coupling breaks that compatibility. A reference-coordinate flip can instead measure a collective transition. The two independent implementations agree across all 180 quantum cases and 42 rank matrices [D5-013, computed, reformulation]. This is a finite test of prior conditions, not a derivation of universal time or source dynamics.
+
+**When a record retains information.** The four-qubit study copies orthogonal symbols into two blank registers, with the storage Hamiltonian switched off during the pulse. Fixed physical decoders remain correct under diagonal storage. In the perturbed finite grid all eligible projectors obey the bound `min(1,t²(sum|g|)²)` under exact initial support. Physical probabilities agree across the five descriptions, but agreeing coordinate bits relative to the source can have zero information about the original symbol. A full controlled echo retains the distinction between a coherent source and its mixture; undoing the copy alone can leave storage phase. Independent implementations verify 60 calibrations, 2880 channels and 5760 record descriptions [D5-014, computed, reformulation]. This is a result about prepared basis records, not arbitrary-state cloning or unique outcomes.
 
 ## 5. A lattice test bed
 
@@ -232,7 +235,7 @@ D1-059 and D1-042 (gap coupling and the relativity requirement), D1-071 (one ste
 
 1. **Composite inertia** (ARC-041, ARC-044). D1-126 records the finite-range study's execution limit. Any continuation needs a new protocol for exterior tails and phase/root errors; neither a convergence order nor a continuum offset is established. Second order alone would not restore atom bounds. Full pair motion in a gradient remains untested.
 2. **When good clocks agree** (ARC-047, ARC-065, principle 4), #17: D5-013 completes the frozen finite study. Bounded agreement and a common factor differ; physical transport passes, while a probe-coupling defect breaks the common factor. Universality beyond these conditions remains open.
-3. **Records**, #8: after #17, test whether fixed decoders retain original basis-symbol information, separately from register agreement, current-source agreement and global coherence. This does not select a unique outcome.
+3. **Records**, #8: D5-014 completes the frozen basis-symbol study with independent verification. Readability requires informative conditional distributions and fixed decoders; agreement alone is insufficient. Outcome selection remains open.
 4. **Restricted local walks**, #16: test the specified continuous family of two split steps analytically, with branch collisions excluded. Any exclusion applies to that family; general D1-077 remains open.
 5. **Source proposal**, #9: compare classical-density and operator-energy candidates and prepare a next-study protocol. The author decides any new postulate. An outside reader of this paper (#15) remains an independent author task.
 

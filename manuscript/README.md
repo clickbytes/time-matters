@@ -1,5 +1,7 @@
 # Manuscript
 
+[Basis records, D5-014](../directions/d5-subsystems/records/README.md) separates original-symbol retention from register/current-source agreement and from global coherence.
+
 [Clock agreement, D5-013](../directions/d5-subsystems/clock-agreement/README.md) separates path-error bounds from calibrated rate rank and distinguishes a transported physical probe from a collective coordinate transition.
 
 The [finite-range pair continuation](../directions/d1-duration/ranged-pair/README.md)
