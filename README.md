@@ -8,6 +8,8 @@
 
 **What it changed:** - **Exact restricted-locality exclusion ([#16](https://github.com/clickbytes/time-matters/issues/16), D1-127).** Two independently sealed proofs and exact symbolic checks exclude every coefficient tuple of the frozen mass-linear two-split-step family, including its boundary. A simple complex branch point would have to move along k=i*m/2, contradicting the entire trace's periodicity and rest normalization; independent exponential and harmonic-growth arguments agree. No sampling substitutes for proof. General D1-077 and locality of spatially varying U^b remain open. - **Programme completed and source proposal prepared ([#32](https://github.com/clickbytes/time-matters/issues/32), [#9](https://github.com/clickbytes/time-matters/issues/9)).** D1-126 records the finite-range execution boundary, D5-013 separates bounded agreement from a common rate factor, D5-014 states readable-record conditions and counterexamples, and D1-127 settles the bounded analytic family. The independently reviewed source brief compares classical expectation and operator-energy candidates, distinguishes the test models and gives a concrete next protocol. It recommends a bounded operator benchmark; no field-source postulate is adopted. #19 applies only to a mapped stochastic component and #30/PR31 stays separate.
 
+**On main, not yet released:** - **Sibling repositories as submodules ([#40](https://github.com/clickbytes/time-matters/issues/40)).** THEORY-OF-OBJECTIVITY, mass-confusion, SEED, time-matters-paradox-studies, dessert and quasars are git submodules under `related/`, read-only here and fetched one level deep; WORKFLOW.md gives the relation of each to this programme. Tests, the generated pages, the book and CI do not read them. Nothing changes in the hypothesis.
+
 **Registry:** 248 claims · 13 assumed · 74 derived · 3 checked · 24 reproduced · 56 computed · 10 reported · 48 open · 18 answered · 1 refuted · 1 withdrawn · [all claims](claims/README.md)
 
 <!-- status:end -->
@@ -38,6 +40,7 @@ clocks can be assigned to matter, the causal structure cannot. See
 | [Analysis guide](analysis/README.md) | How can a reader reproduce the numbers? |
 | [Decisions](decisions/README.md) | Which studies changed the direction of the work, and why? |
 | [Workflow](WORKFLOW.md) and [changelog](CHANGELOG.md) | How does an iteration become part of the hypothesis? |
+| [Related repositories](WORKFLOW.md#related-repositories) (submodules in `related/`) | Which sibling projects of the lab share questions with this one, and how are they fetched? |
 
 ## Current research results
 
