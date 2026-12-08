@@ -100,3 +100,7 @@ written by a worker that has not seen the first implementation.
   expected result.
 - No private data of the author goes into an issue, a commit or a request to
   an outside service.
+- The sibling projects under `related/` are submodules and read-only here. Read
+  them for context; change them only in their own repositories. Fetch them with
+  `git submodule update --init`, never with `--recursive`
+  ([WORKFLOW.md](WORKFLOW.md#related-repositories)).

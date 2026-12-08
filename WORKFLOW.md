@@ -303,6 +303,35 @@ before release. [Book build and reading order](manuscript/README.md).
 - Each hypothesis release can later be archived with a DOI (a GitHub release
   with Zenodo).
 
+## Related repositories
+
+The sibling projects of the clickbytes lab are git submodules under
+`related/` ([#40](https://github.com/clickbytes/time-matters/issues/40)):
+
+| Submodule | Relation to this programme |
+|---|---|
+| `related/theory-of-objectivity` | the parent proposal; it holds this repository as a submodule, and issues #35 to #37 come from its drafts |
+| `related/mass-confusion` | takes its C-0001 from D3-001; its Q-0007 is the question of #35 |
+| `related/seed` | the change of renormalisation scale that #36 relies on |
+| `related/time-matters-paradox-studies` | a separate compendium on timing paradoxes (OPERA) |
+| `related/dessert`, `related/quasars` | siblings through SEED; no direct link to HRCM |
+
+~~~sh
+git submodule update --init          # fetch the pinned versions, one level only
+git submodule update --remote        # move every pointer to the sibling's latest main
+~~~
+
+Never use `--recursive`. THEORY-OF-OBJECTIVITY holds time-matters, which holds
+THEORY-OF-OBJECTIVITY: a recursive clone nests one more level each time both
+pointers move. One level is all the work here needs.
+
+The submodules are read-only from this repository. A change to a sibling is
+made in its own repository and then picked up here by moving the pointer, in a
+commit that says so. Tests, `build.py` and the book do not read `related/`, and
+CI does not check the submodules out, so a sibling can never turn `main` red.
+A result of a sibling enters this programme only as a claim of its own here,
+with the sibling's record named in `source`.
+
 ## Language
 
 Everything in the repository is written in English. The Polish original of the

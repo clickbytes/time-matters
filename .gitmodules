@@ -1,0 +1,18 @@
+[submodule "related/mass-confusion"]
+	path = related/mass-confusion
+	url = https://github.com/clickbytes/mass-confusion.git
+[submodule "related/theory-of-objectivity"]
+	path = related/theory-of-objectivity
+	url = https://github.com/clickbytes/THEORY-OF-OBJECTIVITY.git
+[submodule "related/seed"]
+	path = related/seed
+	url = https://github.com/clickbytes/SEED.git
+[submodule "related/time-matters-paradox-studies"]
+	path = related/time-matters-paradox-studies
+	url = https://github.com/clickbytes/time-matters-paradox-studies.git
+[submodule "related/dessert"]
+	path = related/dessert
+	url = https://github.com/clickbytes/dessert.git
+[submodule "related/quasars"]
+	path = related/quasars
+	url = https://github.com/clickbytes/quasars.git
