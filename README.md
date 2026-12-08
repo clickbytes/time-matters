@@ -44,7 +44,27 @@ clocks can be assigned to matter, the causal structure cannot. See
 
 ## Current research results
 
-[Consolidation at 0.10.45: literature, drift and the queue](reviews/0.10.45.md).
+**Releases 0.10.54 to 0.10.66.**
+
+- [D1-127 — Two mass-linear split steps cannot give all matter one time](directions/d1-duration/local-product/README.md). Two independent proofs and exact symbolic checks exclude every member of the frozen family of strictly local walks built from two split steps whose angles grow linearly with the rest phase, its boundary included. Whether any strictly local walk gives a common time (D1-077) stays open.
+
+- [D5-014 — Copied records stay readable, and agreement alone carries no information](directions/d5-subsystems/records/README.md). Basis symbols copied into blank registers and kept under diagonal storage stay readable within the tested leakage bound. Registers can agree with each other while holding nothing of the original symbol, and joint coherence survives, so records do not select a single measurement outcome.
+
+- [D5-013 — Clocks can agree within bounds without sharing one rate factor](directions/d5-subsystems/clock-agreement/README.md). In 196 rotor and 180 quantum settings every eligible agreement bound passes while the differential rates have no common factor. A coupling defect on a single probe breaks rate compatibility.
+
+- [D1-126 — The inertia of a pair with a ranged interaction stays unresolved](directions/d1-duration/ranged-pair/README.md). Three independent methods agree on all eight discrete comparisons, but the frozen tail, enclosure and continuum requirements fail, so no verdict is drawn.
+
+- [D1-121 and D1-122 — The clock of matter takes away the sharp instant of arrival](proofs/D1-122.md). Without a rest phase the walk has a sharp arrival tick; with one, no self-adjoint time operator in the covariance sense exists, because the spectrum has a gap. Both are known (Funakawa et al. 2019).
+
+- [D1-120 — The carried time of a barrier is a weighted dwell time](proofs/D1-120.md). A written proof of D1-104: in a long opaque barrier its ratio to the Büttiker time tends to `tan(omega)/tan(theta_b)`.
+
+- [D1-119 — The uneven-field signal follows our flight through the cosmic frame, once per sidereal day](directions/d1-duration/daily-signal/README.md). For the molecule interferometer of Fein et al. in Vienna the visibility would swing between 0.99 and 0.82 for an east-west axis at the largest strength the measurements allow.
+
+- [D1-118 — Is time only motion?](https://github.com/clickbytes/time-matters/issues/25) In the walk the rate of a clock and the forward motion of its carrier share one budget, `D^2 + v^2 / cos(theta)^2 = 1` (D1-060). At rest the carrier still turns, so the rate comes from motion alone only if turning counts as motion. The question stays open for the author.
+
+- [D1-103 to D1-108 — The supplement on open paradoxes](paradoxes/README.md). Tunnelling time, time of arrival, the Page–Wootters history, the reversibility of the walk and the quantum twin paradox, each computed on the walk with a frozen protocol and a verdict.
+
+**Releases 0.10.45 to 0.10.56.** [Consolidation at 0.10.45: literature, drift and the queue](reviews/0.10.45.md).
 
 - [D1-115 to D1-117 — An uneven field, seen by matter that flies through it, removes interference only across the motion](directions/d1-duration/uneven-field/README.md). If the field that sets the rate of matter had a small random part, frozen in the cosmic rest frame through which the laboratory moves at 370 km/s, heavy objects would lose their interference at a rate proportional to the square of the mass, only between paths separated across our direction of flight, and light would not be touched. Free particles allow a random part of at most 1.7e-22 at a grain size of 100 nm; there an object of 5,000 atomic mass units would lose its interference in a second. The noise is of the kind collapse models use and selects no outcome; its direction dependence is stated in words in the literature and was not found calculated. On the walk 32 of 36 frozen test cases passed and four failed. Both assumptions are inputs; nothing changes in the hypothesis.
 
@@ -242,15 +262,18 @@ uv sync --locked
 uv run python build.py --check
 uv run python -m hrcm.registry --list
 uv run pytest
+uv run --locked context D3-010     # one claim with its assumptions, evidence and next step
+uv run --locked check D3-010       # the tests of that claim
+git submodule update --init        # the sibling projects in related/, never --recursive
 ~~~
 
 ## Directions
 
 | Id | Direction | State | Branch |
 |---|---|---|---|
-| D5 | [Reference clocks and subsystems](directions/d5-subsystems/README.md) | active; ARC-047 remains open beyond the clock-network model | `d5-subsystems` |
-| D1 | [Duration from change](directions/d1-duration/README.md) | active; open are survival inference with unresolved modes (D1-017), a strictly local walk with a common time for all rest phases (D1-077), whether a common time is exact or only as exact as measured (D1-078), comparisons between separated processes (D1-052), a resting excitation without succession (D1-057), the share of a process that runs on the step (D1-063), the tie between rate and matter in a field (D1-067) and the gap of a composite carrier (D1-073) | `d1-duration` |
-| D3 | [What part of time can belong to matter](directions/d3-time-and-matter/README.md) | completed | `d3-time-and-matter` |
+| D5 | [Reference clocks and subsystems](directions/d5-subsystems/README.md) | active; D5-013 and D5-014 settle bounded clock agreement and readable records; ARC-047 remains open beyond the clock-network model | `d5-subsystems` |
+| D1 | [Duration from change](directions/d1-duration/README.md) | active; open are survival inference with unresolved modes (D1-017), a strictly local walk with a common time for all rest phases (D1-077), whether a common time is exact or only as exact as measured (D1-078), comparisons between separated processes (D1-052), a resting excitation without succession (D1-057), the gap of a composite carrier (D1-073), the rest frame of the lattice and an uneven field (D1-110, D1-111), the sharp count of ticks (D1-112) and whether time is only motion (D1-118); D1-063 and D1-067 are answered by D1-088 and D1-091 | `d1-duration` |
+| D3 | [What part of time can belong to matter](directions/d3-time-and-matter/README.md) | completed in 0.9.6; later questions are open: D3-014 for quantum fields (answered for one particle by D3-015) and the ideas [#34](https://github.com/clickbytes/time-matters/issues/34), [#35](https://github.com/clickbytes/time-matters/issues/35) and [#37](https://github.com/clickbytes/time-matters/issues/37) | `d3-time-and-matter` |
 | D4 | [When relations look like space](directions/d4-emergent-space/README.md) | parked | `d4-emergent-space` |
 | D2 | [Interacting quantum clocks](directions/d2-quantum-clocks/README.md) | closed | tag `closed/d2-quantum-clocks` |
 
