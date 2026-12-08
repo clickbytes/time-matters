@@ -251,6 +251,22 @@ the same nominal speed. Their ratio has 3.4% relative uncertainty. The
 larger of the two model shifts at the lithium benchmark is about two
 parts in ten million. [Stored-ion comparison D1-085](directions/d1-duration/stored-ion-rates/README.md).
 
+<!-- related:start · generated from the relations registry of clickbytes/clickbytes; do not edit -->
+## Related projects
+
+Projects of the same lab that this one continues, uses or is used by. The list is generated from [`relations.toml`](https://github.com/clickbytes/clickbytes/blob/main/relations.toml); the terms are in the [glossary](https://github.com/clickbytes/clickbytes/blob/main/GLOSSARY.md).
+
+| Project | Relation | What it means here |
+|---|---|---|
+| [DESSERT](https://github.com/clickbytes/dessert) | sibling of | Siblings through SEED; no direct link between the two programmes. |
+| [Mass Confusion](https://github.com/clickbytes/mass-confusion) | imported by | Takes its C-0001 (clock rates belong to matter; a convention while every kind of matter shares one scale) from time-matters D3-001. |
+| [Quasars](https://github.com/clickbytes/quasars) | sibling of | Siblings through SEED; no direct link between the two programmes. |
+| [SEED](https://github.com/clickbytes/SEED) | imports from | Relies on SEED for the change of renormalisation scale (issue 36). |
+| [THEORY-OF-OBJECTIVITY](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY) | is part of | The parent proposal holds this repository as a submodule and takes its results on time, units and clocks (changes 2 to 4); the two hold each other, so a clone is never recursive. |
+| [Time Matters Paradox Studies](https://github.com/clickbytes/time-matters-paradox-studies) | applied by | Checks timing paradoxes (OPERA against LVD, MINOS) with the relational model of time. |
+
+<!-- related:end -->
+
 ## Reproduce and inspect
 
 Compile all versioned Markdown, equations and supporting data with
