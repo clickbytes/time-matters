@@ -7,7 +7,7 @@ and have no tags.
 
 ## Unreleased
 
-- **Sibling repositories as submodules ([#40](https://github.com/clickbytes/time-matters/issues/40)).** THEORY-OF-OBJECTIVITY, mass-confusion, SEED, time-matters-paradox-studies, dessert and quasars are git submodules under `related/`, read-only here and fetched one level deep; WORKFLOW.md gives the relation of each to this programme. Tests, the generated pages, the book and CI do not read them. Nothing changes in the hypothesis.
+- **Sibling repositories as submodules ([#40](https://github.com/clickbytes/time-matters/issues/40)).** SPECIAL-THEORY-OF-OBJECTIVITY, mass-confusion, SEED, time-matters-paradox-studies, dessert and quasars are git submodules under `related/`, read-only here and fetched one level deep; WORKFLOW.md gives the relation of each to this programme. Tests, the generated pages, the book and CI do not read them. Nothing changes in the hypothesis.
 
 ## 0.10.66 — 2026-12-04
 

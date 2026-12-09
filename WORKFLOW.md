@@ -321,8 +321,8 @@ git submodule update --init          # fetch the pinned versions, one level only
 git submodule update --remote        # move every pointer to the sibling's latest main
 ~~~
 
-Never use `--recursive`. THEORY-OF-OBJECTIVITY holds time-matters, which holds
-THEORY-OF-OBJECTIVITY: a recursive clone nests one more level each time both
+Never use `--recursive`. SPECIAL-THEORY-OF-OBJECTIVITY holds time-matters, which holds
+SPECIAL-THEORY-OF-OBJECTIVITY: a recursive clone nests one more level each time both
 pointers move. One level is all the work here needs.
 
 The submodules are read-only from this repository. A change to a sibling is
