@@ -3,8 +3,8 @@ name = "hrcm"
 version = "0.10.66"
 description = "HRCM research programme: computational backend, registry of claims and regression tests."
 readme = "README.md"
-license = "MIT"
-license-files = ["LICENSES/MIT.txt"]
+license = "CC0-1.0"
+license-files = ["LICENSE"]
 requires-python = ">=3.12"
 dependencies = [
     "numpy>=2.0",
