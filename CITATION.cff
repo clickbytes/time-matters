@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: "HRCM — the relational time of matter"
+message: "This is an unpublished research programme that has not been peer reviewed. Cite the version you read, by tag."
+type: software
+abstract: >-
+  HRCM research programme: computational backend, registry of claims and regression tests.
+authors:
+  - name: "Paweł Potępa"
+repository-code: "https://github.com/clickbytes/time-matters"
+license: CC0-1.0
+version: "0.10.66"
+date-released: "2026-12-04"

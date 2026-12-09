@@ -308,9 +308,6 @@ repository; releases follow the separate [Git changelog](CHANGELOG.md).
 
 ## Licence
 
-Copyright © 2026 Paweł Potępa.
+Public domain. Everything written for this project (text, data and code) is dedicated to the public domain under [CC0 1.0](LICENSE): no rights are claimed, and anyone may copy, change and use it for any purpose without asking. Third-party material keeps its own licence; it is listed in [`CREDITS.md`](CREDITS.md) and marked file by file in [`REUSE.toml`](REUSE.toml).
 
-| What | Licence | Text |
-|---|---|---|
-| Text: all `*.md` files, `docs/`, `directions/`, `proofs/`, `paper/`, `reviews/`, `registry/` | Creative Commons Attribution 4.0 International (CC BY 4.0) | [LICENSES/CC-BY-4.0.txt](LICENSES/CC-BY-4.0.txt) |
-| Code and configuration: `src/`, `tests/`, `tools/`, `build.py`, `pyproject.toml`, `.github/` | MIT | [LICENSES/MIT.txt](LICENSES/MIT.txt) |
+If you think I deserve a contribution, please put my name somewhere in credits list. That should warm my heart <3
