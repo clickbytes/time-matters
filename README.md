@@ -27,6 +27,8 @@ clocks can be assigned to matter, the causal structure cannot. See
 
 ## Read
 
+[Moving calorimeter](reviews/moving-calorimeter.md) explains why agreement between two clocks does not by itself establish the Lorentz rate.
+
 | Start with | What it answers |
 |---|---|
 | [Paper](paper/paper.md), [manuscript](manuscript/README.md) and [current hypothesis](HYPOTHESIS.md) | What does the programme propose, and which results have entered the paper? |
