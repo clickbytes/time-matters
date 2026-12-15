@@ -1,0 +1,9 @@
+# Static scalar boundary of clock reconstruction
+
+2026-12-15 · External exploratory research intake. No native claim ID, release, preregistration, or accepted solver is asserted. [Canonical hypothesis and limits](https://github.com/clickbytes/OBJECTIVITY/blob/main/docs/middle-ground.md) · [Raw evidence and replay](https://github.com/clickbytes/HARMONY/tree/main/research/experiments) · [Lab coordination](https://github.com/clickbytes/clickbytes/blob/main/physics/MIDDLE_GROUND_HANDOFF.md).
+
+Tracking issue [#47](https://github.com/clickbytes/time-matters/issues/47). Author proposes static (x,y,z,Ψ), Ψ₀=P, as simplification; no t input, not a physical removal of time. Connect D1-127, D5-013/D5-014 without changing evidence. N-03: constant-density stars with P/ε=0.1 have ratios 0.727273 and 0.545455 relative to their own asymptotic time. N-04: P=0 in Schwarzschild exterior but curvature varies. A spatial profile or iteration index is not a chronology or proper time. Define C configurations, observation M, relation R(Si,Sj) independently of a clock; distinguish adjacency, permitted transitions, partial order, causal direction, clock ratios and elapsed proper time. Check cycles, indistinguishable states, hidden reference, entropy and boundary conditions; compare against relativistic baselines. If additional information is necessary record exactly which. Priority 8/10 (relational time), 9/10 integration. No D1/D5 status changes. Proposed follow-up: issue-led protocol, literature audit, independent test and native registry entries once authorized.
+
+## Integration gate
+
+Preserve original findings, nulls and evidence lineage. Imported IDs refer to the dated handoff, not this repo's registry. Native tests/build, allocation of IDs and fresh frozen protocol are pending; do not promote or change existing status until those gates and review pass. No code, generated registers, pins, or release versions changed by this intake.
