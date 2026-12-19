@@ -67,3 +67,19 @@ Source: [R13–R21 extended readout](https://github.com/clickbytes/SPECIAL-THEOR
 - Status: retrospective educational audit, literature and prospective synthetic design only. No accepted violation of special relativity, no biological ageing exemption and no cosmological correction established.
 
 **Local disposition:** Prioritize a direct two-TOF speed measurement on the same isotope/state in two moderate-beta settings; independently calibrate losses and clocks. Do not use p/E as independent beta.
+
+## MIDDLEGROUND MG02 — independent local audit (2026-12-19)
+
+[Common-rate and clock identifiability review](../reviews/middleground-mg02-2026-12-19.md) reproduces the scoped D1-074/082/127 argument, independently checks the conditional analytic strip candidate on issue #45, and reproduces the conformal-density, path, shell and calibration-rank counterexamples. Focused native tests passed (39), with the full native release gate not executed. The general D1-077 question and independently calibrated two-speed acquisition remain open. No claim status or release changes are made by this review.
+
+[Deferred multiband and pencil audit](../reviews/middleground-mg02-multiband-2026-12-19.md) independently verifies the two candidate periodic-spectrum obstructions under explicit branch and derivative-limit assumptions. It also reproduces the conformal clock/volume synthetic design and finds two very weakly identified temporal directions away from the zero baseline. D1-077 and actual material-clock calibration remain open.
+
+### Authorized intake boundary (2026-12-19)
+
+The MIDDLEGROUND source evidence snapshot is `SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/mg-evidence-manifest-2026-12-19.json` SHA-256 `9fbd67941f208ea970d08d7e19976967dc17001b9893fd9250a0f9033075b7b6`. The relevant native reviews are linked above. Preserve the seed-30 calibration-transfer mismatch and the still-open independent path/gain/volume calibration gate. No graph update index, spectral gap or phenomenological rate is promoted as physical time.
+
+## MIDDLEGROUND II MG2-08
+
+[Calibration-transfer version audit and identifiability](../reviews/middleground-mg2-08-2026-12-19.md). The seed-30 archive and all remaining archived rows reproduce with the locked numerical dependencies. The system numerical environment gives a different seed-30 observation sample and six changed grid memberships. Both environments return 67 wins in 100 eligible cases. The native targeted test passes with locked dependencies, while physical calibration and full-suite verification remain open.
+
+**Publication verification:** the full Time Matters pytest suite subsequently completed with exit code 0 (813 collected, optional skips) using isolated locked numerical dependencies, and the native documentation build check passed. The archive's environment dependence remains documented.
