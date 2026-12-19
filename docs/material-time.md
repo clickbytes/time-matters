@@ -83,3 +83,5 @@ The MIDDLEGROUND source evidence snapshot is `SPECIAL-THEORY-OF-OBJECTIVITY/docs
 [Calibration-transfer version audit and identifiability](../reviews/middleground-mg2-08-2026-12-19.md). The seed-30 archive and all remaining archived rows reproduce with the locked numerical dependencies. The system numerical environment gives a different seed-30 observation sample and six changed grid memberships. Both environments return 67 wins in 100 eligible cases. The native targeted test passes with locked dependencies, while physical calibration and full-suite verification remain open.
 
 **Publication verification:** the full Time Matters pytest suite subsequently completed with exit code 0 (813 collected, optional skips) using isolated locked numerical dependencies, and the native documentation build check passed. The archive's environment dependence remains documented.
+
+[Permanent findings register](../FINDINGS.md) indexes the native registry and cumulative research reviews with provenance.

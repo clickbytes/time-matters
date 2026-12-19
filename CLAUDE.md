@@ -7,3 +7,5 @@
 - Every new result gets a claim in `registry/<origin>.toml` with the tests that verify it. Keep assumed and derived claims apart. Never delete or renumber a claim; refuted claims stay with status `refuted`.
 - Record novelty honestly: most mechanisms here have precedents in the literature.
 - Do not introduce a parameter only to fit an expected result (HRCM 0.4 methodology).
+
+Before and after research work, follow [AGENTS.md](AGENTS.md) and maintain the permanent [FINDINGS.md](FINDINGS.md) register.
