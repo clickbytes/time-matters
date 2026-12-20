@@ -85,3 +85,8 @@ The MIDDLEGROUND source evidence snapshot is `SPECIAL-THEORY-OF-OBJECTIVITY/docs
 **Publication verification:** the full Time Matters pytest suite subsequently completed with exit code 0 (813 collected, optional skips) using isolated locked numerical dependencies, and the native documentation build check passed. The archive's environment dependence remains documented.
 
 [Permanent findings register](../FINDINGS.md) indexes the native registry and cumulative research reviews with provenance.
+
+
+## NEXT-96 source intake — 2026-12-20
+
+[TM-NEXT96-2026-12-20](../reviews/middleground-next96-2026-12-20.md) records the scoped source results and proposed discriminating test. Native claim status and gate accounting remain as previously recorded.
