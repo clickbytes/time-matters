@@ -1,0 +1,10 @@
+degree=2 n=4 balanced=0 pairs=0
+degree=2 n=8 balanced=2 pairs=0
+degree=2 n=12 balanced=2 pairs=0
+degree=2 n=16 balanced=14 pairs=104 abs lag=0 transitions=16 s=-+-++-++----+++- d=--++--+--++--+++
+degree=3 n=4 balanced=0 pairs=0
+degree=3 n=8 balanced=0 pairs=0
+degree=3 n=12 balanced=0 pairs=0
+degree=3 n=16 balanced=2 pairs=0
+degree=3 n=20 balanced=0 pairs=0
+degree=3 n=24 balanced=16 pairs=88 abs lag=0 transitions=20 s=--++++-+-+----+-+-++++-- d=-++--++++------++++--++-

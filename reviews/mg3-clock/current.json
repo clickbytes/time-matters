@@ -1,0 +1,65 @@
+{
+  "EC": {
+    "exact": "143/153",
+    "center": 0.934640522875817,
+    "log_center": -0.06759329113252817,
+    "rounding": [
+      0.8904109589041096,
+      0.9810347231906289
+    ],
+    "rounding_includes_unity": false,
+    "log_sd_independent": 0.13594536865161222,
+    "log_sd_psd_range": [
+      0.01575711869829517,
+      0.22666712372594724
+    ]
+  },
+  "beta_plus": {
+    "exact": "5544/5969",
+    "center": 0.9287987937678003,
+    "log_center": -0.07386314729891072,
+    "rounding": [
+      0.9147509180350586,
+      0.9430604982206405
+    ],
+    "rounding_includes_unity": false,
+    "log_sd_independent": 0.15254526626130793,
+    "log_sd_psd_range": [
+      0.0,
+      0.2663149939913217
+    ]
+  },
+  "interaction": {
+    "exact": "77597/77112",
+    "center": 1.0062895528581803,
+    "log_center": 0.006269856166382544,
+    "rounding": [
+      0.9441716205737917,
+      1.0724610425075627
+    ],
+    "rounding_includes_unity": true,
+    "log_sd_independent": 0.20433110755965692,
+    "log_sd_psd_range": [
+      0.0,
+      0.49298211771726896
+    ]
+  },
+  "share_odds_interaction": {
+    "exact": "165363951/165228196",
+    "center": 1.0008216212685637,
+    "log_center": 0.0008212839225769668,
+    "rounding": [
+      0.9897914248278619,
+      1.0119746387291446
+    ],
+    "rounding_includes_unity": true,
+    "log_sd_independent": 0.2659295116120089,
+    "log_sd_psd_range": [
+      0.0,
+      0.480209889885303
+    ]
+  },
+  "envelopes_overlap": true,
+  "gain_controls": true,
+  "single_cell_factor": "101/100"
+}
