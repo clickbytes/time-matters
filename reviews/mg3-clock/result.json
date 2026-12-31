@@ -1,0 +1,168 @@
+{
+  "search": [
+    {
+      "N": 4,
+      "single_masks": 0,
+      "labelled_pairs": 0
+    },
+    {
+      "N": 8,
+      "single_masks": 2,
+      "labelled_pairs": 0
+    },
+    {
+      "N": 12,
+      "single_masks": 2,
+      "labelled_pairs": 0
+    },
+    {
+      "N": 16,
+      "single_masks": 14,
+      "labelled_pairs": 104
+    }
+  ],
+  "abs_lag_sum": 0,
+  "switches": 16,
+  "s": [
+    -1,
+    1,
+    -1,
+    1,
+    1,
+    -1,
+    1,
+    1,
+    -1,
+    -1,
+    -1,
+    -1,
+    1,
+    1,
+    1,
+    -1
+  ],
+  "d": [
+    -1,
+    -1,
+    1,
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    -1,
+    1,
+    1,
+    -1,
+    -1,
+    1,
+    1,
+    1
+  ],
+  "cell_counts": [
+    4,
+    4,
+    4,
+    4
+  ],
+  "design_rank": 8,
+  "unit_responses": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "1"
+  ],
+  "injected": "1/100",
+  "same_readings_alias": "1/100",
+  "common_log_change_effect": "0",
+  "baseline_variance_factor": "1/4",
+  "single_block_deletions": [
+    {
+      "omitted": 0,
+      "rank": 8,
+      "variance_factor": "15731/12618"
+    },
+    {
+      "omitted": 1,
+      "rank": 8,
+      "variance_factor": "86749/77410"
+    },
+    {
+      "omitted": 2,
+      "rank": 8,
+      "variance_factor": "235627/191130"
+    },
+    {
+      "omitted": 3,
+      "rank": 8,
+      "variance_factor": "406199/361702"
+    },
+    {
+      "omitted": 4,
+      "rank": 8,
+      "variance_factor": "103129/93790"
+    },
+    {
+      "omitted": 5,
+      "rank": 8,
+      "variance_factor": "99133/89794"
+    },
+    {
+      "omitted": 6,
+      "rank": 8,
+      "variance_factor": "457067/412570"
+    },
+    {
+      "omitted": 7,
+      "rank": 8,
+      "variance_factor": "99133/89794"
+    },
+    {
+      "omitted": 8,
+      "rank": 8,
+      "variance_factor": "103129/93790"
+    },
+    {
+      "omitted": 9,
+      "rank": 8,
+      "variance_factor": "419447/374950"
+    },
+    {
+      "omitted": 10,
+      "rank": 8,
+      "variance_factor": "444139/399642"
+    },
+    {
+      "omitted": 11,
+      "rank": 8,
+      "variance_factor": "86749/77410"
+    },
+    {
+      "omitted": 12,
+      "rank": 8,
+      "variance_factor": "15731/12618"
+    },
+    {
+      "omitted": 13,
+      "rank": 8,
+      "variance_factor": "511639/467142"
+    },
+    {
+      "omitted": 14,
+      "rank": 8,
+      "variance_factor": "448747/404250"
+    },
+    {
+      "omitted": 15,
+      "rank": 8,
+      "variance_factor": "280919/236422"
+    }
+  ],
+  "scaled_cubic_P": "16/225",
+  "scaled_cubic_Q": "-32/1125",
+  "lag_unit_response": "0"
+}
