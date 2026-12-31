@@ -90,3 +90,9 @@ The MIDDLEGROUND source evidence snapshot is `SPECIAL-THEORY-OF-OBJECTIVITY/docs
 ## NEXT-96 source intake — 2026-12-20
 
 [TM-NEXT96-2026-12-20](../reviews/middleground-next96-2026-12-20.md) records the scoped source results and proposed discriminating test. Native claim status and gate accounting remain as previously recorded.
+
+## MG III / R02 · 2026-12-31
+
+[Readout swaps, smooth drift and the missing calibration](../reviews/mg3-clock/README.md) gives exact prospective schedules and controls for [issue 50](https://github.com/clickbytes/time-matters/issues/50). D1-085 still lacks an independent second matched ratio. D1-092 supplies separate calibration cases. A bias following the carrier before the switch remains indistinguishable from a physical speed effect without bounded transfer from an independent reference. The next acquisition needs a test of that transfer, alongside matching of speeds, preparations and loss controls.
+
+The [promethium-142 cooler control](../reviews/mg3-clock/CURRENT.md) compares electron capture to positron emission across two charge states and two currents at one nominal boost. The interaction from the printed rates is 1.00629, with unity already inside the rounding envelope. The full covariance of the fitted channels is missing.
